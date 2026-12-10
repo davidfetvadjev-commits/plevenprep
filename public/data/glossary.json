@@ -138,6 +138,7 @@
    "tollens-test",
    "primary-alcohol"
   ],
+  "molecule": "propanal",
   "subjects": [
    "chemistry"
   ],
@@ -145,6 +146,28 @@
    "O07"
   ],
   "count": 3
+ },
+ {
+  "id": "alkyl-group",
+  "en": "alkyl group",
+  "de": "Alkylgruppe (Alkylrest)",
+  "def": {
+   "de": "Rest, der sich von einem Alkan durch Wegnahme eines H-Atoms ableitet, allgemein $–C_{n}H_{2n+1}$: Methyl $–CH3$, Ethyl $–C2H5$, Propyl $–C3H7$. In der [[iupac-nomenclature|IUPAC-Nomenklatur]] stehen Alkylgruppen an der Hauptkette als Vorsilbe mit Positionsnummer, z. B. 2-Methylbutan oder 3-Ethylpentan.",
+   "en": "A group derived from an alkane by removing one hydrogen atom, in general $–C_{n}H_{2n+1}$: methyl $–CH3$, ethyl $–C2H5$, propyl $–C3H7$. In [[iupac-nomenclature|IUPAC nomenclature]] alkyl groups on the main chain are named as prefixes with a locant, e.g. 2-methylbutane or 3-ethylpentane."
+  },
+  "related": [
+   "iupac-nomenclature",
+   "saturated-compound"
+  ],
+  "chapters": [
+   "O02",
+   "O05"
+  ],
+  "molecule": "2-methylbutane",
+  "subjects": [
+   "chemistry"
+  ],
+  "count": 0
  },
  {
   "id": "allele",
@@ -169,6 +192,30 @@
   "count": 4
  },
  {
+  "id": "amide-group",
+  "en": "amide group",
+  "de": "Amidgruppe",
+  "def": {
+   "de": "Funktionelle Gruppe $–CO–NH2$ (bzw. $–CO–NH–$): Ein Stickstoffatom ist an das C-Atom einer C=O-Gruppe gebunden. Amide leiten sich von Carbonsäuren ab, deren OH-Gruppe durch eine Aminogruppe ersetzt ist. Die [[peptide-bond|Peptidbindung]] in Proteinen ist eine solche Amidbindung.",
+   "en": "The functional group $–CO–NH2$ (or $–CO–NH–$): a nitrogen atom bonded to the carbon atom of a C=O group. Amides are derived from carboxylic acids whose OH group has been replaced by an amino group. The [[peptide-bond]] in proteins is such an amide bond."
+  },
+  "formula": "$R–CONH2$",
+  "related": [
+   "peptide-bond",
+   "carboxyl-group",
+   "amino-group"
+  ],
+  "chapters": [
+   "O08",
+   "O10"
+  ],
+  "molecule": "ethanamide",
+  "subjects": [
+   "chemistry"
+  ],
+  "count": 0
+ },
+ {
   "id": "amine",
   "en": "amine",
   "de": "Amin",
@@ -180,6 +227,7 @@
    "base",
    "amino-acid"
   ],
+  "molecule": "methylamine",
   "subjects": [
    "chemistry"
   ],
@@ -211,6 +259,30 @@
    "O10"
   ],
   "count": 4
+ },
+ {
+  "id": "amino-group",
+  "en": "amino group",
+  "de": "Aminogruppe",
+  "def": {
+   "de": "Funktionelle Gruppe $–NH2$ aus einem Stickstoffatom mit zwei H-Atomen; sie kennzeichnet primäre [[amine|Amine]] und die Aminosäuren. Das freie Elektronenpaar am N-Atom kann ein Proton aufnehmen, deshalb reagieren Aminogruppen basisch ($–NH3^+$). Bei sekundären und tertiären Aminen trägt das N-Atom nur noch ein bzw. kein H-Atom ($–NH–$, $–N<$).",
+   "en": "The functional group $–NH2$, a nitrogen atom with two hydrogen atoms; it characterises primary [[amine|amines]] and the amino acids. The lone pair on nitrogen can accept a proton, so amino groups are basic ($–NH3^+$). In secondary and tertiary amines the nitrogen carries only one or no hydrogen atom ($–NH–$, $–N<$)."
+  },
+  "formula": "$R–NH2$",
+  "related": [
+   "amine",
+   "amino-acid",
+   "peptide-bond"
+  ],
+  "chapters": [
+   "O06",
+   "O10"
+  ],
+  "molecule": "ethylamine",
+  "subjects": [
+   "chemistry"
+  ],
+  "count": 0
  },
  {
   "id": "amylase",
@@ -289,6 +361,7 @@
    "glucose",
    "isomer"
   ],
+  "molecule": "alpha-d-glucopyranose",
   "subjects": [
    "chemistry"
   ],
@@ -330,6 +403,7 @@
    "electrophilic-substitution",
    "toluene"
   ],
+  "molecule": "benzene",
   "subjects": [
    "chemistry"
   ],
@@ -505,6 +579,29 @@
    "B02"
   ],
   "count": 1
+ },
+ {
+  "id": "benzene-ring",
+  "en": "benzene ring",
+  "de": "Benzolring",
+  "def": {
+   "de": "Ebener Sechsring aus sechs C-Atomen mit sechs über den ganzen Ring verteilten (delokalisierten) π-Elektronen; gezeichnet als Sechseck mit drei Doppelbindungen oder mit einem Kreis. Diese [[aromaticity|Aromatizität]] macht den Ring besonders stabil: Arene reagieren deshalb bevorzugt durch [[electrophilic-substitution|elektrophile Substitution]] statt durch Addition.",
+   "en": "A planar six-membered ring of six carbon atoms with six π electrons spread over the whole ring (delocalised); drawn as a hexagon with three double bonds or with a circle. This [[aromaticity]] makes the ring especially stable, so arenes react mainly by [[electrophilic-substitution|electrophilic substitution]] rather than addition."
+  },
+  "formula": "$C6H6$",
+  "related": [
+   "aromaticity",
+   "electrophilic-substitution",
+   "toluene"
+  ],
+  "chapters": [
+   "O04"
+  ],
+  "molecule": "benzene",
+  "subjects": [
+   "chemistry"
+  ],
+  "count": 0
  },
  {
   "id": "bile",
@@ -720,6 +817,53 @@
    "B17"
   ],
   "count": 1
+ },
+ {
+  "id": "carbon-double-bond",
+  "en": "carbon–carbon double bond",
+  "de": "C=C-Doppelbindung",
+  "def": {
+   "de": "Doppelbindung zwischen zwei sp²-hybridisierten C-Atomen aus einer σ- und einer π-Bindung; sie kennzeichnet die Alkene. Um die Doppelbindung ist keine freie Drehung möglich, daher gibt es [[cis-trans-isomerism|cis-trans-Isomerie]]. Typisch ist die [[electrophilic-addition|elektrophile Addition]] (z. B. von $H2$, $Br2$, $HCl$, $H2O$); die Entfärbung von Bromwasser dient als Nachweis.",
+   "en": "A double bond between two sp²-hybridised carbon atoms, made of one σ and one π bond; it characterises the alkenes. There is no free rotation about the double bond, which gives rise to [[cis-trans-isomerism]]. The typical reaction is [[electrophilic-addition|electrophilic addition]] (e.g. of $H2$, $Br2$, $HCl$, $H2O$); decolourising bromine water is used as a test."
+  },
+  "related": [
+   "sigma-bond",
+   "hybridization",
+   "cis-trans-isomerism",
+   "electrophilic-addition"
+  ],
+  "chapters": [
+   "O03"
+  ],
+  "molecule": "propene",
+  "subjects": [
+   "chemistry"
+  ],
+  "count": 0
+ },
+ {
+  "id": "carboxyl-group",
+  "en": "carboxyl group",
+  "de": "Carboxylgruppe",
+  "def": {
+   "de": "Funktionelle Gruppe $–COOH$ aus einer C=O-Gruppe und einer OH-Gruppe am selben C-Atom; sie kennzeichnet die Carbonsäuren. In Wasser gibt sie ein Proton ab (schwache Säure), dabei entsteht das Carboxylat-Ion $–COO^-$. Mit Alkoholen bildet sie Ester, mit Aminogruppen Amide bzw. Peptide.",
+   "en": "The functional group $–COOH$, made of a C=O group and an OH group on the same carbon atom; it characterises carboxylic acids. In water it releases a proton (weak acid), forming the carboxylate ion $–COO^-$. With alcohols it forms esters, with amino groups amides or peptides."
+  },
+  "formula": "$R–COOH <=> R–COO^- + H^+$",
+  "related": [
+   "esterification",
+   "amino-acid",
+   "peptide-bond"
+  ],
+  "chapters": [
+   "O08",
+   "O10"
+  ],
+  "molecule": "ethanoic-acid",
+  "subjects": [
+   "chemistry"
+  ],
+  "count": 0
  },
  {
   "id": "cardiac-muscle",
@@ -972,6 +1116,31 @@
   "count": 1
  },
  {
+  "id": "chiral-carbon",
+  "en": "chiral carbon atom (stereocentre)",
+  "de": "chirales C-Atom (Stereozentrum)",
+  "def": {
+   "de": "C-Atom mit vier verschiedenen Substituenten (asymmetrisches C-Atom). Ein Molekül mit einem solchen Zentrum ist mit seinem Spiegelbild nicht deckungsgleich; es gibt zwei Enantiomere, die polarisiertes Licht in entgegengesetzte Richtungen drehen (optische Aktivität). In der Fischer-Projektion steht bei der D-Form die OH- bzw. $NH2$-Gruppe am untersten chiralen C rechts, bei der L-Form links. Alle Aminosäuren der Proteine außer Glycin besitzen ein chirales C-Atom.",
+   "en": "A carbon atom with four different substituents (asymmetric carbon). A molecule with such a centre cannot be superimposed on its mirror image; there are two enantiomers that rotate polarised light in opposite directions (optical activity). In the Fischer projection the D form has the OH or $NH2$ group on the lowest chiral carbon on the right, the L form on the left. All protein amino acids except glycine have a chiral carbon."
+  },
+  "related": [
+   "isomer",
+   "amino-acid",
+   "glucose"
+  ],
+  "chapters": [
+   "O05",
+   "O08",
+   "O09",
+   "O10"
+  ],
+  "molecule": "l-alanine-fischer",
+  "subjects": [
+   "chemistry"
+  ],
+  "count": 0
+ },
+ {
   "id": "chloroplast",
   "en": "chloroplast",
   "de": "Chloroplast",
@@ -1004,6 +1173,7 @@
    "isomer",
    "structural-isomer"
   ],
+  "molecule": "but-2-ene",
   "subjects": [
    "chemistry"
   ],
@@ -1320,6 +1490,29 @@
    "B02"
   ],
   "count": 2
+ },
+ {
+  "id": "cyclic-hemiacetal",
+  "en": "cyclic hemiacetal",
+  "de": "cyclisches Halbacetal",
+  "def": {
+   "de": "Ringform eines Zuckers: Eine OH-Gruppe der Kette (bei Glucose am C-5) addiert sich an die eigene Carbonylgruppe (C-1); es entsteht ein Ring mit einem Sauerstoffatom (Pyranose: Sechsring, Furanose: Fünfring). Das frühere Carbonyl-C wird zum anomeren C-Atom mit einer neuen OH-Gruppe, die in der Haworth-Projektion unten (α) oder oben (β) steht. Ist diese OH-Gruppe an einer glykosidischen Bindung beteiligt, wird aus dem Halbacetal ein Acetal.",
+   "en": "The ring form of a sugar: an OH group of the chain (C-5 in glucose) adds to the molecule's own carbonyl group (C-1), giving a ring that contains one oxygen atom (pyranose: six-membered, furanose: five-membered). The former carbonyl carbon becomes the anomeric carbon with a new OH group, which in the Haworth projection points down (α) or up (β). When this OH group takes part in a glycosidic bond, the hemiacetal becomes an acetal."
+  },
+  "related": [
+   "anomer",
+   "haworth-projection",
+   "glucose",
+   "glycosidic-bond"
+  ],
+  "chapters": [
+   "O09"
+  ],
+  "molecule": "beta-d-glucopyranose",
+  "subjects": [
+   "chemistry"
+  ],
+  "count": 0
  },
  {
   "id": "cytoplasm",
@@ -1999,6 +2192,29 @@
   "count": 3
  },
  {
+  "id": "ester-group",
+  "en": "ester group",
+  "de": "Estergruppe",
+  "def": {
+   "de": "Funktionelle Gruppe $–COO–$: Das C-Atom einer früheren Carboxylgruppe ist über ein Sauerstoffatom mit einem Alkylrest verbunden. Ester entstehen bei der [[esterification|Veresterung]] aus Carbonsäure und Alkohol unter Abspaltung von Wasser und werden durch [[hydrolysis|Hydrolyse]] wieder gespalten. Viele Ester riechen fruchtig; Fette sind Ester des Glycerins.",
+   "en": "The functional group $–COO–$: the carbon atom of a former carboxyl group is linked through an oxygen atom to an alkyl group. Esters form in [[esterification]] from a carboxylic acid and an alcohol with loss of water and are split again by [[hydrolysis]]. Many esters smell fruity; fats are esters of glycerol."
+  },
+  "formula": "$R–COO–R'$",
+  "related": [
+   "esterification",
+   "hydrolysis",
+   "carboxyl-group"
+  ],
+  "chapters": [
+   "O08"
+  ],
+  "molecule": "ethyl-ethanoate",
+  "subjects": [
+   "chemistry"
+  ],
+  "count": 0
+ },
+ {
   "id": "esterification",
   "en": "esterification",
   "de": "Veresterung",
@@ -2011,6 +2227,7 @@
    "hydrolysis",
    "chemical-equilibrium"
   ],
+  "molecule": "ethyl-ethanoate",
   "subjects": [
    "chemistry"
   ],
@@ -2018,6 +2235,29 @@
    "O08"
   ],
   "count": 2
+ },
+ {
+  "id": "ether-group",
+  "en": "ether linkage",
+  "de": "Ethergruppe (Etherbindung)",
+  "def": {
+   "de": "Ein Sauerstoffatom, das zwei Kohlenstoffreste verbindet: $R–O–R'$. Ether sind [[structural-isomer|Strukturisomere]] der Alkohole mit gleicher C-Zahl (z. B. Dimethylether und Ethanol, beide $C2H6O$). Weil ihnen das H am Sauerstoff fehlt, bilden sie untereinander keine Wasserstoffbrücken und sieden viel niedriger.",
+   "en": "An oxygen atom linking two carbon groups: $R–O–R'$. Ethers are [[structural-isomer|structural isomers]] of alcohols with the same number of carbon atoms (e.g. dimethyl ether and ethanol, both $C2H6O$). Lacking a hydrogen on the oxygen, they cannot form hydrogen bonds with each other and boil at much lower temperatures."
+  },
+  "formula": "$R–O–R'$",
+  "related": [
+   "structural-isomer",
+   "hydroxyl-group",
+   "hydrogen-bond"
+  ],
+  "chapters": [
+   "O05"
+  ],
+  "molecule": "dimethyl-ether",
+  "subjects": [
+   "chemistry"
+  ],
+  "count": 0
  },
  {
   "id": "eukaryote",
@@ -2243,6 +2483,7 @@
    "monosaccharide",
    "isomer"
   ],
+  "molecule": "d-fructose",
   "subjects": [
    "chemistry"
   ],
@@ -2391,6 +2632,7 @@
    "haworth-projection",
    "monosaccharide"
   ],
+  "molecule": "d-glucose",
   "subjects": [
    "chemistry"
   ],
@@ -2442,6 +2684,29 @@
   "count": 3
  },
  {
+  "id": "glycosidic-bond",
+  "en": "glycosidic bond",
+  "de": "glykosidische Bindung",
+  "def": {
+   "de": "Verknüpfung zweier Zuckerbausteine über ein Sauerstoffatom: Die OH-Gruppe am anomeren C-Atom des einen Zuckers reagiert unter Wasserabspaltung (Kondensation) mit einer OH-Gruppe des anderen. Benannt wird sie nach der Stellung am anomeren C und den verknüpften C-Atomen, z. B. α(1→4) in Maltose und Stärke, β(1→4) in Lactose und Cellulose. Durch [[hydrolysis|Hydrolyse]] wird sie wieder gespalten.",
+   "en": "The link between two sugar units through an oxygen atom: the OH group on the anomeric carbon of one sugar reacts with an OH group of the other, releasing water (condensation). It is named after the configuration at the anomeric carbon and the linked carbon atoms, e.g. α(1→4) in maltose and starch, β(1→4) in lactose and cellulose. [[hydrolysis|Hydrolysis]] splits it again."
+  },
+  "related": [
+   "anomer",
+   "polysaccharide",
+   "hydrolysis",
+   "cyclic-hemiacetal"
+  ],
+  "chapters": [
+   "O09"
+  ],
+  "molecule": "alpha-maltose",
+  "subjects": [
+   "chemistry"
+  ],
+  "count": 0
+ },
+ {
   "id": "golgi-apparatus",
   "en": "Golgi apparatus",
   "de": "Golgi-Apparat",
@@ -2486,6 +2751,31 @@
   "count": 2
  },
  {
+  "id": "halogen-derivative",
+  "en": "halogen derivative (haloalkane)",
+  "de": "Halogenderivat (Halogenalkan)",
+  "def": {
+   "de": "Organische Verbindung, in der ein oder mehrere H-Atome durch Halogenatome (F, Cl, Br, I) ersetzt sind, z. B. Chlormethan oder Brombenzol. Halogenalkane entstehen u. a. durch Substitution an Alkanen oder durch Addition von Halogenwasserstoff an Alkene ([[markovnikov-rule|Markownikow-Regel]]). Im Namen steht das Halogen als Vorsilbe mit Positionsnummer, z. B. 2-Brompropan.",
+   "en": "An organic compound in which one or more hydrogen atoms are replaced by halogen atoms (F, Cl, Br, I), e.g. chloromethane or bromobenzene. Haloalkanes are formed, among other routes, by substitution on alkanes or by addition of a hydrogen halide to alkenes ([[markovnikov-rule]]). In the name the halogen is a prefix with a locant, e.g. 2-bromopropane."
+  },
+  "formula": "$R–X$",
+  "related": [
+   "markovnikov-rule",
+   "electrophilic-addition",
+   "iupac-nomenclature"
+  ],
+  "chapters": [
+   "O02",
+   "O03",
+   "O04"
+  ],
+  "molecule": "2-bromopropane",
+  "subjects": [
+   "chemistry"
+  ],
+  "count": 0
+ },
+ {
   "id": "haploid",
   "en": "haploid (n)",
   "de": "haploid (n)",
@@ -2519,6 +2809,7 @@
    "glucose",
    "deoxyribose"
   ],
+  "molecule": "beta-d-glucopyranose",
   "subjects": [
    "chemistry"
   ],
@@ -2757,6 +3048,30 @@
    "B03"
   ],
   "count": 1
+ },
+ {
+  "id": "hydroxyl-group",
+  "en": "hydroxyl group",
+  "de": "Hydroxylgruppe (OH-Gruppe)",
+  "def": {
+   "de": "Funktionelle Gruppe $–OH$: ein Sauerstoffatom, das an ein C-Atom und ein H-Atom gebunden ist. Sie kennzeichnet Alkohole und Phenole und kommt auch in Zuckern und Hydroxysäuren vor. Wegen der polaren O–H-Bindung bilden diese Verbindungen [[hydrogen-bond|Wasserstoffbrücken]] und sind bei kurzer Kette gut wasserlöslich.",
+   "en": "The functional group $–OH$: an oxygen atom bonded to a carbon atom and a hydrogen atom. It characterises alcohols and phenols and also occurs in sugars and hydroxy acids. Because the O–H bond is polar, these compounds form [[hydrogen-bond|hydrogen bonds]] and, with short chains, dissolve well in water."
+  },
+  "formula": "$R–OH$",
+  "related": [
+   "primary-alcohol",
+   "secondary-alcohol",
+   "hydrogen-bond"
+  ],
+  "chapters": [
+   "O05",
+   "O09"
+  ],
+  "molecule": "methanol",
+  "subjects": [
+   "chemistry"
+  ],
+  "count": 0
  },
  {
   "id": "hypertonic",
@@ -3021,6 +3336,7 @@
    "secondary-alcohol",
    "reduction"
   ],
+  "molecule": "propanone",
   "subjects": [
    "chemistry"
   ],
@@ -3333,6 +3649,7 @@
   "related": [
    "electrophilic-addition"
   ],
+  "molecule": "2-chloropropane",
   "subjects": [
    "chemistry"
   ],
@@ -3843,6 +4160,7 @@
    "electrophilic-substitution",
    "toluene"
   ],
+  "molecule": "nitrobenzene",
   "subjects": [
    "chemistry"
   ],
@@ -3850,6 +4168,28 @@
    "O04"
   ],
   "count": 1
+ },
+ {
+  "id": "nitro-group",
+  "en": "nitro group",
+  "de": "Nitrogruppe",
+  "def": {
+   "de": "Funktionelle Gruppe $–NO2$: Ein Stickstoffatom ist an ein C-Atom gebunden und trägt zwei Sauerstoffatome. Sie wird bei der [[nitration|Nitrierung]] von Arenen mit Nitriersäure ($HNO3$ + $H2SO4$) eingeführt; so entsteht z. B. Nitrobenzol aus Benzol.",
+   "en": "The functional group $–NO2$: a nitrogen atom bonded to a carbon atom and carrying two oxygen atoms. It is introduced into arenes by [[nitration]] with a nitrating mixture ($HNO3$ + $H2SO4$); for example, benzene gives nitrobenzene."
+  },
+  "formula": "$R–NO2$",
+  "related": [
+   "nitration",
+   "electrophilic-substitution"
+  ],
+  "chapters": [
+   "O04"
+  ],
+  "molecule": "nitrobenzene",
+  "subjects": [
+   "chemistry"
+  ],
+  "count": 0
  },
  {
   "id": "nitrogenous-base",
@@ -4438,6 +4778,7 @@
    "aldehyde",
    "reduction"
   ],
+  "molecule": "ethanol",
   "subjects": [
    "chemistry"
   ],
@@ -4992,6 +5333,7 @@
    "ketone",
    "reduction"
   ],
+  "molecule": "propan-2-ol",
   "subjects": [
    "chemistry"
   ],
@@ -5302,6 +5644,7 @@
    "isomer",
    "cis-trans-isomerism"
   ],
+  "molecule": "2-methylpropane",
   "subjects": [
    "chemistry"
   ],
@@ -5448,6 +5791,7 @@
    "nitration",
    "electrophilic-substitution"
   ],
+  "molecule": "toluene",
   "subjects": [
    "chemistry"
   ],
@@ -5552,6 +5896,7 @@
    "sigma-bond",
    "covalent-bond"
   ],
+  "molecule": "ethyne",
   "subjects": [
    "chemistry"
   ],

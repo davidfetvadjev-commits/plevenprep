@@ -59,5 +59,13 @@ const out: GlossaryEntry[] = entries.map((e) => {
 out.sort((a, b) => a.en.localeCompare(b.en, 'en', { sensitivity: 'base' }));
 
 writeFileSync(join(DATA, 'glossary.json'), JSON.stringify(out, null, 1) + '\n');
-const unused = out.filter((e) => e.count === 0).map((e) => e.id);
+// Begriffe, die nur über antippbare Molekülteile erreichbar sind, gelten als verwendet
+let molTerms = new Set<string>();
+try {
+  const mol = read<Record<string, { groups?: { term: string }[] }>>(join(DATA, 'molecules', 'index.json'));
+  molTerms = new Set(Object.values(mol).flatMap((m) => (m.groups ?? []).map((g) => g.term)));
+} catch {
+  /* Moleküle noch nicht gebaut */
+}
+const unused = out.filter((e) => e.count === 0 && !molTerms.has(e.id)).map((e) => e.id);
 console.log(`glossary: ${out.length} Begriffe (${out.filter((e) => e.subjects.includes('biology')).length} Bio, ${out.filter((e) => e.subjects.includes('chemistry')).length} Chemie)${unused.length ? ` · ungenutzt: ${unused.join(', ')}` : ''}`);

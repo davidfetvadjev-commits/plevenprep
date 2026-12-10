@@ -12,12 +12,13 @@
     "test": "vitest run",
     "e2e": "node tests/e2e/run.mjs",
     "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.node.json",
-    "build:svgs": "tsx tools/build-handmade-svgs.ts",
+    "build:molecules": "tsx tools/build-molecules.ts",
     "check": "npm run typecheck && npm run validate && npm test",
     "build:glossary": "tsx tools/build-glossary.ts"
   },
   "devDependencies": {
     "@fontsource/inter": "^5.3.1",
+    "@rdkit/rdkit": "^2026.9.3",
     "@types/node": "^22.20.8",
     "tsx": "^4.23.15",
     "typescript": "^5.9.3",

@@ -110,6 +110,10 @@ function checkMarkup(where: string, text: string): void {
 const molecules = new Set(
   existsSync(join(DATA, 'molecules')) ? readdirSync(join(DATA, 'molecules')).filter((f) => f.endsWith('.svg')).map((f) => f.slice(0, -4)) : [],
 );
+// Molekül-Index: Gruppen → Glossarbegriffe (für die Prüfung unten)
+const molIndexPath = join(DATA, 'molecules', 'index.json');
+const molIndex = (existsSync(molIndexPath) ? readJson(molIndexPath) : {}) as Record<string, { kind: string; groups?: { term: string }[]; parts?: string[] }>;
+const termsInMolecules = new Set(Object.values(molIndex).flatMap((m) => (m.groups ?? []).map((g) => g.term)));
 const glossaryPath = join(DATA, 'glossary.json');
 const glossary: Set<string> | null = existsSync(glossaryPath)
   ? new Set(((readJson(glossaryPath) as { id: string }[] | undefined) ?? []).map((g) => g.id))
@@ -258,6 +262,7 @@ else {
       de: z.string().min(1),
       def: z.object({ de: z.string().min(60).max(600), en: z.string().min(60).max(600) }),
       formula: z.string().optional(),
+      molecule: z.string().optional(),
       related: z.array(z.string()).optional(),
       subjects: z.array(z.enum(['biology', 'chemistry'])).min(1),
       chapters: z.array(z.string()).min(1),
@@ -278,9 +283,18 @@ else {
       checkMarkup(`Glossar ${id}`, text);
       for (const t of termIds(text)) if (!glossary.has(t)) err(`Glossar ${id}: Verweis auf unbekannten Begriff ${t}`);
     }
-    if (g.count === 0) warn(`Glossar ${id}: wird in keiner Frage verwendet`);
+    if (g.molecule) {
+      if (molIndex[g.molecule]?.kind !== 'molecule') err(`Glossar ${id}: Beispielmolekül ${g.molecule} fehlt in molecules/index.json`);
+      else if (termsInMolecules.has(id) && !(molIndex[g.molecule].groups ?? []).some((x) => x.term === id))
+        warn(`Glossar ${id}: Beispielmolekül ${g.molecule} enthält die Gruppe nicht (keine Hervorhebung)`);
+    }
+    if (g.count === 0 && !termsInMolecules.has(id)) warn(`Glossar ${id}: wird in keiner Frage und keinem Molekül verwendet`);
   }
-  console.log(`Glossar: ${entries.length} Begriffe geprüft.`);
+  for (const [mid, m] of Object.entries(molIndex)) {
+    for (const t of new Set((m.groups ?? []).map((x) => x.term))) if (!glossary.has(t)) err(`Molekül ${mid}: Gruppe verweist auf unbekannten Glossarbegriff ${t}`);
+    for (const part of m.parts ?? []) if (molIndex[part]?.kind !== 'molecule') err(`Schema ${mid}: Molekül ${part} fehlt`);
+  }
+  console.log(`Glossar: ${entries.length} Begriffe geprüft · Moleküle: ${Object.keys(molIndex).length} geprüft.`);
 }
 
 if (warnings.length) {

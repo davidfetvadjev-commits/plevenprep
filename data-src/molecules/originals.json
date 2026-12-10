@@ -1,0 +1,66 @@
+[
+  {
+    "id": "allylbenzene",
+    "smiles": "c1ccccc1CC=C",
+    "name": { "en": "allylbenzene (3-phenylprop-1-ene)", "de": "Allylbenzol (3-Phenylprop-1-en)" },
+    "class": { "en": "arene with an unsaturated side chain (C=C double bond)", "de": "Aren mit ungesättigter Seitenkette (C=C-Doppelbindung)" },
+    "chapter": "O04",
+    "formula": "C9H10"
+  },
+  {
+    "id": "scheme-t1-a27",
+    "scheme": [{ "mol": "allylbenzene" }, { "text": "+" }, { "text": "HCl" }, { "arrow": "->" }],
+    "alt": "Reaktionsschema: Benzolring mit der Seitenkette CH2–CH=CH2 plus HCl, Reaktionspfeil"
+  },
+  {
+    "id": "a27-1-chloro-3-phenylpropane",
+    "smiles": "c1ccccc1CCCCl",
+    "name": { "en": "1-chloro-3-phenylpropane", "de": "1-Chlor-3-phenylpropan" },
+    "class": { "en": "halogen derivative (chloroalkane with a phenyl group) – anti-Markovnikov product", "de": "Halogenderivat (Chloralkan mit Phenylrest) – Anti-Markownikow-Produkt" },
+    "chapter": "O03",
+    "formula": "C9H11Cl"
+  },
+  {
+    "id": "a27-ring-adduct-1",
+    "smiles": "C1(CC=C)C([H])C(Cl)C=CC=1",
+    "name": { "en": "1-allyl-5-chlorocyclohexa-1,3-diene (HCl added to the ring)", "de": "1-Allyl-5-chlorcyclohexa-1,3-dien (HCl am Ring addiert)" },
+    "class": { "en": "chlorinated cyclohexadiene – does not form: the benzene ring keeps its aromaticity", "de": "Chlorcyclohexadien – entsteht nicht: Der Benzolring bleibt aromatisch" },
+    "chapter": "O04",
+    "formula": "C9H11Cl"
+  },
+  {
+    "id": "a27-ring-adduct-2",
+    "smiles": "C1(CC=C)C(Cl)C([H])C=CC=1",
+    "name": { "en": "1-allyl-6-chlorocyclohexa-1,3-diene (HCl added to the ring)", "de": "1-Allyl-6-chlorcyclohexa-1,3-dien (HCl am Ring addiert)" },
+    "class": { "en": "chlorinated cyclohexadiene – does not form: the benzene ring keeps its aromaticity", "de": "Chlorcyclohexadien – entsteht nicht: Der Benzolring bleibt aromatisch" },
+    "chapter": "O04",
+    "formula": "C9H11Cl"
+  },
+  {
+    "id": "a27-2-chloro-1-phenylpropane",
+    "smiles": "c1ccccc1CC(Cl)C",
+    "name": { "en": "2-chloro-1-phenylpropane", "de": "2-Chlor-1-phenylpropan" },
+    "class": { "en": "halogen derivative (chloroalkane with a phenyl group) – Markovnikov product", "de": "Halogenderivat (Chloralkan mit Phenylrest) – Markownikow-Produkt" },
+    "chapter": "O03",
+    "formula": "C9H11Cl"
+  },
+  {
+    "id": "t1-a32-6-bromo-4-methylheptan-2-ol",
+    "smiles": "CC(Br)CC(C)CC(O)C",
+    "name": { "en": "6-bromo-4-methylheptan-2-ol (6-bromo-4-methyl-2-heptanol)", "de": "6-Brom-4-methylheptan-2-ol" },
+    "class": { "en": "secondary alcohol with a bromine substituent", "de": "sekundärer Alkohol mit Brom-Substituent" },
+    "chapter": "O05",
+    "formula": "C8H17BrO",
+    "layout": { "sides": { "2": "down", "5": "up", "8": "down" } },
+    "groups": { "add": [{ "type": "alkyl", "atoms": [5], "term": "alkyl-group", "de": "Methylgruppe (Seitenkette)", "en": "methyl group (side chain)" }] }
+  },
+  {
+    "id": "haworth-2-deoxy-beta-d-ribose",
+    "smiles": "O[C@H]1C[C@H](O)[C@H](O1)CO",
+    "style": "haworth",
+    "name": { "en": "2-deoxy-β-D-ribofuranose (β-2-deoxyribose)", "de": "2-Desoxy-β-D-ribofuranose (β-2-Desoxyribose)" },
+    "class": { "en": "pentose (aldopentose) in the furanose form – the sugar of DNA", "de": "Pentose (Aldopentose) in der Furanoseform – der Zucker der DNA" },
+    "chapter": "O09",
+    "formula": "C5H10O4"
+  }
+]

@@ -1,0 +1,1465 @@
+[
+ {
+  "id": "methane",
+  "smiles": "C",
+  "name": {
+   "en": "methane",
+   "de": "Methan"
+  },
+  "class": {
+   "en": "alkane (saturated hydrocarbon)",
+   "de": "Alkan (gesättigter Kohlenwasserstoff)"
+  },
+  "chapter": "O02",
+  "formula": "CH4"
+ },
+ {
+  "id": "ethane",
+  "smiles": "CC",
+  "name": {
+   "en": "ethane",
+   "de": "Ethan"
+  },
+  "class": {
+   "en": "alkane (saturated hydrocarbon)",
+   "de": "Alkan (gesättigter Kohlenwasserstoff)"
+  },
+  "chapter": "O02",
+  "formula": "C2H6"
+ },
+ {
+  "id": "propane",
+  "smiles": "CCC",
+  "name": {
+   "en": "propane",
+   "de": "Propan"
+  },
+  "class": {
+   "en": "alkane (saturated hydrocarbon)",
+   "de": "Alkan (gesättigter Kohlenwasserstoff)"
+  },
+  "chapter": "O02",
+  "formula": "C3H8"
+ },
+ {
+  "id": "butane",
+  "smiles": "CCCC",
+  "name": {
+   "en": "butane (n-butane)",
+   "de": "Butan (n-Butan)"
+  },
+  "class": {
+   "en": "alkane (saturated hydrocarbon)",
+   "de": "Alkan (gesättigter Kohlenwasserstoff)"
+  },
+  "chapter": "O02",
+  "formula": "C4H10"
+ },
+ {
+  "id": "2-methylpropane",
+  "smiles": "CC(C)C",
+  "name": {
+   "en": "2-methylpropane (isobutane)",
+   "de": "2-Methylpropan (Isobutan)"
+  },
+  "class": {
+   "en": "alkane, branched – isomer of butane",
+   "de": "Alkan, verzweigt – Isomer von Butan"
+  },
+  "chapter": "O02",
+  "formula": "C4H10"
+ },
+ {
+  "id": "pentane",
+  "smiles": "CCCCC",
+  "name": {
+   "en": "pentane (n-pentane)",
+   "de": "Pentan (n-Pentan)"
+  },
+  "class": {
+   "en": "alkane (saturated hydrocarbon)",
+   "de": "Alkan (gesättigter Kohlenwasserstoff)"
+  },
+  "chapter": "O02",
+  "formula": "C5H12"
+ },
+ {
+  "id": "2-methylbutane",
+  "smiles": "CC(C)CC",
+  "name": {
+   "en": "2-methylbutane (isopentane)",
+   "de": "2-Methylbutan (Isopentan)"
+  },
+  "class": {
+   "en": "alkane, branched – isomer of pentane",
+   "de": "Alkan, verzweigt – Isomer von Pentan"
+  },
+  "chapter": "O02",
+  "formula": "C5H12",
+  "groups": {
+   "add": [
+    {
+     "type": "alkyl",
+     "atoms": [
+      2
+     ],
+     "term": "alkyl-group",
+     "de": "Methylgruppe (Seitenkette)",
+     "en": "methyl group (side chain)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "2-2-dimethylpropane",
+  "smiles": "CC(C)(C)C",
+  "name": {
+   "en": "2,2-dimethylpropane (neopentane)",
+   "de": "2,2-Dimethylpropan (Neopentan)"
+  },
+  "class": {
+   "en": "alkane, branched – isomer of pentane",
+   "de": "Alkan, verzweigt – Isomer von Pentan"
+  },
+  "chapter": "O02",
+  "formula": "C5H12"
+ },
+ {
+  "id": "3-ethylpentane",
+  "smiles": "CCC(CC)CC",
+  "name": {
+   "en": "3-ethylpentane",
+   "de": "3-Ethylpentan"
+  },
+  "class": {
+   "en": "alkane, branched",
+   "de": "Alkan, verzweigt"
+  },
+  "chapter": "O02",
+  "formula": "C7H16",
+  "groups": {
+   "add": [
+    {
+     "type": "alkyl",
+     "atoms": [
+      3,
+      4
+     ],
+     "term": "alkyl-group",
+     "de": "Ethylgruppe (Seitenkette)",
+     "en": "ethyl group (side chain)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "cyclohexane",
+  "smiles": "C1CCCCC1",
+  "name": {
+   "en": "cyclohexane",
+   "de": "Cyclohexan"
+  },
+  "class": {
+   "en": "cycloalkane (saturated ring)",
+   "de": "Cycloalkan (gesättigter Ring)"
+  },
+  "chapter": "O02",
+  "formula": "C6H12"
+ },
+ {
+  "id": "chloromethane",
+  "smiles": "CCl",
+  "name": {
+   "en": "chloromethane (methyl chloride)",
+   "de": "Chlormethan (Methylchlorid)"
+  },
+  "class": {
+   "en": "halogen derivative of an alkane",
+   "de": "Halogenderivat eines Alkans"
+  },
+  "chapter": "O02",
+  "formula": "CH3Cl"
+ },
+ {
+  "id": "2-bromopropane",
+  "smiles": "CC(Br)C",
+  "name": {
+   "en": "2-bromopropane",
+   "de": "2-Brompropan"
+  },
+  "class": {
+   "en": "halogen derivative of an alkane (secondary)",
+   "de": "Halogenderivat eines Alkans (sekundär)"
+  },
+  "chapter": "O02",
+  "formula": "C3H7Br"
+ },
+ {
+  "id": "2-chloropropane",
+  "smiles": "CC(Cl)C",
+  "name": {
+   "en": "2-chloropropane",
+   "de": "2-Chlorpropan"
+  },
+  "class": {
+   "en": "halogen derivative of an alkane – main product of propene + HCl (Markovnikov)",
+   "de": "Halogenderivat eines Alkans – Hauptprodukt aus Propen + HCl (Markownikow)"
+  },
+  "chapter": "O03",
+  "formula": "C3H7Cl"
+ },
+ {
+  "id": "ethene",
+  "smiles": "C=C",
+  "name": {
+   "en": "ethene (ethylene)",
+   "de": "Ethen (Ethylen)"
+  },
+  "class": {
+   "en": "alkene (unsaturated hydrocarbon, C=C)",
+   "de": "Alken (ungesättigter Kohlenwasserstoff, C=C)"
+  },
+  "chapter": "O03",
+  "formula": "C2H4"
+ },
+ {
+  "id": "propene",
+  "smiles": "C=CC",
+  "name": {
+   "en": "propene (propylene)",
+   "de": "Propen (Propylen)"
+  },
+  "class": {
+   "en": "alkene (unsaturated hydrocarbon, C=C)",
+   "de": "Alken (ungesättigter Kohlenwasserstoff, C=C)"
+  },
+  "chapter": "O03",
+  "formula": "C3H6"
+ },
+ {
+  "id": "but-1-ene",
+  "smiles": "C=CCC",
+  "name": {
+   "en": "but-1-ene",
+   "de": "But-1-en"
+  },
+  "class": {
+   "en": "alkene (unsaturated hydrocarbon, C=C)",
+   "de": "Alken (ungesättigter Kohlenwasserstoff, C=C)"
+  },
+  "chapter": "O03",
+  "formula": "C4H8"
+ },
+ {
+  "id": "but-2-ene",
+  "smiles": "CC=CC",
+  "name": {
+   "en": "but-2-ene",
+   "de": "But-2-en"
+  },
+  "class": {
+   "en": "alkene (unsaturated hydrocarbon, C=C)",
+   "de": "Alken (ungesättigter Kohlenwasserstoff, C=C)"
+  },
+  "chapter": "O03",
+  "formula": "C4H8"
+ },
+ {
+  "id": "2-methylpropene",
+  "smiles": "C=C(C)C",
+  "name": {
+   "en": "2-methylpropene (isobutene)",
+   "de": "2-Methylpropen (Isobuten)"
+  },
+  "class": {
+   "en": "alkene (unsaturated hydrocarbon, C=C)",
+   "de": "Alken (ungesättigter Kohlenwasserstoff, C=C)"
+  },
+  "chapter": "O03",
+  "formula": "C4H8"
+ },
+ {
+  "id": "buta-1-3-diene",
+  "smiles": "C=CC=C",
+  "name": {
+   "en": "buta-1,3-diene",
+   "de": "Buta-1,3-dien"
+  },
+  "class": {
+   "en": "diene (two C=C double bonds, conjugated)",
+   "de": "Dien (zwei konjugierte C=C-Doppelbindungen)"
+  },
+  "chapter": "O03",
+  "formula": "C4H6"
+ },
+ {
+  "id": "chloroethene",
+  "smiles": "C=CCl",
+  "name": {
+   "en": "chloroethene (vinyl chloride)",
+   "de": "Chlorethen (Vinylchlorid)"
+  },
+  "class": {
+   "en": "halogen derivative of an alkene – monomer of PVC",
+   "de": "Halogenderivat eines Alkens – Monomer von PVC"
+  },
+  "chapter": "O03",
+  "formula": "C2H3Cl"
+ },
+ {
+  "id": "ethyne",
+  "smiles": "C#C",
+  "name": {
+   "en": "ethyne (acetylene)",
+   "de": "Ethin (Acetylen)"
+  },
+  "class": {
+   "en": "alkyne (unsaturated hydrocarbon, C≡C)",
+   "de": "Alkin (ungesättigter Kohlenwasserstoff, C≡C)"
+  },
+  "chapter": "O03",
+  "formula": "C2H2"
+ },
+ {
+  "id": "propyne",
+  "smiles": "C#CC",
+  "name": {
+   "en": "propyne",
+   "de": "Propin"
+  },
+  "class": {
+   "en": "alkyne (unsaturated hydrocarbon, C≡C)",
+   "de": "Alkin (ungesättigter Kohlenwasserstoff, C≡C)"
+  },
+  "chapter": "O03",
+  "formula": "C3H4"
+ },
+ {
+  "id": "but-2-yne",
+  "smiles": "CC#CC",
+  "name": {
+   "en": "but-2-yne",
+   "de": "But-2-in"
+  },
+  "class": {
+   "en": "alkyne (unsaturated hydrocarbon, C≡C)",
+   "de": "Alkin (ungesättigter Kohlenwasserstoff, C≡C)"
+  },
+  "chapter": "O03",
+  "formula": "C4H6"
+ },
+ {
+  "id": "benzene",
+  "smiles": "c1ccccc1",
+  "name": {
+   "en": "benzene",
+   "de": "Benzol"
+  },
+  "class": {
+   "en": "arene (aromatic hydrocarbon)",
+   "de": "Aren (aromatischer Kohlenwasserstoff)"
+  },
+  "chapter": "O04",
+  "formula": "C6H6"
+ },
+ {
+  "id": "toluene",
+  "smiles": "c1ccccc1C",
+  "name": {
+   "en": "methylbenzene (toluene)",
+   "de": "Methylbenzol (Toluol)"
+  },
+  "class": {
+   "en": "arene (aromatic hydrocarbon)",
+   "de": "Aren (aromatischer Kohlenwasserstoff)"
+  },
+  "chapter": "O04",
+  "formula": "C7H8"
+ },
+ {
+  "id": "ethylbenzene",
+  "smiles": "c1ccccc1CC",
+  "name": {
+   "en": "ethylbenzene",
+   "de": "Ethylbenzol"
+  },
+  "class": {
+   "en": "arene (aromatic hydrocarbon)",
+   "de": "Aren (aromatischer Kohlenwasserstoff)"
+  },
+  "chapter": "O04",
+  "formula": "C8H10"
+ },
+ {
+  "id": "styrene",
+  "smiles": "c1ccccc1C=C",
+  "name": {
+   "en": "ethenylbenzene (styrene, vinylbenzene)",
+   "de": "Ethenylbenzol (Styrol, Vinylbenzol)"
+  },
+  "class": {
+   "en": "arene with a C=C side chain – monomer of polystyrene",
+   "de": "Aren mit C=C-Seitenkette – Monomer von Polystyrol"
+  },
+  "chapter": "O04",
+  "formula": "C8H8"
+ },
+ {
+  "id": "chlorobenzene",
+  "smiles": "c1ccccc1Cl",
+  "name": {
+   "en": "chlorobenzene",
+   "de": "Chlorbenzol"
+  },
+  "class": {
+   "en": "halogen derivative of an arene",
+   "de": "Halogenderivat eines Arens"
+  },
+  "chapter": "O04",
+  "formula": "C6H5Cl"
+ },
+ {
+  "id": "bromobenzene",
+  "smiles": "c1ccccc1Br",
+  "name": {
+   "en": "bromobenzene",
+   "de": "Brombenzol"
+  },
+  "class": {
+   "en": "halogen derivative of an arene",
+   "de": "Halogenderivat eines Arens"
+  },
+  "chapter": "O04",
+  "formula": "C6H5Br"
+ },
+ {
+  "id": "nitrobenzene",
+  "smiles": "c1ccccc1[N+](=O)[O-]",
+  "name": {
+   "en": "nitrobenzene",
+   "de": "Nitrobenzol"
+  },
+  "class": {
+   "en": "nitro compound of an arene",
+   "de": "Nitroverbindung eines Arens"
+  },
+  "chapter": "O04",
+  "formula": "C6H5NO2"
+ },
+ {
+  "id": "methanol",
+  "smiles": "CO",
+  "name": {
+   "en": "methanol",
+   "de": "Methanol"
+  },
+  "class": {
+   "en": "primary alcohol",
+   "de": "primärer Alkohol"
+  },
+  "chapter": "O05",
+  "formula": "CH4O"
+ },
+ {
+  "id": "ethanol",
+  "smiles": "CCO",
+  "name": {
+   "en": "ethanol",
+   "de": "Ethanol"
+  },
+  "class": {
+   "en": "primary alcohol",
+   "de": "primärer Alkohol"
+  },
+  "chapter": "O05",
+  "formula": "C2H6O",
+  "groups": {
+   "add": [
+    {
+     "type": "primary-alcohol",
+     "atoms": [
+      1,
+      2
+     ],
+     "term": "primary-alcohol",
+     "de": "primäre Alkoholgruppe (–CH₂–OH)",
+     "en": "primary alcohol group (–CH₂–OH)"
+    }
+   ],
+   "skip": [
+    "hydroxyl"
+   ]
+  }
+ },
+ {
+  "id": "propan-1-ol",
+  "smiles": "CCCO",
+  "name": {
+   "en": "propan-1-ol (1-propanol)",
+   "de": "Propan-1-ol"
+  },
+  "class": {
+   "en": "primary alcohol",
+   "de": "primärer Alkohol"
+  },
+  "chapter": "O05",
+  "formula": "C3H8O"
+ },
+ {
+  "id": "propan-2-ol",
+  "smiles": "CC(O)C",
+  "name": {
+   "en": "propan-2-ol (isopropanol)",
+   "de": "Propan-2-ol (Isopropanol)"
+  },
+  "class": {
+   "en": "secondary alcohol",
+   "de": "sekundärer Alkohol"
+  },
+  "chapter": "O05",
+  "formula": "C3H8O"
+ },
+ {
+  "id": "butan-2-ol",
+  "smiles": "CC(O)CC",
+  "name": {
+   "en": "butan-2-ol",
+   "de": "Butan-2-ol"
+  },
+  "class": {
+   "en": "secondary alcohol (with a chiral carbon)",
+   "de": "sekundärer Alkohol (mit chiralem C-Atom)"
+  },
+  "chapter": "O05",
+  "formula": "C4H10O"
+ },
+ {
+  "id": "2-methylpropan-2-ol",
+  "smiles": "CC(C)(O)C",
+  "name": {
+   "en": "2-methylpropan-2-ol (tert-butanol)",
+   "de": "2-Methylpropan-2-ol (tert-Butanol)"
+  },
+  "class": {
+   "en": "tertiary alcohol",
+   "de": "tertiärer Alkohol"
+  },
+  "chapter": "O05",
+  "formula": "C4H10O"
+ },
+ {
+  "id": "ethane-1-2-diol",
+  "smiles": "OCCO",
+  "name": {
+   "en": "ethane-1,2-diol (ethylene glycol)",
+   "de": "Ethan-1,2-diol (Glykol)"
+  },
+  "class": {
+   "en": "diol (dihydric alcohol)",
+   "de": "Diol (zweiwertiger Alkohol)"
+  },
+  "chapter": "O05",
+  "formula": "C2H6O2"
+ },
+ {
+  "id": "glycerol",
+  "smiles": "OCC(O)CO",
+  "name": {
+   "en": "propane-1,2,3-triol (glycerol)",
+   "de": "Propan-1,2,3-triol (Glycerin)"
+  },
+  "class": {
+   "en": "triol (trihydric alcohol)",
+   "de": "Triol (dreiwertiger Alkohol)"
+  },
+  "chapter": "O05",
+  "formula": "C3H8O3"
+ },
+ {
+  "id": "phenol",
+  "smiles": "c1ccccc1O",
+  "name": {
+   "en": "phenol (hydroxybenzene)",
+   "de": "Phenol (Hydroxybenzol)"
+  },
+  "class": {
+   "en": "phenol (OH directly on the benzene ring)",
+   "de": "Phenol (OH direkt am Benzolring)"
+  },
+  "chapter": "O05",
+  "formula": "C6H6O"
+ },
+ {
+  "id": "diethyl-ether",
+  "smiles": "CCOCC",
+  "name": {
+   "en": "ethoxyethane (diethyl ether)",
+   "de": "Ethoxyethan (Diethylether)"
+  },
+  "class": {
+   "en": "ether",
+   "de": "Ether"
+  },
+  "chapter": "O05",
+  "formula": "C4H10O"
+ },
+ {
+  "id": "dimethyl-ether",
+  "smiles": "COC",
+  "name": {
+   "en": "methoxymethane (dimethyl ether)",
+   "de": "Methoxymethan (Dimethylether)"
+  },
+  "class": {
+   "en": "ether – isomer of ethanol",
+   "de": "Ether – Isomer von Ethanol"
+  },
+  "chapter": "O05",
+  "formula": "C2H6O"
+ },
+ {
+  "id": "methylamine",
+  "smiles": "CN",
+  "name": {
+   "en": "methylamine (methanamine)",
+   "de": "Methylamin"
+  },
+  "class": {
+   "en": "primary amine",
+   "de": "primäres Amin"
+  },
+  "chapter": "O06",
+  "formula": "CH5N"
+ },
+ {
+  "id": "ethylamine",
+  "smiles": "CCN",
+  "name": {
+   "en": "ethylamine (ethanamine)",
+   "de": "Ethylamin"
+  },
+  "class": {
+   "en": "primary amine",
+   "de": "primäres Amin"
+  },
+  "chapter": "O06",
+  "formula": "C2H7N"
+ },
+ {
+  "id": "dimethylamine",
+  "smiles": "CNC",
+  "name": {
+   "en": "dimethylamine",
+   "de": "Dimethylamin"
+  },
+  "class": {
+   "en": "secondary amine",
+   "de": "sekundäres Amin"
+  },
+  "chapter": "O06",
+  "formula": "C2H7N"
+ },
+ {
+  "id": "trimethylamine",
+  "smiles": "CN(C)C",
+  "name": {
+   "en": "trimethylamine",
+   "de": "Trimethylamin"
+  },
+  "class": {
+   "en": "tertiary amine",
+   "de": "tertiäres Amin"
+  },
+  "chapter": "O06",
+  "formula": "C3H9N"
+ },
+ {
+  "id": "aniline",
+  "smiles": "c1ccccc1N",
+  "name": {
+   "en": "aniline (phenylamine)",
+   "de": "Anilin (Phenylamin)"
+  },
+  "class": {
+   "en": "aromatic primary amine",
+   "de": "aromatisches primäres Amin"
+  },
+  "chapter": "O06",
+  "formula": "C6H7N"
+ },
+ {
+  "id": "methylammonium",
+  "smiles": "C[NH3+]",
+  "name": {
+   "en": "methylammonium ion",
+   "de": "Methylammonium-Ion"
+  },
+  "class": {
+   "en": "protonated amine (amines are bases)",
+   "de": "protoniertes Amin (Amine sind Basen)"
+  },
+  "chapter": "O06",
+  "formula": "CH6N^+"
+ },
+ {
+  "id": "methanal",
+  "smiles": "C=O",
+  "name": {
+   "en": "methanal (formaldehyde)",
+   "de": "Methanal (Formaldehyd)"
+  },
+  "class": {
+   "en": "aldehyde",
+   "de": "Aldehyd"
+  },
+  "chapter": "O07",
+  "formula": "CH2O"
+ },
+ {
+  "id": "ethanal",
+  "smiles": "CC=O",
+  "name": {
+   "en": "ethanal (acetaldehyde)",
+   "de": "Ethanal (Acetaldehyd)"
+  },
+  "class": {
+   "en": "aldehyde",
+   "de": "Aldehyd"
+  },
+  "chapter": "O07",
+  "formula": "C2H4O"
+ },
+ {
+  "id": "propanal",
+  "smiles": "CCC=O",
+  "name": {
+   "en": "propanal",
+   "de": "Propanal"
+  },
+  "class": {
+   "en": "aldehyde",
+   "de": "Aldehyd"
+  },
+  "chapter": "O07",
+  "formula": "C3H6O"
+ },
+ {
+  "id": "butanal",
+  "smiles": "CCCC=O",
+  "name": {
+   "en": "butanal",
+   "de": "Butanal"
+  },
+  "class": {
+   "en": "aldehyde",
+   "de": "Aldehyd"
+  },
+  "chapter": "O07",
+  "formula": "C4H8O"
+ },
+ {
+  "id": "propanone",
+  "smiles": "CC(=O)C",
+  "name": {
+   "en": "propanone (acetone)",
+   "de": "Propanon (Aceton)"
+  },
+  "class": {
+   "en": "ketone",
+   "de": "Keton"
+  },
+  "chapter": "O07",
+  "formula": "C3H6O"
+ },
+ {
+  "id": "butanone",
+  "smiles": "CC(=O)CC",
+  "name": {
+   "en": "butanone",
+   "de": "Butanon"
+  },
+  "class": {
+   "en": "ketone",
+   "de": "Keton"
+  },
+  "chapter": "O07",
+  "formula": "C4H8O"
+ },
+ {
+  "id": "benzaldehyde",
+  "smiles": "c1ccccc1C=O",
+  "name": {
+   "en": "benzaldehyde",
+   "de": "Benzaldehyd"
+  },
+  "class": {
+   "en": "aromatic aldehyde",
+   "de": "aromatischer Aldehyd"
+  },
+  "chapter": "O07",
+  "formula": "C7H6O"
+ },
+ {
+  "id": "propanal-c",
+  "smiles": "CCC=O",
+  "name": {
+   "en": "propanal",
+   "de": "Propanal"
+  },
+  "class": {
+   "en": "aldehyde",
+   "de": "Aldehyd"
+  },
+  "chapter": "O07",
+  "formula": "C3H6O",
+  "layout": {
+   "collapse": true
+  }
+ },
+ {
+  "id": "propanone-c",
+  "smiles": "CC(=O)C",
+  "name": {
+   "en": "propanone (acetone)",
+   "de": "Propanon (Aceton)"
+  },
+  "class": {
+   "en": "ketone",
+   "de": "Keton"
+  },
+  "chapter": "O07",
+  "formula": "C3H6O",
+  "layout": {
+   "collapse": true
+  }
+ },
+ {
+  "id": "methanoic-acid",
+  "smiles": "OC=O",
+  "name": {
+   "en": "methanoic acid (formic acid)",
+   "de": "Methansäure (Ameisensäure)"
+  },
+  "class": {
+   "en": "carboxylic acid",
+   "de": "Carbonsäure"
+  },
+  "chapter": "O08",
+  "formula": "CH2O2",
+  "layout": {
+   "collapse": true
+  }
+ },
+ {
+  "id": "ethanoic-acid",
+  "smiles": "CC(=O)O",
+  "name": {
+   "en": "ethanoic acid (acetic acid)",
+   "de": "Ethansäure (Essigsäure)"
+  },
+  "class": {
+   "en": "carboxylic acid",
+   "de": "Carbonsäure"
+  },
+  "chapter": "O08",
+  "formula": "C2H4O2"
+ },
+ {
+  "id": "ethanoic-acid-c",
+  "smiles": "CC(=O)O",
+  "name": {
+   "en": "ethanoic acid (acetic acid)",
+   "de": "Ethansäure (Essigsäure)"
+  },
+  "class": {
+   "en": "carboxylic acid",
+   "de": "Carbonsäure"
+  },
+  "chapter": "O08",
+  "formula": "C2H4O2",
+  "layout": {
+   "collapse": true
+  }
+ },
+ {
+  "id": "propanoic-acid",
+  "smiles": "CCC(=O)O",
+  "name": {
+   "en": "propanoic acid",
+   "de": "Propansäure"
+  },
+  "class": {
+   "en": "carboxylic acid",
+   "de": "Carbonsäure"
+  },
+  "chapter": "O08",
+  "formula": "C3H6O2"
+ },
+ {
+  "id": "butanoic-acid",
+  "smiles": "CCCC(=O)O",
+  "name": {
+   "en": "butanoic acid (butyric acid)",
+   "de": "Butansäure (Buttersäure)"
+  },
+  "class": {
+   "en": "carboxylic acid",
+   "de": "Carbonsäure"
+  },
+  "chapter": "O08",
+  "formula": "C4H8O2",
+  "layout": {
+   "collapse": true
+  }
+ },
+ {
+  "id": "ethanedioic-acid",
+  "smiles": "OC(=O)C(=O)O",
+  "name": {
+   "en": "ethanedioic acid (oxalic acid)",
+   "de": "Ethandisäure (Oxalsäure)"
+  },
+  "class": {
+   "en": "dicarboxylic acid",
+   "de": "Dicarbonsäure"
+  },
+  "chapter": "O08",
+  "formula": "C2H2O4"
+ },
+ {
+  "id": "benzoic-acid",
+  "smiles": "c1ccccc1C(=O)O",
+  "name": {
+   "en": "benzoic acid",
+   "de": "Benzoesäure"
+  },
+  "class": {
+   "en": "aromatic carboxylic acid",
+   "de": "aromatische Carbonsäure"
+  },
+  "chapter": "O08",
+  "formula": "C7H6O2"
+ },
+ {
+  "id": "lactic-acid",
+  "smiles": "CC(O)C(=O)O",
+  "name": {
+   "en": "2-hydroxypropanoic acid (lactic acid)",
+   "de": "2-Hydroxypropansäure (Milchsäure)"
+  },
+  "class": {
+   "en": "hydroxy acid (with a chiral carbon)",
+   "de": "Hydroxysäure (mit chiralem C-Atom)"
+  },
+  "chapter": "O08",
+  "formula": "C3H6O3"
+ },
+ {
+  "id": "ethanoate",
+  "smiles": "CC(=O)[O-]",
+  "name": {
+   "en": "ethanoate ion (acetate ion)",
+   "de": "Ethanoat-Ion (Acetat-Ion)"
+  },
+  "class": {
+   "en": "carboxylate ion (anion of a carboxylic acid)",
+   "de": "Carboxylat-Ion (Anion einer Carbonsäure)"
+  },
+  "chapter": "O08",
+  "formula": "C2H3O2^-"
+ },
+ {
+  "id": "methyl-ethanoate",
+  "smiles": "CC(=O)OC",
+  "name": {
+   "en": "methyl ethanoate (methyl acetate)",
+   "de": "Ethansäuremethylester (Methylacetat)"
+  },
+  "class": {
+   "en": "ester",
+   "de": "Ester"
+  },
+  "chapter": "O08",
+  "formula": "C3H6O2"
+ },
+ {
+  "id": "ethyl-ethanoate",
+  "smiles": "CC(=O)OCC",
+  "name": {
+   "en": "ethyl ethanoate (ethyl acetate)",
+   "de": "Ethansäureethylester (Ethylacetat)"
+  },
+  "class": {
+   "en": "ester",
+   "de": "Ester"
+  },
+  "chapter": "O08",
+  "formula": "C4H8O2"
+ },
+ {
+  "id": "ethyl-ethanoate-c",
+  "smiles": "CC(=O)OCC",
+  "name": {
+   "en": "ethyl ethanoate (ethyl acetate)",
+   "de": "Ethansäureethylester (Ethylacetat)"
+  },
+  "class": {
+   "en": "ester",
+   "de": "Ester"
+  },
+  "chapter": "O08",
+  "formula": "C4H8O2",
+  "layout": {
+   "collapse": true
+  }
+ },
+ {
+  "id": "ethanamide",
+  "smiles": "CC(=O)N",
+  "name": {
+   "en": "ethanamide (acetamide)",
+   "de": "Ethanamid (Acetamid)"
+  },
+  "class": {
+   "en": "amide (acid derivative)",
+   "de": "Amid (Säurederivat)"
+  },
+  "chapter": "O08",
+  "formula": "C2H5NO"
+ },
+ {
+  "id": "d-glyceraldehyde",
+  "smiles": "O=C[C@]([H])(O)CO",
+  "name": {
+   "en": "D-glyceraldehyde (D-2,3-dihydroxypropanal)",
+   "de": "D-Glycerinaldehyd"
+  },
+  "class": {
+   "en": "aldotriose (simplest aldose) – Fischer projection",
+   "de": "Aldotriose (einfachste Aldose) – Fischer-Projektion"
+  },
+  "chapter": "O09",
+  "formula": "C3H6O3",
+  "layout": {
+   "dir": "v",
+   "fischer": true,
+   "collapse": [
+    "CHO",
+    "CH2OH"
+   ]
+  },
+  "cip": "R"
+ },
+ {
+  "id": "dihydroxyacetone",
+  "smiles": "OCC(=O)CO",
+  "name": {
+   "en": "dihydroxyacetone (1,3-dihydroxypropanone)",
+   "de": "Dihydroxyaceton"
+  },
+  "class": {
+   "en": "ketotriose (simplest ketose)",
+   "de": "Ketotriose (einfachste Ketose)"
+  },
+  "chapter": "O09",
+  "formula": "C3H6O3",
+  "layout": {
+   "dir": "v",
+   "collapse": [
+    "CH2OH"
+   ]
+  }
+ },
+ {
+  "id": "d-ribose",
+  "smiles": "O=C[C@]([H])(O)[C@]([H])(O)[C@]([H])(O)CO",
+  "name": {
+   "en": "D-ribose (open-chain form)",
+   "de": "D-Ribose (offenkettige Form)"
+  },
+  "class": {
+   "en": "aldopentose – Fischer projection",
+   "de": "Aldopentose – Fischer-Projektion"
+  },
+  "chapter": "O09",
+  "formula": "C5H10O5",
+  "layout": {
+   "dir": "v",
+   "fischer": true,
+   "collapse": [
+    "CHO",
+    "CH2OH"
+   ]
+  },
+  "cip": "RRR"
+ },
+ {
+  "id": "d-2-deoxyribose",
+  "smiles": "O=CC[C@]([H])(O)[C@]([H])(O)CO",
+  "name": {
+   "en": "2-deoxy-D-ribose (open-chain form)",
+   "de": "2-Desoxy-D-ribose (offenkettige Form)"
+  },
+  "class": {
+   "en": "deoxy sugar (pentose) – Fischer projection",
+   "de": "Desoxyzucker (Pentose) – Fischer-Projektion"
+  },
+  "chapter": "O09",
+  "formula": "C5H10O4",
+  "layout": {
+   "dir": "v",
+   "fischer": true,
+   "collapse": [
+    "CHO",
+    "CH2OH"
+   ]
+  }
+ },
+ {
+  "id": "d-glucose",
+  "smiles": "O=C[C@]([H])(O)[C@@]([H])(O)[C@]([H])(O)[C@]([H])(O)CO",
+  "name": {
+   "en": "D-glucose (open-chain form)",
+   "de": "D-Glucose (offenkettige Form)"
+  },
+  "class": {
+   "en": "aldohexose – Fischer projection",
+   "de": "Aldohexose – Fischer-Projektion"
+  },
+  "chapter": "O09",
+  "formula": "C6H12O6",
+  "layout": {
+   "dir": "v",
+   "fischer": true,
+   "collapse": [
+    "CHO",
+    "CH2OH"
+   ]
+  },
+  "cip": "RSRR"
+ },
+ {
+  "id": "d-galactose",
+  "smiles": "O=C[C@]([H])(O)[C@@]([H])(O)[C@@]([H])(O)[C@]([H])(O)CO",
+  "name": {
+   "en": "D-galactose (open-chain form)",
+   "de": "D-Galactose (offenkettige Form)"
+  },
+  "class": {
+   "en": "aldohexose – Fischer projection (C4 epimer of glucose)",
+   "de": "Aldohexose – Fischer-Projektion (C4-Epimer der Glucose)"
+  },
+  "chapter": "O09",
+  "formula": "C6H12O6",
+  "layout": {
+   "dir": "v",
+   "fischer": true,
+   "collapse": [
+    "CHO",
+    "CH2OH"
+   ]
+  },
+  "cip": "RSSR"
+ },
+ {
+  "id": "d-fructose",
+  "smiles": "OCC(=O)[C@@]([H])(O)[C@]([H])(O)[C@]([H])(O)CO",
+  "name": {
+   "en": "D-fructose (open-chain form)",
+   "de": "D-Fructose (offenkettige Form)"
+  },
+  "class": {
+   "en": "ketohexose – Fischer projection",
+   "de": "Ketohexose – Fischer-Projektion"
+  },
+  "chapter": "O09",
+  "formula": "C6H12O6",
+  "layout": {
+   "dir": "v",
+   "fischer": true,
+   "collapse": [
+    "CH2OH"
+   ]
+  },
+  "cip": "SRR"
+ },
+ {
+  "id": "alpha-d-glucopyranose",
+  "smiles": "O[C@@H]1[C@H](O)[C@@H](O)[C@H](O)[C@H](O1)CO",
+  "name": {
+   "en": "α-D-glucopyranose (α-glucose)",
+   "de": "α-D-Glucopyranose (α-Glucose)"
+  },
+  "class": {
+   "en": "hexose in the ring form (pyranose) – α-anomer",
+   "de": "Hexose in der Ringform (Pyranose) – α-Anomer"
+  },
+  "chapter": "O09",
+  "formula": "C6H12O6",
+  "style": "haworth",
+  "cip": "SRSSR"
+ },
+ {
+  "id": "beta-d-glucopyranose",
+  "smiles": "O[C@H]1[C@H](O)[C@@H](O)[C@H](O)[C@H](O1)CO",
+  "name": {
+   "en": "β-D-glucopyranose (β-glucose)",
+   "de": "β-D-Glucopyranose (β-Glucose)"
+  },
+  "class": {
+   "en": "hexose in the ring form (pyranose) – β-anomer",
+   "de": "Hexose in der Ringform (Pyranose) – β-Anomer"
+  },
+  "chapter": "O09",
+  "formula": "C6H12O6",
+  "style": "haworth",
+  "cip": "RRSSR"
+ },
+ {
+  "id": "beta-d-galactopyranose",
+  "smiles": "O[C@H]1[C@H](O)[C@@H](O)[C@@H](O)[C@H](O1)CO",
+  "name": {
+   "en": "β-D-galactopyranose (β-galactose)",
+   "de": "β-D-Galactopyranose (β-Galactose)"
+  },
+  "class": {
+   "en": "hexose in the ring form (pyranose) – β-anomer",
+   "de": "Hexose in der Ringform (Pyranose) – β-Anomer"
+  },
+  "chapter": "O09",
+  "formula": "C6H12O6",
+  "style": "haworth"
+ },
+ {
+  "id": "beta-d-fructofuranose",
+  "smiles": "O[C@@]1(CO)[C@@H](O)[C@H](O)[C@@H](CO)O1",
+  "name": {
+   "en": "β-D-fructofuranose (β-fructose)",
+   "de": "β-D-Fructofuranose (β-Fructose)"
+  },
+  "class": {
+   "en": "ketohexose in the ring form (furanose)",
+   "de": "Ketohexose in der Ringform (Furanose)"
+  },
+  "chapter": "O09",
+  "formula": "C6H12O6",
+  "style": "haworth",
+  "cip": "RSSR"
+ },
+ {
+  "id": "beta-d-ribofuranose",
+  "smiles": "O[C@H]1[C@H](O)[C@H](O)[C@@H](CO)O1",
+  "name": {
+   "en": "β-D-ribofuranose (β-ribose)",
+   "de": "β-D-Ribofuranose (β-Ribose)"
+  },
+  "class": {
+   "en": "pentose in the ring form (furanose) – the sugar of RNA",
+   "de": "Pentose in der Ringform (Furanose) – der Zucker der RNA"
+  },
+  "chapter": "O09",
+  "formula": "C5H10O5",
+  "style": "haworth",
+  "cip": "RRSR"
+ },
+ {
+  "id": "alpha-maltose",
+  "smiles": "O[C@@H]1[C@H](O)[C@@H](O)[C@H](O[C@@H]2[C@H](O)[C@@H](O)[C@H](O)[C@H](O2)CO)[C@H](O1)CO",
+  "name": {
+   "en": "maltose (α-D-glucopyranosyl-(1→4)-α-D-glucopyranose)",
+   "de": "Maltose (Malzzucker)"
+  },
+  "class": {
+   "en": "disaccharide: two glucose units, α(1→4)-glycosidic bond",
+   "de": "Disaccharid: zwei Glucose-Einheiten, α(1→4)-glykosidische Bindung"
+  },
+  "chapter": "O09",
+  "formula": "C12H22O11",
+  "style": "haworth"
+ },
+ {
+  "id": "beta-lactose",
+  "smiles": "O[C@H]1[C@H](O)[C@@H](O)[C@H](O[C@H]2[C@H](O)[C@@H](O)[C@@H](O)[C@H](O2)CO)[C@H](O1)CO",
+  "name": {
+   "en": "lactose (β-D-galactopyranosyl-(1→4)-β-D-glucopyranose)",
+   "de": "Lactose (Milchzucker)"
+  },
+  "class": {
+   "en": "disaccharide: galactose + glucose, β(1→4)-glycosidic bond",
+   "de": "Disaccharid: Galactose + Glucose, β(1→4)-glykosidische Bindung"
+  },
+  "chapter": "O09",
+  "formula": "C12H22O11",
+  "style": "haworth"
+ },
+ {
+  "id": "beta-cellobiose",
+  "smiles": "O[C@H]1[C@H](O)[C@@H](O)[C@H](O[C@H]2[C@H](O)[C@@H](O)[C@H](O)[C@H](O2)CO)[C@H](O1)CO",
+  "name": {
+   "en": "cellobiose (β-D-glucopyranosyl-(1→4)-β-D-glucopyranose)",
+   "de": "Cellobiose"
+  },
+  "class": {
+   "en": "disaccharide: two glucose units, β(1→4)-glycosidic bond (building block of cellulose)",
+   "de": "Disaccharid: zwei Glucose-Einheiten, β(1→4)-glykosidische Bindung (Baustein der Cellulose)"
+  },
+  "chapter": "O09",
+  "formula": "C12H22O11",
+  "style": "haworth"
+ },
+ {
+  "id": "glycine",
+  "smiles": "NCC(=O)O",
+  "name": {
+   "en": "glycine (aminoethanoic acid)",
+   "de": "Glycin (Aminoethansäure)"
+  },
+  "class": {
+   "en": "α-amino acid (the only one without a chiral carbon)",
+   "de": "α-Aminosäure (die einzige ohne chirales C-Atom)"
+  },
+  "chapter": "O10",
+  "formula": "C2H5NO2"
+ },
+ {
+  "id": "glycine-zwitterion",
+  "smiles": "[NH3+]CC(=O)[O-]",
+  "name": {
+   "en": "glycine as a zwitterion",
+   "de": "Glycin als Zwitterion"
+  },
+  "class": {
+   "en": "α-amino acid in the zwitterion form (inner salt)",
+   "de": "α-Aminosäure als Zwitterion (inneres Salz)"
+  },
+  "chapter": "O10",
+  "formula": "C2H5NO2"
+ },
+ {
+  "id": "l-alanine",
+  "smiles": "N[C@@H](C)C(=O)O",
+  "name": {
+   "en": "L-alanine (2-aminopropanoic acid)",
+   "de": "L-Alanin (2-Aminopropansäure)"
+  },
+  "class": {
+   "en": "α-amino acid",
+   "de": "α-Aminosäure"
+  },
+  "chapter": "O10",
+  "formula": "C3H7NO2",
+  "cip": "S"
+ },
+ {
+  "id": "l-alanine-fischer",
+  "smiles": "OC(=O)[C@@]([H])(N)C",
+  "name": {
+   "en": "L-alanine – Fischer projection",
+   "de": "L-Alanin – Fischer-Projektion"
+  },
+  "class": {
+   "en": "α-amino acid, L-form: NH₂ on the left",
+   "de": "α-Aminosäure, L-Form: NH₂ links"
+  },
+  "chapter": "O10",
+  "formula": "C3H7NO2",
+  "layout": {
+   "dir": "v",
+   "fischer": true,
+   "collapse": [
+    "COOH"
+   ]
+  },
+  "cip": "S"
+ },
+ {
+  "id": "l-serine",
+  "smiles": "N[C@@H](CO)C(=O)O",
+  "name": {
+   "en": "L-serine",
+   "de": "L-Serin"
+  },
+  "class": {
+   "en": "α-amino acid with an OH group in the side chain",
+   "de": "α-Aminosäure mit OH-Gruppe in der Seitenkette"
+  },
+  "chapter": "O10",
+  "formula": "C3H7NO3",
+  "cip": "S"
+ },
+ {
+  "id": "l-cysteine",
+  "smiles": "N[C@@H](CS)C(=O)O",
+  "name": {
+   "en": "L-cysteine",
+   "de": "L-Cystein"
+  },
+  "class": {
+   "en": "α-amino acid with an SH group (forms disulfide bridges)",
+   "de": "α-Aminosäure mit SH-Gruppe (bildet Disulfidbrücken)"
+  },
+  "chapter": "O10",
+  "formula": "C3H7NO2S",
+  "cip": "R"
+ },
+ {
+  "id": "l-aspartic-acid",
+  "smiles": "N[C@@H](CC(=O)O)C(=O)O",
+  "name": {
+   "en": "L-aspartic acid",
+   "de": "L-Asparaginsäure"
+  },
+  "class": {
+   "en": "acidic α-amino acid (two COOH groups)",
+   "de": "saure α-Aminosäure (zwei COOH-Gruppen)"
+  },
+  "chapter": "O10",
+  "formula": "C4H7NO4",
+  "cip": "S"
+ },
+ {
+  "id": "l-lysine",
+  "smiles": "NCCCC[C@H](N)C(=O)O",
+  "name": {
+   "en": "L-lysine",
+   "de": "L-Lysin"
+  },
+  "class": {
+   "en": "basic α-amino acid (two NH₂ groups)",
+   "de": "basische α-Aminosäure (zwei NH₂-Gruppen)"
+  },
+  "chapter": "O10",
+  "formula": "C6H14N2O2",
+  "cip": "S"
+ },
+ {
+  "id": "gly-ala",
+  "smiles": "NCC(=O)N[C@@H](C)C(=O)O",
+  "name": {
+   "en": "glycylalanine (Gly-Ala)",
+   "de": "Glycylalanin (Gly-Ala)"
+  },
+  "class": {
+   "en": "dipeptide (two amino acids joined by a peptide bond)",
+   "de": "Dipeptid (zwei Aminosäuren über eine Peptidbindung verknüpft)"
+  },
+  "chapter": "O10",
+  "formula": "C5H10N2O3",
+  "cip": "S"
+ },
+ {
+  "id": "ala-gly",
+  "smiles": "N[C@@H](C)C(=O)NCC(=O)O",
+  "name": {
+   "en": "alanylglycine (Ala-Gly)",
+   "de": "Alanylglycin (Ala-Gly)"
+  },
+  "class": {
+   "en": "dipeptide (two amino acids joined by a peptide bond)",
+   "de": "Dipeptid (zwei Aminosäuren über eine Peptidbindung verknüpft)"
+  },
+  "chapter": "O10",
+  "formula": "C5H10N2O3",
+  "cip": "S"
+ }
+]
