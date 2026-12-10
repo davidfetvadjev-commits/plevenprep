@@ -2826,7 +2826,8 @@
     "count": 1
    }
   ],
-  "desc": "[Benzolring mit –CH2–CH=CH2]"
+  "desc": "[Benzolring mit –CH2–CH=CH2]",
+  "exam": true
  },
  "a27-1-chloro-3-phenylpropane": {
   "kind": "molecule",
@@ -2858,7 +2859,8 @@
     "count": 1
    }
   ],
-  "desc": "[Benzolring mit –CH2–CH2–CH2–Cl]"
+  "desc": "[Benzolring mit –CH2–CH2–CH2–Cl]",
+  "exam": true
  },
  "a27-ring-adduct-1": {
   "kind": "molecule",
@@ -2897,7 +2899,8 @@
     "count": 1
    }
   ],
-  "desc": "[Benzolring mit –CH2–CH=CH2, –H, –Cl]"
+  "desc": "[Benzolring mit –CH2–CH=CH2, –H, –Cl]",
+  "exam": true
  },
  "a27-ring-adduct-2": {
   "kind": "molecule",
@@ -2936,7 +2939,8 @@
     "count": 1
    }
   ],
-  "desc": "[Benzolring mit –CH2–CH=CH2, –Cl, –H]"
+  "desc": "[Benzolring mit –CH2–CH=CH2, –Cl, –H]",
+  "exam": true
  },
  "a27-2-chloro-1-phenylpropane": {
   "kind": "molecule",
@@ -2975,7 +2979,8 @@
     "count": 1
    }
   ],
-  "desc": "[Benzolring mit –CH2–CH(Cl)–CH3]"
+  "desc": "[Benzolring mit –CH2–CH(Cl)–CH3]",
+  "exam": true
  },
  "t1-a32-6-bromo-4-methylheptan-2-ol": {
   "kind": "molecule",
@@ -3021,7 +3026,8 @@
     "count": 3
    }
   ],
-  "desc": "CH3–CH(Br)–CH2–CH(CH3)–CH2–CH(OH)–CH3"
+  "desc": "CH3–CH(Br)–CH2–CH(CH3)–CH2–CH(OH)–CH3",
+  "exam": true
  },
  "haworth-2-deoxy-beta-d-ribose": {
   "kind": "molecule",
@@ -3067,7 +3073,8 @@
     "count": 1
    }
   ],
-  "desc": "Haworth-Projektion: Fünfring mit Ring-Sauerstoff hinten. rechts (anomeres C): oben OH, unten H; vorne rechts: oben H, unten H; vorne links: oben H, unten HO; links: oben HOCH2, unten H"
+  "desc": "Haworth-Projektion: Fünfring mit Ring-Sauerstoff hinten. rechts (anomeres C): oben OH, unten H; vorne rechts: oben H, unten H; vorne links: oben H, unten HO; links: oben HOCH2, unten H",
+  "exam": true
  },
  "scheme-t1-a27": {
   "kind": "scheme",

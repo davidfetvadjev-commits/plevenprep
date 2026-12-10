@@ -12,7 +12,7 @@ bleibt im Browser (localStorage).
 | a | Grundgerüst, Design, Testablauf mit allen Originalfragen (4 × Bio, 1 × Chemie) | ✅ |
 | b | Modi (Simulation mit Timer, nur MC, nur Kurzantworten, nach Kapitel), Filter, Auswertung sofort/am Ende, Fehlerkiste, Fortschritt pro Kapitel, Export/Import | ✅ |
 | c | Glossar: 274 antippbare Fachbegriffe (Bottom Sheet / Popover, DE/EN, verwandte Begriffe, „Mehr Fragen“), durchsuchbare Glossar-Seite | ✅ |
-| d | Moleküle als SVG mit antippbaren funktionellen Gruppen | offen |
+| d | Strukturformeln als SVG (Halbstrukturformel, Fischer, Haworth, Reaktionsschema) mit antippbaren funktionellen Gruppen, Molekül-Fenster (Name, Stoffklasse, Summenformel), Seite „Strukturformeln“ mit 94 Molekülen | ✅ |
 | e | Neue Fragen pro Kapitel (15 MC + 3 Kurzantworten) | offen |
 
 Die Prüfungsanalyse, die als Maßstab für alle Fragen dient, steht in
@@ -36,7 +36,7 @@ Alle Inhalte liegen getrennt vom Code als JSON unter `public/data/` und werden z
 public/data/
   biology/   manifest.json  chapters/B01.json … B24.json  tests/test-1.json … test-4.json
   chemistry/ manifest.json  chapters/C01…C16.json, O01…O10.json  tests/test-1.json
-  molecules/ *.svg
+  molecules/ *.svg  index.json   (erzeugt, nicht von Hand bearbeiten)
   glossary.json            (erzeugt, nicht von Hand bearbeiten)
 ```
 
@@ -44,10 +44,28 @@ public/data/
   Lösung) und `.notes.json` (Erklärungen DE/EN, Glossar-Markierungen, Kurzantwort-Varianten)
   erzeugt: `npm run build:originals`. Neue Fragen in den Kapiteldateien bleiben dabei erhalten.
 - **Glossar:** Quelltexte in `data-src/glossary/*.json`, ein Eintrag je Begriff:
-  `{ "id", "en", "de", "def": { "de", "en" }, "formula"?, "related"?: [ids] }`.
+  `{ "id", "en", "de", "def": { "de", "en" }, "formula"?, "molecule"?: id, "related"?: [ids] }`
+  (`molecule` = Beispielmolekül, in dem die Gruppe hervorgehoben wird).
   `npm run build:glossary` ergänzt Fach, Kapitel und Häufigkeit aus den Fragen und schreibt
   `public/data/glossary.json`. Jede `[[id]]`-Markierung braucht einen Eintrag (prüft `validate`).
-- **Strukturbilder** im Prüfungsstil: `npm run build:svgs` (`tools/build-handmade-svgs.ts`).
+- **Moleküle:** Quellen in `data-src/molecules/` (`originals.json` = Strukturen aus den Mustertests,
+  `library.json` = Übungs- und Glossar-Moleküle). `npm run build:molecules` erzeugt daraus
+  `public/data/molecules/<id>.svg` und `index.json`. Ein Eintrag:
+  `{ "id", "smiles", "name": {en,de}, "class": {en,de}, "chapter", "style"?: "condensed"|"haworth",
+  "layout"?, "groups"?, "formula"?, "cip"?, "ref"? }`.
+  - **SMILES** beschreibt das Molekül. RDKit.js prüft es beim Build (Valenzen, H-Zahl,
+    Summenformel, Stereozentren, SMARTS-Suche nach funktionellen Gruppen); im Browser läuft kein RDKit.
+  - **Gezeichnet** wird mit einer eigenen Engine im Prüfungsstil (Halbstrukturformel wie
+    CH₃–CH₂–OH, Fischer- und Haworth-Projektion). RDKit und SmilesDrawer zeichnen nur
+    Skelettformeln, die in der Prüfung nicht vorkommen.
+  - `layout`: `dir` (`h`/`v`), `sides` (Seite einzelner Äste), `collapse` (`true` oder Liste aus
+    `COOH`, `CHO`, `CH2OH`, `CO`, `COO`, `CONH2`, `CN` → als Text zusammengefasst), `fischer`.
+  - `groups`: `add` (eigene antippbare Bereiche, z. B. Alkylrest) und `skip` (Gruppentypen weglassen).
+  - Selbstprüfung: `formula` (erwartete Summenformel), `cip` (erwartete R/S-Folge der
+    Stereozentren, z. B. `"RSRR"` für D-Glucose), `ref` (Referenz-SMILES, muss dasselbe Molekül sein).
+  - Reaktionsschemata: `{ "id", "scheme": [{mol}|{text}|{arrow}], "alt" }`.
+  - Moleküle aus `originals.json` erscheinen nicht in der Übersicht und nicht als Glossar-Beispiel
+    (sonst Lösungshinweis); in Fragen sind Name und Summenformel erst nach dem Antworten sichtbar.
 - **Prüfung aller Daten:** `npm run validate` (Schema, genau eine Lösung pro MC-Frage,
   Erklärung für jeden Distraktor, Markup, Verweise auf Moleküle, Test-Manifeste).
   Mit `-- --stats` zusätzlich der Fortschritt pro Kapitel.

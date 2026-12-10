@@ -292,12 +292,69 @@ try {
   check((await page.$$('.q-figure svg')).length === 1, 'A27: Reaktionsschema als SVG');
   await shot('13-chemie-a27-struktur', true);
   await checkTapTargets('Chemie A27');
-  await page.tap('[data-testid="opt-D"] .letter');
+
+  // ---------- Phase d: antippbare Strukturformeln ----------
+  console.log('Strukturformeln');
+  const chosen = () => page.$$eval('.option[aria-checked="true"]', (x) => x.map((o) => o.dataset.opt));
+  const sheetOpen = () => page.$eval('.gl-host', (h) => !h.hidden);
+  const closeSheet = async () => {
+    await page.tap('[data-testid="glossary-close"]');
+    await page.waitForSelector('.gl-host', { state: 'hidden' });
+  };
+  /** Punkt auf dem Molekül, aber außerhalb jeder antippbaren Gruppe */
+  const bodyPoint = (sel) =>
+    page.$eval(sel, (s) => {
+      s.scrollIntoView({ block: 'center' });
+      const r = s.getBoundingClientRect();
+      for (let y = r.top + 4; y < r.bottom; y += 4)
+        for (let x = r.left + 4; x < r.right; x += 4) {
+          const el = document.elementFromPoint(x, y);
+          if (el && s.contains(el) && !el.closest('.fg')) return { x, y };
+        }
+      return null;
+    });
+  check(await page.$eval('.q-card', (e) => e.hasAttribute('data-mol-locked')), 'A27: Molekül-Infos vor dem Antworten gesperrt (kein Lösungshinweis)');
+  check((await page.$$('.q-card .fg')).length >= 8, `A27: funktionelle Gruppen sind antippbar (${(await page.$$('.q-card .fg')).length})`);
+  const optFg = await page.$('[data-testid="opt-B"] .fg');
+  const optFgTerm = await optFg.getAttribute('data-term');
+  await optFg.tap();
+  await page.waitForSelector('.gl-host.is-open #gl-title');
+  check((await chosen()).length === 0, `A27: Tipp auf eine Gruppe in Antwort b wählt keine Antwort`);
+  check((await page.textContent('#gl-title')).trim().length > 0 && optFgTerm === 'halogen-derivative', `A27: Gruppe öffnet das Glossar („${(await page.textContent('#gl-title')).trim()}“)`);
+  check(!!(await page.$('[data-testid="glossary-sketch"] svg')), 'Glossar-Fenster zeigt ein Beispielmolekül mit markierter Gruppe');
+  await shot('29-molekuel-gruppe-glossar');
+  await closeSheet();
+  const pD = await bodyPoint('[data-testid="opt-D"] svg');
+  await page.touchscreen.tap(pD.x, pD.y);
   await page.waitForSelector('.feedback');
+  check(JSON.stringify(await chosen()) === '["D"]' && !(await sheetOpen()), 'A27: Tipp auf das Molekül selbst wählt die Antwort (d), kein Fenster');
   check(await page.$eval('[data-testid="opt-D"]', (el) => el.classList.contains('is-correct')), 'A27: Markownikow-Produkt (d) richtig');
+  check(!(await page.$eval('.q-card', (e) => e.hasAttribute('data-mol-locked'))), 'A27: nach dem Antworten sind die Moleküle frei');
+  const pC = await bodyPoint('[data-testid="opt-C"] svg');
+  await page.touchscreen.tap(pC.x, pC.y);
+  await page.waitForSelector('[data-testid="molecule-formula"]');
+  const molName = (await page.textContent('[data-testid="molecule-name"]')).trim();
+  const molFormula = (await page.textContent('[data-testid="molecule-formula"]')).replace(/\s/g, '');
+  check(molFormula === 'C9H11Cl', `Molekül-Fenster: ${molName}, Summenformel ${molFormula}`);
+  check((await page.$$('.gl-sheet .mol-facts dt')).length >= 2, 'Molekül-Fenster zeigt Stoffklasse und Summenformel');
+  await shot('30-molekuel-fenster');
+  await closeSheet();
   await jump(38);
   check((await page.$$('.q-figure svg')).length === 1, 'A39: Haworth-Projektion als SVG');
   await shot('14-chemie-a39-haworth', true);
+  // Tastatur: Gruppe per Tab-Fokus + Enter öffnen, Esc gibt den Fokus zurück
+  await page.focus('.q-figure .fg[data-fg="anomeric-hydroxyl"]');
+  await page.keyboard.press('Enter');
+  await page.waitForSelector('.gl-host.is-open #gl-title');
+  const anomerTitle = (await page.textContent('#gl-title')).trim();
+  check(/anomer/i.test(anomerTitle) && (await chosen()).length === 0, `A39: anomeres OH per Enter öffnet „${anomerTitle}“, keine Antwort gewählt`);
+  const focused = await page.waitForSelector('.gl-sheet .fg.is-focus', { timeout: 5000 }).then((el) => el.getAttribute('data-term')).catch(() => null);
+  check(focused === 'anomer', `Beispielmolekül hebt die passende Gruppe hervor (${focused})`);
+  await shot('31-haworth-anomer');
+  await page.keyboard.press('Escape');
+  await page.waitForSelector('.gl-host', { state: 'hidden' });
+  check(await page.evaluate(() => document.activeElement?.closest('.fg')?.dataset.fg === 'anomeric-hydroxyl'), 'Esc schließt, Fokus kehrt zur Gruppe zurück');
+  await checkTapTargets('Chemie A39');
   await jump(40);
   check((await page.$$('[data-field]')).length === 2, 'B1: zwei Antwortfelder (Reduktions-/Oxidationsmittel)');
   const f = await page.$$('[data-field]');
@@ -643,6 +700,43 @@ try {
     await dp.screenshot({ path: join(SHOTS, '28-glossar-desktop.png') });
     await desk.close();
   }
+
+  // ---------- Phase d: Seite „Strukturformeln“ ----------
+  console.log('Seite Strukturformeln');
+  const molIndex = JSON.parse(readFileSync(join(ROOT, 'public/data/molecules/index.json'), 'utf8'));
+  const shown = Object.entries(molIndex).filter(([, m]) => m.kind === 'molecule' && !m.exam);
+  await page.goto(BASE + '#/s/chemistry');
+  await page.tap('[data-testid="mode-molecules"]');
+  await page.waitForSelector('[data-testid="molecule-count"]');
+  check((await page.textContent('[data-testid="molecule-count"]')).includes(String(shown.length)), `Übersicht listet ${shown.length} Moleküle (ohne Prüfungsmoleküle)`);
+  const examTiles = await page.$$eval('.mol-tile', (els, ids) => els.filter((e) => ids.includes(e.dataset.molInfo)).length, Object.keys(molIndex).filter((k) => molIndex[k].exam));
+  check(examTiles === 0, 'keine Moleküle aus den Mustertests in der Übersicht');
+  await page.waitForSelector('.mol-tile svg');
+  await shot('32-strukturformeln');
+  await checkTapTargets('Strukturformeln');
+  await page.fill('[data-testid="molecule-search"]', 'C3H6O');
+  await page.waitForFunction(() => document.querySelector('[data-testid="molecule-count"]')?.textContent.includes('Treffer'));
+  const hits = await page.$$eval('.mol-tile', (els) => els.map((e) => e.dataset.molInfo));
+  check(hits.length > 0 && hits.every((id) => /prop|acetone/.test(id)), `Suche nach Summenformel „C3H6O“ (${hits.join(', ')})`);
+  await page.fill('[data-testid="molecule-search"]', '');
+  await page.waitForFunction(() => document.querySelector('[data-testid="molecule-count"]')?.textContent.endsWith('Moleküle'));
+  await page.tap('[data-testid="chip-molch-O09"]');
+  // Kacheln laden ihre Zeichnung erst, wenn sie in die Nähe des Bildschirms kommen
+  await page.$eval('[data-testid="mol-tile-alpha-maltose"]', (el) => el.scrollIntoView({ block: 'center' }));
+  await page.waitForSelector('[data-testid="mol-tile-alpha-maltose"] svg');
+  check(true, 'Zeichnungen laden beim Scrollen nach');
+  await page.tap('[data-testid="mol-tile-alpha-maltose"] .mol-tile-name');
+  await page.waitForSelector('[data-testid="molecule-formula"]');
+  check((await page.textContent('[data-testid="molecule-formula"]')).replace(/\s/g, '') === 'C12H22O11', 'Maltose: Molekül-Fenster mit C₁₂H₂₂O₁₁');
+  await shot('33-maltose');
+  await page.tap('.gl-sheet .fg[data-fg="glycosidic"]');
+  await page.waitForSelector('[data-gl-back]');
+  check(/glycosidic/i.test(await page.textContent('#gl-title')), 'Tipp auf die O-Brücke öffnet „glycosidic bond“ (mit Zurück)');
+  await page.tap('[data-gl-back]');
+  await page.waitForSelector('[data-testid="molecule-formula"]');
+  check(true, 'Zurück führt wieder zum Molekül');
+  await page.keyboard.press('Escape');
+  await page.waitForSelector('.gl-host', { state: 'hidden' });
 
   // ---------- Tap-Flächen & Kontrast ----------
   console.log('Barrierefreiheit');

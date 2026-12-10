@@ -1484,6 +1484,7 @@ html.gl-open {
   gap: var(--sp-3);
 }
 .mol-tile {
+  -webkit-tap-highlight-color: transparent;
   display: flex;
   flex-direction: column;
   gap: 4px;
@@ -1513,4 +1514,13 @@ html.gl-open {
 }
 .mol-tile-de {
   line-height: 1.35;
+}
+
+/* Antippen: eigene Rückmeldung (Auswahl, Hervorhebung) statt des blauen Standard-Kastens */
+.option {
+  -webkit-tap-highlight-color: transparent;
+}
+.mol-tile:active {
+  background: #fffafb;
+  border-color: var(--c-rose-200);
 }

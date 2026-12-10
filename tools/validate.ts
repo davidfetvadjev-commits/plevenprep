@@ -112,7 +112,7 @@ const molecules = new Set(
 );
 // Molekül-Index: Gruppen → Glossarbegriffe (für die Prüfung unten)
 const molIndexPath = join(DATA, 'molecules', 'index.json');
-const molIndex = (existsSync(molIndexPath) ? readJson(molIndexPath) : {}) as Record<string, { kind: string; groups?: { term: string }[]; parts?: string[] }>;
+const molIndex = (existsSync(molIndexPath) ? readJson(molIndexPath) : {}) as Record<string, { kind: string; exam?: boolean; groups?: { term: string }[]; parts?: string[] }>;
 const termsInMolecules = new Set(Object.values(molIndex).flatMap((m) => (m.groups ?? []).map((g) => g.term)));
 const glossaryPath = join(DATA, 'glossary.json');
 const glossary: Set<string> | null = existsSync(glossaryPath)
@@ -285,6 +285,7 @@ else {
     }
     if (g.molecule) {
       if (molIndex[g.molecule]?.kind !== 'molecule') err(`Glossar ${id}: Beispielmolekül ${g.molecule} fehlt in molecules/index.json`);
+      else if (molIndex[g.molecule].exam) err(`Glossar ${id}: Beispielmolekül ${g.molecule} stammt aus einem Mustertest (Lösungshinweis)`);
       else if (termsInMolecules.has(id) && !(molIndex[g.molecule].groups ?? []).some((x) => x.term === id))
         warn(`Glossar ${id}: Beispielmolekül ${g.molecule} enthält die Gruppe nicht (keine Hervorhebung)`);
     }
