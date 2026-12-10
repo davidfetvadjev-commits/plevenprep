@@ -5,6 +5,7 @@ const NAV: { href: string; label: string; icon: keyof typeof ICONS }[] = [
   { href: '#/s/biology', label: 'Biologie', icon: 'bio' },
   { href: '#/s/chemistry', label: 'Chemie', icon: 'chem' },
   { href: '#/glossary', label: 'Glossar', icon: 'book' },
+  { href: '#/molecules', label: 'Strukturformeln', icon: 'molecule' },
   { href: '#/settings', label: 'Einstellungen', icon: 'cog' },
 ];
 

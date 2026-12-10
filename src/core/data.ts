@@ -1,4 +1,4 @@
-import type { ChapterMeta, GlossaryEntry, Question, Subject, TestManifest } from './types';
+import type { ChapterMeta, GlossaryEntry, MoleculeInfo, Question, SchemeInfo, Subject, TestManifest } from './types';
 
 export interface SubjectManifest {
   subject: Subject;
@@ -51,6 +51,17 @@ export function loadGlossary(): Promise<Map<string, GlossaryEntry>> {
     glossaryPromise.catch(() => (glossaryPromise = null));
   }
   return glossaryPromise;
+}
+
+let moleculesPromise: Promise<Map<string, MoleculeInfo | SchemeInfo>> | null = null;
+
+/** Molekül-Index (public/data/molecules/index.json): Name, Stoffklasse, Summenformel, Gruppen. */
+export function loadMolecules(): Promise<Map<string, MoleculeInfo | SchemeInfo>> {
+  if (!moleculesPromise) {
+    moleculesPromise = getJSON<Record<string, MoleculeInfo | SchemeInfo>>('molecules/index.json').then((o) => new Map(Object.entries(o)));
+    moleculesPromise.catch(() => (moleculesPromise = null));
+  }
+  return moleculesPromise;
 }
 
 /** Kapitel eines Fachs erkennt man am Präfix: B = Biologie, C/O = Chemie. */

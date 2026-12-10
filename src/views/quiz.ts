@@ -151,8 +151,11 @@ export async function renderQuiz(main: HTMLElement): Promise<(() => void) | void
 
     let body: Raw;
     let primary: Raw;
+    // Name/Formel eines Moleküls erst nach dem Beantworten (sonst Lösungshinweis)
+    let revealed = false;
     if (q.type === 'short') {
       const checked = !endMode && !!rec;
+      revealed = checked;
       const vals = rec?.text ?? drafts.get(q.id) ?? [];
       body = html`<div class="short">
         ${q.short!.fields.map(
@@ -171,6 +174,7 @@ export async function renderQuiz(main: HTMLElement): Promise<(() => void) | void
       else primary = nextBtn(isLast, !!rec!.pending);
     } else {
       const locked = instant && !!rec;
+      revealed = locked;
       body = html`${q.statements
         ? html`<ul class="q-statements">${q.statements.map((st) => html`<li><b>${st.label})</b><span>${raw(renderMarkup(st.text))}</span></li>`)}</ul>`
         : ''}
@@ -202,7 +206,7 @@ export async function renderQuiz(main: HTMLElement): Promise<(() => void) | void
 
     return html`${top()}
       ${s.note && s.index === 0 ? html`<div class="notice" role="status">${s.note}</div>` : ''}
-      <article class="card q-card" aria-labelledby="q-stem">
+      <article class="card q-card" aria-labelledby="q-stem" ${revealed ? '' : raw('data-mol-locked')}>
         <div class="q-num">
           <span class="label">${c.part === 'A' ? 'Frage' : 'Aufgabe'} ${c.n}</span>
           <span class="q-tags">

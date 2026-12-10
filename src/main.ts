@@ -16,6 +16,7 @@ import { renderResult } from './views/result';
 import { renderSetup, type SetupMode } from './views/setup';
 import { renderSettings } from './views/settings';
 import { renderGlossary } from './views/glossary';
+import { renderMolecules } from './views/molecules';
 import { initGlossarySheet } from './ui/glossary-sheet';
 import { isSubject } from './core/data';
 
@@ -37,6 +38,7 @@ async function route(): Promise<void> {
       cleanup = await renderSetup(main, parts[1], parts[2] as SetupMode, parts[3]);
     else if (parts[0] === 'settings') cleanup = renderSettings(main);
     else if (parts[0] === 'glossary') cleanup = await renderGlossary(main, parts[1]);
+    else if (parts[0] === 'molecules') cleanup = await renderMolecules(main, parts[1]);
     else if (parts[0] === 'quiz') cleanup = await renderQuiz(main);
     else if (parts[0] === 'result') cleanup = await renderResult(main);
     else location.hash = '#/';

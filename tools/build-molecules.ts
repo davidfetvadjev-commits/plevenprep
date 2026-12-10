@@ -198,6 +198,8 @@ function buildScheme(spec: z.infer<typeof SchemeSpec>, mols: Map<string, Built>)
 await initChem();
 const specs: MolSpec[] = [];
 const schemes: z.infer<typeof SchemeSpec>[] = [];
+/** Moleküle aus den Mustertests: nicht in der Übersicht und nicht als Glossar-Beispiel (sonst Lösungshinweis) */
+const examIds = new Set<string>();
 for (const file of readdirSync(SRC).filter((x) => x.endsWith('.json')).sort()) {
   const list = JSON.parse(readFileSync(join(SRC, file), 'utf8')) as unknown[];
   for (const raw of list) {
@@ -207,6 +209,7 @@ for (const file of readdirSync(SRC).filter((x) => x.endsWith('.json')).sort()) {
       const parsed = MolSpec.safeParse(raw);
       if (!parsed.success) throw new Error(`${file}: ${JSON.stringify((raw as { id?: string }).id)}: ${parsed.error.message}`);
       specs.push(parsed.data);
+      if (file === 'originals.json') examIds.add(parsed.data.id);
     }
   }
 }
@@ -223,7 +226,7 @@ for (const spec of specs) {
   try {
     const { built: b, info } = buildMolecule(spec);
     built.set(spec.id, b);
-    index[spec.id] = info;
+    index[spec.id] = examIds.has(spec.id) ? { ...info, exam: true } : info;
     writeFileSync(join(OUT, `${spec.id}.svg`), svgDoc(b, `data-mol-info="${spec.id}"`));
   } catch (e) {
     errors.push(`${spec.id}: ${(e as Error).message}`);

@@ -101,6 +101,8 @@ export interface GlossaryEntry {
   def: Record<Lang, string>;
   /** optionale Formel/Gleichung als Markup */
   formula?: string;
+  /** Beispielmolekül (ID in data/molecules) als Skizze, die passende Gruppe wird hervorgehoben */
+  molecule?: string;
   related?: string[];
   /** aus der Verwendung in den Fragen abgeleitet */
   subjects: Subject[];
@@ -108,4 +110,36 @@ export interface GlossaryEntry {
   chapters: string[];
   /** Anzahl der Fragen, in denen der Begriff markiert ist */
   count: number;
+}
+
+/** Antippbare Gruppe eines Moleküls (aus public/data/molecules/index.json) */
+export interface MoleculeGroupInfo {
+  type: string;
+  /** Glossarbegriff */
+  term: string;
+  de: string;
+  en: string;
+  count: number;
+}
+
+export interface MoleculeInfo {
+  kind: 'molecule';
+  name: Record<Lang, string>;
+  class: Record<Lang, string>;
+  chapter: string;
+  /** Summenformel (Hill), Ladung als ^+ / ^- */
+  formula: string;
+  smiles: string;
+  stereocentres: number;
+  groups: MoleculeGroupInfo[];
+  /** neutrale Strukturbeschreibung ohne Namen (Screenreader) */
+  desc: string;
+  /** stammt aus einem Mustertest */
+  exam?: boolean;
+}
+
+export interface SchemeInfo {
+  kind: 'scheme';
+  parts: string[];
+  desc: string;
 }

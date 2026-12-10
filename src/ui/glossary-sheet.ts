@@ -1,20 +1,25 @@
 import { esc, ICONS } from '../core/dom';
-import { chapterSubject, isSubject, loadGlossary, loadSubject, SUBJECTS } from '../core/data';
+import { chapterSubject, isSubject, loadGlossary, loadMolecules, loadSubject, SUBJECTS } from '../core/data';
 import { renderMarkup } from '../core/markup';
 import { loadSession } from '../core/session';
 import { getSettings } from '../core/settings';
-import type { GlossaryEntry, Lang, Subject } from '../core/types';
+import type { GlossaryEntry, Lang, MoleculeInfo, Subject } from '../core/types';
+import { hydrateMolecules, moleculeInfoAllowed } from './molecules';
 
 /**
  * Glossar-Fenster: Bottom Sheet auf dem Handy, Popover neben dem Begriff auf größeren Bildschirmen.
  * Öffnet sich bei Klick/Enter/Leertaste auf ein Element mit data-term – überall in der App.
  * Ein Tipp auf einen Begriff wählt nie eine Antwort aus (siehe quiz.ts: choose ignoriert [data-term]).
+ *
+ * Dasselbe Fenster zeigt auch Moleküle (Name, Stoffklasse, Summenformel, antippbare Teile):
+ * Tipp auf ein ganzes Molekül [data-mol-info] – in einer Frage erst nach dem Beantworten.
+ * Im Verlauf (Zurück-Knopf) stehen Begriffe als ID, Moleküle als „mol:ID“.
  */
 
 const DESKTOP = '(min-width: 768px)';
 let host: HTMLElement | null = null;
 let sheet: HTMLElement | null = null;
-let opener: HTMLElement | null = null;
+let opener: Element | null = null;
 let stack: string[] = [];
 let lang: Lang = 'de';
 let openToken = 0;
@@ -42,7 +47,12 @@ export function initGlossarySheet(): void {
     const term = t.closest<HTMLElement>('[data-term]');
     if (term) {
       e.preventDefault();
-      open(term.dataset.term!, term);
+      return open(term.getAttribute('data-term')!, term);
+    }
+    const mol = t.closest('[data-mol-info]');
+    if (mol && moleculeInfoAllowed(mol)) {
+      e.preventDefault();
+      openKey(`mol:${mol.getAttribute('data-mol-info')}`, mol);
     }
   });
 
@@ -56,10 +66,16 @@ export function initGlossarySheet(): void {
       }
       if (e.key === 'Tab') trapFocus(e);
     }
-    if ((e.key === 'Enter' || e.key === ' ') && t.matches('span[data-term]')) {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    // Begriffe im Text und Molekülteile (SVG-Gruppen); echte Buttons lösen selbst einen Klick aus
+    if (t.matches('[data-term]:not(button):not(a)')) {
       e.preventDefault();
       e.stopPropagation();
-      open(t.dataset.term!, t);
+      open(t.getAttribute('data-term')!, t);
+    } else if (t.matches('[data-mol-info][tabindex]') && moleculeInfoAllowed(t)) {
+      e.preventDefault();
+      e.stopPropagation();
+      openKey(`mol:${t.getAttribute('data-mol-info')}`, t);
     }
   });
 
@@ -71,15 +87,22 @@ export function initGlossarySheet(): void {
 }
 
 /** Öffnet das Glossar für einen Begriff. Innerhalb des Fensters (verwandte Begriffe) wird geblättert. */
-export function open(id: string, from?: HTMLElement): void {
+export function open(id: string, from?: Element): void {
+  openKey(id, from);
+}
+
+function openKey(key: string, from?: Element): void {
   if (!host || !sheet) return;
   const inside = from ? sheet.contains(from) : false;
   if (host.hidden || !inside) {
-    opener = from ?? (document.activeElement as HTMLElement | null);
-    stack = [id];
+    opener?.classList.remove('is-active');
+    opener = from ?? document.activeElement;
+    // angetippte Gruppe im Molekül bleibt markiert, solange das Fenster offen ist
+    if (opener?.matches('.fg')) opener.classList.add('is-active');
+    stack = [key];
     lang = getSettings().explainLang;
-  } else if (stack[stack.length - 1] !== id) stack.push(id);
-  void show(id);
+  } else if (stack[stack.length - 1] !== key) stack.push(key);
+  void show(key);
 }
 
 export function isOpen(): boolean {
@@ -95,13 +118,21 @@ function contextSubject(): Subject | null {
   return null;
 }
 
-async function show(id: string): Promise<void> {
+async function show(key: string): Promise<void> {
   if (!host || !sheet) return;
   const token = ++openToken;
-  const glossary = await loadGlossary().catch(() => null);
+  const [glossary, molecules] = await Promise.all([loadGlossary().catch(() => null), loadMolecules().catch(() => null)]);
   if (token !== openToken) return;
-  const g = glossary?.get(id);
-  if (!g) {
+  const isMol = key.startsWith('mol:');
+  const id = isMol ? key.slice(4) : key;
+  const g = isMol ? undefined : glossary?.get(id);
+  const m = isMol ? molecules?.get(id) : undefined;
+  if (m?.kind === 'molecule') {
+    const meta = await loadSubject('chemistry').catch(() => null);
+    if (token !== openToken) return;
+    const title = meta?.manifest.chapters.find((c) => c.id === m.chapter)?.title.de ?? '';
+    sheet.innerHTML = renderMolecule(id, m, title);
+  } else if (!g) {
     sheet.innerHTML = `<header class="gl-head"><div class="gl-titles"><h2 id="gl-title">${esc(id.replace(/-/g, ' '))}</h2></div>
       <button class="icon-btn gl-close" data-gl-close aria-label="Schließen">${ICONS.close}</button></header>
       <div class="gl-body"><p id="gl-def">Zu diesem Begriff gibt es noch keinen Glossareintrag.</p></div>`;
@@ -112,7 +143,8 @@ async function show(id: string): Promise<void> {
     const meta = await loadSubject(subject).catch(() => null);
     if (token !== openToken) return;
     const titleOf = new Map(meta?.manifest.chapters.map((c) => [c.id, c.title.de]) ?? []);
-    sheet.innerHTML = render(g, subject, chapters, titleOf, glossary!);
+    const ex = g.molecule ? molecules?.get(g.molecule) : undefined;
+    sheet.innerHTML = render(g, subject, chapters, titleOf, glossary!, ex?.kind === 'molecule' ? ex : undefined);
   }
   const wasHidden = host.hidden;
   host.hidden = false;
@@ -122,9 +154,23 @@ async function show(id: string): Promise<void> {
   if (wasHidden) requestAnimationFrame(() => host!.classList.add('is-open'));
   sheet.scrollTop = 0;
   sheet.focus({ preventScroll: true });
+  // Skizze nachladen; im Beispiel die Gruppe hervorheben, um die es im Begriff geht
+  if (sheet.querySelector('[data-mol]')) {
+    await hydrateMolecules(sheet);
+    if (token !== openToken) return;
+    if (g) sheet.querySelectorAll(`.gl-mol .fg[data-term="${CSS.escape(g.id)}"]`).forEach((el) => el.classList.add('is-focus'));
+    place();
+  }
 }
 
-function render(g: GlossaryEntry, subject: Subject, chapters: string[], titleOf: Map<string, string>, all: Map<string, GlossaryEntry>): string {
+function render(
+  g: GlossaryEntry,
+  subject: Subject,
+  chapters: string[],
+  titleOf: Map<string, string>,
+  all: Map<string, GlossaryEntry>,
+  example?: MoleculeInfo,
+): string {
   const other: Lang = lang === 'de' ? 'en' : 'de';
   const related = (g.related ?? []).map((r) => all.get(r)).filter((r): r is GlossaryEntry => !!r);
   const subjLabel = g.subjects.map((s) => SUBJECTS[s].de).join(' · ');
@@ -142,6 +188,14 @@ function render(g: GlossaryEntry, subject: Subject, chapters: string[], titleOf:
     <div class="gl-body">
       <p id="gl-def" lang="${lang}" data-testid="glossary-def">${renderMarkup(g.def[lang])}</p>
       ${g.formula ? `<div class="gl-formula" aria-label="Formel">${renderMarkup(g.formula, { terms: false })}</div>` : ''}
+      ${
+        example
+          ? `<figure class="gl-sketch" data-testid="glossary-sketch">
+              <div class="gl-mol" data-mol="${esc(g.molecule!)}"></div>
+              <figcaption class="small muted">Beispiel: <span lang="en">${esc(example.name.en)}</span></figcaption>
+            </figure>`
+          : ''
+      }
       ${
         related.length
           ? `<div class="gl-related"><span class="small muted">Siehe auch</span>
@@ -181,6 +235,49 @@ function place(): void {
   sheet.style.top = `${below > above ? r.bottom + 10 : Math.max(16, r.top - 10 - h)}px`;
 }
 
+/** Molekül-Seite: Name, Stoffklasse, Summenformel und die antippbaren Teile. */
+function renderMolecule(id: string, m: MoleculeInfo, chapterTitle: string): string {
+  const other: Lang = lang === 'de' ? 'en' : 'de';
+  const terms = new Map<string, { label: string; count: number }>();
+  for (const gr of m.groups) {
+    const t = terms.get(gr.term);
+    if (t) t.count += gr.count;
+    else terms.set(gr.term, { label: gr[lang], count: gr.count });
+  }
+  const de = lang === 'de';
+  return `<div class="gl-handle" aria-hidden="true"></div>
+    <header class="gl-head">
+      ${stack.length > 1 ? `<button class="icon-btn gl-back" data-gl-back aria-label="Zurück">${ICONS.back}</button>` : ''}
+      <div class="gl-titles">
+        <span class="label">Molekül · Chemie</span>
+        <h2 id="gl-title" lang="en" data-testid="molecule-name">${esc(m.name.en)}</h2>
+        <p class="gl-de" lang="de">${esc(m.name.de)}</p>
+      </div>
+      <button class="icon-btn gl-close" data-gl-close aria-label="Schließen" data-testid="glossary-close">${ICONS.close}</button>
+    </header>
+    <div class="gl-body">
+      <figure class="gl-sketch"><div class="gl-mol" data-mol="${esc(id)}"></div></figure>
+      <dl class="mol-facts" id="gl-def" data-testid="molecule-facts">
+        <div><dt>${de ? 'Stoffklasse' : 'Class'}</dt><dd lang="${lang}">${esc(m.class[lang])}</dd></div>
+        <div><dt>${de ? 'Summenformel' : 'Molecular formula'}</dt><dd data-testid="molecule-formula">${renderMarkup(`$${m.formula}$`, { terms: false })}</dd></div>
+        ${m.stereocentres ? `<div><dt>${de ? 'Chirale C-Atome' : 'Chiral carbons'}</dt><dd>${m.stereocentres}</dd></div>` : ''}
+      </dl>
+      ${
+        terms.size
+          ? `<div class="gl-related"><span class="small muted">${de ? 'Antippbare Teile' : 'Tappable parts'}</span>
+              <div class="chips">${[...terms]
+                .map(([term, t]) => `<button type="button" class="chip" data-term="${esc(term)}" lang="${lang}">${esc(t.label)}${t.count > 1 ? ` <span class="muted">×${t.count}</span>` : ''}</button>`)
+                .join('')}</div></div>`
+          : ''
+      }
+      <div class="gl-actions">
+        <a class="btn btn-primary btn-block" href="#/s/chemistry/chapters/${esc(m.chapter)}" data-testid="glossary-more">Mehr Fragen zu diesem Thema</a>
+        <p class="small muted gl-chapters">${esc(m.chapter)} · ${esc(chapterTitle)}</p>
+        <button type="button" class="btn btn-ghost btn-small" data-gl-lang data-testid="glossary-lang">Texte auf ${other === 'en' ? 'Englisch' : 'Deutsch'}</button>
+      </div>
+    </div>`;
+}
+
 function close(restoreFocus: boolean): void {
   if (!host || host.hidden) return;
   openToken++;
@@ -195,7 +292,8 @@ function close(restoreFocus: boolean): void {
   };
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) done();
   else window.setTimeout(done, 200);
-  if (restoreFocus && back?.isConnected) back.focus({ preventScroll: true });
+  back?.classList.remove('is-active');
+  if (restoreFocus && back?.isConnected && (back instanceof HTMLElement || back instanceof SVGElement)) back.focus({ preventScroll: true });
 }
 
 function setBackgroundInert(on: boolean): void {

@@ -102,6 +102,16 @@ export async function renderSubject(main: HTMLElement, subject: Subject): Promis
           </div>
         </section>
 
+        <section class="card" aria-labelledby="ref-h">
+          <span class="label" id="ref-h">Nachschlagen</span>
+          <div class="mode-list">
+            ${mode('glossary', 'book', 'Glossar', 'Fachbegriffe Englisch/Deutsch mit kurzer Erklärung', `#/glossary/${subject}`)}
+            ${subject === 'chemistry'
+              ? mode('molecules', 'molecule', 'Strukturformeln', 'Moleküle zum Antippen: funktionelle Gruppen, Name, Summenformel', '#/molecules')
+              : ''}
+          </div>
+        </section>
+
         <section class="card" aria-labelledby="prog-h">
           <span class="label" id="prog-h">Dein Fortschritt</span>
           ${progressBars(prog.answered, prog.total, prog.correct)}
