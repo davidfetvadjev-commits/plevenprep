@@ -4,6 +4,7 @@ const NAV: { href: string; label: string; icon: keyof typeof ICONS }[] = [
   { href: '#/', label: 'Start', icon: 'home' },
   { href: '#/s/biology', label: 'Biologie', icon: 'bio' },
   { href: '#/s/chemistry', label: 'Chemie', icon: 'chem' },
+  { href: '#/settings', label: 'Einstellungen', icon: 'cog' },
 ];
 
 export function renderShell(root: HTMLElement): HTMLElement {

@@ -2,6 +2,7 @@ import { html, ICONS, mount, onAction, raw, type Raw } from '../core/dom';
 import { loadSubject } from '../core/data';
 import { renderMarkup } from '../core/markup';
 import { scoreShort } from '../core/normalize';
+import { finishSession } from '../core/finish';
 import { counter, loadSession, needsPartBreak, saveSession, scoreMc, type Session } from '../core/session';
 import { getSettings, updateSettings } from '../core/settings';
 import type { AnswerRecord, OptionId, Question, Score } from '../core/types';
@@ -26,6 +27,63 @@ export async function renderQuiz(main: HTMLElement): Promise<(() => void) | void
   const qOf = (i: number) => data.questions.get(s.items[i].qid)!;
 
   const persist = () => saveSession(s);
+  const endMode = s.feedback === 'end';
+
+  /** „Am Ende“: Eingaben einer Kurzantwort beim Verlassen der Frage still speichern (ohne Lösung). */
+  function stashShort(): void {
+    const q = qOf(s.index);
+    if (q.type !== 'short') return;
+    const rec = s.answers[q.id];
+    if (!endMode) {
+      if (!rec) drafts.set(q.id, readFields());
+      return;
+    }
+    if (!main.querySelector('[data-field]')) return;
+    const vals = readFields();
+    if (!vals.some((v) => v.trim())) {
+      delete s.answers[q.id];
+      return;
+    }
+    if (q.short!.mode === 'self') s.answers[q.id] = { qid: q.id, text: vals, score: 0, self: true, pending: true };
+    else {
+      const sc = scoreShort(q, vals);
+      s.answers[q.id] = { qid: q.id, text: vals, score: sc, auto: sc };
+    }
+  }
+
+  function finish(timeUp = false): void {
+    stashShort();
+    finishSession(s, data.questions, { timeUp });
+    location.hash = '#/result';
+  }
+
+  // Timer
+  let tick: number | undefined;
+  const fmtTime = (ms: number) => {
+    const t = Math.max(0, Math.ceil(ms / 1000));
+    const h = Math.floor(t / 3600);
+    const m = Math.floor((t % 3600) / 60);
+    const sec = t % 60;
+    return `${h ? `${h}:${String(m).padStart(2, '0')}` : m}:${String(sec).padStart(2, '0')}`;
+  };
+  if (s.deadline) {
+    tick = window.setInterval(() => {
+      const left = s.deadline! - Date.now();
+      const el = main.querySelector<HTMLElement>('[data-testid="timer"]');
+      if (el) {
+        el.textContent = fmtTime(left);
+        el.classList.toggle('is-low', left < 5 * 60_000);
+      }
+      if (left <= 0) {
+        window.clearInterval(tick);
+        finish(true);
+      }
+    }, 1000);
+    if (s.deadline - Date.now() <= 0) {
+      finish(true);
+      return;
+    }
+  }
 
   function render(focusTop = false): void {
     if (needsPartBreak(s)) {
@@ -56,7 +114,12 @@ export async function renderQuiz(main: HTMLElement): Promise<(() => void) | void
       <div class="quiz-meta">
         <button class="icon-btn" data-action="pause" aria-label="Pausieren und zurück zur Fachübersicht">${raw(ICONS.close)}</button>
         <span class="quiz-part">${partName}</span>
-        <span class="quiz-counter" data-testid="counter" aria-label="Frage ${c.n} von ${c.of} in Teil ${c.part}">${c.part} ${c.n}/${c.of}</span>
+        <span class="quiz-right">
+          <span class="quiz-counter" data-testid="counter" aria-label="Frage ${c.n} von ${c.of} in Teil ${c.part}">${c.part} ${c.n}/${c.of}</span>
+          ${s.deadline
+            ? html`<span class="quiz-timer" role="timer" aria-label="verbleibende Zeit" data-testid="timer">${fmtTime(s.deadline - Date.now())}</span>`
+            : ''}
+        </span>
       </div>
       <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${done}" aria-label="Fortschritt">
         <span style="width:${(aDone / total) * 100}%"></span><span class="seg-b" style="width:${(bDone / total) * 100}%"></span>
@@ -89,7 +152,7 @@ export async function renderQuiz(main: HTMLElement): Promise<(() => void) | void
     let body: Raw;
     let primary: Raw;
     if (q.type === 'short') {
-      const checked = !!rec;
+      const checked = !endMode && !!rec;
       const vals = rec?.text ?? drafts.get(q.id) ?? [];
       body = html`<div class="short">
         ${q.short!.fields.map(
@@ -100,10 +163,12 @@ export async function renderQuiz(main: HTMLElement): Promise<(() => void) | void
               : html`<input class="input" id="f-${i}" data-field="${i}" value="${vals[i] ?? ''}" ${checked ? 'readonly' : ''} autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" />`}
           </div>`,
         )}
-        ${checked ? html`${explainBlock(q, rec, lang)}${selfRate(rec)}` : ''}
+        ${checked && rec ? html`${explainBlock(q, rec, lang)}${selfRate(rec)}` : ''}
+        ${endMode ? html`<p class="small muted" style="margin:8px 0 0">Die Lösung siehst du in der Auswertung am Ende.</p>` : ''}
       </div>`;
-      if (!checked) primary = html`<button class="btn btn-primary" data-action="check" data-testid="check">${q.short!.mode === 'self' ? 'Lösung zeigen' : 'Prüfen'}</button>`;
-      else primary = nextBtn(isLast, !!rec.pending);
+      if (endMode) primary = nextBtn(isLast, false);
+      else if (!checked) primary = html`<button class="btn btn-primary" data-action="check" data-testid="check">${q.short!.mode === 'self' ? 'Lösung zeigen' : 'Prüfen'}</button>`;
+      else primary = nextBtn(isLast, !!rec!.pending);
     } else {
       const locked = instant && !!rec;
       body = html`${q.statements
@@ -136,6 +201,7 @@ export async function renderQuiz(main: HTMLElement): Promise<(() => void) | void
     }
 
     return html`${top()}
+      ${s.note && s.index === 0 ? html`<div class="notice" role="status">${s.note}</div>` : ''}
       <article class="card q-card" aria-labelledby="q-stem">
         <div class="q-num">
           <span class="label">${c.part === 'A' ? 'Frage' : 'Aufgabe'} ${c.n}</span>
@@ -206,8 +272,7 @@ export async function renderQuiz(main: HTMLElement): Promise<(() => void) | void
   }
 
   function go(delta: number): void {
-    const q = qOf(s.index);
-    if (q.type === 'short' && !s.answers[q.id]) drafts.set(q.id, readFields());
+    stashShort();
     s.index = Math.max(0, Math.min(s.items.length - 1, s.index + delta));
     persist();
     render(true);
@@ -265,17 +330,14 @@ export async function renderQuiz(main: HTMLElement): Promise<(() => void) | void
       window.scrollTo(0, y);
     },
     finish: () => {
-      const q = qOf(s.index);
-      if (q.type === 'short' && !s.answers[q.id]) drafts.set(q.id, readFields());
+      stashShort();
       const open = s.items.filter((i) => !s.answers[i.qid]).length;
       if (open > 0 && !confirm(`${open} Frage(n) sind noch unbeantwortet und zählen als falsch. Trotzdem auswerten?`)) return;
-      s.finishedAt = Date.now();
-      persist();
-      location.hash = '#/result';
+      finish();
     },
     pause: () => {
-      const q = qOf(s.index);
-      if (q.type === 'short' && !s.answers[q.id]) drafts.set(q.id, readFields());
+      stashShort();
+      persist();
       location.hash = `#/s/${s.subject}`;
     },
   });
@@ -294,7 +356,7 @@ export async function renderQuiz(main: HTMLElement): Promise<(() => void) | void
       }
     } else if (e.key === 'Enter' && t.matches('input[data-field]')) {
       e.preventDefault();
-      main.querySelector<HTMLElement>('[data-action="check"]')?.click();
+      main.querySelector<HTMLElement>('[data-action="check"], [data-action="next"], [data-action="finish"]')?.click();
     }
   };
   main.addEventListener('keydown', onKey);
@@ -303,5 +365,6 @@ export async function renderQuiz(main: HTMLElement): Promise<(() => void) | void
   return () => {
     off();
     main.removeEventListener('keydown', onKey);
+    if (tick) window.clearInterval(tick);
   };
 }

@@ -3,11 +3,17 @@ import { renderFormula } from '../../src/core/formula';
 import { plainText, renderMarkup, termIds } from '../../src/core/markup';
 
 const inner = (s: string) => renderFormula(s).replace(/^<span class="formula">|<\/span>$/g, '');
+/** Gleichungen: Terme einzeln (Umbruch nur zwischen den Termen) */
+const terms = (s: string) => {
+  const h = renderFormula(s);
+  expect(h.startsWith('<span class="formula is-multi">')).toBe(true);
+  return [...h.matchAll(/<span class="ft">(.*?)<\/span>(?= |<\/span>$)/g)].map((m) => m[1]);
+};
 
 describe('renderFormula', () => {
   it('stellt Indizes nach Elementen tief, Koeffizienten nicht', () => {
     expect(inner('H2SO4')).toBe('H<sub>2</sub>SO<sub>4</sub>');
-    expect(inner('2H2 + O2 -> 2H2O')).toBe('2H<sub>2</sub> + O<sub>2</sub>  →  2H<sub>2</sub>O');
+    expect(terms('2H2 + O2 -> 2H2O')).toEqual(['2H<sub>2</sub>', '+', 'O<sub>2</sub>', '→', '2H<sub>2</sub>O']);
   });
   it('setzt Ladungen hoch', () => {
     expect(inner('Fe^3+')).toBe('Fe<sup>3+</sup>');
@@ -16,7 +22,7 @@ describe('renderFormula', () => {
   });
   it('kennt Klammern, Zustände, Gleichgewichtspfeil und Isotope', () => {
     expect(inner('(CH3)2CHOH')).toBe('(CH<sub>3</sub>)<sub>2</sub>CHOH');
-    expect(inner('CO2(g) <=> CO(g)')).toBe('CO<sub>2</sub><sub>(g)</sub>  ⇄  CO<sub>(g)</sub>');
+    expect(terms('CO2(g) <=> CO(g)')).toEqual(['CO<sub>2</sub><sub>(g)</sub>', '⇄', 'CO<sub>(g)</sub>']);
     expect(inner('^{35}_{17}Cl')).toContain('<span class="iso"><sup>35</sup><sub>17</sub></span>Cl');
     expect(inner('sp^{3}')).toBe('sp<sup>3</sup>');
   });

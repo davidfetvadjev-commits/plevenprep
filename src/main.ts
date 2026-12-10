@@ -13,6 +13,8 @@ import { renderHome } from './views/home';
 import { renderSubject } from './views/subject';
 import { renderQuiz } from './views/quiz';
 import { renderResult } from './views/result';
+import { renderSetup, type SetupMode } from './views/setup';
+import { renderSettings } from './views/settings';
 import { isSubject } from './core/data';
 
 const main = renderShell(document.getElementById('app')!);
@@ -25,8 +27,12 @@ async function route(): Promise<void> {
   cleanup = undefined;
   markActiveNav(hash);
   try {
-    if (parts.length === 0) cleanup = renderHome(main);
-    else if (parts[0] === 's' && isSubject(parts[1])) cleanup = await renderSubject(main, parts[1]);
+    const setupModes: SetupMode[] = ['exam', 'mc', 'short', 'chapters'];
+    if (parts.length === 0) await renderHome(main);
+    else if (parts[0] === 's' && isSubject(parts[1]) && !parts[2]) cleanup = await renderSubject(main, parts[1]);
+    else if (parts[0] === 's' && isSubject(parts[1]) && setupModes.includes(parts[2] as SetupMode))
+      cleanup = await renderSetup(main, parts[1], parts[2] as SetupMode, parts[3]);
+    else if (parts[0] === 'settings') cleanup = renderSettings(main);
     else if (parts[0] === 'quiz') cleanup = await renderQuiz(main);
     else if (parts[0] === 'result') cleanup = await renderResult(main);
     else location.hash = '#/';

@@ -21,6 +21,14 @@ export interface Session {
   startedAt: number;
   finishedAt?: number;
   timerMinutes?: number;
+  /** Zeitpunkt (ms), zu dem die Zeit abläuft – nur mit Timer */
+  deadline?: number;
+  /** true, wenn der Durchgang durch Zeitablauf beendet wurde */
+  timeUp?: boolean;
+  /** Hinweis beim Start (z. B. zu wenige Fragen für den Filter) */
+  note?: string;
+  /** IDs, deren Ergebnis bereits in den Lernfortschritt übernommen wurde */
+  recorded?: string[];
 }
 
 const KEY = 'helixa:v1:session';
@@ -44,14 +52,27 @@ export function loadSession(): Session | null {
 }
 
 export function newSession(init: Omit<Session, 'id' | 'answers' | 'index' | 'breakSeen' | 'startedAt'>): Session {
+  const now = Date.now();
   return {
     ...init,
     id: Math.random().toString(36).slice(2, 10),
     answers: {},
     index: 0,
     breakSeen: false,
-    startedAt: Date.now(),
+    startedAt: now,
+    ...(init.timerMinutes ? { deadline: now + init.timerMinutes * 60_000 } : {}),
   };
+}
+
+/** Startet einen neuen Durchgang und öffnet das Quiz. */
+export function startSession(init: Parameters<typeof newSession>[0]): void {
+  saveSession(newSession(init));
+  location.hash = '#/quiz';
+}
+
+/** Fragen mit offener Selbstbewertung */
+export function pendingIds(s: Session): string[] {
+  return s.items.filter((i) => s.answers[i.qid]?.pending).map((i) => i.qid);
 }
 
 /** Partzähler wie im Test: „A 12/40“. */

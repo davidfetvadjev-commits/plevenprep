@@ -391,8 +391,17 @@ main {
   font-variant-numeric: tabular-nums;
 }
 .quiz-part {
+  flex: 1;
+  min-width: 0;
   opacity: 0.88;
   font-weight: 600;
+}
+.quiz-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  white-space: nowrap;
 }
 .quiz-top .icon-btn {
   width: var(--tap);
@@ -798,6 +807,13 @@ details.err .err-body {
   white-space: nowrap;
   font-variant-numeric: lining-nums;
 }
+/* Gleichungen dürfen zwischen den Termen umbrechen, einzelne Formeln nie */
+.formula.is-multi {
+  white-space: normal;
+}
+.formula .ft {
+  white-space: nowrap;
+}
 
 .empty {
   text-align: center;
@@ -821,4 +837,278 @@ details.err .err-body {
 
 .part-break .btn-row > .btn-success {
   flex-grow: 2;
+}
+
+/* ---------- Phase b: Auswahl, Einstellungen, Fortschritt ---------- */
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  opacity: 0.92;
+}
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+.chip {
+  min-height: var(--tap);
+  min-width: var(--tap);
+  padding: var(--sp-2) var(--sp-4);
+  border: 1.5px solid var(--c-line);
+  border-radius: var(--radius-pill);
+  background: #fff;
+  color: var(--c-text);
+  font: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.2;
+  cursor: pointer;
+}
+.chip small {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--c-text-muted);
+}
+.chip:hover {
+  border-color: var(--c-rose-200);
+  background: #fffafb;
+}
+.chip[aria-checked='true'] {
+  background: var(--c-primary);
+  border-color: var(--c-primary);
+  color: #fff;
+}
+.chip[aria-checked='true'] small {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2) var(--sp-3);
+  margin-bottom: var(--sp-4);
+}
+
+.notice-inline {
+  background: var(--c-partial-bg);
+  color: var(--c-text);
+  border-left: 4px solid var(--c-partial);
+  border-radius: 10px;
+  padding: var(--sp-2) var(--sp-3);
+  margin: var(--sp-3) 0;
+}
+
+.mode-item.is-disabled,
+.mode-item[disabled] {
+  opacity: 0.55;
+  pointer-events: none;
+}
+.mode-item.is-disabled .chev,
+.mode-item[disabled] .chev {
+  visibility: hidden;
+}
+
+.pbar {
+  margin-top: var(--sp-3);
+}
+.pbar-track {
+  height: 10px;
+  border-radius: var(--radius-pill);
+  background: var(--c-rose);
+  overflow: hidden;
+}
+.pbar-answered {
+  display: block;
+  height: 100%;
+  background: var(--c-rose-200);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+}
+.pbar-correct {
+  display: block;
+  height: 100%;
+  background: var(--c-success);
+  border-radius: var(--radius-pill);
+}
+.pbar-legend {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  margin-top: var(--sp-1);
+}
+
+.box-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+  margin: var(--sp-3) 0 0;
+  padding: 2px var(--sp-3);
+  border-radius: var(--radius-pill);
+  background: var(--c-error-bg);
+  color: var(--c-error);
+  font-weight: 600;
+}
+.box-pill svg {
+  width: 16px;
+  height: 16px;
+}
+
+.weak-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.weak-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--sp-3);
+  border-bottom: 1px solid var(--c-line);
+}
+.weak-list a {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  min-height: var(--tap);
+  color: var(--c-accent);
+  font-weight: 600;
+}
+
+.setting {
+  margin-bottom: var(--sp-5);
+}
+.setting:last-child {
+  margin-bottom: 0;
+}
+.setting-label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: var(--sp-2);
+}
+.setting-hint {
+  margin: var(--sp-2) 0 0;
+  color: var(--c-text-muted);
+  font-size: var(--fs-sm);
+}
+
+.row-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--sp-3);
+  flex-wrap: wrap;
+}
+.row-between .label {
+  margin-bottom: 0;
+}
+.btn-row-inline {
+  display: inline-flex;
+  gap: var(--sp-2);
+}
+.section-title {
+  font-size: var(--fs-md);
+  color: var(--c-accent);
+  margin: var(--sp-5) 0 var(--sp-2);
+}
+
+.chapter-list {
+  list-style: none;
+  padding: 0;
+  margin: var(--sp-2) 0 0;
+}
+.chapter-row {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  padding: var(--sp-3) 0;
+  border-bottom: 1px solid var(--c-line);
+  cursor: pointer;
+  min-height: var(--tap);
+}
+.chapter-list li:last-child .chapter-row {
+  border-bottom: 0;
+}
+.chapter-row input[type='checkbox'] {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  margin: 2px 0 0;
+  accent-color: var(--c-primary);
+  cursor: pointer;
+}
+/* Die ganze Zeile ist das Tap-Ziel; der Rand erweitert die Checkbox optisch nicht. */
+.chapter-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.chapter-text .pbar {
+  margin-top: var(--sp-2);
+}
+.chapter-row.is-empty {
+  cursor: default;
+  opacity: 0.6;
+}
+
+.sticky-start {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  margin: var(--sp-4) calc(-1 * var(--sp-4)) 0;
+  padding: var(--sp-3) var(--sp-4) calc(var(--sp-3) + env(safe-area-inset-bottom));
+  background: linear-gradient(to bottom, rgba(242, 228, 234, 0), var(--c-rose) 35%);
+}
+.sticky-start .btn {
+  box-shadow: var(--shadow-soft);
+}
+
+.btn-col {
+  display: grid;
+  gap: var(--sp-3);
+}
+.file-btn {
+  position: relative;
+  cursor: pointer;
+}
+.file-btn:focus-within {
+  outline: 3px solid var(--c-focus);
+  outline-offset: 2px;
+}
+
+.quiz-timer {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  font-size: var(--fs-xs);
+  padding: 1px var(--sp-2);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.14);
+}
+.quiz-timer.is-low {
+  background: var(--c-error);
+  color: #fff;
+}
+
+.pending-item {
+  padding: var(--sp-3) 0;
+  border-bottom: 1px solid var(--c-line);
+}
+.pending-item:last-child {
+  border-bottom: 0;
+}
+.pending-q {
+  margin: 0 0 var(--sp-2);
 }

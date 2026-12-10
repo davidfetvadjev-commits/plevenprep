@@ -40,19 +40,19 @@ export function renderFormula(src: string): string {
 
     // Pfeile
     if (rest.startsWith('<=>')) {
-      out += ' ⇄ ';
+      out += `${SP}⇄${SP}`;
       i += 3;
       afterAtom = false;
       continue;
     }
     if (rest.startsWith('->')) {
-      out += ' → ';
+      out += `${SP}→${SP}`;
       i += 2;
       afterAtom = false;
       continue;
     }
     if (rest.startsWith('<-')) {
-      out += ' ← ';
+      out += `${SP}←${SP}`;
       i += 2;
       afterAtom = false;
       continue;
@@ -138,11 +138,17 @@ export function renderFormula(src: string): string {
       continue;
     }
 
-    out += esc(c);
+    out += c === ' ' ? SP : esc(c);
     // Kleinbuchstaben (z. B. "sp", "n") und Leerzeichen beenden einen Formelbaustein nicht immer;
     // nach Leerzeichen/+ beginnt aber ein neuer Term (Koeffizient möglich).
     if (c === ' ' || c === '+' || c === '(' || c === '[' || c === '·' || c === ',') afterAtom = false;
     i++;
   }
-  return `<span class="formula">${out}</span>`;
+  // Umbruch nur zwischen Termen (an Leerzeichen), nie mitten in einer Formel wie CH₃–CH₂–COOH.
+  const terms = out.split(SP).filter(Boolean);
+  if (terms.length <= 1) return `<span class="formula">${terms[0] ?? ''}</span>`;
+  return `<span class="formula is-multi">${terms.map((t) => `<span class="ft">${t}</span>`).join(' ')}</span>`;
 }
+
+/** Interner Platzhalter für Leerzeichen (erlaubte Umbruchstellen) */
+const SP = '\u0001';

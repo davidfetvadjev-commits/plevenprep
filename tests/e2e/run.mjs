@@ -6,7 +6,7 @@
  * Nutzt ein vorhandenes Playwright (lokal oder global installiert); PLAYWRIGHT_MODULE kann einen Pfad vorgeben.
  */
 import { spawn } from 'node:child_process';
-import { mkdirSync, readdirSync, readFileSync } from 'node:fs';
+import { mkdirSync, readdirSync, readFileSync, rmSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { join } from 'node:path';
 
@@ -94,6 +94,72 @@ page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
 page.on('dialog', (d) => d.accept());
 const shot = (name, full = false) => page.screenshot({ path: join(SHOTS, `${name}.png`), fullPage: full });
 
+
+/** Alle sichtbaren Bedienelemente ≥ 44 × 44 px (Glossarbegriffe im Fließtext ausgenommen). */
+async function checkTapTargets(where) {
+  const small = await page.$$eval('button, a, .option, input, textarea, .chip, .chapter-row', (els) =>
+    els
+      .filter((e) => {
+        if (e.offsetParent === null || e.classList.contains('term') || e.closest('.site-footer')) return false;
+        if (e.matches('input[type="checkbox"], input[type="file"]')) return false; // Tap-Ziel ist die ganze Zeile/der Button
+        const r = e.getBoundingClientRect();
+        return r.right > 0 && r.left < innerWidth; // ausgeblendete Elemente (Skip-Link) nicht mitzählen
+      })
+      .map((e) => {
+        const r = e.getBoundingClientRect();
+        return { tag: e.tagName, cls: e.className, h: Math.round(r.height), w: Math.round(r.width), txt: (e.textContent || '').trim().slice(0, 20) };
+      })
+      .filter((r) => r.h < 44 || r.w < 44),
+  );
+  check(small.length === 0, `${where}: alle Tap-Ziele ≥ 44 px${small.length ? ': ' + JSON.stringify(small) : ''}`);
+  const wide = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+  check(wide <= 0, `${where}: nichts ragt seitlich über den Bildschirm${wide > 0 ? ` (+${wide} px)` : ''}`);
+}
+
+const sessionNow = () =>
+  page.evaluate(() => {
+    const s = JSON.parse(localStorage.getItem('helixa:v1:session') || 'null');
+    return s && { qid: s.items[s.index]?.qid, index: s.index, items: s.items, deadline: s.deadline, feedback: s.feedback };
+  });
+const progressNow = () => page.evaluate(() => JSON.parse(localStorage.getItem('helixa:v1:progress') || 'null'));
+
+/**
+ * Spielt den laufenden Durchgang bis zur Ergebnisseite durch.
+ * wrong: IDs, die absichtlich falsch beantwortet werden. onQuestion: Hook vor jeder Antwort.
+ */
+async function playThrough(map, { wrong = new Set(), onQuestion } = {}) {
+  for (let guard = 0; guard < 120; guard++) {
+    await page.waitForSelector('[data-testid="counter"], [data-testid="score"]');
+    if (await page.$('[data-testid="score"]')) return;
+    if (await page.$('[data-testid="continue-b"]')) {
+      await page.tap('[data-testid="continue-b"]');
+      continue;
+    }
+    const { qid } = await sessionNow();
+    const q = map.get(qid);
+    const bad = wrong.has(qid);
+    if (onQuestion) await onQuestion(q);
+    if (q.part === 'A') {
+      const pick = bad ? q.options.find((o) => o.id !== q.answer).id : q.answer;
+      await page.tap(`[data-testid="opt-${pick}"] .letter`);
+    } else {
+      for (const f of await page.$$('[data-field]')) await f.fill(bad ? 'no idea' : plain(q.short.sample));
+      if (await page.$('[data-testid="check"]')) {
+        await page.tap('[data-testid="check"]');
+        await page.waitForSelector('.feedback, .self-rate');
+        if (q.short.mode === 'self') await page.tap(`[data-testid="rate-${bad ? 'falsch' : 'richtig'}"]`);
+      }
+    }
+    if (await page.$('[data-testid="finish"]')) {
+      await page.tap('[data-testid="finish"]');
+      await page.waitForSelector('[data-testid="score"]');
+      return;
+    }
+    await page.tap('[data-testid="next"]');
+  }
+  throw new Error('playThrough: kein Ende erreicht');
+}
+
 try {
   // ---------- Start & Menü ----------
   console.log('Start & Menü');
@@ -113,6 +179,7 @@ try {
   // ---------- Biologie Mustertest 1 komplett ----------
   console.log('Biologie Mustertest 1');
   const bio = loadQuestions('biology');
+  const chem = loadQuestions('chemistry');
   const test1 = JSON.parse(readFileSync(join(ROOT, 'public/data/biology/tests/test-1.json'), 'utf8'));
   await page.click('[data-testid="subject-biology"]');
   await page.waitForSelector('[data-testid="start-test-1"]');
@@ -173,6 +240,7 @@ try {
   check((await page.textContent('[data-testid="score-B"]')).includes('4 / 5'), 'Teil B: 4 / 5');
   await shot('10-ergebnis');
   await shot('11-ergebnis-ganz', true);
+  await checkTapTargets('Ergebnis Biologie');
 
   await page.tap('[data-testid="retry"]');
   await page.waitForSelector('[data-testid="counter"]');
@@ -215,6 +283,7 @@ try {
   check((await page.$$('.option .opt-text svg')).length === 4, 'A27: alle vier Antwortoptionen als SVG-Strukturformel');
   check((await page.$$('.q-figure svg')).length === 1, 'A27: Reaktionsschema als SVG');
   await shot('13-chemie-a27-struktur', true);
+  await checkTapTargets('Chemie A27');
   await page.tap('[data-testid="opt-D"] .letter');
   await page.waitForSelector('.feedback');
   check(await page.$eval('[data-testid="opt-D"]', (el) => el.classList.contains('is-correct')), 'A27: Markownikow-Produkt (d) richtig');
@@ -230,28 +299,191 @@ try {
   await page.waitForSelector('.feedback');
   check((await page.textContent('.feedback')).toLowerCase().includes('richtig'), 'B1: „CH₄“ und „cl2“ werden als richtig erkannt');
   await shot('15-chemie-b1', true);
+  await checkTapTargets('Chemie B1');
   await jump(41);
   await page.tap('[data-testid="check"]');
   await page.waitForSelector('[data-testid="rate-teilweise"]');
   check(true, 'B2: Musterlösung + Selbstbewertung richtig/teilweise/falsch');
   await shot('16-chemie-b2-selbstbewertung', true);
 
+
+  // ---------- Phase b: Fehlerkiste ----------
+  console.log('Fehlerkiste');
+  await page.goto(BASE + '#/');
+  await page.waitForSelector('[data-testid="box-biology"]');
+  check((await page.textContent('[data-testid="box-biology"]')).includes('2'), 'Startseite: Fehlerkiste Biologie zeigt 2 Fragen');
+  let prog = await progressNow();
+  check(
+    JSON.stringify(Object.keys(prog.errorBox.biology).sort()) === JSON.stringify([test1.parts.A[0], test1.parts.B[4]].sort()),
+    'Fehlerkiste enthält genau die zwei falsch beantworteten Fragen',
+  );
+  await page.goto(BASE + '#/s/biology');
+  await page.waitForSelector('[data-testid="mode-errors"]');
+  check((await page.textContent('[data-testid="mode-errors"]')).includes('(2)'), 'Fachseite: „Fehlerkiste (2)“');
+  await page.tap('[data-testid="mode-errors"]');
+  await playThrough(bio);
+  prog = await progressNow();
+  check(
+    Object.values(prog.errorBox.biology).length === 2 && Object.values(prog.errorBox.biology).every((e) => e.streak === 1),
+    '1× richtig: Fragen bleiben in der Kiste (Serie 1/2)',
+  );
+  check((await page.textContent('[data-testid="box-info"]')).length > 0, 'Ergebnisseite zeigt Fehlerkisten-Info');
+  await page.goto(BASE + '#/s/biology');
+  await page.tap('[data-testid="mode-errors"]');
+  await playThrough(bio);
+  prog = await progressNow();
+  check(Object.keys(prog.errorBox.biology).length === 0, '2× richtig in Folge: Fehlerkiste ist leer');
+  await page.goto(BASE + '#/s/biology');
+  await page.waitForSelector('[data-testid="mode-errors"]');
+  check(await page.$eval('[data-testid="mode-errors"]', (el) => el.disabled), 'leere Fehlerkiste ist nicht startbar');
+
+  // ---------- Phase b: Quellfilter ----------
+  console.log('Quellfilter');
+  await page.tap('[data-testid="chip-source-generated"]');
+  await page.waitForSelector('.notice-inline');
+  check(await page.$eval('[data-testid="mode-exam"]', (el) => el.classList.contains('is-disabled')), 'Filter „Neu“ (noch leer): Modi gesperrt + Hinweis');
+  await page.tap('[data-testid="chip-source-both"]');
+  await page.waitForTimeout(150);
+  check(!(await page.$eval('[data-testid="mode-exam"]', (el) => el.classList.contains('is-disabled'))), 'Filter „Beide“: Modi wieder verfügbar');
+
+  // ---------- Phase b: Prüfungssimulation ----------
+  console.log('Prüfungssimulation');
+  await page.tap('[data-testid="mode-exam"]');
+  await page.waitForSelector('[data-testid="start"]');
+  await shot('17-simulation-setup', true);
+  await checkTapTargets('Simulation-Setup');
+  await page.tap('[data-testid="chip-timer-60"]');
+  await page.tap('[data-testid="start"]');
+  await page.waitForSelector('[data-testid="timer"]');
+  let sess = await sessionNow();
+  const partCount = (p) => sess.items.filter((i) => i.part === p).length;
+  check(partCount('A') === 40 && partCount('B') === 5, `Bio-Simulation: 40 MC + 5 Kurzantworten (${partCount('A')} + ${partCount('B')})`);
+  check(new Set(sess.items.map((i) => i.qid)).size === 45, 'keine Frage doppelt');
+  const groups = sess.items.map((i) => bio.get(i.qid).origin?.variantGroup ?? i.qid);
+  check(new Set(groups).size === 45, 'keine wortgleichen Duplikate aus verschiedenen Mustertests');
+  const order = JSON.parse(readFileSync(join(ROOT, 'public/data/biology/manifest.json'), 'utf8')).chapters.map((c) => c.id);
+  const aChapters = sess.items.filter((i) => i.part === 'A').map((i) => order.indexOf(bio.get(i.qid).chapter));
+  check(aChapters.every((v, k) => k === 0 || v >= aChapters[k - 1]), 'Teil A in Syllabus-Reihenfolge');
+  const timerText = (await page.textContent('[data-testid="timer"]')).trim();
+  check(/^(1:00:00|59:[0-5]\d)$/.test(timerText), `Timer läuft ab 60 min (${timerText})`);
+  check((await page.textContent('[data-testid="counter"]')).trim() === 'A 1/40', 'Simulation startet mit „A 1/40“');
+  await shot('18-simulation-timer');
+  // zwei Fragen beantworten, dann Zeit fast ablaufen lassen
+  for (let k = 0; k < 2; k++) {
+    const q = bio.get((await sessionNow()).qid);
+    await page.tap(`[data-testid="opt-${q.answer}"] .letter`);
+    await page.tap('[data-testid="next"]');
+  }
+  await page.evaluate(() => {
+    const s = JSON.parse(localStorage.getItem('helixa:v1:session'));
+    s.deadline = Date.now() + 1500;
+    localStorage.setItem('helixa:v1:session', JSON.stringify(s));
+  });
+  await page.goto(BASE + '#/s/biology');
+  await page.goto(BASE + '#/quiz');
+  await page.waitForSelector('[data-testid="score"]', { timeout: 6000 });
+  check((await page.textContent('main')).includes('Zeit ist abgelaufen'), 'Zeitablauf beendet die Simulation mit Hinweis');
+  check((await page.textContent('[data-testid="score"]')).trim() === '2 / 45', 'nach Zeitablauf: 2 / 45 (unbeantwortet = falsch)');
+  prog = await progressNow();
+  const boxAfter = Object.keys(prog.errorBox.biology).length;
+  check(boxAfter === 0, `nie beantwortete Fragen landen nach Zeitablauf nicht in der Fehlerkiste (${boxAfter})`);
+  await shot('19-zeit-abgelaufen');
+
+  // Chemie-Simulation: 40 + 4, Kombinationsfragen und Strukturbilder
+  await page.goto(BASE + '#/s/chemistry/exam');
+  await page.waitForSelector('[data-testid="start"]');
+  await page.tap('[data-testid="start"]');
+  await page.waitForSelector('[data-testid="counter"]');
+  sess = await sessionNow();
+  check(partCount('A') === 40 && partCount('B') === 4, `Chemie-Simulation: 40 MC + 4 Kurzantworten (${partCount('A')} + ${partCount('B')})`);
+  const chemA = sess.items.filter((i) => i.part === 'A').map((i) => chem.get(i.qid));
+  check(chemA.filter((q) => q.type === 'mc-combination').length >= 2, 'Chemie-Simulation enthält Kombinationsfragen');
+  const firstOrganic = chemA.findIndex((q) => q.chapter.startsWith('O'));
+  check(firstOrganic > 0 && chemA.slice(firstOrganic).every((q) => q.chapter.startsWith('O')), 'erst allgemeine, dann organische Chemie');
+  const chemB = sess.items.filter((i) => i.part === 'B').map((i) => chem.get(i.qid).chapter);
+  check(chemB[0] === 'C06' && chemB[1] === 'C08', `Teil B: Redox (C06), Gleichgewicht (C08), dann organisch (${chemB.join(', ')})`);
+
+  // ---------- Phase b: Auswertung erst am Ende ----------
+  console.log('Auswertung am Ende');
+  await page.goto(BASE + '#/settings');
+  await page.waitForSelector('[data-testid="export"]');
+  await page.tap('[data-testid="chip-feedback-end"]');
+  await page.waitForTimeout(150);
+  check((await page.evaluate(() => JSON.parse(localStorage.getItem('helixa:v1:settings')).mcFeedback)) === 'end', 'Einstellung „Auswertung: Am Ende“ gespeichert');
+  await page.goto(BASE + '#/s/chemistry/short');
+  await page.waitForSelector('[data-testid="start"]');
+  await page.tap('[data-testid="chip-count-0"]');
+  await page.tap('[data-testid="start"]');
+  await page.waitForSelector('[data-testid="counter"]');
+  check((await page.$('[data-testid="check"]')) === null, 'Kurzantworten am Ende: kein „Prüfen“ während des Durchgangs');
+  await playThrough(chem);
+  const pendingCount = await page.$$eval('[data-testid="pending"] .pending-item', (els) => els.length);
+  check(pendingCount === 2, `Ergebnisseite: ${pendingCount} offene Selbstbewertungen (Formeln/Strukturen)`);
+  await shot('20-selbstbewertung-am-ende', true);
+  await checkTapTargets('Ergebnis mit Selbstbewertung');
+  await page.tap('[data-testid="pending"] [data-testid="rate-richtig"]');
+  await page.waitForTimeout(150);
+  check((await page.$$('[data-testid="pending"] .pending-item')).length === 1, 'Selbstbewertung auf der Ergebnisseite übernommen');
+
+  await page.goto(BASE + '#/s/chemistry/mc');
+  await page.waitForSelector('[data-testid="start"]');
+  await page.tap('[data-testid="chip-count-10"]');
+  await page.tap('[data-testid="start"]');
+  await page.waitForSelector('[data-testid="counter"]');
+  check((await page.textContent('[data-testid="counter"]')).trim() === 'A 1/10', 'Nur MC mit 10 Fragen: „A 1/10“');
+  const q0 = chem.get((await sessionNow()).qid);
+  await page.tap(`[data-testid="opt-${q0.answer}"] .letter`);
+  await page.waitForTimeout(150);
+  check((await page.$('.feedback')) === null && (await page.$('.option.is-correct')) === null, 'MC am Ende: keine Lösung nach dem Antippen');
+  await shot('21-mc-ohne-feedback');
+  await page.goto(BASE + '#/settings');
+  await page.tap('[data-testid="chip-feedback-instant"]');
+
+  // ---------- Phase b: Nach Kapitel ----------
+  console.log('Nach Kapitel');
+  await page.goto(BASE + '#/s/chemistry/chapters/C06');
+  await page.waitForSelector('[data-testid="start"]');
+  check(await page.$eval('[data-chapter="C06"]', (el) => el.checked), '„Mehr Fragen“-Link wählt das Kapitel vor (C06)');
+  await page.tap('label.chapter-row:has([data-chapter="O03"])');
+  await page.tap('[data-testid="chip-parts-A"]');
+  const startText = (await page.textContent('[data-testid="start"]')).trim();
+  const expected = [...chem.values()].filter((q) => q.part === 'A' && ['C06', 'O03'].includes(q.chapter)).length;
+  check(startText === `${expected} Fragen starten`, `Kapitelwahl C06 + O03, nur MC: „${startText}“ (erwartet ${expected})`);
+  await shot('22-kapitelwahl');
+  await checkTapTargets('Kapitelwahl');
+  await page.tap('[data-testid="start"]');
+  await page.waitForSelector('[data-testid="counter"]');
+  sess = await sessionNow();
+  check(sess.items.every((i) => ['C06', 'O03'].includes(chem.get(i.qid).chapter) && i.part === 'A'), 'nur Fragen aus den gewählten Kapiteln');
+  await playThrough(chem);
+  await page.goto(BASE + '#/s/chemistry/chapters');
+  await page.waitForSelector('[data-chapter="C06"]');
+  check((await page.$$('.chapter-row .pbar')).length >= 2, 'Fortschritt pro Kapitel wird angezeigt');
+
+  // ---------- Phase b: Export / Zurücksetzen / Import ----------
+  console.log('Export & Import');
+  await page.goto(BASE + '#/settings');
+  await page.waitForSelector('[data-testid="export"]');
+  await checkTapTargets('Einstellungen');
+  await shot('23-einstellungen', true);
+  const before = await progressNow();
+  const [download] = await Promise.all([page.waitForEvent('download'), page.tap('[data-testid="export"]')]);
+  const exportPath = join(SHOTS, '..', 'export-test.json');
+  await download.saveAs(exportPath);
+  const exported = JSON.parse(readFileSync(exportPath, 'utf8'));
+  check(exported.app === 'helixa' && Object.keys(exported.progress.stats).length === Object.keys(before.stats).length, 'Export enthält den Fortschritt');
+  await page.tap('[data-testid="reset"]');
+  await page.waitForSelector('[data-testid="settings-msg"]');
+  check(Object.keys((await progressNow())?.stats ?? {}).length === 0, 'Zurücksetzen löscht den Fortschritt');
+  await page.setInputFiles('[data-testid="import"]', exportPath);
+  await page.waitForFunction(() => document.querySelector('[data-testid="settings-msg"]')?.textContent.includes('Importiert'), null, { timeout: 3000 }).catch(() => {});
+  const after = await progressNow();
+  check(Object.keys(after.stats).length === Object.keys(before.stats).length, `Import stellt den Fortschritt wieder her (${Object.keys(after.stats).length} Fragen)`);
+  rmSync(exportPath, { force: true });
+
   // ---------- Tap-Flächen & Kontrast ----------
   console.log('Barrierefreiheit');
-  const small = await page.$$eval('button, a, .option, input, textarea', (els) =>
-    els
-      .filter((e) => {
-        if (e.offsetParent === null || e.classList.contains('term') || e.closest('.site-footer')) return false;
-        const r = e.getBoundingClientRect();
-        return r.right > 0 && r.left < innerWidth; // ausgeblendete Elemente (Skip-Link) nicht mitzählen
-      })
-      .map((e) => {
-        const r = e.getBoundingClientRect();
-        return { tag: e.tagName, cls: e.className, h: Math.round(r.height), w: Math.round(r.width), txt: (e.textContent || '').trim().slice(0, 20) };
-      })
-      .filter((r) => r.h < 44 || r.w < 44),
-  );
-  check(small.length === 0, `alle Tap-Ziele ≥ 44 px${small.length ? ': ' + JSON.stringify(small) : ''}`);
+  await checkTapTargets('Chemie B2');
   const tokens = readFileSync(join(ROOT, 'src/styles/tokens.css'), 'utf8');
   const v = (name) => (new RegExp(`--${name}:\\s*(#[0-9a-fA-F]{6})`).exec(tokens) || [])[1];
   const pairs = [

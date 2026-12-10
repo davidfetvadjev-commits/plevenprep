@@ -10,7 +10,7 @@ bleibt im Browser (localStorage).
 | Phase | Inhalt | Status |
 |---|---|---|
 | a | Grundgerüst, Design, Testablauf mit allen Originalfragen (4 × Bio, 1 × Chemie) | ✅ |
-| b | Modi (Simulation, nur MC, nur Kurzantworten, nach Kapitel), Filter, Fehlerkiste, Export/Import | offen |
+| b | Modi (Simulation mit Timer, nur MC, nur Kurzantworten, nach Kapitel), Filter, Auswertung sofort/am Ende, Fehlerkiste, Fortschritt pro Kapitel, Export/Import | ✅ |
 | c | Glossar (Bottom Sheet / Popover, Glossar-Seite) | offen |
 | d | Moleküle als SVG mit antippbaren funktionellen Gruppen | offen |
 | e | Neue Fragen pro Kapitel (15 MC + 3 Kurzantworten) | offen |

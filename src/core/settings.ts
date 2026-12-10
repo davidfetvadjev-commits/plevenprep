@@ -41,3 +41,14 @@ export function updateSettings(patch: Partial<Settings>): Settings {
   }
   return current;
 }
+
+/** Ersetzt alle Einstellungen (Import). */
+export function replaceSettings(next: Settings): Settings {
+  current = { ...DEFAULT_SETTINGS, ...next };
+  try {
+    localStorage.setItem(KEY, JSON.stringify(current));
+  } catch {
+    /* ignore */
+  }
+  return current;
+}
