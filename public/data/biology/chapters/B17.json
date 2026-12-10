@@ -1,0 +1,291 @@
+[
+ {
+  "id": "bio-t1-a22",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B17",
+  "syllabusTopic": "40",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A22"
+  },
+  "stem": "All [[carbohydrate|carbohydrates]] contain carbon, hydrogen and oxygen. All [[protein|proteins]] contain carbon, hydrogen, oxygen and what other element?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Sulphur."
+   },
+   {
+    "id": "B",
+    "text": "Nitrogen."
+   },
+   {
+    "id": "C",
+    "text": "Fluorine."
+   },
+   {
+    "id": "D",
+    "text": "Chlorine."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Alle [[protein|Proteine]] enthalten **Stickstoff** in der Aminogruppe ($–NH2$) jeder [[amino-acid|Aminosäure]] und in der Peptidbindung.",
+    "wrong": {
+     "A": "Schwefel kommt nur in manchen Aminosäuren vor (Cystein, Methionin) – nicht in allen Proteinen.",
+     "C": "Fluor ist kein Baustein von Proteinen.",
+     "D": "Chlor ist kein Baustein von Proteinen."
+    }
+   },
+   "en": {
+    "why": "All [[protein|proteins]] contain **nitrogen** in the amino group ($–NH2$) of every [[amino-acid]] and in the peptide bond.",
+    "wrong": {
+     "A": "Sulphur occurs only in some amino acids (cysteine, methionine) – not in all proteins.",
+     "C": "Fluorine is not a building element of proteins.",
+     "D": "Chlorine is not a building element of proteins."
+    }
+   }
+  },
+  "glossary": [
+   "amino-acid",
+   "carbohydrate",
+   "protein"
+  ]
+ },
+ {
+  "id": "bio-t3-a20",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B17",
+  "syllabusTopic": "40",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A20"
+  },
+  "stem": "The [[monomer|monomers]] of proteins are:",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[amino-acid|Amino acids]]."
+   },
+   {
+    "id": "B",
+    "text": "[[nucleotide|Nucleotides]]."
+   },
+   {
+    "id": "C",
+    "text": "Nitrogen bases."
+   },
+   {
+    "id": "D",
+    "text": "[[monosaccharide|Monosaccharides]]."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Proteine sind Polymere aus [[amino-acid|Aminosäuren]], die durch Peptidbindungen verknüpft sind.",
+    "wrong": {
+     "B": "Nukleotide sind die Monomere der Nukleinsäuren.",
+     "C": "Stickstoffbasen sind nur ein Teil der Nukleotide.",
+     "D": "Monosaccharide sind die Monomere der Polysaccharide."
+    }
+   },
+   "en": {
+    "why": "Proteins are polymers of [[amino-acid|amino acids]] linked by peptide bonds.",
+    "wrong": {
+     "B": "Nucleotides are the monomers of nucleic acids.",
+     "C": "Nitrogenous bases are only part of nucleotides.",
+     "D": "Monosaccharides are the monomers of polysaccharides."
+    }
+   }
+  },
+  "glossary": [
+   "amino-acid",
+   "monomer",
+   "monosaccharide",
+   "nucleotide"
+  ]
+ },
+ {
+  "id": "bio-t3-a21",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B17",
+  "syllabusTopic": "42",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A21"
+  },
+  "stem": "Which of the following statements is NOT true? [[catalyst|Catalytic functions]] are characteristic of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "RNA."
+   },
+   {
+    "id": "B",
+    "text": "DNA."
+   },
+   {
+    "id": "C",
+    "text": "Proteins."
+   },
+   {
+    "id": "D",
+    "text": "[[enzyme|Enzymes]]."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Gesucht ist die **nicht** zutreffende Aussage: **DNA** wirkt in der Zelle nicht katalytisch, sie speichert nur Information.",
+    "wrong": {
+     "A": "Trifft zu: RNA kann katalysieren ([[ribozyme|Ribozyme]], z. B. rRNA bei der Peptidbindung).",
+     "C": "Trifft zu: Die meisten Enzyme sind Proteine.",
+     "D": "Trifft zu: [[enzyme|Enzyme]] sind Biokatalysatoren."
+    }
+   },
+   "en": {
+    "why": "You need the statement that is **not** true: **DNA** has no catalytic function in the cell; it only stores information.",
+    "wrong": {
+     "A": "True: RNA can catalyse ([[ribozyme|ribozymes]], e.g. rRNA forming peptide bonds).",
+     "C": "True: most enzymes are proteins.",
+     "D": "True: [[enzyme|enzymes]] are biocatalysts."
+    }
+   }
+  },
+  "glossary": [
+   "catalyst",
+   "enzyme",
+   "ribozyme"
+  ]
+ },
+ {
+  "id": "bio-t3-a23",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B17",
+  "syllabusTopic": "41",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A23"
+  },
+  "stem": "The [[protein-structure|quaternary structure]] of proteins is characterized by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The folding of polypeptide chain into a beta sheet."
+   },
+   {
+    "id": "B",
+    "text": "The folding of polypeptide chain into a uniform spiral."
+   },
+   {
+    "id": "C",
+    "text": "It is present only in proteins with catalytic functions."
+   },
+   {
+    "id": "D",
+    "text": "It is built up of several [[polypeptide|polypeptide chains]]."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[protein-structure|Quartärstruktur]] beschreibt den Zusammenschluss **mehrerer [[polypeptide|Polypeptidketten]]** (Untereinheiten), z. B. Hämoglobin aus 4 Ketten.",
+    "wrong": {
+     "A": "β-Faltblatt = Sekundärstruktur.",
+     "B": "Gleichmäßige Spirale (α-Helix) = Sekundärstruktur.",
+     "C": "Quartärstruktur haben auch nicht-katalytische Proteine (z. B. Hämoglobin), und viele Enzyme haben keine."
+    }
+   },
+   "en": {
+    "why": "[[protein-structure|Quaternary structure]] describes the assembly of **several [[polypeptide|polypeptide chains]]** (subunits), e.g. haemoglobin with 4 chains.",
+    "wrong": {
+     "A": "β-sheet = secondary structure.",
+     "B": "A uniform spiral (α-helix) = secondary structure.",
+     "C": "Non-catalytic proteins (e.g. haemoglobin) also have quaternary structure, and many enzymes have none."
+    }
+   }
+  },
+  "glossary": [
+   "polypeptide",
+   "protein-structure"
+  ]
+ },
+ {
+  "id": "bio-t3-a31",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B17",
+  "syllabusTopic": "42",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A31"
+  },
+  "stem": "The [[enzyme|biocatalysts]] are:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Substances of sugar nature."
+   },
+   {
+    "id": "B",
+    "text": "Deoxyribonucleic acids."
+   },
+   {
+    "id": "C",
+    "text": "Specific."
+   },
+   {
+    "id": "D",
+    "text": "Nonspecific."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Biokatalysatoren ([[enzyme|Enzyme]]) sind **spezifisch** ([[enzyme-specificity|Substrat- und Wirkungsspezifität]], Schlüssel-Schloss-Prinzip).",
+    "wrong": {
+     "A": "Enzyme sind meist Proteine, keine Zucker.",
+     "B": "DNA katalysiert nicht.",
+     "D": "Genau das Gegenteil: Enzyme sind spezifisch."
+    }
+   },
+   "en": {
+    "why": "Biocatalysts ([[enzyme|enzymes]]) are **specific** ([[enzyme-specificity|substrate and reaction specificity]], lock-and-key model).",
+    "wrong": {
+     "A": "Enzymes are mostly proteins, not sugars.",
+     "B": "DNA does not catalyse.",
+     "D": "The opposite is true: enzymes are specific."
+    }
+   }
+  },
+  "glossary": [
+   "enzyme",
+   "enzyme-specificity"
+  ]
+ }
+]

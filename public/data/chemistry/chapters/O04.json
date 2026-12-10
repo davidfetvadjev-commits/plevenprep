@@ -1,0 +1,60 @@
+[
+ {
+  "id": "chem-t1-a26",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "O04",
+  "syllabusTopic": "II.7",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A26"
+  },
+  "stem": "Which are the major products of [[nitration|nitration]] of [[toluene|toluene]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "ortho- and meta-nitrotoluene"
+   },
+   {
+    "id": "B",
+    "text": "2,3-dinitrotoluene"
+   },
+   {
+    "id": "C",
+    "text": "ortho- and para-nitrotoluene"
+   },
+   {
+    "id": "D",
+    "text": "meta- and para-nitrotoluene"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die $CH3$-Gruppe von [[toluene|Toluol]] ist ein aktivierender **ortho/para-dirigierender** Substituent. Die [[nitration|Nitrierung]] ($HNO3$/$H2SO4$) liefert daher hauptsächlich **o- und p-Nitrotoluol**.",
+    "wrong": {
+     "A": "meta-Produkte entstehen nur in Spuren (meta-dirigierend wären z. B. $-NO2$, –COOH).",
+     "B": "Bei einfacher Nitrierung entsteht kein Dinitroprodukt; 2,3-Substitution ist zudem nicht bevorzugt.",
+     "D": "meta ist nicht bevorzugt."
+    }
+   },
+   "en": {
+    "why": "The $CH3$ group of [[toluene]] is an activating **ortho/para-directing** substituent. [[nitration|Nitration]] ($HNO3$/$H2SO4$) therefore gives mainly **o- and p-nitrotoluene**.",
+    "wrong": {
+     "A": "Meta products form only in traces (meta-directing groups are e.g. $-NO2$, –COOH).",
+     "B": "Simple nitration does not give a dinitro product; 2,3-substitution is not favoured either.",
+     "D": "Meta is not favoured."
+    }
+   }
+  },
+  "glossary": [
+   "electrophilic-substitution",
+   "nitration",
+   "toluene"
+  ]
+ }
+]

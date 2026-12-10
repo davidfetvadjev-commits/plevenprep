@@ -1,0 +1,76 @@
+[
+ {
+  "id": "chem-t1-a02",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc-combination",
+  "chapter": "C11",
+  "syllabusTopic": "I.13",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A2"
+  },
+  "stem": "Which compounds [[electrolytic-dissociation|dissociate into ions]] when dissolved in water?",
+  "statements": [
+   {
+    "label": "A",
+    "text": "glucose, $C6H12O6$"
+   },
+   {
+    "label": "B",
+    "text": "potassium sulfate, $K2SO4$"
+   },
+   {
+    "label": "C",
+    "text": "sodium chloride, $NaCl$"
+   },
+   {
+    "label": "D",
+    "text": "ethanol, $CH3CH2OH$"
+   }
+  ],
+  "options": [
+   {
+    "id": "A",
+    "text": "A and D"
+   },
+   {
+    "id": "B",
+    "text": "B and C"
+   },
+   {
+    "id": "C",
+    "text": "A, C and D"
+   },
+   {
+    "id": "D",
+    "text": "all of them"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Nur Ionenverbindungen (und starke Säuren/Basen) zerfallen in Wasser in Ionen ([[electrolytic-dissociation|elektrolytische Dissoziation]]): $K2SO4 -> 2K^+ + SO4^2-$ und $NaCl -> Na^+ + Cl^-$. Glucose und Ethanol sind kovalente Nichtelektrolyte – sie lösen sich als ganze Moleküle. Also **B und C**.",
+    "wrong": {
+     "A": "Glucose (A) und Ethanol (D) sind Nichtelektrolyte; die –OH-Gruppen spalten in Wasser praktisch kein $H^+$ ab.",
+     "C": "A und D sind Nichtelektrolyte; nur C wäre richtig, und B fehlt.",
+     "D": "Glucose und Ethanol dissoziieren nicht."
+    }
+   },
+   "en": {
+    "why": "Only ionic compounds (and strong acids/bases) break up into ions in water ([[electrolytic-dissociation|electrolytic dissociation]]): $K2SO4 -> 2K^+ + SO4^2-$ and $NaCl -> Na^+ + Cl^-$. Glucose and ethanol are covalent non-electrolytes – they dissolve as whole molecules. So **B and C**.",
+    "wrong": {
+     "A": "Glucose (A) and ethanol (D) are non-electrolytes; their –OH groups release practically no $H^+$ in water.",
+     "C": "A and D are non-electrolytes; only C is right, and B is missing.",
+     "D": "Glucose and ethanol do not dissociate."
+    }
+   }
+  },
+  "glossary": [
+   "electrolytic-dissociation"
+  ]
+ }
+]

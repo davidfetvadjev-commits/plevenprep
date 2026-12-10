@@ -1,0 +1,92 @@
+export type Subject = 'biology' | 'chemistry';
+export type Part = 'A' | 'B';
+export type OptionId = 'A' | 'B' | 'C' | 'D';
+export type QuestionType = 'mc' | 'mc-combination' | 'short';
+export type Lang = 'de' | 'en';
+
+export interface Option {
+  id: OptionId;
+  text: string;
+}
+
+export interface ShortField {
+  /** Beschriftung des Eingabefelds (EN, wie in der Prüfung) */
+  label?: string;
+  /** Vollständige, akzeptierte Antworten (Synonyme). Ein Treffer = voll richtig. */
+  accept?: string[];
+  /** Schlüsselwort-Gruppen für Aufzählungen: jede Gruppe = Synonyme; Anteil getroffener Gruppen = Punktanteil. */
+  keywords?: string[][];
+}
+
+export interface ShortSpec {
+  /** auto = automatische Prüfung; self = Musterlösung + Selbstbewertung */
+  mode: 'auto' | 'self';
+  fields: ShortField[];
+  /** Musterlösung (EN, mit Markup) */
+  sample: string;
+}
+
+export interface Explanation {
+  why: string;
+  wrong?: Partial<Record<OptionId, string>>;
+}
+
+export interface Origin {
+  test: number;
+  number: string; // "A10" | "B3"
+  variantGroup?: string;
+  keyNote?: { de: string; en: string };
+  ambiguous?: boolean;
+}
+
+export interface Question {
+  id: string;
+  subject: Subject;
+  part: Part;
+  type: QuestionType;
+  chapter: string;
+  syllabusTopic: string;
+  difficulty: 1 | 2 | 3;
+  source: 'original' | 'generated';
+  origin?: Origin;
+  stem: string;
+  statements?: { label: string; text: string }[];
+  options?: Option[];
+  answer?: OptionId;
+  shuffle?: boolean;
+  media?: { molecule?: string; scheme?: string };
+  short?: ShortSpec;
+  explanation: Record<Lang, Explanation>;
+  glossary: string[];
+}
+
+export interface ChapterMeta {
+  id: string;
+  subject: Subject;
+  title: { de: string; en: string };
+  syllabusTopics: string[];
+  section?: 'general' | 'organic';
+}
+
+export interface TestManifest {
+  id: string;
+  subject: Subject;
+  title: string;
+  parts: Record<Part, string[]>;
+}
+
+/** Ergebnis einer beantworteten Frage: 1 = richtig, 0.5 = teilweise, 0 = falsch */
+export type Score = 0 | 0.5 | 1;
+
+export interface AnswerRecord {
+  qid: string;
+  choice?: OptionId;
+  text?: string[];
+  score: Score;
+  /** true, wenn die Bewertung durch Selbsteinschätzung zustande kam */
+  self?: boolean;
+  /** Kurzantwort geprüft, Selbstbewertung steht noch aus */
+  pending?: boolean;
+  /** Ergebnis der automatischen Prüfung (vor evtl. Korrektur durch Selbstbewertung) */
+  auto?: Score;
+}

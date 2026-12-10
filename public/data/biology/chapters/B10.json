@@ -1,0 +1,53 @@
+[
+ {
+  "id": "bio-t2-a04",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B10",
+  "syllabusTopic": "18",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A4"
+  },
+  "stem": "The outer layer of the skin is the:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Epiglottis."
+   },
+   {
+    "id": "B",
+    "text": "[[dermis|Dermis]]."
+   },
+   {
+    "id": "C",
+    "text": "[[epidermis|Epidermis]]."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[epidermis|Oberhaut]] (epidermis) ist die äußerste Hautschicht aus mehrschichtigem verhorntem Plattenepithel.",
+    "wrong": {
+     "A": "Die Epiglottis (Kehldeckel) verschließt beim Schlucken den Kehlkopf.",
+     "B": "Die Lederhaut (dermis) liegt **unter** der Epidermis."
+    }
+   },
+   "en": {
+    "why": "The [[epidermis]] is the outermost layer of the skin, made of keratinised stratified squamous epithelium.",
+    "wrong": {
+     "A": "The epiglottis closes the larynx when swallowing.",
+     "B": "The dermis lies **beneath** the epidermis."
+    }
+   }
+  },
+  "glossary": [
+   "dermis",
+   "epidermis"
+  ]
+ }
+]

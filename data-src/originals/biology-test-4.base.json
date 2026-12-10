@@ -1,0 +1,597 @@
+[
+ {
+  "n": "A1",
+  "stem": "The only major type of tissue specialized for movement is the _____ tissue.",
+  "options": [
+   "Nervous",
+   "Epithelial",
+   "Muscle",
+   "Connective"
+  ],
+  "answer": "C",
+  "chapter": "B02",
+  "topic": "4",
+  "difficulty": 1
+ },
+ {
+  "n": "A2",
+  "stem": "The contraction of the myocardium of the heart atria and ventricles is called:",
+  "options": [
+   "Diastole",
+   "Heart beat",
+   "Systole",
+   "Cardiac output"
+  ],
+  "answer": "C",
+  "chapter": "B06",
+  "topic": "12",
+  "difficulty": 1
+ },
+ {
+  "n": "A3",
+  "stem": "Striated muscle is also called:",
+  "options": [
+   "Cardiac muscle",
+   "Smooth muscle",
+   "Skeletal muscle",
+   "Involuntary muscle"
+  ],
+  "answer": "C",
+  "chapter": "B02",
+  "topic": "4",
+  "difficulty": 1
+ },
+ {
+  "n": "A4",
+  "stem": "Which type of tissue builds glands?",
+  "options": [
+   "Connective",
+   "Nervous",
+   "Muscle",
+   "Epithelial"
+  ],
+  "answer": "D",
+  "chapter": "B02",
+  "topic": "3",
+  "difficulty": 1
+ },
+ {
+  "n": "A5",
+  "stem": "Ligaments and tendons are formed of:",
+  "options": [
+   "Epithelial tissue",
+   "Muscle tissue",
+   "Cartilage",
+   "Connective tissue"
+  ],
+  "answer": "D",
+  "chapter": "B02",
+  "topic": "3",
+  "difficulty": 1
+ },
+ {
+  "n": "A6",
+  "stem": "What type of tissue is found in the iris, hair follicle, and anus?",
+  "options": [
+   "Skeletal tissue",
+   "Cardiac muscle tissue",
+   "Smooth muscle tissue",
+   "All of the above"
+  ],
+  "answer": "C",
+  "chapter": "B02",
+  "topic": "4",
+  "difficulty": 2
+ },
+ {
+  "n": "A7",
+  "stem": "The oxygen transport from the lungs to all cells of the organism is a function of the:",
+  "options": [
+   "Platelets",
+   "Red blood cells",
+   "White blood cells",
+   "Leucocytes"
+  ],
+  "answer": "B",
+  "chapter": "B05",
+  "topic": "9",
+  "difficulty": 1
+ },
+ {
+  "n": "A8",
+  "stem": "Which muscle tissue is multinucleated and bears striations?",
+  "options": [
+   "Skeletal muscle.",
+   "Smooth muscle.",
+   "Multiunit smooth muscle.",
+   "Cardiac muscle."
+  ],
+  "answer": "A",
+  "chapter": "B02",
+  "topic": "4",
+  "difficulty": 2
+ },
+ {
+  "n": "A9",
+  "stem": "The heart has ______ chambers.",
+  "options": [
+   "2",
+   "4",
+   "6",
+   "3"
+  ],
+  "answer": "B",
+  "chapter": "B06",
+  "topic": "11",
+  "difficulty": 1
+ },
+ {
+  "n": "A10",
+  "stem": "The longest bone in the body is the:",
+  "options": [
+   "Spine",
+   "Femur",
+   "Humerus",
+   "Ulna"
+  ],
+  "answer": "B",
+  "chapter": "B03",
+  "topic": "6",
+  "difficulty": 1
+ },
+ {
+  "n": "A11",
+  "stem": "Homeostasis in the human body is a condition of:",
+  "options": [
+   "Constant temperature",
+   "Constant concentration of the salts dissolved in the blood",
+   "Dynamic equilibrium",
+   "Dynamic gas exchange"
+  ],
+  "answer": "C",
+  "chapter": "B01",
+  "topic": "2",
+  "difficulty": 2
+ },
+ {
+  "n": "A12",
+  "stem": "The blood serum:",
+  "options": [
+   "Contains white blood cells",
+   "Does not contain fibrinogen",
+   "Contains erythrocytes",
+   "Does not contain water"
+  ],
+  "answer": "B",
+  "chapter": "B05",
+  "topic": "8",
+  "difficulty": 2
+ },
+ {
+  "n": "A13",
+  "stem": "Which is the first digestive juice secreted in the alimentary canal?",
+  "options": [
+   "Hydrochloric acid",
+   "Saliva",
+   "Pancreatic digestive juice",
+   "Bile"
+  ],
+  "answer": "B",
+  "chapter": "B08",
+  "topic": "14",
+  "difficulty": 1
+ },
+ {
+  "n": "A14",
+  "stem": "The membrane on the surface of a lung is called the:",
+  "options": [
+   "Viscera",
+   "Pleura",
+   "Pericardium",
+   "Periosteum"
+  ],
+  "answer": "B",
+  "chapter": "B07",
+  "topic": "13",
+  "difficulty": 1
+ },
+ {
+  "n": "A15",
+  "stem": "Anterior and posterior lobes are found in:",
+  "options": [
+   "Thyroid gland",
+   "Parathyroid glands",
+   "Pituitary gland",
+   "Adrenal glands"
+  ],
+  "answer": "C",
+  "chapter": "B13",
+  "topic": "28",
+  "difficulty": 1
+ },
+ {
+  "n": "A16",
+  "stem": "This vessel carries deoxygenated blood from the heart to the lungs.",
+  "options": [
+   "Aorta",
+   "Main Pulmonary Artery",
+   "Upper Vena Cava",
+   "Portal vein"
+  ],
+  "answer": "B",
+  "chapter": "B06",
+  "topic": "11",
+  "difficulty": 1
+ },
+ {
+  "n": "A17",
+  "stem": "Fluid part of blood after removal of corpuscles is:",
+  "options": [
+   "Plasma",
+   "Lymph",
+   "Water",
+   "Vaccine"
+  ],
+  "answer": "A",
+  "chapter": "B05",
+  "topic": "8",
+  "difficulty": 1
+ },
+ {
+  "n": "A18",
+  "stem": "A type of nucleated blood cells are the:",
+  "options": [
+   "Red blood cells",
+   "Hepatocytes",
+   "Platelets",
+   "Monocytes"
+  ],
+  "answer": "D",
+  "chapter": "B05",
+  "topic": "9",
+  "difficulty": 2
+ },
+ {
+  "n": "A19",
+  "stem": "Physical and chemical changes or reactions that occur within the body are collectively known as:",
+  "options": [
+   "Metabolism",
+   "Physiology",
+   "Assimilation",
+   "Excretion"
+  ],
+  "answer": "A",
+  "chapter": "B21",
+  "topic": "57",
+  "difficulty": 1
+ },
+ {
+  "n": "A20",
+  "stem": "In terms of biochemistry, what type of process is the breakdown of glucose to $H2O$ and $CO2$?",
+  "options": [
+   "Anabolic",
+   "Autotrophic",
+   "Catabolic",
+   "Aerobic"
+  ],
+  "answer": "C",
+  "chapter": "B21",
+  "topic": "57",
+  "difficulty": 2
+ },
+ {
+  "n": "A21",
+  "stem": "DNA transcription results in:",
+  "options": [
+   "RNA molecule",
+   "2 DNA molecules that each contains a strand of the original one",
+   "1 new DNA molecule and 1 RNA molecule",
+   "Polypeptide molecule"
+  ],
+  "answer": "A",
+  "chapter": "B22",
+  "topic": "61",
+  "difficulty": 1
+ },
+ {
+  "n": "A22",
+  "stem": "A homozygous diploid organism has two ____________ _____________ of a gene.",
+  "options": [
+   "identical alleles",
+   "maternal molecules",
+   "identical codons",
+   "different alleles"
+  ],
+  "answer": "A",
+  "chapter": "B24",
+  "topic": "66",
+  "difficulty": 2
+ },
+ {
+  "n": "A23",
+  "stem": "When a dominant allele is present the offspring will show _________ characteristics.",
+  "options": [
+   "Recessive",
+   "Dominant",
+   "Homozygous",
+   "Heterozygous"
+  ],
+  "answer": "B",
+  "chapter": "B24",
+  "topic": "66",
+  "difficulty": 1
+ },
+ {
+  "n": "A24",
+  "stem": "In __________ , centromeres part and one set of chromosomes is pulled to each end of the cell.",
+  "options": [
+   "Prophase",
+   "Metaphase",
+   "Anaphase",
+   "Telophase"
+  ],
+  "answer": "C",
+  "chapter": "B23",
+  "topic": "64",
+  "difficulty": 1
+ },
+ {
+  "n": "A25",
+  "stem": "The endoplasmic reticulum is best described as a:",
+  "options": [
+   "Formless liquid",
+   "Cellular inclusion",
+   "Network of interconnected membranes",
+   "Membranous sac"
+  ],
+  "answer": "C",
+  "chapter": "B15",
+  "topic": "48",
+  "difficulty": 1
+ },
+ {
+  "n": "A26",
+  "stem": "Organelles called ________ provide energy from the products of digestion.",
+  "options": [
+   "Endoplasmic reticulum",
+   "Mitochondria",
+   "Lysosomes",
+   "Golgi complex"
+  ],
+  "answer": "B",
+  "chapter": "B15",
+  "topic": "48",
+  "difficulty": 1
+ },
+ {
+  "n": "A27",
+  "stem": "The fundamental units of life are:",
+  "options": [
+   "Genes",
+   "Alleles",
+   "Chromosomes",
+   "Cells"
+  ],
+  "answer": "D",
+  "chapter": "B15",
+  "topic": "35",
+  "difficulty": 1
+ },
+ {
+  "n": "A28",
+  "stem": "Which substance breaks down the bonds between amino acids?",
+  "options": [
+   "Amylase",
+   "Pepsin",
+   "Lipase",
+   "All of the above"
+  ],
+  "answer": "B",
+  "chapter": "B08",
+  "topic": "15",
+  "difficulty": 2
+ },
+ {
+  "n": "A29",
+  "stem": "Which of the following nitrogen bases is a component of ATP:",
+  "options": [
+   "adenine",
+   "cytosine",
+   "thymine",
+   "guanine"
+  ],
+  "answer": "A",
+  "chapter": "B21",
+  "topic": "59",
+  "difficulty": 1
+ },
+ {
+  "n": "A30",
+  "stem": "What substance is stored in the nucleus?",
+  "options": [
+   "DNA",
+   "ATP",
+   "Enzymes",
+   "Protein"
+  ],
+  "answer": "A",
+  "chapter": "B20",
+  "topic": "52",
+  "difficulty": 1
+ },
+ {
+  "n": "A31",
+  "stem": "When is DNA copied?",
+  "options": [
+   "Metaphase",
+   "Interphase",
+   "Anaphase",
+   "First phase"
+  ],
+  "answer": "B",
+  "chapter": "B23",
+  "topic": "63",
+  "difficulty": 1
+ },
+ {
+  "n": "A32",
+  "stem": "Oxidative phosphorylation is a process in which:",
+  "options": [
+   "Organic compounds are synthesized",
+   "Energy is temporarily stored in a usable form",
+   "Metabolites are transported",
+   "Alleles are assorted"
+  ],
+  "answer": "B",
+  "chapter": "B21",
+  "topic": "59",
+  "difficulty": 2
+ },
+ {
+  "n": "A33",
+  "stem": "The allele that masks the effects of the other is _________ and the masked allele is ________.",
+  "options": [
+   "Homozygous, heterozygous",
+   "Homozygous, recessive",
+   "Dominant, recessive",
+   "Dominant, incomplete"
+  ],
+  "answer": "C",
+  "chapter": "B24",
+  "topic": "66",
+  "difficulty": 1
+ },
+ {
+  "n": "A34",
+  "stem": "Crossing over takes place during________.",
+  "options": [
+   "meiosis",
+   "mitosis",
+   "segregation",
+   "linkage"
+  ],
+  "answer": "A",
+  "chapter": "B23",
+  "topic": "65",
+  "difficulty": 1
+ },
+ {
+  "n": "A35",
+  "stem": "If a father has type A blood and the mother has type AB, they would NOT have a child with which of the following blood types?",
+  "options": [
+   "O",
+   "A",
+   "B",
+   "AB"
+  ],
+  "answer": "A",
+  "chapter": "B24",
+  "topic": "66",
+  "difficulty": 3
+ },
+ {
+  "n": "A36",
+  "stem": "Down’s syndrome is caused by ____ of the number ___ chromosome.",
+  "options": [
+   "monosomy, 23",
+   "deletion, 21",
+   "trisomy, 21",
+   "trisomy, 23"
+  ],
+  "answer": "C",
+  "chapter": "B20",
+  "topic": "53",
+  "difficulty": 2
+ },
+ {
+  "n": "A37",
+  "stem": "Color blindness, a sex linked trait, appears more often in __________ than in ______________.",
+  "options": [
+   "males, females",
+   "females, males",
+   "dogs, cats",
+   "neither"
+  ],
+  "answer": "A",
+  "chapter": "B24",
+  "topic": "67",
+  "difficulty": 1
+ },
+ {
+  "n": "A38",
+  "stem": "Which of the following human traits is not a polygenic trait?",
+  "options": [
+   "skin color",
+   "eye color",
+   "height",
+   "ABO blood type"
+  ],
+  "answer": "D",
+  "chapter": "B24",
+  "topic": "66",
+  "difficulty": 2
+ },
+ {
+  "n": "A39",
+  "stem": "The inheritance of human blood types is controlled by __________ alleles.",
+  "options": [
+   "different",
+   "same",
+   "one",
+   "multiple"
+  ],
+  "answer": "D",
+  "chapter": "B24",
+  "topic": "66",
+  "difficulty": 2
+ },
+ {
+  "n": "A40",
+  "stem": "In a monohybrid cross between a homozygous dominant parent and a homozygous recessive parent, the F1 offspring will all have ________ genotypes, and the F1 phenotypes will resemble the _________ parent.",
+  "options": [
+   "heterozygous, dominant",
+   "heterozygous, recessive",
+   "homozygous, dominant",
+   "homozygous, recessive"
+  ],
+  "answer": "A",
+  "chapter": "B24",
+  "topic": "66",
+  "difficulty": 3
+ },
+ {
+  "n": "B1",
+  "stem": "How does adrenaline affect myocardial contraction?",
+  "chapter": "B13",
+  "topic": "29",
+  "difficulty": 2
+ },
+ {
+  "n": "B2",
+  "stem": "What are the blood vessels that carry blood into the right atrium?",
+  "chapter": "B06",
+  "topic": "11",
+  "difficulty": 2
+ },
+ {
+  "n": "B3",
+  "stem": "Name the process in which water passes from a region of higher water concentration to a region of lower water concentration through a semipermeable membrane.",
+  "chapter": "B20",
+  "topic": "49",
+  "difficulty": 1
+ },
+ {
+  "n": "B4",
+  "stem": "In what organelle does the Krebs cycle occur?",
+  "chapter": "B21",
+  "topic": "58",
+  "difficulty": 1
+ },
+ {
+  "n": "B5",
+  "stem": "What are the alleles of the gene that controls blood type?",
+  "chapter": "B24",
+  "topic": "66",
+  "difficulty": 2
+ }
+]

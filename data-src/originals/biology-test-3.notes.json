@@ -1,0 +1,402 @@
+{
+  "A1": {
+    "terms": { "connective tissue": "connective-tissue" },
+    "de": {
+      "why": "[[connective-tissue|Bindegewebe]] **stützt** (Knochen, Knorpel), **schützt** (z. B. Organkapseln), **speichert** (Fettgewebe) und **isoliert** (Fettgewebe als Wärmeisolation).",
+      "wrong": { "A": "Sekretion ist typisch für Epithel (Drüsen), nicht für Bindegewebe.", "B": "Sekretion ist Epithel-Aufgabe; Transport passt nur zu Blut.", "D": "Kontraktion = Muskel, Leitfähigkeit = Nerv/Muskel." }
+    },
+    "en": {
+      "why": "[[connective-tissue|Connective tissue]] **supports** (bone, cartilage), **protects** (e.g. organ capsules), **stores** (adipose tissue) and **insulates** (fat as thermal insulation).",
+      "wrong": { "A": "Secretion is typical of epithelium (glands), not connective tissue.", "B": "Secretion is an epithelial function; transport only fits blood.", "D": "Contraction = muscle, conductivity = nerve/muscle." }
+    }
+  },
+  "A2": {
+    "terms": { "Periosteum": "periosteum", "Yellow bone marrow": "yellow-bone-marrow", "Red bone marrow": "red-bone-marrow" },
+    "de": {
+      "why": "Die Knochenoberfläche ist von der [[periosteum|Knochenhaut]] (periosteum) überzogen (Ausnahme: Gelenkflächen mit Knorpel).",
+      "wrong": { "A": "Gelbes Knochenmark (Fettmark) liegt **innen** in der Markhöhle langer Knochen.", "B": "Rotes Knochenmark liegt innen in der Spongiosa.", "D": "Fettgewebe liegt nicht als Überzug auf Knochen." }
+    },
+    "en": {
+      "why": "The bone surface is covered by the [[periosteum]] (except joint surfaces, which have cartilage).",
+      "wrong": { "A": "Yellow (fatty) marrow lies **inside** the medullary cavity of long bones.", "B": "Red marrow lies inside spongy bone.", "D": "Adipose tissue does not cover bones." }
+    }
+  },
+  "A3": {
+    "terms": { "Epithelial tissue": "epithelial-tissue", "basement membrane": "basement-membrane" },
+    "de": {
+      "why": "Gesucht ist die Ausnahme: Epithelzellen liegen **dicht gepackt** mit **sehr wenig** Interzellularsubstanz. Viel Zwischensubstanz ist typisch für Bindegewebe.",
+      "wrong": { "A": "Stimmt: Epithel ist gefäßfrei und wird per Diffusion versorgt.", "B": "Stimmt: Sekretion, Resorption, Ausscheidung sind Epithelfunktionen.", "D": "Stimmt: Epithel sitzt einer [[basement-membrane|Basalmembran]] auf." }
+    },
+    "en": {
+      "why": "You need the exception: epithelial cells are **tightly packed** with **very little** intercellular material. Lots of matrix is typical of connective tissue.",
+      "wrong": { "A": "True: epithelium is avascular and nourished by diffusion.", "B": "True: secretion, absorption and excretion are epithelial functions.", "D": "True: epithelium rests on a [[basement-membrane|basement membrane]]." }
+    }
+  },
+  "A4": {
+    "terms": { "skeletal system": "skeleton" },
+    "de": {
+      "why": "Das [[skeleton|Skelettsystem]] umfasst alle Knochen **und** die verbindenden Gewebe (Knorpel, Bänder, Gelenke).",
+      "wrong": { "A": "Zu eng: Gelenke, Knorpel und Bänder gehören dazu.", "B": "Muskeln und Sehnen bilden das Muskelsystem.", "C": "Viel zu weit: alle Organe sind nicht das Skelett." }
+    },
+    "en": {
+      "why": "The [[skeleton|skeletal system]] includes all bones **and** the tissues that connect them (cartilage, ligaments, joints).",
+      "wrong": { "A": "Too narrow: joints, cartilage and ligaments belong to it.", "B": "Muscles and tendons form the muscular system.", "C": "Far too broad: all organs are not the skeleton." }
+    }
+  },
+  "A5": {
+    "terms": {},
+    "glossary": ["skeleton"],
+    "de": {
+      "why": "Das Skelett eines Erwachsenen hat **206 Knochen** (Neugeborene haben mehr, viele verschmelzen später).",
+      "wrong": { "A": "33 ist die Anzahl der Wirbel (inkl. Kreuz- und Steißbein).", "C": "Rund 640 ist die Zahl der Skelettmuskeln.", "D": "106 ist keine anatomische Kennzahl." }
+    },
+    "en": {
+      "why": "The adult [[skeleton]] has **206 bones** (newborns have more; many fuse later).",
+      "wrong": { "A": "33 is the number of vertebrae (incl. sacrum and coccyx).", "C": "About 640 is the number of skeletal muscles.", "D": "106 is not an anatomical figure." }
+    }
+  },
+  "A6": { "same": "bio-t1-a06" },
+  "A7": {
+    "terms": { "skull": "skull" },
+    "de": {
+      "why": "Der [[skull|Schädel]] schützt neben dem Gehirn die **Sinnesorgane**: Augen (Augenhöhlen), Innenohr (Felsenbein), Nase, Zunge.",
+      "wrong": { "A": "Die Lunge schützt der Brustkorb.", "B": "Das Zwerchfell liegt zwischen Brust- und Bauchhöhle.", "C": "Zu unspezifisch – Körperzellen schützt nicht der Schädel." }
+    },
+    "en": {
+      "why": "Besides the brain, the [[skull]] protects the **sense organs**: eyes (orbits), inner ear (temporal bone), nose and tongue.",
+      "wrong": { "A": "The lungs are protected by the rib cage.", "B": "The diaphragm lies between thoracic and abdominal cavities.", "C": "Too vague – the skull does not protect body cells in general." }
+    }
+  },
+  "A8": {
+    "terms": { "bones": "bone" },
+    "glossary": ["hydroxyapatite"],
+    "de": {
+      "why": "Die Festigkeit des [[bone|Knochens]] kommt von **Calciumphosphat** ([[hydroxyapatite|Hydroxylapatit]]) in der Matrix; Kollagenfasern machen ihn zusätzlich zugfest.",
+      "wrong": { "A": "Silikat (Kieselsäure) kommt z. B. in Pflanzen/Kieselalgen vor, nicht im Knochen.", "B": "Knorpel ist weicher als Knochen.", "C": "Blut und Mark füllen den Knochen, geben aber keine Festigkeit." }
+    },
+    "en": {
+      "why": "[[bone|Bone]] strength comes from **calcium phosphate** ([[hydroxyapatite]]) in the matrix; collagen fibres add tensile strength.",
+      "wrong": { "A": "Silica occurs e.g. in plants and diatoms, not in bone.", "B": "Cartilage is softer than bone.", "C": "Blood and marrow fill the bone but do not give it strength." }
+    }
+  },
+  "A9": {
+    "terms": { "Epithelial tissue": "epithelial-tissue" },
+    "de": {
+      "why": "Die Zunge ist (wie die ganze Mundhöhle) mit mehrschichtigem Plattenepithel, also [[epithelial-tissue|Epithelgewebe]], überzogen. Darin liegen auch die Geschmacksknospen.",
+      "wrong": { "A": "Knorpel bildet keine Oberflächen von Organen.", "B": "Periost überzieht Knochen.", "C": "Bindegewebe liegt **unter** dem Epithel." }
+    },
+    "en": {
+      "why": "The tongue (like the whole oral cavity) is covered with stratified squamous [[epithelial-tissue|epithelium]], which also contains the taste buds.",
+      "wrong": { "A": "Cartilage does not form organ surfaces.", "B": "Periosteum covers bone.", "C": "Connective tissue lies **beneath** the epithelium." }
+    }
+  },
+  "A10": {
+    "terms": { "Nephron": "nephron", "Urethra": "urethra" },
+    "de": {
+      "why": "Das [[nephron|Nephron]] (Nierenkörperchen + Tubulus) ist die kleinste Funktionseinheit der Niere; jede Niere hat ca. 1 Million davon.",
+      "wrong": { "A": "Die Harnröhre leitet Harn aus der Blase nach außen.", "B": "Das Nierenbecken sammelt Harn, ist aber keine Funktionseinheit.", "D": "Die Harnblase speichert Harn." }
+    },
+    "en": {
+      "why": "The [[nephron]] (renal corpuscle + tubule) is the smallest functional unit of the kidney; each kidney has about one million.",
+      "wrong": { "A": "The urethra carries urine from the bladder to the outside.", "B": "The renal pelvis collects urine but is not a functional unit.", "D": "The bladder stores urine." }
+    }
+  },
+  "A11": {
+    "terms": { "Skeletal muscle.": "skeletal-muscle", "Smooth muscle.": "smooth-muscle", "Cardiac muscle.": "cardiac-muscle" },
+    "de": {
+      "why": "[[skeletal-muscle|Skelettmuskulatur]] ist **vielkernig** (Fasern entstehen durch Verschmelzung vieler Zellen), **willkürlich** steuerbar und **quergestreift**.",
+      "wrong": { "B": "Glatte Muskulatur: einkernig, unwillkürlich, nicht quergestreift.", "C": "Multi-Unit-Glattmuskulatur: einkernig, nicht quergestreift.", "D": "Herzmuskel: quergestreift, aber meist einkernig und unwillkürlich." }
+    },
+    "en": {
+      "why": "[[skeletal-muscle|Skeletal muscle]] is **multinucleated** (fibres form by fusion of many cells), **voluntary** and **striated**.",
+      "wrong": { "B": "Smooth muscle: uninucleated, involuntary, not striated.", "C": "Multiunit smooth muscle: uninucleated, not striated.", "D": "Cardiac muscle: striated but usually uninucleated and involuntary." }
+    }
+  },
+  "A12": { "same": "bio-t2-a07" },
+  "A13": {
+    "terms": { "pancreas": "pancreas", "insulin": "insulin" },
+    "de": {
+      "why": "Die [[pancreas|Bauchspeicheldrüse]] ist exokrin (Verdauungssaft mit Enzymen in den Dünndarm) **und** endokrin ([[insulin|Insulin]] und Glukagon aus den Langerhans-Inseln).",
+      "wrong": { "B": "Galle speichert die Gallenblase; Östrogen bilden v. a. die Eierstöcke.", "C": "Filtern von Abfallstoffen = Niere; Immunzellen = Knochenmark und lymphatische Organe." }
+    },
+    "en": {
+      "why": "The [[pancreas]] is exocrine (digestive juice with enzymes into the small intestine) **and** endocrine ([[insulin]] and glucagon from the islets of Langerhans).",
+      "wrong": { "B": "Bile is stored in the gallbladder; oestrogen is made mainly by the ovaries.", "C": "Filtering waste = kidneys; immune cells = bone marrow and lymphoid organs." }
+    }
+  },
+  "A14": {
+    "terms": { "liver": "liver" },
+    "glossary": ["bile"],
+    "de": {
+      "why": "Die [[liver|Leber]] unterstützt die Verdauung, indem sie [[bile|Galle]] bildet. Die Gallensäuren emulgieren Fette, damit Lipasen sie spalten können.",
+      "wrong": { "A": "Zerkleinern erledigen Zähne und Magenmuskulatur.", "B": "Wasser wird v. a. im Dickdarm rückresorbiert.", "C": "Die Leber verarbeitet zwar resorbierte Nährstoffe (Stoffwechsel) – der Beitrag **zur Verdauung** ist aber die Galle." }
+    },
+    "en": {
+      "why": "The [[liver]] supports digestion by producing [[bile]]: bile acids emulsify fats so that lipases can digest them.",
+      "wrong": { "A": "Grinding is done by teeth and stomach muscles.", "B": "Water is reabsorbed mainly in the large intestine.", "C": "The liver does process absorbed nutrients (metabolism) – but its contribution **to digestion** is bile." }
+    }
+  },
+  "A15": {
+    "terms": {},
+    "glossary": ["atrium", "ventricle"],
+    "de": {
+      "why": "Das menschliche Herz hat **4 Kammern**: zwei [[atrium|Vorhöfe]] und zwei [[ventricle|Kammern]] (rechts und links).",
+      "wrong": { "A": "Zwei Kammern hat das Fischherz.", "C": "Sechs Herzkammern gibt es bei keinem Wirbeltier.", "D": "Drei Kammern haben Amphibien und die meisten Reptilien." }
+    },
+    "en": {
+      "why": "The human heart has **4 chambers**: two [[atrium|atria]] and two [[ventricle|ventricles]] (right and left).",
+      "wrong": { "A": "Two chambers: fish heart.", "C": "No vertebrate has six heart chambers.", "D": "Three chambers: amphibians and most reptiles." }
+    }
+  },
+  "A16": {
+    "terms": { "Myocardium": "myocardium", "Pericardium": "pericardium", "Endocardium": "endocardium", "Periosteum": "periosteum" },
+    "de": {
+      "why": "Das [[myocardium|Myokard]] ist die dickste Schicht der Herzwand und besteht aus Herzmuskelgewebe.",
+      "wrong": { "A": "Das Perikard (Herzbeutel) umhüllt das Herz von außen.", "C": "Das Endokard ist die dünne innere Auskleidung.", "D": "Das Periost überzieht Knochen, nicht das Herz." }
+    },
+    "en": {
+      "why": "The [[myocardium]] is the thickest layer of the heart wall and consists of cardiac muscle tissue.",
+      "wrong": { "A": "The pericardium surrounds the heart from outside.", "C": "The endocardium is the thin inner lining.", "D": "The periosteum covers bone, not the heart." }
+    }
+  },
+  "A17": {
+    "terms": { "Hemoglobin": "hemoglobin", "Myoglobin": "myoglobin", "RBCs": "erythrocyte" },
+    "de": {
+      "why": "[[hemoglobin|Hämoglobin]] enthält eisenhaltige Häm-Gruppen, die Sauerstoff binden und den [[erythrocyte|roten Blutkörperchen]] ihre Farbe geben.",
+      "wrong": { "A": "Globuline sind Plasmaproteine (z. B. Antikörper).", "C": "Myoglobin speichert O₂ im **Muskel**, nicht in Erythrozyten.", "D": "Albumin ist das häufigste Plasmaprotein (kolloidosmotischer Druck)." }
+    },
+    "en": {
+      "why": "[[hemoglobin|Haemoglobin]] contains iron-containing haem groups that bind oxygen and give [[erythrocyte|red blood cells]] their colour.",
+      "wrong": { "A": "Globulins are plasma proteins (e.g. antibodies).", "C": "Myoglobin stores O₂ in **muscle**, not in red blood cells.", "D": "Albumin is the most abundant plasma protein (oncotic pressure)." }
+    }
+  },
+  "A18": {
+    "terms": { "Golgi complex": "golgi-apparatus", "Lysosome": "lysosome", "Ribosome": "ribosome" },
+    "glossary": ["secretion"],
+    "de": {
+      "why": "Der [[golgi-apparatus|Golgi-Komplex]] verpackt Sekretproteine in Vesikel, die per Exozytose ausgeschüttet werden – zentrale Rolle bei der [[secretion|Sekretion]].",
+      "wrong": { "A": "Lysosomen verdauen Stoffe in der Zelle.", "B": "Ribosomen haben keine Membran; sie synthetisieren Proteine, sezernieren aber nicht.", "D": "Der Kern steuert die Zelle, verpackt aber keine Sekrete." }
+    },
+    "en": {
+      "why": "The [[golgi-apparatus|Golgi complex]] packages secretory proteins into vesicles released by exocytosis – the key organelle in [[secretion]].",
+      "wrong": { "A": "Lysosomes digest material inside the cell.", "B": "Ribosomes have no membrane; they synthesise proteins but do not secrete.", "D": "The nucleus controls the cell but does not package secretions." }
+    }
+  },
+  "A19": { "same": "bio-t2-a15" },
+  "A20": {
+    "terms": { "Amino acids.": "amino-acid", "Nucleotides.": "nucleotide", "Monosaccharides.": "monosaccharide", "monomers": "monomer" },
+    "de": {
+      "why": "Proteine sind Polymere aus [[amino-acid|Aminosäuren]], die durch Peptidbindungen verknüpft sind.",
+      "wrong": { "B": "Nukleotide sind die Monomere der Nukleinsäuren.", "C": "Stickstoffbasen sind nur ein Teil der Nukleotide.", "D": "Monosaccharide sind die Monomere der Polysaccharide." }
+    },
+    "en": {
+      "why": "Proteins are polymers of [[amino-acid|amino acids]] linked by peptide bonds.",
+      "wrong": { "B": "Nucleotides are the monomers of nucleic acids.", "C": "Nitrogenous bases are only part of nucleotides.", "D": "Monosaccharides are the monomers of polysaccharides." }
+    }
+  },
+  "A21": {
+    "terms": { "Catalytic functions": "catalyst", "Enzymes.": "enzyme" },
+    "glossary": ["ribozyme"],
+    "de": {
+      "why": "Gesucht ist die **nicht** zutreffende Aussage: **DNA** wirkt in der Zelle nicht katalytisch, sie speichert nur Information.",
+      "wrong": { "A": "Trifft zu: RNA kann katalysieren ([[ribozyme|Ribozyme]], z. B. rRNA bei der Peptidbindung).", "C": "Trifft zu: Die meisten Enzyme sind Proteine.", "D": "Trifft zu: [[enzyme|Enzyme]] sind Biokatalysatoren." }
+    },
+    "en": {
+      "why": "You need the statement that is **not** true: **DNA** has no catalytic function in the cell; it only stores information.",
+      "wrong": { "A": "True: RNA can catalyse ([[ribozyme|ribozymes]], e.g. rRNA forming peptide bonds).", "C": "True: most enzymes are proteins.", "D": "True: [[enzyme|enzymes]] are biocatalysts." }
+    }
+  },
+  "A22": {
+    "same": "bio-t2-a16",
+    "de": { "wrong": { "D": "Polysaccharide dienen als Speicher (Stärke, Glykogen) und Struktur (Cellulose), tragen aber keine Erbinformation." } },
+    "en": { "wrong": { "D": "Polysaccharides serve as storage (starch, glycogen) and structure (cellulose) but carry no genetic information." } }
+  },
+  "A23": {
+    "terms": { "quaternary structure": "protein-structure", "polypeptide chains": "polypeptide" },
+    "de": {
+      "why": "Die [[protein-structure|Quartärstruktur]] beschreibt den Zusammenschluss **mehrerer [[polypeptide|Polypeptidketten]]** (Untereinheiten), z. B. Hämoglobin aus 4 Ketten.",
+      "wrong": { "A": "β-Faltblatt = Sekundärstruktur.", "B": "Gleichmäßige Spirale (α-Helix) = Sekundärstruktur.", "C": "Quartärstruktur haben auch nicht-katalytische Proteine (z. B. Hämoglobin), und viele Enzyme haben keine." }
+    },
+    "en": {
+      "why": "[[protein-structure|Quaternary structure]] describes the assembly of **several [[polypeptide|polypeptide chains]]** (subunits), e.g. haemoglobin with 4 chains.",
+      "wrong": { "A": "β-sheet = secondary structure.", "B": "A uniform spiral (α-helix) = secondary structure.", "C": "Non-catalytic proteins (e.g. haemoglobin) also have quaternary structure, and many enzymes have none." }
+    }
+  },
+  "A24": {
+    "terms": { "active transport": "active-transport" },
+    "de": {
+      "why": "[[active-transport|Aktiver Transport]] verbraucht Energie (meist ATP), weil er gegen das Konzentrationsgefälle arbeitet.",
+      "wrong": { "A": "Osmose ist passive Diffusion von Wasser.", "C": "Von hoher zu niedriger Konzentration = passiver Transport.", "D": "Diffusion ist passiv." }
+    },
+    "en": {
+      "why": "[[active-transport|Active transport]] uses energy (usually ATP) because it works against the concentration gradient.",
+      "wrong": { "A": "Osmosis is passive diffusion of water.", "C": "From high to low concentration = passive transport.", "D": "Diffusion is passive." }
+    }
+  },
+  "A25": { "same": "bio-t1-a28" },
+  "A26": {
+    "terms": { "Golgi complex": "golgi-apparatus", "Packing of secretions.": "secretion" },
+    "de": {
+      "why": "Hauptaufgabe des [[golgi-apparatus|Golgi-Komplexes]] ist das Verpacken (und Modifizieren) von Sekreten in Vesikel.",
+      "wrong": { "A": "Proteine bildet das raue ER, Lipide das glatte ER.", "B": "Ribosomen-Untereinheiten entstehen im Nukleolus.", "D": "Proteinsynthese ist Aufgabe der Ribosomen; der Golgi hängt nur Zuckerketten an." }
+    },
+    "en": {
+      "why": "The main function of the [[golgi-apparatus|Golgi complex]] is packaging (and modifying) secretions into vesicles.",
+      "wrong": { "A": "Proteins are made by the rough ER, lipids by the smooth ER.", "B": "Ribosomal subunits are made in the nucleolus.", "D": "Protein synthesis is done by ribosomes; the Golgi only adds sugar chains." }
+    }
+  },
+  "A27": {
+    "terms": { "Secretory vesicles": "vesicle", "The Golgi complex.": "golgi-apparatus" },
+    "de": {
+      "why": "Sekretorische [[vesicle|Vesikel]] schnüren sich von der Transseite des [[golgi-apparatus|Golgi-Komplexes]] ab.",
+      "wrong": { "B": "Lysosomen gehen selbst aus Golgi-Vesikeln hervor; sie bilden keine Sekretvesikel.", "C": "Mitochondrien bilden keine Vesikel.", "D": "Der Kern exportiert RNA durch Kernporen, nicht in Vesikeln." }
+    },
+    "en": {
+      "why": "Secretory [[vesicle|vesicles]] bud off from the trans face of the [[golgi-apparatus|Golgi complex]].",
+      "wrong": { "B": "Lysosomes themselves arise from Golgi vesicles; they do not form secretory vesicles.", "C": "Mitochondria do not form vesicles.", "D": "The nucleus exports RNA through nuclear pores, not in vesicles." }
+    }
+  },
+  "A28": {
+    "ambiguous": true,
+    "keyNote": { "de": "Fachlich ist auch B richtig: Sowohl Mitochondrien als auch Chloroplasten bilden ATP an Elektronentransportketten. Das Lösungsblatt wertet nur D.", "en": "Strictly, B is also correct: both mitochondria and chloroplasts synthesise ATP using electron transport chains. The answer key accepts only D." },
+    "terms": { "mitochondria": "mitochondrion", "chloroplasts": "chloroplast" },
+    "glossary": ["endosymbiotic-theory"],
+    "de": {
+      "why": "[[mitochondrion|Mitochondrien]] und [[chloroplast|Chloroplasten]] besitzen **eigene ringförmige DNA** (und eigene Ribosomen) – ein Beleg für die [[endosymbiotic-theory|Endosymbiontentheorie]].",
+      "wrong": { "A": "Chloroplasten fehlen bei Tieren und Pilzen, beide fehlen bei Bakterien.", "B": "Fachlich ebenfalls zutreffend (siehe Hinweis), laut Lösungsblatt aber nicht die gesuchte Antwort.", "C": "Mitochondrien nutzen chemische Energie (Nährstoffe), Chloroplasten Lichtenergie." }
+    },
+    "en": {
+      "why": "[[mitochondrion|Mitochondria]] and [[chloroplast|chloroplasts]] both have **their own circular DNA** (and ribosomes) – evidence for the [[endosymbiotic-theory|endosymbiotic theory]].",
+      "wrong": { "A": "Animals and fungi lack chloroplasts; bacteria lack both.", "B": "Also true strictly speaking (see note), but not the answer the key expects.", "C": "Mitochondria use chemical energy (nutrients), chloroplasts use light energy." }
+    }
+  },
+  "A29": {
+    "terms": { "Mitochondria.": "mitochondrion", "Cell wall.": "cell-wall", "Chloroplast.": "chloroplast", "Glycocalyx.": "glycocalyx" },
+    "de": {
+      "why": "[[mitochondrion|Mitochondrien]] kommen in Pflanzen- **und** Tierzellen vor – beide betreiben Zellatmung.",
+      "wrong": { "B": "Eine Zellwand haben nur Pflanzenzellen (nicht Tierzellen).", "C": "Chloroplasten haben nur Pflanzenzellen.", "D": "Die Glykokalyx ist typisch für tierische Zellen." }
+    },
+    "en": {
+      "why": "[[mitochondrion|Mitochondria]] occur in both plant **and** animal cells – both carry out cellular respiration.",
+      "wrong": { "B": "Only plant cells have a cell wall (not animal cells).", "C": "Only plant cells have chloroplasts.", "D": "The glycocalyx is typical of animal cells." }
+    }
+  },
+  "A30": {
+    "terms": { "Bacteria": "bacterium" },
+    "de": {
+      "why": "[[bacterium|Bakterien]] sind Einzeller; jede Zelle ist ein eigenständiger Organismus.",
+      "wrong": { "B": "Bakterien haben keinen echten Zellkern.", "C": "Bakterien sind Prokaryoten.", "D": "Viele Bakterien atmen aerob – nicht nur ohne Sauerstoff." }
+    },
+    "en": {
+      "why": "[[bacterium|Bacteria]] are unicellular; each cell is an independent organism.",
+      "wrong": { "B": "Bacteria have no true nucleus.", "C": "Bacteria are prokaryotes.", "D": "Many bacteria respire aerobically – not only without oxygen." }
+    }
+  },
+  "A31": {
+    "terms": { "biocatalysts": "enzyme" },
+    "glossary": ["enzyme-specificity"],
+    "de": {
+      "why": "Biokatalysatoren ([[enzyme|Enzyme]]) sind **spezifisch** ([[enzyme-specificity|Substrat- und Wirkungsspezifität]], Schlüssel-Schloss-Prinzip).",
+      "wrong": { "A": "Enzyme sind meist Proteine, keine Zucker.", "B": "DNA katalysiert nicht.", "D": "Genau das Gegenteil: Enzyme sind spezifisch." }
+    },
+    "en": {
+      "why": "Biocatalysts ([[enzyme|enzymes]]) are **specific** ([[enzyme-specificity|substrate and reaction specificity]], lock-and-key model).",
+      "wrong": { "A": "Enzymes are mostly proteins, not sugars.", "B": "DNA does not catalyse.", "D": "The opposite is true: enzymes are specific." }
+    }
+  },
+  "A32": {
+    "same": "bio-t2-a18",
+    "de": { "wrong": { "A": "Beide Moleküle enthalten je einen alten Strang – sie sind nicht „komplett neu“.", "B": "Das beschreibt das widerlegte konservative Modell." } },
+    "en": { "wrong": { "A": "Each molecule contains one old strand – they are not “completely new”.", "B": "This describes the disproved conservative model." } }
+  },
+  "A33": { "same": "bio-t2-a21" },
+  "A34": {
+    "same": "bio-t1-a40",
+    "de": { "wrong": { "D": "Pyruvat ist das Endprodukt der Glykolyse und wird im Mitochondrium weiter abgebaut – kein Endprodukt der Atmungskette." } },
+    "en": { "wrong": { "D": "Pyruvate is the end product of glycolysis and is further broken down in the mitochondrion – not an end product of the respiratory chain." } }
+  },
+  "A35": { "same": "bio-t2-a23" },
+  "A36": {
+    "terms": { "dominant gene": "dominant", "Recessive gene.": "recessive" },
+    "de": {
+      "why": "Ein [[dominant|dominantes]] Allel setzt sich gegenüber einem [[recessive|rezessiven]] durch (Aa zeigt das Merkmal von A).",
+      "wrong": { "A": "„Homozygot“ beschreibt einen Genotyp, kein Gen.", "B": "„Heterozygot“ beschreibt einen Genotyp, kein Gen.", "D": "Geschlechtsgebunden beschreibt die Lage auf dem X-Chromosom, keine Dominanzbeziehung." }
+    },
+    "en": {
+      "why": "A [[dominant]] allele is expressed over a [[recessive]] one (Aa shows the trait of A).",
+      "wrong": { "A": "“Homozygous” describes a genotype, not a gene.", "B": "“Heterozygous” describes a genotype, not a gene.", "D": "Sex-linked refers to location on the X chromosome, not dominance." }
+    }
+  },
+  "A37": {
+    "terms": { "Oxidative phosphorylation": "oxidative-phosphorylation" },
+    "glossary": ["atp"],
+    "de": {
+      "why": "Bei der [[oxidative-phosphorylation|oxidativen Phosphorylierung]] wird die Energie aus der Atmungskette genutzt, um [[atp|ATP]] zu bilden – Energie wird **vorübergehend in nutzbarer Form gespeichert**.",
+      "wrong": { "A": "Synthese organischer Verbindungen = Anabolismus.", "C": "Transport von Metaboliten ist eine Membranfunktion.", "D": "Verteilung von Allelen geschieht in der Meiose." }
+    },
+    "en": {
+      "why": "In [[oxidative-phosphorylation|oxidative phosphorylation]] energy from the respiratory chain is used to make [[atp|ATP]] – energy is **temporarily stored in a usable form**.",
+      "wrong": { "A": "Synthesis of organic compounds = anabolism.", "C": "Transport of metabolites is a membrane function.", "D": "Assortment of alleles happens in meiosis." }
+    }
+  },
+  "A38": {
+    "terms": { "Autotrophs": "autotroph", "Heterozygous individuals": "heterozygous" },
+    "glossary": ["photosynthesis"],
+    "de": {
+      "why": "[[autotroph|Autotrophe]] bauen organische Stoffe aus anorganischen selbst auf – hier gemeint mit **Lichtenergie** ([[photosynthesis|Photosynthese]], z. B. Pflanzen).",
+      "wrong": { "B": "Heterozygot ist ein Genetik-Begriff.", "C": "Energie aus Abbauprozessen (anderer organischer Stoffe) nutzen Heterotrophe.", "D": "Das beschreibt Anaerobier." }
+    },
+    "en": {
+      "why": "[[autotroph|Autotrophs]] build organic compounds from inorganic ones – here using **light energy** ([[photosynthesis]], e.g. plants).",
+      "wrong": { "B": "Heterozygous is a genetics term.", "C": "Using energy from breakdown of (other) organic matter is typical of heterotrophs.", "D": "This describes anaerobes." }
+    }
+  },
+  "A39": {
+    "terms": { "allele": "allele" },
+    "de": {
+      "why": "Ein [[allele|Allel]] ist **eine von mehreren möglichen Formen eines Gens** (z. B. A oder a).",
+      "wrong": { "A": "Der Phänotyp ist das Erscheinungsbild.", "B": "Homozygot = zwei gleiche Allele.", "C": "Heterozygot = zwei verschiedene Allele." }
+    },
+    "en": {
+      "why": "An [[allele]] is **one of several possible forms of a gene** (e.g. A or a).",
+      "wrong": { "A": "The phenotype is the appearance.", "B": "Homozygous = two identical alleles.", "C": "Heterozygous = two different alleles." }
+    }
+  },
+  "A40": {
+    "terms": { "Mitosis": "mitosis" },
+    "glossary": ["prophase", "metaphase", "anaphase", "telophase", "interphase"],
+    "de": {
+      "why": "Die [[mitosis|Mitose]] hat vier Phasen in dieser Reihenfolge: **Prophase → Metaphase → Anaphase → Telophase**. Die Interphase gehört zum Zellzyklus, nicht zur Mitose.",
+      "wrong": { "A": "Die Interphase ist keine Mitosephase, und die Telophase fehlt.", "B": "Die Interphase ist keine Mitosephase, und die Anaphase fehlt.", "C": "Prophase I/II gehören zur Meiose." }
+    },
+    "en": {
+      "why": "[[mitosis|Mitosis]] has four phases in this order: **prophase → metaphase → anaphase → telophase**. Interphase belongs to the cell cycle, not to mitosis.",
+      "wrong": { "A": "Interphase is not a mitotic phase, and telophase is missing.", "B": "Interphase is not a mitotic phase, and anaphase is missing.", "C": "Prophase I/II belong to meiosis." }
+    }
+  },
+  "B1": {
+    "short": { "mode": "auto", "fields": [{ "keywords": [["generation", "generate", "excitability", "excitable", "irritability", "produce impulses"], ["conduction", "conduct", "conductivity", "transmission", "transmit"]] }], "sample": "Generation ([[excitability]]) and conduction ([[conductivity]]) of nerve impulses." },
+    "de": { "why": "Nervengewebe kann Erregungen **bilden** (Erregbarkeit) und **weiterleiten** (Leitfähigkeit). Für volle Punktzahl beides nennen." },
+    "en": { "why": "Nervous tissue can **generate** impulses (excitability) and **conduct** them (conductivity). Name both for full credit." }
+  },
+  "B2": {
+    "short": { "mode": "auto", "fields": [{ "accept": ["endocrine glands", "endocrine gland", "ductless glands", "glands of internal secretion", "endocrine organs"] }], "sample": "[[endocrine-gland|Endocrine glands]]" },
+    "de": { "why": "Hormonbildende Organe heißen [[endocrine-gland|endokrine Drüsen]] (Drüsen mit innerer Sekretion, ohne Ausführungsgang)." },
+    "en": { "why": "Hormone-secreting organs are called [[endocrine-gland|endocrine glands]] (ductless glands of internal secretion)." }
+  },
+  "B3": {
+    "short": { "mode": "auto", "fields": [{ "accept": ["ribosomal RNA", "rRNA", "r-RNA", "ribosomal ribonucleic acid", "ribosomal ribonucleic acids", "ribosomal RNAs"] }], "sample": "[[rrna|Ribosomal RNA (rRNA)]]" },
+    "de": { "why": "Ribosomen bestehen aus Proteinen **und** [[rrna|ribosomaler RNA]]. Die rRNA ist der Nicht-Protein-Anteil und katalysiert sogar die Peptidbindung." },
+    "en": { "why": "Ribosomes consist of proteins **and** [[rrna|ribosomal RNA]]; rRNA is the non-protein part and even catalyses peptide bond formation." }
+  },
+  "B4": {
+    "short": { "mode": "auto", "fields": [{ "accept": ["glycolysis", "glycolytic pathway", "Embden-Meyerhof pathway", "Embden Meyerhof pathway"] }], "sample": "[[glycolysis|Glycolysis]]" },
+    "de": { "why": "Der Abbau von Glucose zu Pyruvat im Zytosol heißt [[glycolysis|Glykolyse]]." },
+    "en": { "why": "The breakdown of glucose to pyruvate in the cytosol is called [[glycolysis]]." }
+  },
+  "B5": {
+    "short": { "mode": "auto", "fields": [{ "accept": ["round seeds", "round", "plants with round seeds", "round seed"] }], "sample": "Plants with round seeds (Rr)." },
+    "de": { "why": "Heterozygot = Rr. Das [[dominant|dominante]] Allel R setzt sich durch → **runde Samen**." },
+    "en": { "why": "Heterozygous = Rr. The [[dominant]] R allele is expressed → **round seeds**." }
+  }
+}

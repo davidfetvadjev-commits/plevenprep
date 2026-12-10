@@ -1,0 +1,129 @@
+[
+ {
+  "id": "chem-t1-a25",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc-combination",
+  "chapter": "O06",
+  "syllabusTopic": "II.10",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A25"
+  },
+  "stem": "Given the compounds (I)–(III), which one or ones form [[base|basic solutions]] when dissolved in water?",
+  "statements": [
+   {
+    "label": "I",
+    "text": "$NaOH$"
+   },
+   {
+    "label": "II",
+    "text": "$CH3OH$"
+   },
+   {
+    "label": "III",
+    "text": "$CH3-NH2$"
+   }
+  ],
+  "options": [
+   {
+    "id": "A",
+    "text": "I"
+   },
+   {
+    "id": "B",
+    "text": "I and II"
+   },
+   {
+    "id": "C",
+    "text": "II and III"
+   },
+   {
+    "id": "D",
+    "text": "I and III"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "I: NaOH ist eine starke Base. III: Methylamin ist eine schwache [[base|Base]]: Das freie Elektronenpaar am N nimmt ein $H^+$ auf ($CH3NH2 + H2O <=> CH3NH3^+ + OH^-$). II: Methanol reagiert in Wasser praktisch neutral. → **I und III**.",
+    "wrong": {
+     "A": "Unvollständig – auch Methylamin (III) ist basisch.",
+     "B": "Methanol (II) bildet keine basische Lösung.",
+     "C": "Methanol (II) ist nicht basisch, und NaOH (I) fehlt."
+    }
+   },
+   "en": {
+    "why": "I: NaOH is a strong base. III: methylamine is a weak [[base]]: the lone pair on N accepts an $H^+$ ($CH3NH2 + H2O <=> CH3NH3^+ + OH^-$). II: methanol is practically neutral in water. → **I and III**.",
+    "wrong": {
+     "A": "Incomplete – methylamine (III) is basic too.",
+     "B": "Methanol (II) does not form a basic solution.",
+     "C": "Methanol (II) is not basic, and NaOH (I) is missing."
+    }
+   }
+  },
+  "glossary": [
+   "amine",
+   "base"
+  ]
+ },
+ {
+  "id": "chem-t1-a34",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "O06",
+  "syllabusTopic": "II.10",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A34"
+  },
+  "stem": "[[amine|Trimethylamine]] is an example of a:",
+  "options": [
+   {
+    "id": "A",
+    "text": "primary amine"
+   },
+   {
+    "id": "B",
+    "text": "tertiary amine"
+   },
+   {
+    "id": "C",
+    "text": "secondary amine"
+   },
+   {
+    "id": "D",
+    "text": "quaternary amine"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "In Trimethylamin $N(CH3)3$ ist das N-Atom an **drei** C-Atome gebunden → **tertiäres** [[amine|Amin]].",
+    "wrong": {
+     "A": "Primär = N an 1 C gebunden (z. B. Methylamin $CH3NH2$).",
+     "C": "Sekundär = N an 2 C gebunden (z. B. Dimethylamin $(CH3)2NH$).",
+     "D": "Quartär = Ammoniumion mit 4 organischen Resten ($NR4^+$)."
+    }
+   },
+   "en": {
+    "why": "In trimethylamine $N(CH3)3$ the N atom is bonded to **three** carbon atoms → **tertiary** [[amine]].",
+    "wrong": {
+     "A": "Primary = N bonded to 1 C (e.g. methylamine $CH3NH2$).",
+     "C": "Secondary = N bonded to 2 C (e.g. dimethylamine $(CH3)2NH$).",
+     "D": "Quaternary = ammonium ion with 4 organic groups ($NR4^+$)."
+    }
+   }
+  },
+  "glossary": [
+   "amine"
+  ]
+ }
+]

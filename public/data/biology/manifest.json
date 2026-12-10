@@ -1,0 +1,338 @@
+{
+ "subject": "biology",
+ "title": {
+  "de": "Biologie",
+  "en": "Biology"
+ },
+ "chapters": [
+  {
+   "id": "B01",
+   "subject": "biology",
+   "title": {
+    "de": "Grundlagen & Organisation des Körpers",
+    "en": "Biology basics and organisation of the body"
+   },
+   "syllabusTopics": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "id": "B02",
+   "subject": "biology",
+   "title": {
+    "de": "Gewebe",
+    "en": "Tissues"
+   },
+   "syllabusTopics": [
+    "3",
+    "4"
+   ]
+  },
+  {
+   "id": "B03",
+   "subject": "biology",
+   "title": {
+    "de": "Skelett & Gelenke",
+    "en": "Skeleton and joints"
+   },
+   "syllabusTopics": [
+    "5",
+    "6"
+   ]
+  },
+  {
+   "id": "B04",
+   "subject": "biology",
+   "title": {
+    "de": "Muskulatur",
+    "en": "Muscular system"
+   },
+   "syllabusTopics": [
+    "7"
+   ]
+  },
+  {
+   "id": "B05",
+   "subject": "biology",
+   "title": {
+    "de": "Blut & Immunität",
+    "en": "Blood and immunity"
+   },
+   "syllabusTopics": [
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "id": "B06",
+   "subject": "biology",
+   "title": {
+    "de": "Herz, Kreislauf & Lymphe",
+    "en": "Heart, circulation and lymph"
+   },
+   "syllabusTopics": [
+    "11",
+    "12"
+   ]
+  },
+  {
+   "id": "B07",
+   "subject": "biology",
+   "title": {
+    "de": "Atmung",
+    "en": "Respiratory system"
+   },
+   "syllabusTopics": [
+    "13"
+   ]
+  },
+  {
+   "id": "B08",
+   "subject": "biology",
+   "title": {
+    "de": "Verdauung & Ernährung",
+    "en": "Digestion and nutrition"
+   },
+   "syllabusTopics": [
+    "14",
+    "15",
+    "16"
+   ]
+  },
+  {
+   "id": "B09",
+   "subject": "biology",
+   "title": {
+    "de": "Ausscheidung",
+    "en": "Excretory system"
+   },
+   "syllabusTopics": [
+    "17"
+   ]
+  },
+  {
+   "id": "B10",
+   "subject": "biology",
+   "title": {
+    "de": "Haut & Thermoregulation",
+    "en": "Skin and thermoregulation"
+   },
+   "syllabusTopics": [
+    "18"
+   ]
+  },
+  {
+   "id": "B11",
+   "subject": "biology",
+   "title": {
+    "de": "Fortpflanzung & Entwicklung",
+    "en": "Reproduction and development"
+   },
+   "syllabusTopics": [
+    "19",
+    "20",
+    "21",
+    "22",
+    "23"
+   ]
+  },
+  {
+   "id": "B12",
+   "subject": "biology",
+   "title": {
+    "de": "Nervensystem",
+    "en": "Nervous system"
+   },
+   "syllabusTopics": [
+    "24",
+    "25",
+    "26",
+    "27"
+   ]
+  },
+  {
+   "id": "B13",
+   "subject": "biology",
+   "title": {
+    "de": "Hormonsystem",
+    "en": "Endocrine system"
+   },
+   "syllabusTopics": [
+    "28",
+    "29"
+   ]
+  },
+  {
+   "id": "B14",
+   "subject": "biology",
+   "title": {
+    "de": "Sinnesorgane",
+    "en": "Sensory systems"
+   },
+   "syllabusTopics": [
+    "30",
+    "31",
+    "32",
+    "33",
+    "34"
+   ]
+  },
+  {
+   "id": "B15",
+   "subject": "biology",
+   "title": {
+    "de": "Zelle, Prokaryoten & Organellen",
+    "en": "Cell, prokaryotes and organelles"
+   },
+   "syllabusTopics": [
+    "35",
+    "47",
+    "48"
+   ]
+  },
+  {
+   "id": "B16",
+   "subject": "biology",
+   "title": {
+    "de": "Chemie der Zelle",
+    "en": "Chemical composition of the cell"
+   },
+   "syllabusTopics": [
+    "36",
+    "37",
+    "38",
+    "39"
+   ]
+  },
+  {
+   "id": "B17",
+   "subject": "biology",
+   "title": {
+    "de": "Proteine & Enzyme",
+    "en": "Proteins and enzymes"
+   },
+   "syllabusTopics": [
+    "40",
+    "41",
+    "42"
+   ]
+  },
+  {
+   "id": "B18",
+   "subject": "biology",
+   "title": {
+    "de": "Nukleinsäuren",
+    "en": "Nucleic acids"
+   },
+   "syllabusTopics": [
+    "43",
+    "44"
+   ]
+  },
+  {
+   "id": "B19",
+   "subject": "biology",
+   "title": {
+    "de": "Viren",
+    "en": "Viruses"
+   },
+   "syllabusTopics": [
+    "45",
+    "46"
+   ]
+  },
+  {
+   "id": "B20",
+   "subject": "biology",
+   "title": {
+    "de": "Zellfunktionen: Transport, Sekretion, Kern",
+    "en": "Cell functions: transport, secretion, nucleus"
+   },
+   "syllabusTopics": [
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55"
+   ]
+  },
+  {
+   "id": "B21",
+   "subject": "biology",
+   "title": {
+    "de": "Stoffwechsel & Energie",
+    "en": "Metabolism and energy"
+   },
+   "syllabusTopics": [
+    "56",
+    "57",
+    "58",
+    "59"
+   ]
+  },
+  {
+   "id": "B22",
+   "subject": "biology",
+   "title": {
+    "de": "Molekulargenetik",
+    "en": "Replication, transcription, translation"
+   },
+   "syllabusTopics": [
+    "60",
+    "61",
+    "62"
+   ]
+  },
+  {
+   "id": "B23",
+   "subject": "biology",
+   "title": {
+    "de": "Zellzyklus & Zellteilung",
+    "en": "Cell cycle, mitosis and meiosis"
+   },
+   "syllabusTopics": [
+    "63",
+    "64",
+    "65"
+   ]
+  },
+  {
+   "id": "B24",
+   "subject": "biology",
+   "title": {
+    "de": "Vererbung",
+    "en": "Inheritance"
+   },
+   "syllabusTopics": [
+    "66",
+    "67"
+   ]
+  }
+ ],
+ "tests": [
+  {
+   "id": "test-1",
+   "title": "Mustertest 1",
+   "file": "test-1.json"
+  },
+  {
+   "id": "test-2",
+   "title": "Mustertest 2",
+   "file": "test-2.json"
+  },
+  {
+   "id": "test-3",
+   "title": "Mustertest 3",
+   "file": "test-3.json"
+  },
+  {
+   "id": "test-4",
+   "title": "Mustertest 4",
+   "file": "test-4.json"
+  }
+ ]
+}

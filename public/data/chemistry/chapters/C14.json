@@ -1,0 +1,59 @@
+[
+ {
+  "id": "chem-t1-a18",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "C14",
+  "syllabusTopic": "I.17",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A18"
+  },
+  "stem": "Which aqueous solution does not change the color of purple (neutral) [[litmus|litmus]] paper?",
+  "options": [
+   {
+    "id": "A",
+    "text": "$H2S$"
+   },
+   {
+    "id": "B",
+    "text": "$KNO3$"
+   },
+   {
+    "id": "C",
+    "text": "$KOH$"
+   },
+   {
+    "id": "D",
+    "text": "$CH3COOH$"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "$KNO3$ ist das Salz einer starken Säure ($HNO3$) und einer starken Base (KOH). Es unterliegt keiner [[salt-hydrolysis|Hydrolyse]] → Lösung **neutral** → [[litmus|Lackmus]] bleibt violett.",
+    "wrong": {
+     "A": "$H2S$ ist eine schwache Säure → Lackmus wird rot.",
+     "C": "KOH ist eine starke Base → Lackmus wird blau.",
+     "D": "Essigsäure ist eine Säure → Lackmus wird rot."
+    }
+   },
+   "en": {
+    "why": "$KNO3$ is the salt of a strong acid ($HNO3$) and a strong base (KOH). It does not undergo [[salt-hydrolysis|hydrolysis]] → solution is **neutral** → [[litmus]] stays purple.",
+    "wrong": {
+     "A": "$H2S$ is a weak acid → litmus turns red.",
+     "C": "KOH is a strong base → litmus turns blue.",
+     "D": "Acetic acid is an acid → litmus turns red."
+    }
+   }
+  },
+  "glossary": [
+   "litmus",
+   "salt-hydrolysis"
+  ]
+ }
+]

@@ -1,0 +1,50 @@
+:root {
+  /* Farbwelt */
+  --c-header: #4e1014;
+  --c-grad-top: #6b1a24;
+  --c-grad-bottom: #f2e4ea;
+  --c-rose: #f2e4ea;
+  --c-rose-200: #e9cdd7;
+  --c-accent: #8b2e2a;          /* Labels, Akzente, Glossar-Unterstreichung */
+  --c-primary: #8e3b3b;         /* primärer Button */
+  --c-primary-hover: #7a3030;
+  --c-success: #3b8048;         /* richtig / weiter */
+  --c-success-bg: #e6f2e8;
+  --c-error: #b8432b;           /* falsch / Fehler (leicht abgedunkelt für AA-Kontrast) */
+  --c-error-bg: #fbe9e4;
+  --c-partial: #9a6a12;
+  --c-partial-bg: #fbf1dc;
+  --c-text: #2a1517;
+  --c-text-muted: #6e5458;
+  --c-line: #eadde1;
+  --c-card: #ffffff;
+  --c-focus: #d98a2b;
+
+  /* Form */
+  --radius-card: 20px;
+  --radius-btn: 14px;
+  --radius-pill: 999px;
+  --shadow-card: 0 10px 30px rgba(78, 16, 20, 0.14), 0 2px 6px rgba(78, 16, 20, 0.06);
+  --shadow-soft: 0 4px 14px rgba(78, 16, 20, 0.1);
+
+  /* Typografie */
+  --font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --fs-xs: 0.8125rem;
+  --fs-sm: 0.9375rem;
+  --fs-md: 1.0625rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.625rem;
+  --fs-2xl: 2rem;
+
+  /* Abstände */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --tap: 48px;
+  --header-h: 60px;
+  --content-w: 720px;
+}

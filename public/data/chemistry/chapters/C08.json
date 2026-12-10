@@ -1,0 +1,176 @@
+[
+ {
+  "id": "chem-t1-a13",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "C08",
+  "syllabusTopic": "I.10",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A13"
+  },
+  "stem": "When a [[catalyst|catalyst]] is added to a system at [[chemical-equilibrium|equilibrium]], it:",
+  "options": [
+   {
+    "id": "A",
+    "text": "increases the rate of the forward reaction only"
+   },
+   {
+    "id": "B",
+    "text": "increases the rate of the backward reaction only"
+   },
+   {
+    "id": "C",
+    "text": "has no influence on the position of equilibrium"
+   },
+   {
+    "id": "D",
+    "text": "changes the position of equilibrium"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Ein [[catalyst|Katalysator]] senkt die Aktivierungsenergie für Hin- **und** Rückreaktion gleich stark. Das [[chemical-equilibrium|Gleichgewicht]] stellt sich schneller ein, seine Lage ändert sich aber **nicht**.",
+    "wrong": {
+     "A": "Er beschleunigt beide Richtungen, nicht nur die Hinreaktion.",
+     "B": "Er beschleunigt beide Richtungen, nicht nur die Rückreaktion.",
+     "D": "Die Gleichgewichtslage (und K) bleibt unverändert."
+    }
+   },
+   "en": {
+    "why": "A [[catalyst]] lowers the activation energy of the forward **and** backward reactions equally. [[chemical-equilibrium|Equilibrium]] is reached faster, but its position does **not** change.",
+    "wrong": {
+     "A": "It speeds up both directions, not just the forward reaction.",
+     "B": "It speeds up both directions, not just the backward reaction.",
+     "D": "The equilibrium position (and K) stays the same."
+    }
+   }
+  },
+  "glossary": [
+   "catalyst",
+   "chemical-equilibrium"
+  ]
+ },
+ {
+  "id": "chem-t1-a15",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc-combination",
+  "chapter": "C08",
+  "syllabusTopic": "I.10",
+  "difficulty": 3,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A15"
+  },
+  "stem": "Given the reaction at equilibrium: $2CO(g) + O2(g) <=> 2CO2(g) + Q$. Which change will [[le-chatelier-principle|shift the equilibrium]] to the right?",
+  "statements": [
+   {
+    "label": "A",
+    "text": "increasing the concentration of oxygen"
+   },
+   {
+    "label": "B",
+    "text": "adding a catalyst"
+   },
+   {
+    "label": "C",
+    "text": "increasing the pressure"
+   },
+   {
+    "label": "D",
+    "text": "increasing the temperature"
+   }
+  ],
+  "options": [
+   {
+    "id": "A",
+    "text": "A, B, C, D"
+   },
+   {
+    "id": "B",
+    "text": "B, D"
+   },
+   {
+    "id": "C",
+    "text": "A, C"
+   },
+   {
+    "id": "D",
+    "text": "C, D"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Nach dem [[le-chatelier-principle|Prinzip von Le Chatelier]]: **A** – mehr $O2$ (Edukt) verschiebt nach rechts. **C** – höherer Druck begünstigt die Seite mit weniger Gasteilchen (3 → 2), also rechts. B: Ein Katalysator verschiebt nicht. D: Die Hinreaktion ist exotherm (+Q), Erwärmen verschiebt nach **links**. → **A, C**.",
+    "wrong": {
+     "A": "B (Katalysator) und D (Temperaturerhöhung) verschieben nicht nach rechts.",
+     "B": "Weder B noch D verschiebt nach rechts.",
+     "D": "D ist falsch: Bei einer exothermen Reaktion verschiebt Erwärmen nach links."
+    }
+   },
+   "en": {
+    "why": "By [[le-chatelier-principle|Le Chatelier’s principle]]: **A** – more $O2$ (reactant) shifts to the right. **C** – higher pressure favours the side with fewer gas particles (3 → 2), i.e. the right. B: a catalyst causes no shift. D: the forward reaction is exothermic (+Q), so heating shifts it to the **left**. → **A, C**.",
+    "wrong": {
+     "A": "B (catalyst) and D (raising temperature) do not shift it to the right.",
+     "B": "Neither B nor D shifts it to the right.",
+     "D": "D is wrong: for an exothermic reaction heating shifts the equilibrium to the left."
+    }
+   }
+  },
+  "glossary": [
+   "le-chatelier-principle"
+  ]
+ },
+ {
+  "id": "chem-t1-b02",
+  "subject": "chemistry",
+  "part": "B",
+  "type": "short",
+  "chapter": "C08",
+  "syllabusTopic": "I.9",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "B2"
+  },
+  "stem": "Write the [[equilibrium-constant|equilibrium constant expression]] $K_{c}$ for the process: $2CO2(g) <=> 2CO(g) + O2(g)$",
+  "shuffle": false,
+  "short": {
+   "mode": "self",
+   "fields": [
+    {
+     "accept": [
+      "Kc=[CO]^2[O2]/[CO2]^2",
+      "Kc=[CO]2[O2]/[CO2]2",
+      "[CO]^2[O2]/[CO2]^2",
+      "[CO]2[O2]/[CO2]2",
+      "[CO]^2*[O2]/[CO2]^2",
+      "[O2][CO]^2/[CO2]^2"
+     ]
+    }
+   ],
+   "sample": "$K_{c} = [CO]^{2}·[O2] / [CO2]^{2}$"
+  },
+  "explanation": {
+   "de": {
+    "why": "[[equilibrium-constant|Massenwirkungsgesetz]]: Produkte im Zähler, Edukte im Nenner, jede Konzentration hoch ihrem stöchiometrischen Koeffizienten: $K_{c} = [CO]^{2}·[O2] / [CO2]^{2}$."
+   },
+   "en": {
+    "why": "[[equilibrium-constant|Law of mass action]]: products in the numerator, reactants in the denominator, each concentration raised to its stoichiometric coefficient: $K_{c} = [CO]^{2}·[O2] / [CO2]^{2}$."
+   }
+  },
+  "glossary": [
+   "equilibrium-constant"
+  ]
+ }
+]

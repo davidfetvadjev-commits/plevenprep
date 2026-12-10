@@ -1,0 +1,115 @@
+[
+ {
+  "id": "bio-t2-a03",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B01",
+  "syllabusTopic": "2",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A3"
+  },
+  "stem": "Which of the following is not one of the [[tissue|four major types of tissues]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Epithelial."
+   },
+   {
+    "id": "B",
+    "text": "Connective."
+   },
+   {
+    "id": "C",
+    "text": "Nervous."
+   },
+   {
+    "id": "D",
+    "text": "Skeletal muscle."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die vier Grundgewebe sind Epithel-, Binde-, Muskel- und Nervengewebe. **Skelettmuskulatur** ist nur eine Unterform des Muskelgewebes.",
+    "wrong": {
+     "A": "Epithelgewebe ist ein Grundgewebe.",
+     "B": "Bindegewebe ist ein Grundgewebe.",
+     "C": "Nervengewebe ist ein Grundgewebe."
+    }
+   },
+   "en": {
+    "why": "The four basic tissues are epithelial, connective, muscle and nervous tissue. **Skeletal muscle** is only a subtype of muscle tissue.",
+    "wrong": {
+     "A": "Epithelial tissue is a basic tissue type.",
+     "B": "Connective tissue is a basic tissue type.",
+     "C": "Nervous tissue is a basic tissue type."
+    }
+   }
+  },
+  "glossary": [
+   "tissue"
+  ]
+ },
+ {
+  "id": "bio-t4-a11",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B01",
+  "syllabusTopic": "2",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A11"
+  },
+  "stem": "[[homeostasis|Homeostasis]] in the human body is a condition of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Constant temperature"
+   },
+   {
+    "id": "B",
+    "text": "Constant concentration of the salts dissolved in the blood"
+   },
+   {
+    "id": "C",
+    "text": "[[dynamic-equilibrium|Dynamic equilibrium]]"
+   },
+   {
+    "id": "D",
+    "text": "Dynamic gas exchange"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[homeostasis|Homöostase]] ist ein **dynamisches Gleichgewicht**: Werte wie Temperatur, pH, Salz- und Glucosegehalt schwanken leicht und werden ständig nachgeregelt.",
+    "wrong": {
+     "A": "Nur ein Teilaspekt – und die Temperatur ist nicht völlig konstant.",
+     "B": "Nur ein Teilaspekt; Homöostase umfasst viele Größen.",
+     "D": "Gasaustausch ist ein Vorgang, kein Zustand des inneren Milieus."
+    }
+   },
+   "en": {
+    "why": "[[homeostasis|Homeostasis]] is a **dynamic equilibrium**: values such as temperature, pH, salt and glucose levels fluctuate slightly and are constantly readjusted.",
+    "wrong": {
+     "A": "Only one aspect – and temperature is not completely constant.",
+     "B": "Only one aspect; homeostasis covers many variables.",
+     "D": "Gas exchange is a process, not a state of the internal environment."
+    }
+   }
+  },
+  "glossary": [
+   "dynamic-equilibrium",
+   "homeostasis"
+  ]
+ }
+]

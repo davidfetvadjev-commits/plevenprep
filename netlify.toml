@@ -1,0 +1,12 @@
+[build]
+  command = "npm run validate && npm test && npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Private Lernseite: nicht in Suchmaschinen aufnehmen
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"

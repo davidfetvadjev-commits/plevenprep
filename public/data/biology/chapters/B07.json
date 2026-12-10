@@ -1,0 +1,176 @@
+[
+ {
+  "id": "bio-t2-a12",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B07",
+  "syllabusTopic": "13",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A12"
+  },
+  "stem": "Choose the correct sequence of the pathway through which air travels after entering the body.",
+  "options": [
+   {
+    "id": "A",
+    "text": "Larynx, pharynx, trachea, bronchioles."
+   },
+   {
+    "id": "B",
+    "text": "[[pharynx|Pharynx, larynx, trachea, bronchioles]]."
+   },
+   {
+    "id": "C",
+    "text": "Pharynx, larynx, bronchioles, trachea."
+   },
+   {
+    "id": "D",
+    "text": "Pharynx, trachea, larynx, bronchioles."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Luftweg: Nase/Mund → [[pharynx|Rachen]] (pharynx) → [[larynx|Kehlkopf]] (larynx) → [[trachea|Luftröhre]] → Bronchien → [[bronchiole|Bronchiolen]] → Alveolen.",
+    "wrong": {
+     "A": "Kehlkopf und Rachen sind vertauscht.",
+     "C": "Bronchiolen liegen nach der Luftröhre, nicht davor.",
+     "D": "Die Luftröhre folgt erst nach dem Kehlkopf."
+    }
+   },
+   "en": {
+    "why": "Airway: nose/mouth → [[pharynx]] → [[larynx]] → [[trachea]] → bronchi → [[bronchiole|bronchioles]] → alveoli.",
+    "wrong": {
+     "A": "Larynx and pharynx are swapped.",
+     "C": "Bronchioles come after the trachea, not before.",
+     "D": "The trachea comes after the larynx."
+    }
+   }
+  },
+  "glossary": [
+   "bronchiole",
+   "larynx",
+   "pharynx",
+   "trachea"
+  ]
+ },
+ {
+  "id": "bio-t2-a13",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B07",
+  "syllabusTopic": "13",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A13"
+  },
+  "stem": "Which process DOES NOT occur in the [[nasal-cavity|nasal cavity]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Trapping of large foreign bodies."
+   },
+   {
+    "id": "B",
+    "text": "[[gas-exchange|Exchange of gases]]."
+   },
+   {
+    "id": "C",
+    "text": "Humidification of inhaled air."
+   },
+   {
+    "id": "D",
+    "text": "Warming of inhaled air."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Der [[gas-exchange|Gasaustausch]] findet nur in den **Alveolen** der Lunge statt. In der [[nasal-cavity|Nasenhöhle]] wird die Luft gefiltert, angefeuchtet und erwärmt.",
+    "wrong": {
+     "A": "Findet statt: Nasenhaare und Schleim fangen Fremdkörper ab.",
+     "C": "Findet statt: Die Schleimhaut befeuchtet die Luft.",
+     "D": "Findet statt: Das gut durchblutete Gewebe wärmt die Luft."
+    }
+   },
+   "en": {
+    "why": "[[gas-exchange|Gas exchange]] happens only in the **alveoli** of the lungs. In the [[nasal-cavity|nasal cavity]] air is filtered, humidified and warmed.",
+    "wrong": {
+     "A": "Does occur: nasal hairs and mucus trap foreign particles.",
+     "C": "Does occur: the mucosa humidifies the air.",
+     "D": "Does occur: the well-perfused tissue warms the air."
+    }
+   }
+  },
+  "glossary": [
+   "gas-exchange",
+   "nasal-cavity"
+  ]
+ },
+ {
+  "id": "bio-t4-a14",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B07",
+  "syllabusTopic": "13",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A14"
+  },
+  "stem": "The membrane on the surface of a lung is called the:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Viscera"
+   },
+   {
+    "id": "B",
+    "text": "[[pleura|Pleura]]"
+   },
+   {
+    "id": "C",
+    "text": "[[pericardium|Pericardium]]"
+   },
+   {
+    "id": "D",
+    "text": "[[periosteum|Periosteum]]"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das [[pleura|Lungenfell]] (Pleura visceralis) überzieht die Lunge; das Rippenfell (Pleura parietalis) kleidet die Brusthöhle aus.",
+    "wrong": {
+     "A": "„Viscera“ heißt nur „Eingeweide“.",
+     "C": "Das Perikard umgibt das Herz.",
+     "D": "Das Periost überzieht Knochen."
+    }
+   },
+   "en": {
+    "why": "The visceral [[pleura]] covers the lung; the parietal pleura lines the chest cavity.",
+    "wrong": {
+     "A": "“Viscera” just means internal organs.",
+     "C": "The pericardium surrounds the heart.",
+     "D": "The periosteum covers bone."
+    }
+   }
+  },
+  "glossary": [
+   "pericardium",
+   "periosteum",
+   "pleura"
+  ]
+ }
+]

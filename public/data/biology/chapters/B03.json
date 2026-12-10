@@ -1,0 +1,721 @@
+[
+ {
+  "id": "bio-t1-a05",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B03",
+  "syllabusTopic": "6",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A5"
+  },
+  "stem": "What bones is the [[pectoral-girdle|pectoral girdle]] made of?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Humerus, Ulna and Radius"
+   },
+   {
+    "id": "B",
+    "text": "Femur and Tibia"
+   },
+   {
+    "id": "C",
+    "text": "[[scapula|Scapula and Clavicle]]"
+   },
+   {
+    "id": "D",
+    "text": "Humerus, Ulna, Radius and Carpals"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Der [[pectoral-girdle|Schultergürtel]] (pectoral girdle) besteht aus [[scapula|Schulterblatt]] (scapula) und [[clavicle|Schlüsselbein]] (clavicle). Er verbindet den Arm mit dem Rumpf.",
+    "wrong": {
+     "A": "Oberarmknochen, Elle und Speiche bilden die freie obere Extremität, nicht den Gürtel.",
+     "B": "Oberschenkelknochen und Schienbein gehören zum Bein.",
+     "D": "Das sind Knochen von Arm und Hand (Handwurzel)."
+    }
+   },
+   "en": {
+    "why": "The [[pectoral-girdle|pectoral (shoulder) girdle]] consists of the [[scapula]] and the [[clavicle]]; it attaches the arm to the trunk.",
+    "wrong": {
+     "A": "Humerus, ulna and radius are bones of the free upper limb, not the girdle.",
+     "B": "Femur and tibia belong to the leg.",
+     "D": "These are bones of the arm and hand (carpals = wrist bones)."
+    }
+   }
+  },
+  "glossary": [
+   "clavicle",
+   "pectoral-girdle",
+   "scapula"
+  ]
+ },
+ {
+  "id": "bio-t1-a06",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B03",
+  "syllabusTopic": "5",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A6",
+   "variantGroup": "bio-t1-a06"
+  },
+  "stem": "Which of the following statements is INCORRECT?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bone is where most blood cells are made."
+   },
+   {
+    "id": "B",
+    "text": "Bone is a dry and non-living supportive structure."
+   },
+   {
+    "id": "C",
+    "text": "Bone protects and supports the body and its organs."
+   },
+   {
+    "id": "D",
+    "text": "Bone serves as a [[bone|storehouse for various minerals]]."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Gesucht ist die **falsche** Aussage: Knochen ist **lebendes** Gewebe mit Zellen (Osteozyten), Blutgefäßen und Nerven, das ständig umgebaut wird – also weder „trocken“ noch „nicht lebend“.",
+    "wrong": {
+     "A": "Stimmt: Im [[red-bone-marrow|roten Knochenmark]] entstehen die meisten Blutzellen.",
+     "C": "Stimmt: Schutz (z. B. Schädel) und Stütze sind Hauptaufgaben.",
+     "D": "Stimmt: Knochen speichert v. a. Calcium und Phosphat."
+    }
+   },
+   "en": {
+    "why": "You need the **incorrect** statement: bone is **living** tissue with cells (osteocytes), blood vessels and nerves and is constantly remodelled – it is neither “dry” nor “non-living”.",
+    "wrong": {
+     "A": "True: most blood cells are made in the [[red-bone-marrow|red bone marrow]].",
+     "C": "True: protection (e.g. skull) and support are main functions.",
+     "D": "True: bone stores mainly calcium and phosphate."
+    }
+   }
+  },
+  "glossary": [
+   "bone",
+   "red-bone-marrow"
+  ]
+ },
+ {
+  "id": "bio-t1-a07",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B03",
+  "syllabusTopic": "6",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A7"
+  },
+  "stem": "How many [[transverse-process|transverse processes]] for attachment of muscles do the [[vertebra|vertebrae]] have?",
+  "options": [
+   {
+    "id": "A",
+    "text": "1"
+   },
+   {
+    "id": "B",
+    "text": "2"
+   },
+   {
+    "id": "C",
+    "text": "4"
+   },
+   {
+    "id": "D",
+    "text": "6"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Jeder typische [[vertebra|Wirbel]] hat **zwei** [[transverse-process|Querfortsätze]] (rechts und links) und einen Dornfortsatz als Muskelansätze.",
+    "wrong": {
+     "A": "Einer wäre der Dornfortsatz (spinous process), kein Querfortsatz.",
+     "C": "Vier wären die Gelenkfortsätze (2 obere + 2 untere).",
+     "D": "So viele Querfortsätze hat kein Wirbel."
+    }
+   },
+   "en": {
+    "why": "A typical [[vertebra]] has **two** [[transverse-process|transverse processes]] (left and right) plus one spinous process for muscle attachment.",
+    "wrong": {
+     "A": "One would be the spinous process, not a transverse process.",
+     "C": "Four is the number of articular processes (2 superior + 2 inferior).",
+     "D": "No vertebra has six transverse processes."
+    }
+   }
+  },
+  "glossary": [
+   "transverse-process",
+   "vertebra"
+  ]
+ },
+ {
+  "id": "bio-t2-a05",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B03",
+  "syllabusTopic": "5",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A5"
+  },
+  "stem": "Which bone protects the brain?",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[cranium|Cranium]]."
+   },
+   {
+    "id": "B",
+    "text": "[[cerebrum|Cerebrum]]."
+   },
+   {
+    "id": "C",
+    "text": "[[cerebellum|Cerebellum]]."
+   },
+   {
+    "id": "D",
+    "text": "Calcium."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Der [[cranium|Hirnschädel]] (cranium) ist die knöcherne Kapsel um das Gehirn.",
+    "wrong": {
+     "B": "Das Großhirn ist Teil des Gehirns, kein Knochen.",
+     "C": "Das Kleinhirn ist Teil des Gehirns, kein Knochen.",
+     "D": "Calcium ist ein Mineral im Knochen, kein Knochen."
+    }
+   },
+   "en": {
+    "why": "The [[cranium]] is the bony case around the brain.",
+    "wrong": {
+     "B": "The cerebrum is part of the brain, not a bone.",
+     "C": "The cerebellum is part of the brain, not a bone.",
+     "D": "Calcium is a mineral in bone, not a bone."
+    }
+   }
+  },
+  "glossary": [
+   "cerebellum",
+   "cerebrum",
+   "cranium"
+  ]
+ },
+ {
+  "id": "bio-t2-a06",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B03",
+  "syllabusTopic": "6",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A6"
+  },
+  "stem": "The [[vertebral-column|spine]] is built up of [[vertebra|vertebrae]], grouped into:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cervical, thoracic and lumbar."
+   },
+   {
+    "id": "B",
+    "text": "Cervical, thoracic, lumbar and sacral."
+   },
+   {
+    "id": "C",
+    "text": "Cervical, thoracic, lumbar, sacral and the coccyx."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[vertebral-column|Wirbelsäule]] gliedert sich in **Hals-, Brust-, Lenden-, Kreuzbein- und Steißbeinabschnitt** (cervical, thoracic, lumbar, sacral, coccygeal).",
+    "wrong": {
+     "A": "Unvollständig: Kreuz- und Steißbein fehlen.",
+     "B": "Unvollständig: das Steißbein fehlt."
+    }
+   },
+   "en": {
+    "why": "The [[vertebral-column|vertebral column]] has **cervical, thoracic, lumbar, sacral and coccygeal** regions.",
+    "wrong": {
+     "A": "Incomplete: sacrum and coccyx are missing.",
+     "B": "Incomplete: the coccyx is missing."
+    }
+   }
+  },
+  "glossary": [
+   "vertebra",
+   "vertebral-column"
+  ]
+ },
+ {
+  "id": "bio-t2-b01",
+  "subject": "biology",
+  "part": "B",
+  "type": "short",
+  "chapter": "B03",
+  "syllabusTopic": "5",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "B1"
+  },
+  "stem": "What is the connective tissue covering the surface of the bones called?",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "periosteum",
+      "the periosteum"
+     ]
+    }
+   ],
+   "sample": "[[periosteum|Periosteum]]"
+  },
+  "explanation": {
+   "de": {
+    "why": "Die [[periosteum|Knochenhaut]] (periosteum) ist eine Bindegewebsschicht auf der Knochenoberfläche. Sie ist gut durchblutet und innerviert und wichtig für Dickenwachstum und Heilung."
+   },
+   "en": {
+    "why": "The [[periosteum]] is a connective tissue layer covering the bone surface; it is well supplied with blood vessels and nerves and important for growth in thickness and healing."
+   }
+  },
+  "glossary": [
+   "periosteum"
+  ]
+ },
+ {
+  "id": "bio-t3-a02",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B03",
+  "syllabusTopic": "5",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A2"
+  },
+  "stem": "What is the bone surface covered with?",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[yellow-bone-marrow|Yellow bone marrow]]"
+   },
+   {
+    "id": "B",
+    "text": "[[red-bone-marrow|Red bone marrow]]"
+   },
+   {
+    "id": "C",
+    "text": "[[periosteum|Periosteum]]"
+   },
+   {
+    "id": "D",
+    "text": "Adipose tissue"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die Knochenoberfläche ist von der [[periosteum|Knochenhaut]] (periosteum) überzogen (Ausnahme: Gelenkflächen mit Knorpel).",
+    "wrong": {
+     "A": "Gelbes Knochenmark (Fettmark) liegt **innen** in der Markhöhle langer Knochen.",
+     "B": "Rotes Knochenmark liegt innen in der Spongiosa.",
+     "D": "Fettgewebe liegt nicht als Überzug auf Knochen."
+    }
+   },
+   "en": {
+    "why": "The bone surface is covered by the [[periosteum]] (except joint surfaces, which have cartilage).",
+    "wrong": {
+     "A": "Yellow (fatty) marrow lies **inside** the medullary cavity of long bones.",
+     "B": "Red marrow lies inside spongy bone.",
+     "D": "Adipose tissue does not cover bones."
+    }
+   }
+  },
+  "glossary": [
+   "periosteum",
+   "red-bone-marrow",
+   "yellow-bone-marrow"
+  ]
+ },
+ {
+  "id": "bio-t3-a04",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B03",
+  "syllabusTopic": "5",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A4"
+  },
+  "stem": "What is the [[skeleton|skeletal system]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "All the bones in the body."
+   },
+   {
+    "id": "B",
+    "text": "All the muscles and tendons."
+   },
+   {
+    "id": "C",
+    "text": "All the body's organs, both soft and hard tissue."
+   },
+   {
+    "id": "D",
+    "text": "All the bones in the body and the tissues that connect them."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das [[skeleton|Skelettsystem]] umfasst alle Knochen **und** die verbindenden Gewebe (Knorpel, Bänder, Gelenke).",
+    "wrong": {
+     "A": "Zu eng: Gelenke, Knorpel und Bänder gehören dazu.",
+     "B": "Muskeln und Sehnen bilden das Muskelsystem.",
+     "C": "Viel zu weit: alle Organe sind nicht das Skelett."
+    }
+   },
+   "en": {
+    "why": "The [[skeleton|skeletal system]] includes all bones **and** the tissues that connect them (cartilage, ligaments, joints).",
+    "wrong": {
+     "A": "Too narrow: joints, cartilage and ligaments belong to it.",
+     "B": "Muscles and tendons form the muscular system.",
+     "C": "Far too broad: all organs are not the skeleton."
+    }
+   }
+  },
+  "glossary": [
+   "skeleton"
+  ]
+ },
+ {
+  "id": "bio-t3-a05",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B03",
+  "syllabusTopic": "5",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A5"
+  },
+  "stem": "How many bones are there in the average person's body?",
+  "options": [
+   {
+    "id": "A",
+    "text": "33"
+   },
+   {
+    "id": "B",
+    "text": "206"
+   },
+   {
+    "id": "C",
+    "text": "639"
+   },
+   {
+    "id": "D",
+    "text": "106"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das Skelett eines Erwachsenen hat **206 Knochen** (Neugeborene haben mehr, viele verschmelzen später).",
+    "wrong": {
+     "A": "33 ist die Anzahl der Wirbel (inkl. Kreuz- und Steißbein).",
+     "C": "Rund 640 ist die Zahl der Skelettmuskeln.",
+     "D": "106 ist keine anatomische Kennzahl."
+    }
+   },
+   "en": {
+    "why": "The adult [[skeleton]] has **206 bones** (newborns have more; many fuse later).",
+    "wrong": {
+     "A": "33 is the number of vertebrae (incl. sacrum and coccyx).",
+     "C": "About 640 is the number of skeletal muscles.",
+     "D": "106 is not an anatomical figure."
+    }
+   }
+  },
+  "glossary": [
+   "skeleton"
+  ]
+ },
+ {
+  "id": "bio-t3-a06",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B03",
+  "syllabusTopic": "5",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A6",
+   "variantGroup": "bio-t1-a06"
+  },
+  "stem": "Which of the following statements is INCORRECT?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bone is where most blood cells are made."
+   },
+   {
+    "id": "B",
+    "text": "Bone serves as a [[bone|storehouse for various minerals]]."
+   },
+   {
+    "id": "C",
+    "text": "Bone is a dry and non-living supporting structure."
+   },
+   {
+    "id": "D",
+    "text": "Bone protects and supports the body and its organs."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Gesucht ist die **falsche** Aussage: Knochen ist **lebendes** Gewebe mit Zellen (Osteozyten), Blutgefäßen und Nerven, das ständig umgebaut wird – also weder „trocken“ noch „nicht lebend“.",
+    "wrong": {
+     "A": "Stimmt: Im [[red-bone-marrow|roten Knochenmark]] entstehen die meisten Blutzellen.",
+     "B": "Stimmt: Knochen speichert v. a. Calcium und Phosphat.",
+     "D": "Stimmt: Schutz (z. B. Schädel) und Stütze sind Hauptaufgaben."
+    }
+   },
+   "en": {
+    "why": "You need the **incorrect** statement: bone is **living** tissue with cells (osteocytes), blood vessels and nerves and is constantly remodelled – it is neither “dry” nor “non-living”.",
+    "wrong": {
+     "A": "True: most blood cells are made in the [[red-bone-marrow|red bone marrow]].",
+     "B": "True: bone stores mainly calcium and phosphate.",
+     "D": "True: protection (e.g. skull) and support are main functions."
+    }
+   }
+  },
+  "glossary": [
+   "bone",
+   "red-bone-marrow"
+  ]
+ },
+ {
+  "id": "bio-t3-a07",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B03",
+  "syllabusTopic": "5",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A7"
+  },
+  "stem": "Besides the brain, the [[skull|skull]] also protects:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The lungs"
+   },
+   {
+    "id": "B",
+    "text": "The diaphragm"
+   },
+   {
+    "id": "C",
+    "text": "The body's cells"
+   },
+   {
+    "id": "D",
+    "text": "The sense organs"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Der [[skull|Schädel]] schützt neben dem Gehirn die **Sinnesorgane**: Augen (Augenhöhlen), Innenohr (Felsenbein), Nase, Zunge.",
+    "wrong": {
+     "A": "Die Lunge schützt der Brustkorb.",
+     "B": "Das Zwerchfell liegt zwischen Brust- und Bauchhöhle.",
+     "C": "Zu unspezifisch – Körperzellen schützt nicht der Schädel."
+    }
+   },
+   "en": {
+    "why": "Besides the brain, the [[skull]] protects the **sense organs**: eyes (orbits), inner ear (temporal bone), nose and tongue.",
+    "wrong": {
+     "A": "The lungs are protected by the rib cage.",
+     "B": "The diaphragm lies between thoracic and abdominal cavities.",
+     "C": "Too vague – the skull does not protect body cells in general."
+    }
+   }
+  },
+  "glossary": [
+   "skull"
+  ]
+ },
+ {
+  "id": "bio-t3-a08",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B03",
+  "syllabusTopic": "5",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A8"
+  },
+  "stem": "What makes [[bone|bones]] so strong?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Silica"
+   },
+   {
+    "id": "B",
+    "text": "Cartilage"
+   },
+   {
+    "id": "C",
+    "text": "Blood and marrow"
+   },
+   {
+    "id": "D",
+    "text": "Calcium and phosphorous"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die Festigkeit des [[bone|Knochens]] kommt von **Calciumphosphat** ([[hydroxyapatite|Hydroxylapatit]]) in der Matrix; Kollagenfasern machen ihn zusätzlich zugfest.",
+    "wrong": {
+     "A": "Silikat (Kieselsäure) kommt z. B. in Pflanzen/Kieselalgen vor, nicht im Knochen.",
+     "B": "Knorpel ist weicher als Knochen.",
+     "C": "Blut und Mark füllen den Knochen, geben aber keine Festigkeit."
+    }
+   },
+   "en": {
+    "why": "[[bone|Bone]] strength comes from **calcium phosphate** ([[hydroxyapatite]]) in the matrix; collagen fibres add tensile strength.",
+    "wrong": {
+     "A": "Silica occurs e.g. in plants and diatoms, not in bone.",
+     "B": "Cartilage is softer than bone.",
+     "C": "Blood and marrow fill the bone but do not give it strength."
+    }
+   }
+  },
+  "glossary": [
+   "bone",
+   "hydroxyapatite"
+  ]
+ },
+ {
+  "id": "bio-t4-a10",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B03",
+  "syllabusTopic": "6",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A10"
+  },
+  "stem": "The longest bone in the body is the:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Spine"
+   },
+   {
+    "id": "B",
+    "text": "[[femur|Femur]]"
+   },
+   {
+    "id": "C",
+    "text": "[[humerus|Humerus]]"
+   },
+   {
+    "id": "D",
+    "text": "Ulna"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Der [[femur|Oberschenkelknochen]] (femur) ist der längste und kräftigste Knochen des Körpers.",
+    "wrong": {
+     "A": "Die Wirbelsäule ist kein einzelner Knochen, sondern besteht aus vielen Wirbeln.",
+     "C": "Der Oberarmknochen ist deutlich kürzer.",
+     "D": "Die Elle ist ein Unterarmknochen."
+    }
+   },
+   "en": {
+    "why": "The [[femur]] (thigh bone) is the longest and strongest bone in the body.",
+    "wrong": {
+     "A": "The spine is not a single bone but many vertebrae.",
+     "C": "The humerus is considerably shorter.",
+     "D": "The ulna is a forearm bone."
+    }
+   }
+  },
+  "glossary": [
+   "femur",
+   "humerus"
+  ]
+ }
+]

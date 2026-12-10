@@ -1,0 +1,279 @@
+[
+ {
+  "id": "bio-t1-a31",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B18",
+  "syllabusTopic": "44",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A31"
+  },
+  "stem": "The sugar in [[rna|RNA]] is _______, the sugar in [[dna|DNA]] is _______.",
+  "options": [
+   {
+    "id": "A",
+    "text": "Deoxyribose, ribose."
+   },
+   {
+    "id": "B",
+    "text": "[[ribose|Ribose, deoxyribose]]."
+   },
+   {
+    "id": "C",
+    "text": "Ribose, phosphate."
+   },
+   {
+    "id": "D",
+    "text": "Ribose, uracil."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "RNA enthält den Zucker [[ribose|Ribose]], DNA die [[deoxyribose|Desoxyribose]] (an C2 fehlt eine OH-Gruppe – daher „Desoxy“).",
+    "wrong": {
+     "A": "Genau vertauscht.",
+     "C": "Phosphat ist kein Zucker.",
+     "D": "Uracil ist eine Base, kein Zucker."
+    }
+   },
+   "en": {
+    "why": "RNA contains the sugar [[ribose]], DNA contains [[deoxyribose]] (it lacks an OH group at C2 – hence “deoxy”).",
+    "wrong": {
+     "A": "Exactly reversed.",
+     "C": "Phosphate is not a sugar.",
+     "D": "Uracil is a base, not a sugar."
+    }
+   }
+  },
+  "glossary": [
+   "deoxyribose",
+   "dna",
+   "ribose",
+   "rna"
+  ]
+ },
+ {
+  "id": "bio-t2-a16",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B18",
+  "syllabusTopic": "44",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A16",
+   "variantGroup": "bio-t2-a16"
+  },
+  "stem": "Which of the [[biopolymer|biopolymers]] have all of the following biological functions: storage of genetic information, transcription of genetic information, formation of inner cell structures, catalytic functions?",
+  "options": [
+   {
+    "id": "A",
+    "text": "DNA."
+   },
+   {
+    "id": "B",
+    "text": "[[rna|RNA]]."
+   },
+   {
+    "id": "C",
+    "text": "proteins."
+   },
+   {
+    "id": "D",
+    "text": "ATP"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Nur [[rna|RNA]] erfüllt **alle vier**: speichert Erbinformation (RNA-Viren), überträgt sie (mRNA), baut Zellstrukturen (rRNA im Ribosom) und katalysiert Reaktionen ([[ribozyme|Ribozyme]]).",
+    "wrong": {
+     "A": "DNA speichert Information, ist aber weder Strukturbaustein noch Katalysator.",
+     "C": "Proteine katalysieren und bauen Strukturen, speichern aber keine Erbinformation.",
+     "D": "ATP ist ein Energieträger (Nukleotid), kein Biopolymer."
+    }
+   },
+   "en": {
+    "why": "Only [[rna|RNA]] fulfils **all four**: it stores genetic information (RNA viruses), transfers it (mRNA), forms cell structures (rRNA in ribosomes) and catalyses reactions ([[ribozyme|ribozymes]]).",
+    "wrong": {
+     "A": "DNA stores information but is neither a structural component nor a catalyst.",
+     "C": "Proteins catalyse and build structures but do not store genetic information.",
+     "D": "ATP is an energy carrier (a nucleotide), not a biopolymer."
+    }
+   }
+  },
+  "glossary": [
+   "biopolymer",
+   "ribozyme",
+   "rna"
+  ]
+ },
+ {
+  "id": "bio-t2-a26",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B18",
+  "syllabusTopic": "43",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A26"
+  },
+  "stem": "What three components make up the [[nucleotide|nucleotide]] subunits?",
+  "options": [
+   {
+    "id": "A",
+    "text": "DNA, ribose, and adenine."
+   },
+   {
+    "id": "B",
+    "text": "Phosphate, sugar, and [[nitrogenous-base|nitrogen base]]."
+   },
+   {
+    "id": "C",
+    "text": "Sugar, DNA, and oxygen."
+   },
+   {
+    "id": "D",
+    "text": "Phosphate, ribose, and deoxyribose."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Ein [[nucleotide|Nukleotid]] besteht aus **Phosphatrest, Zucker** (Ribose oder Desoxyribose) und **[[nitrogenous-base|stickstoffhaltiger Base]]**.",
+    "wrong": {
+     "A": "DNA ist das Polymer aus Nukleotiden, kein Bestandteil eines Nukleotids.",
+     "C": "DNA ist kein Bestandteil; Sauerstoff ist ein Element, kein Baustein.",
+     "D": "Ribose und Desoxyribose kommen nie gemeinsam vor; die Base fehlt."
+    }
+   },
+   "en": {
+    "why": "A [[nucleotide]] consists of a **phosphate group, a sugar** (ribose or deoxyribose) and a **[[nitrogenous-base|nitrogenous base]]**.",
+    "wrong": {
+     "A": "DNA is the polymer of nucleotides, not a component of one.",
+     "C": "DNA is not a component; oxygen is an element, not a building block.",
+     "D": "Ribose and deoxyribose never occur together; the base is missing."
+    }
+   }
+  },
+  "glossary": [
+   "nitrogenous-base",
+   "nucleotide"
+  ]
+ },
+ {
+  "id": "bio-t3-a22",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B18",
+  "syllabusTopic": "44",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A22",
+   "variantGroup": "bio-t2-a16"
+  },
+  "stem": "Which of the [[biopolymer|biopolymers]] have all of the following biological functions: storage of genetic information, transcription of genetic information, formation of inner cell structures, catalytic functions?",
+  "options": [
+   {
+    "id": "A",
+    "text": "DNA."
+   },
+   {
+    "id": "B",
+    "text": "[[rna|RNA]]."
+   },
+   {
+    "id": "C",
+    "text": "proteins."
+   },
+   {
+    "id": "D",
+    "text": "polysaccharides."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Nur [[rna|RNA]] erfüllt **alle vier**: speichert Erbinformation (RNA-Viren), überträgt sie (mRNA), baut Zellstrukturen (rRNA im Ribosom) und katalysiert Reaktionen ([[ribozyme|Ribozyme]]).",
+    "wrong": {
+     "A": "DNA speichert Information, ist aber weder Strukturbaustein noch Katalysator.",
+     "C": "Proteine katalysieren und bauen Strukturen, speichern aber keine Erbinformation.",
+     "D": "Polysaccharide dienen als Speicher (Stärke, Glykogen) und Struktur (Cellulose), tragen aber keine Erbinformation."
+    }
+   },
+   "en": {
+    "why": "Only [[rna|RNA]] fulfils **all four**: it stores genetic information (RNA viruses), transfers it (mRNA), forms cell structures (rRNA in ribosomes) and catalyses reactions ([[ribozyme|ribozymes]]).",
+    "wrong": {
+     "A": "DNA stores information but is neither a structural component nor a catalyst.",
+     "C": "Proteins catalyse and build structures but do not store genetic information.",
+     "D": "Polysaccharides serve as storage (starch, glycogen) and structure (cellulose) but carry no genetic information."
+    }
+   }
+  },
+  "glossary": [
+   "biopolymer",
+   "ribozyme",
+   "rna"
+  ]
+ },
+ {
+  "id": "bio-t3-b03",
+  "subject": "biology",
+  "part": "B",
+  "type": "short",
+  "chapter": "B18",
+  "syllabusTopic": "44",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "B3"
+  },
+  "stem": "Name the molecules that build the organelles participating in protein synthesis and are not proteins.",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "ribosomal RNA",
+      "rRNA",
+      "r-RNA",
+      "ribosomal ribonucleic acid",
+      "ribosomal ribonucleic acids",
+      "ribosomal RNAs"
+     ]
+    }
+   ],
+   "sample": "[[rrna|Ribosomal RNA (rRNA)]]"
+  },
+  "explanation": {
+   "de": {
+    "why": "Ribosomen bestehen aus Proteinen **und** [[rrna|ribosomaler RNA]]. Die rRNA ist der Nicht-Protein-Anteil und katalysiert sogar die Peptidbindung."
+   },
+   "en": {
+    "why": "Ribosomes consist of proteins **and** [[rrna|ribosomal RNA]]; rRNA is the non-protein part and even catalyses peptide bond formation."
+   }
+  },
+  "glossary": [
+   "rrna"
+  ]
+ }
+]

@@ -1,0 +1,117 @@
+[
+ {
+  "id": "chem-t1-a37",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "O10",
+  "syllabusTopic": "II.20",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A37"
+  },
+  "stem": "A [[peptide-bond|peptide bond]] is formed between:",
+  "options": [
+   {
+    "id": "A",
+    "text": "two molecules of [[amino-acid|α-amino acids]]"
+   },
+   {
+    "id": "B",
+    "text": "an aldehyde and an alcohol"
+   },
+   {
+    "id": "C",
+    "text": "a lipid and an alcohol"
+   },
+   {
+    "id": "D",
+    "text": "two molecules of carboxylic acids"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Eine [[peptide-bond|Peptidbindung]] (–CO–NH–) entsteht durch Kondensation der Carboxylgruppe einer [[amino-acid|α-Aminosäure]] mit der Aminogruppe einer zweiten, unter Abspaltung von Wasser.",
+    "wrong": {
+     "B": "Aldehyd + Alkohol → Halbacetal/Acetal.",
+     "C": "Ein Lipid und ein Alkohol bilden keine Peptidbindung (Lipide enthalten Esterbindungen).",
+     "D": "Zwei Carbonsäuren → Säureanhydrid."
+    }
+   },
+   "en": {
+    "why": "A [[peptide-bond|peptide bond]] (–CO–NH–) forms by condensation of the carboxyl group of one [[amino-acid|α-amino acid]] with the amino group of another, releasing water.",
+    "wrong": {
+     "B": "Aldehyde + alcohol → hemiacetal/acetal.",
+     "C": "A lipid and an alcohol do not form a peptide bond (lipids contain ester bonds).",
+     "D": "Two carboxylic acids → acid anhydride."
+    }
+   }
+  },
+  "glossary": [
+   "amino-acid",
+   "peptide-bond"
+  ]
+ },
+ {
+  "id": "chem-t1-a40",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "O10",
+  "syllabusTopic": "II.20",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A40"
+  },
+  "stem": "What class of compounds does the term “[[protein|proteins]]” describe?",
+  "options": [
+   {
+    "id": "A",
+    "text": "amides of aromatic carboxylic acids"
+   },
+   {
+    "id": "B",
+    "text": "large biological molecules consisting of many α-amino acid residues"
+   },
+   {
+    "id": "C",
+    "text": "solid triesters of long-chain carboxylic acids with glycerol"
+   },
+   {
+    "id": "D",
+    "text": "large biological molecules consisting of many glucose residues"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[protein|Proteine]] sind Makromoleküle aus vielen **α-Aminosäure-Resten**, die über Peptidbindungen verknüpft sind.",
+    "wrong": {
+     "A": "Amide aromatischer Carbonsäuren sind z. B. Benzamid – kleine Moleküle, keine Proteine.",
+     "C": "Das beschreibt Fette (Triacylglycerine).",
+     "D": "Das beschreibt Polysaccharide wie Stärke, Glykogen oder Cellulose."
+    }
+   },
+   "en": {
+    "why": "[[protein|Proteins]] are macromolecules made of many **α-amino acid residues** linked by peptide bonds.",
+    "wrong": {
+     "A": "Amides of aromatic carboxylic acids are e.g. benzamide – small molecules, not proteins.",
+     "C": "This describes fats (triacylglycerols).",
+     "D": "This describes polysaccharides such as starch, glycogen or cellulose."
+    }
+   }
+  },
+  "glossary": [
+   "amino-acid",
+   "peptide-bond",
+   "protein"
+  ]
+ }
+]

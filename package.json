@@ -1,0 +1,27 @@
+{
+  "name": "helixa",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview",
+    "validate": "tsx tools/validate.ts",
+    "build:originals": "tsx tools/build-originals.ts",
+    "test": "vitest run",
+    "e2e": "node tests/e2e/run.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.node.json",
+    "build:svgs": "tsx tools/build-handmade-svgs.ts",
+    "check": "npm run typecheck && npm run validate && npm test"
+  },
+  "devDependencies": {
+    "@fontsource/inter": "^5.3.1",
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6",
+    "vitest": "^3.2.7",
+    "zod": "^3.25.76"
+  }
+}

@@ -1,0 +1,997 @@
+[
+ {
+  "id": "bio-t1-a40",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B21",
+  "syllabusTopic": "58",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A40",
+   "variantGroup": "bio-t1-a40"
+  },
+  "stem": "Which of the following compounds are end products in the [[krebs-cycle|Krebs cycle]] and the [[respiratory-chain|respiratory chain]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Carbon dioxide, water and ATP"
+   },
+   {
+    "id": "B",
+    "text": "Oxalic acid"
+   },
+   {
+    "id": "C",
+    "text": "Citric acid"
+   },
+   {
+    "id": "D",
+    "text": "Simple sugars and amino acids"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Im [[krebs-cycle|Krebs-Zyklus]] wird der Kohlenstoff als $CO2$ abgegeben; in der [[respiratory-chain|Atmungskette]] reagieren Elektronen mit O₂ zu Wasser, und dabei entsteht [[atp|ATP]]. Endprodukte: **$CO2$, $H2O$ und ATP**.",
+    "wrong": {
+     "B": "Oxalsäure ist kein Produkt der Zellatmung (gemeint wäre allenfalls Oxalacetat – ein Zwischenprodukt).",
+     "C": "Citrat ist ein Zwischenprodukt am Anfang des Krebs-Zyklus.",
+     "D": "Einfache Zucker und Aminosäuren sind Ausgangsstoffe des Abbaus, keine Endprodukte."
+    }
+   },
+   "en": {
+    "why": "In the [[krebs-cycle|Krebs cycle]] carbon is released as $CO2$; in the [[respiratory-chain|respiratory chain]] electrons react with O₂ to form water while [[atp|ATP]] is produced. End products: **$CO2$, $H2O$ and ATP**.",
+    "wrong": {
+     "B": "Oxalic acid is not a product of cellular respiration (oxaloacetate is only an intermediate).",
+     "C": "Citric acid (citrate) is an intermediate at the start of the Krebs cycle.",
+     "D": "Simple sugars and amino acids are starting materials of breakdown, not end products."
+    }
+   }
+  },
+  "glossary": [
+   "atp",
+   "krebs-cycle",
+   "respiratory-chain"
+  ]
+ },
+ {
+  "id": "bio-t2-a17",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B21",
+  "syllabusTopic": "57",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A17",
+   "variantGroup": "bio-t2-a17"
+  },
+  "stem": "In terms of biochemistry, what type of process is the breakdown of glucose to $H2O$ and $CO2$?",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[anabolism|Anabolic]]."
+   },
+   {
+    "id": "B",
+    "text": "Aerobic."
+   },
+   {
+    "id": "C",
+    "text": "[[catabolism|Catabolic]]"
+   },
+   {
+    "id": "D",
+    "text": "[[autotroph|Autotrophic]]"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Der Abbau von Glucose zu $CO2$ und $H2O$ zerlegt ein großes Molekül in kleine und setzt Energie frei → **[[catabolism|katabol]]** (Abbaustoffwechsel). Gefragt ist der biochemische Prozesstyp.",
+    "wrong": {
+     "A": "Anabol = Aufbau großer Moleküle unter Energieverbrauch.",
+     "B": "Aerob beschreibt nur die Bedingung (mit O₂), nicht den Stoffwechseltyp Auf- oder Abbau – laut Prüfungsschlüssel nicht gemeint.",
+     "D": "Autotroph bezeichnet Organismen, die organische Stoffe selbst aufbauen."
+    }
+   },
+   "en": {
+    "why": "Breaking glucose down to $CO2$ and $H2O$ splits a large molecule into small ones and releases energy → **[[catabolism|catabolic]]**. The question asks for the biochemical type of process.",
+    "wrong": {
+     "A": "Anabolic = building large molecules, using energy.",
+     "B": "Aerobic only describes the condition (with O₂), not whether it is build-up or breakdown – not the intended answer according to the key.",
+     "D": "Autotrophic refers to organisms that make their own organic compounds."
+    }
+   }
+  },
+  "glossary": [
+   "anabolism",
+   "autotroph",
+   "catabolism"
+  ]
+ },
+ {
+  "id": "bio-t2-a21",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B21",
+  "syllabusTopic": "57",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A21",
+   "variantGroup": "bio-t2-a21"
+  },
+  "stem": "[[catabolism|Catabolic processes]]:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Are reduction processes."
+   },
+   {
+    "id": "B",
+    "text": "Cause biosynthesis of macromolecules."
+   },
+   {
+    "id": "C",
+    "text": "Are [[dissimilation|dissimilative]] processes."
+   },
+   {
+    "id": "D",
+    "text": "Consume energy"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Katabole Prozesse sind **dissimilatorisch**: Sie bauen körpereigene oder aufgenommene Stoffe ab ([[dissimilation|Dissimilation]]), meist durch Oxidation, und setzen Energie frei.",
+    "wrong": {
+     "A": "Abbauprozesse sind überwiegend **Oxidationen**, keine Reduktionen.",
+     "B": "Biosynthese von Makromolekülen ist Anabolismus.",
+     "D": "Katabolismus **setzt** Energie frei, statt sie zu verbrauchen."
+    }
+   },
+   "en": {
+    "why": "[[catabolism|Catabolic]] processes are **dissimilative**: they break down substances ([[dissimilation]]), mostly by oxidation, and release energy.",
+    "wrong": {
+     "A": "Breakdown processes are mainly **oxidations**, not reductions.",
+     "B": "Biosynthesis of macromolecules is anabolism.",
+     "D": "Catabolism **releases** energy rather than consuming it."
+    }
+   }
+  },
+  "glossary": [
+   "catabolism",
+   "dissimilation"
+  ]
+ },
+ {
+  "id": "bio-t2-a22",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B21",
+  "syllabusTopic": "58",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A22",
+   "variantGroup": "bio-t1-a40"
+  },
+  "stem": "Which of the following compounds are end products in the [[krebs-cycle|Krebs cycle]] and the [[respiratory-chain|respiratory chain]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Oxalic acid."
+   },
+   {
+    "id": "B",
+    "text": "Citric acid."
+   },
+   {
+    "id": "C",
+    "text": "Carbon dioxide, water and ATP."
+   },
+   {
+    "id": "D",
+    "text": "Hydrogen, oxygen and NAD"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Im [[krebs-cycle|Krebs-Zyklus]] wird der Kohlenstoff als $CO2$ abgegeben; in der [[respiratory-chain|Atmungskette]] reagieren Elektronen mit O₂ zu Wasser, und dabei entsteht [[atp|ATP]]. Endprodukte: **$CO2$, $H2O$ und ATP**.",
+    "wrong": {
+     "A": "Oxalsäure ist kein Produkt der Zellatmung (gemeint wäre allenfalls Oxalacetat – ein Zwischenprodukt).",
+     "B": "Citrat ist ein Zwischenprodukt am Anfang des Krebs-Zyklus.",
+     "D": "Wasserstoff und Sauerstoff sind keine Endprodukte; NAD⁺ wird in der Atmungskette nur regeneriert und wieder verwendet."
+    }
+   },
+   "en": {
+    "why": "In the [[krebs-cycle|Krebs cycle]] carbon is released as $CO2$; in the [[respiratory-chain|respiratory chain]] electrons react with O₂ to form water while [[atp|ATP]] is produced. End products: **$CO2$, $H2O$ and ATP**.",
+    "wrong": {
+     "A": "Oxalic acid is not a product of cellular respiration (oxaloacetate is only an intermediate).",
+     "B": "Citric acid (citrate) is an intermediate at the start of the Krebs cycle.",
+     "D": "Hydrogen and oxygen are not end products; NAD⁺ is only regenerated in the respiratory chain and reused."
+    }
+   }
+  },
+  "glossary": [
+   "atp",
+   "krebs-cycle",
+   "respiratory-chain"
+  ]
+ },
+ {
+  "id": "bio-t2-a23",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B21",
+  "syllabusTopic": "56",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A23",
+   "variantGroup": "bio-t2-a23"
+  },
+  "stem": "[[coenzyme-a|Coenzyme A]] is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A protein."
+   },
+   {
+    "id": "B",
+    "text": "A strong reducer."
+   },
+   {
+    "id": "C",
+    "text": "A key intermediate metabolite."
+   },
+   {
+    "id": "D",
+    "text": "A compound that participates in the biosynthesis of proteins."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[coenzyme-a|Coenzym A]] überträgt Acylgruppen; als [[acetyl-coa|Acetyl-CoA]] ist es der zentrale Knotenpunkt des Stoffwechsels (aus Kohlenhydraten, Fetten und Aminosäuren → Krebs-Zyklus). Daher: „key intermediate metabolite“.",
+    "wrong": {
+     "A": "CoA ist kein Protein, sondern ein Nukleotid-Derivat (enthält Pantothensäure).",
+     "B": "Starke Reduktionsmittel/Elektronenträger sind NADH und FADH₂.",
+     "D": "An der Proteinbiosynthese wirken tRNA, mRNA und Ribosomen mit, nicht CoA."
+    }
+   },
+   "en": {
+    "why": "[[coenzyme-a|Coenzyme A]] carries acyl groups; as [[acetyl-coa|acetyl-CoA]] it is the central hub of metabolism (carbohydrates, fats and amino acids → Krebs cycle) – hence “key intermediate metabolite”.",
+    "wrong": {
+     "A": "CoA is not a protein but a nucleotide derivative (contains pantothenic acid).",
+     "B": "Strong reducing agents/electron carriers are NADH and FADH₂.",
+     "D": "Protein synthesis involves tRNA, mRNA and ribosomes, not CoA."
+    }
+   }
+  },
+  "glossary": [
+   "acetyl-coa",
+   "coenzyme-a"
+  ]
+ },
+ {
+  "id": "bio-t2-a28",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B21",
+  "syllabusTopic": "56",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A28"
+  },
+  "stem": "[[glycolysis|Glycolysis]] takes place in the",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[cytosol|Cytosol]]."
+   },
+   {
+    "id": "B",
+    "text": "Mitochondrial membrane"
+   },
+   {
+    "id": "C",
+    "text": "Mitochondrial matrix."
+   },
+   {
+    "id": "D",
+    "text": "Nucleus"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[glycolysis|Glykolyse]] (Glucose → 2 Pyruvat) läuft im [[cytosol|Zytosol]] ab und braucht keinen Sauerstoff.",
+    "wrong": {
+     "B": "In der inneren Mitochondrienmembran sitzt die Atmungskette.",
+     "C": "In der Mitochondrienmatrix laufen Krebs-Zyklus und Pyruvat-Oxidation ab.",
+     "D": "Im Zellkern findet kein Glucoseabbau statt."
+    }
+   },
+   "en": {
+    "why": "[[glycolysis|Glycolysis]] (glucose → 2 pyruvate) takes place in the [[cytosol]] and does not need oxygen.",
+    "wrong": {
+     "B": "The respiratory chain is located in the inner mitochondrial membrane.",
+     "C": "The mitochondrial matrix hosts the Krebs cycle and pyruvate oxidation.",
+     "D": "No glucose breakdown takes place in the nucleus."
+    }
+   }
+  },
+  "glossary": [
+   "cytosol",
+   "glycolysis"
+  ]
+ },
+ {
+  "id": "bio-t2-a39",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B21",
+  "syllabusTopic": "56",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A39"
+  },
+  "stem": "[[glycolysis|Glycolysis]] yields a small amount of ATP.",
+  "options": [
+   {
+    "id": "A",
+    "text": "True."
+   },
+   {
+    "id": "B",
+    "text": "False."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Richtig: Die [[glycolysis|Glykolyse]] liefert netto nur **2 ATP** pro Glucose. Die vollständige Oxidation in den Mitochondrien liefert rund 30–32 ATP.",
+    "wrong": {
+     "B": "Falsch – verglichen mit der Atmungskette ist die ATP-Ausbeute der Glykolyse klein."
+    }
+   },
+   "en": {
+    "why": "True: [[glycolysis]] yields a net of only **2 ATP** per glucose, compared with about 30–32 ATP from complete oxidation in the mitochondria.",
+    "wrong": {
+     "B": "Wrong – compared with the respiratory chain, glycolysis yields little ATP."
+    }
+   }
+  },
+  "glossary": [
+   "glycolysis"
+  ]
+ },
+ {
+  "id": "bio-t3-a33",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B21",
+  "syllabusTopic": "57",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A33",
+   "variantGroup": "bio-t2-a21"
+  },
+  "stem": "[[catabolism|Catabolic processes]]:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Are reduction processes."
+   },
+   {
+    "id": "B",
+    "text": "Are [[dissimilation|dissimilative]] processes."
+   },
+   {
+    "id": "C",
+    "text": "Cause biosynthesis of macromolecules."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Katabole Prozesse sind **dissimilatorisch**: Sie bauen körpereigene oder aufgenommene Stoffe ab ([[dissimilation|Dissimilation]]), meist durch Oxidation, und setzen Energie frei.",
+    "wrong": {
+     "A": "Abbauprozesse sind überwiegend **Oxidationen**, keine Reduktionen.",
+     "C": "Biosynthese von Makromolekülen ist Anabolismus."
+    }
+   },
+   "en": {
+    "why": "[[catabolism|Catabolic]] processes are **dissimilative**: they break down substances ([[dissimilation]]), mostly by oxidation, and release energy.",
+    "wrong": {
+     "A": "Breakdown processes are mainly **oxidations**, not reductions.",
+     "C": "Biosynthesis of macromolecules is anabolism."
+    }
+   }
+  },
+  "glossary": [
+   "catabolism",
+   "dissimilation"
+  ]
+ },
+ {
+  "id": "bio-t3-a34",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B21",
+  "syllabusTopic": "58",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A34",
+   "variantGroup": "bio-t1-a40"
+  },
+  "stem": "Which of the following compounds are end products in the [[krebs-cycle|Krebs cycle]] and the [[respiratory-chain|respiratory chain]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Carbon dioxide, water and ATP."
+   },
+   {
+    "id": "B",
+    "text": "Oxalic acid."
+   },
+   {
+    "id": "C",
+    "text": "Citric acid."
+   },
+   {
+    "id": "D",
+    "text": "Pyruvic acid."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Im [[krebs-cycle|Krebs-Zyklus]] wird der Kohlenstoff als $CO2$ abgegeben; in der [[respiratory-chain|Atmungskette]] reagieren Elektronen mit O₂ zu Wasser, und dabei entsteht [[atp|ATP]]. Endprodukte: **$CO2$, $H2O$ und ATP**.",
+    "wrong": {
+     "B": "Oxalsäure ist kein Produkt der Zellatmung (gemeint wäre allenfalls Oxalacetat – ein Zwischenprodukt).",
+     "C": "Citrat ist ein Zwischenprodukt am Anfang des Krebs-Zyklus.",
+     "D": "Pyruvat ist das Endprodukt der Glykolyse und wird im Mitochondrium weiter abgebaut – kein Endprodukt der Atmungskette."
+    }
+   },
+   "en": {
+    "why": "In the [[krebs-cycle|Krebs cycle]] carbon is released as $CO2$; in the [[respiratory-chain|respiratory chain]] electrons react with O₂ to form water while [[atp|ATP]] is produced. End products: **$CO2$, $H2O$ and ATP**.",
+    "wrong": {
+     "B": "Oxalic acid is not a product of cellular respiration (oxaloacetate is only an intermediate).",
+     "C": "Citric acid (citrate) is an intermediate at the start of the Krebs cycle.",
+     "D": "Pyruvate is the end product of glycolysis and is further broken down in the mitochondrion – not an end product of the respiratory chain."
+    }
+   }
+  },
+  "glossary": [
+   "atp",
+   "krebs-cycle",
+   "respiratory-chain"
+  ]
+ },
+ {
+  "id": "bio-t3-a35",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B21",
+  "syllabusTopic": "56",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A35",
+   "variantGroup": "bio-t2-a23"
+  },
+  "stem": "[[coenzyme-a|Coenzyme A]] is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A protein."
+   },
+   {
+    "id": "B",
+    "text": "A strong reducer."
+   },
+   {
+    "id": "C",
+    "text": "A compound that participates in the biosynthesis of proteins."
+   },
+   {
+    "id": "D",
+    "text": "A key intermediate metabolite."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[coenzyme-a|Coenzym A]] überträgt Acylgruppen; als [[acetyl-coa|Acetyl-CoA]] ist es der zentrale Knotenpunkt des Stoffwechsels (aus Kohlenhydraten, Fetten und Aminosäuren → Krebs-Zyklus). Daher: „key intermediate metabolite“.",
+    "wrong": {
+     "A": "CoA ist kein Protein, sondern ein Nukleotid-Derivat (enthält Pantothensäure).",
+     "B": "Starke Reduktionsmittel/Elektronenträger sind NADH und FADH₂.",
+     "C": "An der Proteinbiosynthese wirken tRNA, mRNA und Ribosomen mit, nicht CoA."
+    }
+   },
+   "en": {
+    "why": "[[coenzyme-a|Coenzyme A]] carries acyl groups; as [[acetyl-coa|acetyl-CoA]] it is the central hub of metabolism (carbohydrates, fats and amino acids → Krebs cycle) – hence “key intermediate metabolite”.",
+    "wrong": {
+     "A": "CoA is not a protein but a nucleotide derivative (contains pantothenic acid).",
+     "B": "Strong reducing agents/electron carriers are NADH and FADH₂.",
+     "C": "Protein synthesis involves tRNA, mRNA and ribosomes, not CoA."
+    }
+   }
+  },
+  "glossary": [
+   "acetyl-coa",
+   "coenzyme-a"
+  ]
+ },
+ {
+  "id": "bio-t3-a37",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B21",
+  "syllabusTopic": "59",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A37",
+   "variantGroup": "bio-t3-a37"
+  },
+  "stem": "[[oxidative-phosphorylation|Oxidative phosphorylation]] is a process in which:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Organic compounds are synthesized"
+   },
+   {
+    "id": "B",
+    "text": "Energy is temporarily stored in a usable form"
+   },
+   {
+    "id": "C",
+    "text": "Metabolites are transported"
+   },
+   {
+    "id": "D",
+    "text": "Alleles are assorted"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Bei der [[oxidative-phosphorylation|oxidativen Phosphorylierung]] wird die Energie aus der Atmungskette genutzt, um [[atp|ATP]] zu bilden – Energie wird **vorübergehend in nutzbarer Form gespeichert**.",
+    "wrong": {
+     "A": "Synthese organischer Verbindungen = Anabolismus.",
+     "C": "Transport von Metaboliten ist eine Membranfunktion.",
+     "D": "Verteilung von Allelen geschieht in der Meiose."
+    }
+   },
+   "en": {
+    "why": "In [[oxidative-phosphorylation|oxidative phosphorylation]] energy from the respiratory chain is used to make [[atp|ATP]] – energy is **temporarily stored in a usable form**.",
+    "wrong": {
+     "A": "Synthesis of organic compounds = anabolism.",
+     "C": "Transport of metabolites is a membrane function.",
+     "D": "Assortment of alleles happens in meiosis."
+    }
+   }
+  },
+  "glossary": [
+   "atp",
+   "oxidative-phosphorylation"
+  ]
+ },
+ {
+  "id": "bio-t3-a38",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B21",
+  "syllabusTopic": "57",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A38"
+  },
+  "stem": "[[autotroph|Autotrophs]] are:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Organisms that are able to synthesize organic compounds with the aid of solar energy"
+   },
+   {
+    "id": "B",
+    "text": "[[heterozygous|Heterozygous individuals]]"
+   },
+   {
+    "id": "C",
+    "text": "Organisms that synthesize organic compounds with the aid of energy obtained from catabolic processes"
+   },
+   {
+    "id": "D",
+    "text": "Organisms that live and grow in the absence of molecular oxygen"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[autotroph|Autotrophe]] bauen organische Stoffe aus anorganischen selbst auf – hier gemeint mit **Lichtenergie** ([[photosynthesis|Photosynthese]], z. B. Pflanzen).",
+    "wrong": {
+     "B": "Heterozygot ist ein Genetik-Begriff.",
+     "C": "Energie aus Abbauprozessen (anderer organischer Stoffe) nutzen Heterotrophe.",
+     "D": "Das beschreibt Anaerobier."
+    }
+   },
+   "en": {
+    "why": "[[autotroph|Autotrophs]] build organic compounds from inorganic ones – here using **light energy** ([[photosynthesis]], e.g. plants).",
+    "wrong": {
+     "B": "Heterozygous is a genetics term.",
+     "C": "Using energy from breakdown of (other) organic matter is typical of heterotrophs.",
+     "D": "This describes anaerobes."
+    }
+   }
+  },
+  "glossary": [
+   "autotroph",
+   "heterozygous",
+   "photosynthesis"
+  ]
+ },
+ {
+  "id": "bio-t3-b04",
+  "subject": "biology",
+  "part": "B",
+  "type": "short",
+  "chapter": "B21",
+  "syllabusTopic": "56",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "B4"
+  },
+  "stem": "What is the name of the metabolic pathway of digestion of glucose in the cell?",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "glycolysis",
+      "glycolytic pathway",
+      "Embden-Meyerhof pathway",
+      "Embden Meyerhof pathway"
+     ]
+    }
+   ],
+   "sample": "[[glycolysis|Glycolysis]]"
+  },
+  "explanation": {
+   "de": {
+    "why": "Der Abbau von Glucose zu Pyruvat im Zytosol heißt [[glycolysis|Glykolyse]]."
+   },
+   "en": {
+    "why": "The breakdown of glucose to pyruvate in the cytosol is called [[glycolysis]]."
+   }
+  },
+  "glossary": [
+   "glycolysis"
+  ]
+ },
+ {
+  "id": "bio-t4-a19",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B21",
+  "syllabusTopic": "57",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A19"
+  },
+  "stem": "Physical and chemical changes or reactions that occur within the body are collectively known as:",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[metabolism|Metabolism]]"
+   },
+   {
+    "id": "B",
+    "text": "Physiology"
+   },
+   {
+    "id": "C",
+    "text": "[[assimilation|Assimilation]]"
+   },
+   {
+    "id": "D",
+    "text": "Excretion"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[metabolism|Stoffwechsel]] (Metabolismus) ist die Gesamtheit aller chemischen und physikalischen Vorgänge im Körper (Anabolismus + Katabolismus).",
+    "wrong": {
+     "B": "Physiologie ist die **Wissenschaft** von den Lebensvorgängen.",
+     "C": "Assimilation ist nur der Aufbau körpereigener Stoffe.",
+     "D": "Ausscheidung ist nur ein Teilvorgang."
+    }
+   },
+   "en": {
+    "why": "[[metabolism|Metabolism]] is the sum of all chemical and physical processes in the body (anabolism + catabolism).",
+    "wrong": {
+     "B": "Physiology is the **science** of body functions.",
+     "C": "Assimilation is only the build-up of body substances.",
+     "D": "Excretion is only one part."
+    }
+   }
+  },
+  "glossary": [
+   "assimilation",
+   "metabolism"
+  ]
+ },
+ {
+  "id": "bio-t4-a20",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B21",
+  "syllabusTopic": "57",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A20",
+   "variantGroup": "bio-t2-a17"
+  },
+  "stem": "In terms of biochemistry, what type of process is the breakdown of glucose to $H2O$ and $CO2$?",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[anabolism|Anabolic]]"
+   },
+   {
+    "id": "B",
+    "text": "[[autotroph|Autotrophic]]"
+   },
+   {
+    "id": "C",
+    "text": "[[catabolism|Catabolic]]"
+   },
+   {
+    "id": "D",
+    "text": "Aerobic"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Der Abbau von Glucose zu $CO2$ und $H2O$ zerlegt ein großes Molekül in kleine und setzt Energie frei → **[[catabolism|katabol]]** (Abbaustoffwechsel). Gefragt ist der biochemische Prozesstyp.",
+    "wrong": {
+     "A": "Anabol = Aufbau großer Moleküle unter Energieverbrauch.",
+     "B": "Autotroph bezeichnet Organismen, die organische Stoffe selbst aufbauen.",
+     "D": "Aerob beschreibt nur die Bedingung (mit O₂), nicht den Stoffwechseltyp Auf- oder Abbau – laut Prüfungsschlüssel nicht gemeint."
+    }
+   },
+   "en": {
+    "why": "Breaking glucose down to $CO2$ and $H2O$ splits a large molecule into small ones and releases energy → **[[catabolism|catabolic]]**. The question asks for the biochemical type of process.",
+    "wrong": {
+     "A": "Anabolic = building large molecules, using energy.",
+     "B": "Autotrophic refers to organisms that make their own organic compounds.",
+     "D": "Aerobic only describes the condition (with O₂), not whether it is build-up or breakdown – not the intended answer according to the key."
+    }
+   }
+  },
+  "glossary": [
+   "anabolism",
+   "autotroph",
+   "catabolism"
+  ]
+ },
+ {
+  "id": "bio-t4-a29",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B21",
+  "syllabusTopic": "59",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A29"
+  },
+  "stem": "Which of the following [[nitrogenous-base|nitrogen bases]] is a component of [[atp|ATP]]:",
+  "options": [
+   {
+    "id": "A",
+    "text": "adenine"
+   },
+   {
+    "id": "B",
+    "text": "cytosine"
+   },
+   {
+    "id": "C",
+    "text": "thymine"
+   },
+   {
+    "id": "D",
+    "text": "guanine"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[atp|ATP]] = **Adenosin**triphosphat: Base **Adenin** + Ribose + drei Phosphatgruppen.",
+    "wrong": {
+     "B": "Cytosin kommt in CTP und Nukleinsäuren vor, nicht in ATP.",
+     "C": "Thymin kommt nur in DNA vor.",
+     "D": "Guanin kommt in GTP vor, nicht in ATP."
+    }
+   },
+   "en": {
+    "why": "[[atp|ATP]] = **adenosine** triphosphate: the base **adenine** + ribose + three phosphate groups.",
+    "wrong": {
+     "B": "Cytosine occurs in CTP and nucleic acids, not ATP.",
+     "C": "Thymine occurs only in DNA.",
+     "D": "Guanine occurs in GTP, not ATP."
+    }
+   }
+  },
+  "glossary": [
+   "atp",
+   "nitrogenous-base"
+  ]
+ },
+ {
+  "id": "bio-t4-a32",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B21",
+  "syllabusTopic": "59",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A32",
+   "variantGroup": "bio-t3-a37"
+  },
+  "stem": "[[oxidative-phosphorylation|Oxidative phosphorylation]] is a process in which:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Organic compounds are synthesized"
+   },
+   {
+    "id": "B",
+    "text": "Energy is temporarily stored in a usable form"
+   },
+   {
+    "id": "C",
+    "text": "Metabolites are transported"
+   },
+   {
+    "id": "D",
+    "text": "Alleles are assorted"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Bei der [[oxidative-phosphorylation|oxidativen Phosphorylierung]] wird die Energie aus der Atmungskette genutzt, um [[atp|ATP]] zu bilden – Energie wird **vorübergehend in nutzbarer Form gespeichert**.",
+    "wrong": {
+     "A": "Synthese organischer Verbindungen = Anabolismus.",
+     "C": "Transport von Metaboliten ist eine Membranfunktion.",
+     "D": "Verteilung von Allelen geschieht in der Meiose."
+    }
+   },
+   "en": {
+    "why": "In [[oxidative-phosphorylation|oxidative phosphorylation]] energy from the respiratory chain is used to make [[atp|ATP]] – energy is **temporarily stored in a usable form**.",
+    "wrong": {
+     "A": "Synthesis of organic compounds = anabolism.",
+     "C": "Transport of metabolites is a membrane function.",
+     "D": "Assortment of alleles happens in meiosis."
+    }
+   }
+  },
+  "glossary": [
+   "atp",
+   "oxidative-phosphorylation"
+  ]
+ },
+ {
+  "id": "bio-t4-b04",
+  "subject": "biology",
+  "part": "B",
+  "type": "short",
+  "chapter": "B21",
+  "syllabusTopic": "58",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "B4"
+  },
+  "stem": "In what organelle does the Krebs cycle occur?",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "mitochondria",
+      "mitochondrion",
+      "in the mitochondria",
+      "mitochondrial matrix",
+      "matrix of the mitochondria",
+      "in the mitochondrial matrix"
+     ]
+    }
+   ],
+   "sample": "In the [[mitochondrion|mitochondria]] (mitochondrial matrix)."
+  },
+  "explanation": {
+   "de": {
+    "why": "Der [[krebs-cycle|Krebs-Zyklus]] läuft in der **Matrix der [[mitochondrion|Mitochondrien]]** ab."
+   },
+   "en": {
+    "why": "The [[krebs-cycle|Krebs cycle]] takes place in the **matrix of the [[mitochondrion|mitochondria]]**."
+   }
+  },
+  "glossary": [
+   "krebs-cycle",
+   "mitochondrion"
+  ]
+ }
+]

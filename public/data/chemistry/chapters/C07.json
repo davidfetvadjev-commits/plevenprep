@@ -1,0 +1,58 @@
+[
+ {
+  "id": "chem-t1-a12",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "C07",
+  "syllabusTopic": "I.7",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A12"
+  },
+  "stem": "The [[rate-constant|rate constant]] of a chemical reaction depends on:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the nature of the substances only"
+   },
+   {
+    "id": "B",
+    "text": "the temperature"
+   },
+   {
+    "id": "C",
+    "text": "the reactants’ concentration"
+   },
+   {
+    "id": "D",
+    "text": "both the temperature and the nature of the substances"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[rate-constant|Geschwindigkeitskonstante]] k hängt von der **Art der Stoffe** (Aktivierungsenergie) und von der **Temperatur** ab (Arrhenius: k = A·e^(−Ea/RT)). Von den Konzentrationen hängt sie nicht ab.",
+    "wrong": {
+     "A": "Unvollständig – die Temperatur fehlt.",
+     "B": "Unvollständig – die Art der Stoffe fehlt.",
+     "C": "Die Konzentration ändert die Reaktions**geschwindigkeit** v = k·[A]·[B], aber nicht k."
+    }
+   },
+   "en": {
+    "why": "The [[rate-constant|rate constant]] k depends on the **nature of the substances** (activation energy) and on **temperature** (Arrhenius: k = A·e^(−Ea/RT)). It does not depend on concentrations.",
+    "wrong": {
+     "A": "Incomplete – temperature is missing.",
+     "B": "Incomplete – the nature of the substances is missing.",
+     "C": "Concentration changes the reaction **rate** v = k·[A]·[B], but not k."
+    }
+   }
+  },
+  "glossary": [
+   "rate-constant"
+  ]
+ }
+]

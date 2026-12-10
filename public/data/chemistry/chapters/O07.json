@@ -1,0 +1,230 @@
+[
+ {
+  "id": "chem-t1-a24",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "O07",
+  "syllabusTopic": "II.11",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A24"
+  },
+  "stem": "Which of the following compounds is named [[aldehyde|methanal]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "$C2H5OH$"
+   },
+   {
+    "id": "B",
+    "text": "$CH3COCH3$"
+   },
+   {
+    "id": "C",
+    "text": "$CH3OH$"
+   },
+   {
+    "id": "D",
+    "text": "$HCHO$"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Methanal (Formaldehyd) ist das einfachste [[aldehyde|Aldehyd]]: $HCHO$ (H–CHO). Endung **-al** = Aldehyd.",
+    "wrong": {
+     "A": "$C2H5OH$ ist Ethanol (Alkohol, -ol).",
+     "B": "$CH3COCH3$ ist Propanon/Aceton (Keton, -on).",
+     "C": "$CH3OH$ ist Methanol (Alkohol)."
+    }
+   },
+   "en": {
+    "why": "Methanal (formaldehyde) is the simplest [[aldehyde]]: $HCHO$ (H–CHO). The ending **-al** means aldehyde.",
+    "wrong": {
+     "A": "$C2H5OH$ is ethanol (an alcohol, -ol).",
+     "B": "$CH3COCH3$ is propanone/acetone (a ketone, -one).",
+     "C": "$CH3OH$ is methanol (an alcohol)."
+    }
+   }
+  },
+  "glossary": [
+   "aldehyde"
+  ]
+ },
+ {
+  "id": "chem-t1-a28",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "O07",
+  "syllabusTopic": "II.12",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A28"
+  },
+  "stem": "The class of compounds that are reduced to [[primary-alcohol|primary alcohols]] and also respond to [[fehling-test|Fehling’s (Benedict’s) test]] is known as:",
+  "options": [
+   {
+    "id": "A",
+    "text": "carboxylic acids"
+   },
+   {
+    "id": "B",
+    "text": "ketones"
+   },
+   {
+    "id": "C",
+    "text": "aldehydes"
+   },
+   {
+    "id": "D",
+    "text": "ethers"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[aldehyde|Aldehyde]] werden zu [[primary-alcohol|primären Alkoholen]] reduziert ($R-CHO + H2 -> R-CH2OH$). Sie sind auch leicht oxidierbar und geben eine positive [[fehling-test|Fehling-Probe]] (roter $Cu2O$-Niederschlag).",
+    "wrong": {
+     "A": "Carbonsäuren geben keine Fehling-Probe und lassen sich nur schwer (z. B. mit $LiAlH4$) reduzieren.",
+     "B": "Ketone werden zu **sekundären** Alkoholen reduziert und sind Fehling-negativ.",
+     "D": "Ether werden weder reduziert noch reagieren sie mit Fehling."
+    }
+   },
+   "en": {
+    "why": "[[aldehyde|Aldehydes]] are reduced to [[primary-alcohol|primary alcohols]] ($R-CHO + H2 -> R-CH2OH$). They are also easily oxidised and give a positive [[fehling-test|Fehling’s test]] (red $Cu2O$ precipitate).",
+    "wrong": {
+     "A": "Carboxylic acids give no Fehling’s test and are hard to reduce (e.g. only with $LiAlH4$).",
+     "B": "Ketones are reduced to **secondary** alcohols and are Fehling-negative.",
+     "D": "Ethers are neither reduced nor do they react with Fehling’s solution."
+    }
+   }
+  },
+  "glossary": [
+   "aldehyde",
+   "fehling-test",
+   "primary-alcohol"
+  ]
+ },
+ {
+  "id": "chem-t1-a29",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "O07",
+  "syllabusTopic": "II.12",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A29"
+  },
+  "stem": "[[reduction|Reduction of an aldehyde]] gives:",
+  "options": [
+   {
+    "id": "A",
+    "text": "ether"
+   },
+   {
+    "id": "B",
+    "text": "[[primary-alcohol|primary alcohol]]"
+   },
+   {
+    "id": "C",
+    "text": "secondary alcohol"
+   },
+   {
+    "id": "D",
+    "text": "ketone"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[reduction|Reduktion]] (Hydrierung) eines Aldehyds: $R-CHO + H2 -> R-CH2-OH$ → [[primary-alcohol|primärer Alkohol]].",
+    "wrong": {
+     "A": "Ether entstehen durch Kondensation zweier Alkohole.",
+     "C": "Sekundäre Alkohole entstehen durch Reduktion von **Ketonen**.",
+     "D": "Ketone entstehen durch Oxidation sekundärer Alkohole."
+    }
+   },
+   "en": {
+    "why": "[[reduction|Reduction]] (hydrogenation) of an aldehyde: $R-CHO + H2 -> R-CH2-OH$ → [[primary-alcohol|primary alcohol]].",
+    "wrong": {
+     "A": "Ethers form by condensation of two alcohols.",
+     "C": "Secondary alcohols form by reduction of **ketones**.",
+     "D": "Ketones form by oxidation of secondary alcohols."
+    }
+   }
+  },
+  "glossary": [
+   "primary-alcohol",
+   "reduction"
+  ]
+ },
+ {
+  "id": "chem-t1-b03",
+  "subject": "chemistry",
+  "part": "B",
+  "type": "short",
+  "chapter": "O07",
+  "syllabusTopic": "II.11",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "B3"
+  },
+  "stem": "Draw the condensed structural (semi-structural) formulas of the compounds [[aldehyde|propanal]] and [[ketone|propanone]].",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "label": "propanal",
+     "accept": [
+      "CH3-CH2-CHO",
+      "CH3CH2CHO",
+      "CH3-CH2-CH=O",
+      "C2H5-CHO",
+      "C2H5CHO",
+      "CH3CH2CH=O"
+     ]
+    },
+    {
+     "label": "propanone",
+     "accept": [
+      "CH3-CO-CH3",
+      "CH3COCH3",
+      "CH3-C(=O)-CH3",
+      "CH3C(=O)CH3",
+      "(CH3)2CO",
+      "(CH3)2C=O",
+      "CH3C(O)CH3"
+     ]
+    }
+   ],
+   "sample": "Propanal: $CH3-CH2-CHO$ · propanone: $CH3-CO-CH3$"
+  },
+  "explanation": {
+   "de": {
+    "why": "Propanal ist ein Aldehyd (–CHO am Kettenende): $CH3-CH2-CHO$. Propanon (Aceton) ist ein Keton (C=O in der Kettenmitte): $CH3-CO-CH3$. Beide haben die Summenformel $C3H6O$ → Funktionsisomere."
+   },
+   "en": {
+    "why": "Propanal is an aldehyde (–CHO at the chain end): $CH3-CH2-CHO$. Propanone (acetone) is a ketone (C=O in the middle of the chain): $CH3-CO-CH3$. Both are $C3H6O$ → functional isomers."
+   }
+  },
+  "glossary": [
+   "aldehyde",
+   "ketone"
+  ]
+ }
+]

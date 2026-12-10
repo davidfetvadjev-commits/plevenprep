@@ -1,0 +1,595 @@
+[
+ {
+  "n": "A1",
+  "stem": "The functions of connective tissue are:",
+  "options": [
+   "Storage, secretion, isolation",
+   "Protection, secretion, transport",
+   "Support, protection, storage, isolation",
+   "Contraction, transport, conductivity"
+  ],
+  "answer": "C",
+  "chapter": "B02",
+  "topic": "3",
+  "difficulty": 2
+ },
+ {
+  "n": "A2",
+  "stem": "What is the bone surface covered with?",
+  "options": [
+   "Yellow bone marrow",
+   "Red bone marrow",
+   "Periosteum",
+   "Adipose tissue"
+  ],
+  "answer": "C",
+  "chapter": "B03",
+  "topic": "5",
+  "difficulty": 1
+ },
+ {
+  "n": "A3",
+  "stem": "Epithelial tissue is characterized by each of these traits, EXCEPT that ____________.",
+  "options": [
+   "It lacks blood vessels.",
+   "It functions in secretion, absorption, and excretion.",
+   "Epithelial cells are loosely packed and have much intercellular material.",
+   "It is anchored to a basement membrane."
+  ],
+  "answer": "C",
+  "chapter": "B02",
+  "topic": "3",
+  "difficulty": 2
+ },
+ {
+  "n": "A4",
+  "stem": "What is the skeletal system?",
+  "options": [
+   "All the bones in the body.",
+   "All the muscles and tendons.",
+   "All the body's organs, both soft and hard tissue.",
+   "All the bones in the body and the tissues that connect them."
+  ],
+  "answer": "D",
+  "chapter": "B03",
+  "topic": "5",
+  "difficulty": 1
+ },
+ {
+  "n": "A5",
+  "stem": "How many bones are there in the average person's body?",
+  "options": [
+   "33",
+   "206",
+   "639",
+   "106"
+  ],
+  "answer": "B",
+  "chapter": "B03",
+  "topic": "5",
+  "difficulty": 1
+ },
+ {
+  "n": "A6",
+  "stem": "Which of the following statements is INCORRECT?",
+  "options": [
+   "Bone is where most blood cells are made.",
+   "Bone serves as a storehouse for various minerals.",
+   "Bone is a dry and non-living supporting structure.",
+   "Bone protects and supports the body and its organs."
+  ],
+  "answer": "C",
+  "chapter": "B03",
+  "topic": "5",
+  "difficulty": 2
+ },
+ {
+  "n": "A7",
+  "stem": "Besides the brain, the skull also protects:",
+  "options": [
+   "The lungs",
+   "The diaphragm",
+   "The body's cells",
+   "The sense organs"
+  ],
+  "answer": "D",
+  "chapter": "B03",
+  "topic": "5",
+  "difficulty": 1
+ },
+ {
+  "n": "A8",
+  "stem": "What makes bones so strong?",
+  "options": [
+   "Silica",
+   "Cartilage",
+   "Blood and marrow",
+   "Calcium and phosphorous"
+  ],
+  "answer": "D",
+  "chapter": "B03",
+  "topic": "5",
+  "difficulty": 1
+ },
+ {
+  "n": "A9",
+  "stem": "The tongue is covered with:",
+  "options": [
+   "Cartilage",
+   "Periosteum",
+   "Connective tissue",
+   "Epithelial tissue"
+  ],
+  "answer": "D",
+  "chapter": "B02",
+  "topic": "3",
+  "difficulty": 1
+ },
+ {
+  "n": "A10",
+  "stem": "The basic structural and functional unit of the kidneys is the:",
+  "options": [
+   "Urethra",
+   "Pelvis",
+   "Nephron",
+   "Bladder"
+  ],
+  "answer": "C",
+  "chapter": "B09",
+  "topic": "17",
+  "difficulty": 1
+ },
+ {
+  "n": "A11",
+  "stem": "Which muscle tissue is multinucleate, voluntary, and bears striations?",
+  "options": [
+   "Skeletal muscle.",
+   "Smooth muscle.",
+   "Multiunit smooth muscle.",
+   "Cardiac muscle."
+  ],
+  "answer": "A",
+  "chapter": "B02",
+  "topic": "4",
+  "difficulty": 2
+ },
+ {
+  "n": "A12",
+  "stem": "The kidney tubules are lined with _____ epithelial cells.",
+  "options": [
+   "Columnar.",
+   "Cuboidal.",
+   "Squamous.",
+   "Ciliated."
+  ],
+  "answer": "B",
+  "chapter": "B02",
+  "topic": "3",
+  "difficulty": 1
+ },
+ {
+  "n": "A13",
+  "stem": "What are the two main functions of the pancreas?",
+  "options": [
+   "The manufacture of digestive juices and the production of the hormone insulin.",
+   "The storage of bile and the production of the hormone oestrogen.",
+   "The filtering of waste products and the manufacture of immune system cells."
+  ],
+  "answer": "A",
+  "chapter": "B13",
+  "topic": "29",
+  "difficulty": 1
+ },
+ {
+  "n": "A14",
+  "stem": "How does the liver contribute to digestion?",
+  "options": [
+   "It grinds food.",
+   "It removes excess water and returns it to the bloodstream.",
+   "It processes food nutrients.",
+   "It supports digestive processes by supplying substances useful to the digestive process"
+  ],
+  "answer": "D",
+  "chapter": "B08",
+  "topic": "15",
+  "difficulty": 2
+ },
+ {
+  "n": "A15",
+  "stem": "The heart has ______ chambers.",
+  "options": [
+   "2",
+   "4",
+   "6",
+   "3"
+  ],
+  "answer": "B",
+  "chapter": "B06",
+  "topic": "11",
+  "difficulty": 1
+ },
+ {
+  "n": "A16",
+  "stem": "The thickest layer of the heart, which comprises all cardiac muscle, is the:",
+  "options": [
+   "Pericardium",
+   "Myocardium",
+   "Endocardium",
+   "Periosteum"
+  ],
+  "answer": "B",
+  "chapter": "B06",
+  "topic": "11",
+  "difficulty": 1
+ },
+ {
+  "n": "A17",
+  "stem": "The protein that makes RBCs red is:",
+  "options": [
+   "Globulin",
+   "Hemoglobin",
+   "Myoglobin",
+   "Albumin"
+  ],
+  "answer": "B",
+  "chapter": "B05",
+  "topic": "9",
+  "difficulty": 1
+ },
+ {
+  "n": "A18",
+  "stem": "A major role in secretion is played by a membrane bound organelle, called:",
+  "options": [
+   "Lysosome",
+   "Ribosome",
+   "Golgi complex",
+   "Nucleus"
+  ],
+  "answer": "C",
+  "chapter": "B20",
+  "topic": "51",
+  "difficulty": 1
+ },
+ {
+  "n": "A19",
+  "stem": "What is the central nervous system (CNS)?",
+  "options": [
+   "The brain and the spinal cord.",
+   "The brain and the heart.",
+   "The heart and the spinal cord.",
+   "The spinal cord and the lungs."
+  ],
+  "answer": "A",
+  "chapter": "B12",
+  "topic": "24",
+  "difficulty": 1
+ },
+ {
+  "n": "A20",
+  "stem": "The monomers of proteins are:",
+  "options": [
+   "Amino acids.",
+   "Nucleotides.",
+   "Nitrogen bases.",
+   "Monosaccharides."
+  ],
+  "answer": "A",
+  "chapter": "B17",
+  "topic": "40",
+  "difficulty": 1
+ },
+ {
+  "n": "A21",
+  "stem": "Which of the following statements is NOT true? Catalytic functions are characteristic of:",
+  "options": [
+   "RNA.",
+   "DNA.",
+   "Proteins.",
+   "Enzymes."
+  ],
+  "answer": "B",
+  "chapter": "B17",
+  "topic": "42",
+  "difficulty": 2
+ },
+ {
+  "n": "A22",
+  "stem": "Which of the biopolymers have all of the following biological functions: storage of genetic information, transcription of genetic information, formation of inner cell structures, catalytic functions?",
+  "options": [
+   "DNA.",
+   "RNA.",
+   "proteins.",
+   "polysaccharides."
+  ],
+  "answer": "B",
+  "chapter": "B18",
+  "topic": "44",
+  "difficulty": 2
+ },
+ {
+  "n": "A23",
+  "stem": "The quaternary structure of proteins is characterized by:",
+  "options": [
+   "The folding of polypeptide chain into a beta sheet.",
+   "The folding of polypeptide chain into a uniform spiral.",
+   "It is present only in proteins with catalytic functions.",
+   "It is built up of several polypeptide chains."
+  ],
+  "answer": "D",
+  "chapter": "B17",
+  "topic": "41",
+  "difficulty": 2
+ },
+ {
+  "n": "A24",
+  "stem": "The active transport is:",
+  "options": [
+   "Also called osmosis.",
+   "An energy-dependent process.",
+   "Directed from the higher toward the lower concentration.",
+   "Also called diffusion."
+  ],
+  "answer": "B",
+  "chapter": "B20",
+  "topic": "49",
+  "difficulty": 2
+ },
+ {
+  "n": "A25",
+  "stem": "Ribosomes:",
+  "options": [
+   "Are only found in prokaryotic cells.",
+   "Can be free or bonded to the endoplasmic reticulum.",
+   "Are synthesized in the nucleus of prokaryotic cells.",
+   "Are only found in eukaryotic cells."
+  ],
+  "answer": "B",
+  "chapter": "B20",
+  "topic": "50",
+  "difficulty": 2
+ },
+ {
+  "n": "A26",
+  "stem": "Main function of Golgi complex is:",
+  "options": [
+   "The synthesis of proteins and lipids.",
+   "Formation of ribosomes.",
+   "Packing of secretions.",
+   "Synthesis of sugars and proteins."
+  ],
+  "answer": "C",
+  "chapter": "B20",
+  "topic": "51",
+  "difficulty": 1
+ },
+ {
+  "n": "A27",
+  "stem": "Secretory vesicles are formed by:",
+  "options": [
+   "The Golgi complex.",
+   "The lysosomes.",
+   "The mitochondria.",
+   "Nucleus."
+  ],
+  "answer": "A",
+  "chapter": "B20",
+  "topic": "51",
+  "difficulty": 1
+ },
+ {
+  "n": "A28",
+  "stem": "Which of the following characteristics are common for both mitochondria and chloroplasts?",
+  "options": [
+   "They are found in all organisms.",
+   "The synthesis of ATP in electron-carrying chains takes place within them.",
+   "They use equal energy sources for ATP synthesis.",
+   "They contain DNA."
+  ],
+  "answer": "D",
+  "chapter": "B15",
+  "topic": "48",
+  "difficulty": 2
+ },
+ {
+  "n": "A29",
+  "stem": "Which of the following structures is common for both plant and animal cells?",
+  "options": [
+   "Mitochondria.",
+   "Cell wall.",
+   "Chloroplast.",
+   "Glycocalyx."
+  ],
+  "answer": "A",
+  "chapter": "B15",
+  "topic": "48",
+  "difficulty": 2
+ },
+ {
+  "n": "A30",
+  "stem": "Bacteria:",
+  "options": [
+   "Are only unicellular.",
+   "Have nuclei.",
+   "Are eukaryotic organisms.",
+   "Obtain energy only through the breaking down of substances in the absence of oxygen."
+  ],
+  "answer": "A",
+  "chapter": "B15",
+  "topic": "47",
+  "difficulty": 2
+ },
+ {
+  "n": "A31",
+  "stem": "The biocatalysts are:",
+  "options": [
+   "Substances of sugar nature.",
+   "Deoxyribonucleic acids.",
+   "Specific.",
+   "Nonspecific."
+  ],
+  "answer": "C",
+  "chapter": "B17",
+  "topic": "42",
+  "difficulty": 2
+ },
+ {
+  "n": "A32",
+  "stem": "DNA replication results in:",
+  "options": [
+   "2 completely new DNA molecules.",
+   "1 new DNA molecule, 1 old DNA molecule is conserved.",
+   "2 DNA molecules that each contains a strand of the original.",
+   "1 new RNA molecule"
+  ],
+  "answer": "C",
+  "chapter": "B22",
+  "topic": "60",
+  "difficulty": 2
+ },
+ {
+  "n": "A33",
+  "stem": "Catabolic processes:",
+  "options": [
+   "Are reduction processes.",
+   "Are dissimilative processes.",
+   "Cause biosynthesis of macromolecules."
+  ],
+  "answer": "B",
+  "chapter": "B21",
+  "topic": "57",
+  "difficulty": 2
+ },
+ {
+  "n": "A34",
+  "stem": "Which of the following compounds are end products in the Krebs cycle and the respiratory chain?",
+  "options": [
+   "Carbon dioxide, water and ATP.",
+   "Oxalic acid.",
+   "Citric acid.",
+   "Pyruvic acid."
+  ],
+  "answer": "A",
+  "chapter": "B21",
+  "topic": "58",
+  "difficulty": 2
+ },
+ {
+  "n": "A35",
+  "stem": "Coenzyme A is:",
+  "options": [
+   "A protein.",
+   "A strong reducer.",
+   "A compound that participates in the biosynthesis of proteins.",
+   "A key intermediate metabolite."
+  ],
+  "answer": "D",
+  "chapter": "B21",
+  "topic": "56",
+  "difficulty": 2
+ },
+ {
+  "n": "A36",
+  "stem": "A dominant gene usually shows itself over a:",
+  "options": [
+   "Homozygous gene.",
+   "Heterozygous gene.",
+   "Recessive gene.",
+   "Sex-linked trait."
+  ],
+  "answer": "C",
+  "chapter": "B24",
+  "topic": "66",
+  "difficulty": 1
+ },
+ {
+  "n": "A37",
+  "stem": "Oxidative phosphorylation is a process in which:",
+  "options": [
+   "Organic compounds are synthesized",
+   "Energy is temporarily stored in a usable form",
+   "Metabolites are transported",
+   "Alleles are assorted"
+  ],
+  "answer": "B",
+  "chapter": "B21",
+  "topic": "59",
+  "difficulty": 2
+ },
+ {
+  "n": "A38",
+  "stem": "Autotrophs are:",
+  "options": [
+   "Organisms that are able to synthesize organic compounds with the aid of solar energy",
+   "Heterozygous individuals",
+   "Organisms that synthesize organic compounds with the aid of energy obtained from catabolic processes",
+   "Organisms that live and grow in the absence of molecular oxygen"
+  ],
+  "answer": "A",
+  "chapter": "B21",
+  "topic": "57",
+  "difficulty": 2
+ },
+ {
+  "n": "A39",
+  "stem": "An allele is:",
+  "options": [
+   "A phenotype",
+   "A homozygous genotype",
+   "A heterozygous genotype",
+   "One of several possible forms of a gene"
+  ],
+  "answer": "D",
+  "chapter": "B24",
+  "topic": "66",
+  "difficulty": 1
+ },
+ {
+  "n": "A40",
+  "stem": "Mitosis consists of the following phases in a specific order:",
+  "options": [
+   "Interphase, prophase, metaphase, anaphase",
+   "Interphase, prophase, metaphase, telophase",
+   "Prophase I, prophase II, metaphase, anaphase",
+   "Prophase, metaphase, anaphase, telophase"
+  ],
+  "answer": "D",
+  "chapter": "B23",
+  "topic": "64",
+  "difficulty": 1
+ },
+ {
+  "n": "B1",
+  "stem": "What are the two properties of nerve tissue?",
+  "chapter": "B02",
+  "topic": "4",
+  "difficulty": 2
+ },
+ {
+  "n": "B2",
+  "stem": "What are the organs that secrete hormones called?",
+  "chapter": "B13",
+  "topic": "28",
+  "difficulty": 1
+ },
+ {
+  "n": "B3",
+  "stem": "Name the molecules that build the organelles participating in protein synthesis and are not proteins.",
+  "chapter": "B18",
+  "topic": "44",
+  "difficulty": 2
+ },
+ {
+  "n": "B4",
+  "stem": "What is the name of the metabolic pathway of digestion of glucose in the cell?",
+  "chapter": "B21",
+  "topic": "56",
+  "difficulty": 1
+ },
+ {
+  "n": "B5",
+  "stem": "Round seeds are dominant to wrinkled seeds. What is the phenotype for a heterozygous offspring?",
+  "chapter": "B24",
+  "topic": "66",
+  "difficulty": 2
+ }
+]

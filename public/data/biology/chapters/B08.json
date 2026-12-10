@@ -1,0 +1,234 @@
+[
+ {
+  "id": "bio-t2-a24",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B08",
+  "syllabusTopic": "16",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A24"
+  },
+  "stem": "Carbohydrates are broken down into simple sugars by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Polymerases"
+   },
+   {
+    "id": "B",
+    "text": "[[amylase|Amylases]]"
+   },
+   {
+    "id": "C",
+    "text": "[[protease|Proteases]]"
+   },
+   {
+    "id": "D",
+    "text": "[[lipase|Lipases]]"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[amylase|Amylasen]] (in Speichel und Pankreassaft) spalten Stärke und Glykogen in kleinere Zucker (Maltose → Glucose).",
+    "wrong": {
+     "A": "Polymerasen **bauen** Nukleinsäuren auf.",
+     "C": "Proteasen spalten Proteine.",
+     "D": "Lipasen spalten Fette."
+    }
+   },
+   "en": {
+    "why": "[[amylase|Amylases]] (in saliva and pancreatic juice) break starch and glycogen down into smaller sugars (maltose → glucose).",
+    "wrong": {
+     "A": "Polymerases **build** nucleic acids.",
+     "C": "Proteases split proteins.",
+     "D": "Lipases split fats."
+    }
+   }
+  },
+  "glossary": [
+   "amylase",
+   "lipase",
+   "protease"
+  ]
+ },
+ {
+  "id": "bio-t3-a14",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B08",
+  "syllabusTopic": "15",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A14"
+  },
+  "stem": "How does the [[liver|liver]] contribute to digestion?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It grinds food."
+   },
+   {
+    "id": "B",
+    "text": "It removes excess water and returns it to the bloodstream."
+   },
+   {
+    "id": "C",
+    "text": "It processes food nutrients."
+   },
+   {
+    "id": "D",
+    "text": "It supports digestive processes by supplying substances useful to the digestive process"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[liver|Leber]] unterstützt die Verdauung, indem sie [[bile|Galle]] bildet. Die Gallensäuren emulgieren Fette, damit Lipasen sie spalten können.",
+    "wrong": {
+     "A": "Zerkleinern erledigen Zähne und Magenmuskulatur.",
+     "B": "Wasser wird v. a. im Dickdarm rückresorbiert.",
+     "C": "Die Leber verarbeitet zwar resorbierte Nährstoffe (Stoffwechsel) – der Beitrag **zur Verdauung** ist aber die Galle."
+    }
+   },
+   "en": {
+    "why": "The [[liver]] supports digestion by producing [[bile]]: bile acids emulsify fats so that lipases can digest them.",
+    "wrong": {
+     "A": "Grinding is done by teeth and stomach muscles.",
+     "B": "Water is reabsorbed mainly in the large intestine.",
+     "C": "The liver does process absorbed nutrients (metabolism) – but its contribution **to digestion** is bile."
+    }
+   }
+  },
+  "glossary": [
+   "bile",
+   "liver"
+  ]
+ },
+ {
+  "id": "bio-t4-a13",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B08",
+  "syllabusTopic": "14",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A13"
+  },
+  "stem": "Which is the first digestive juice secreted in the [[digestive-tract|alimentary canal]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hydrochloric acid"
+   },
+   {
+    "id": "B",
+    "text": "[[saliva|Saliva]]"
+   },
+   {
+    "id": "C",
+    "text": "Pancreatic digestive juice"
+   },
+   {
+    "id": "D",
+    "text": "[[bile|Bile]]"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Der [[saliva|Speichel]] ist der erste Verdauungssaft: Er wirkt schon im Mund und enthält Amylase (Stärkeabbau).",
+    "wrong": {
+     "A": "Salzsäure kommt erst im Magen hinzu.",
+     "C": "Pankreassaft wirkt im Dünndarm.",
+     "D": "Galle gelangt erst in den Zwölffingerdarm."
+    }
+   },
+   "en": {
+    "why": "[[saliva|Saliva]] is the first digestive juice: it acts in the mouth and contains amylase (starch digestion).",
+    "wrong": {
+     "A": "Hydrochloric acid is added only in the stomach.",
+     "C": "Pancreatic juice acts in the small intestine.",
+     "D": "Bile enters only in the duodenum."
+    }
+   }
+  },
+  "glossary": [
+   "bile",
+   "digestive-tract",
+   "saliva"
+  ]
+ },
+ {
+  "id": "bio-t4-a28",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B08",
+  "syllabusTopic": "15",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A28"
+  },
+  "stem": "Which substance breaks down the [[peptide-bond|bonds between amino acids]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[amylase|Amylase]]"
+   },
+   {
+    "id": "B",
+    "text": "[[pepsin|Pepsin]]"
+   },
+   {
+    "id": "C",
+    "text": "[[lipase|Lipase]]"
+   },
+   {
+    "id": "D",
+    "text": "All of the above"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[pepsin|Pepsin]] (Magen) ist eine Protease und spaltet [[peptide-bond|Peptidbindungen]] zwischen Aminosäuren.",
+    "wrong": {
+     "A": "Amylase spaltet Stärke.",
+     "C": "Lipase spaltet Fette (Esterbindungen).",
+     "D": "Nicht alle – nur Pepsin spaltet Peptidbindungen."
+    }
+   },
+   "en": {
+    "why": "[[pepsin|Pepsin]] (stomach) is a protease and cleaves [[peptide-bond|peptide bonds]] between amino acids.",
+    "wrong": {
+     "A": "Amylase digests starch.",
+     "C": "Lipase digests fats (ester bonds).",
+     "D": "Not all – only pepsin cleaves peptide bonds."
+    }
+   }
+  },
+  "glossary": [
+   "amylase",
+   "lipase",
+   "pepsin",
+   "peptide-bond"
+  ]
+ }
+]

@@ -1,0 +1,228 @@
+[
+ {
+  "id": "chem-t1-a05",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "C05",
+  "syllabusTopic": "I.5",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A5"
+  },
+  "stem": "Which element is most likely to form a [[covalent-bond|covalent compound]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "cesium"
+   },
+   {
+    "id": "B",
+    "text": "carbon"
+   },
+   {
+    "id": "C",
+    "text": "magnesium"
+   },
+   {
+    "id": "D",
+    "text": "sodium"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Kohlenstoff ist ein Nichtmetall mit 4 Valenzelektronen und mittlerer Elektronegativität (2,5). Er erreicht das Oktett durch **gemeinsame Elektronenpaare** – also [[covalent-bond|kovalente Bindungen]].",
+    "wrong": {
+     "A": "Caesium ist ein sehr unedles Alkalimetall und bildet Ionenverbindungen ($Cs^+$).",
+     "C": "Magnesium gibt 2 Elektronen ab und bildet Ionenverbindungen ($Mg^2+$).",
+     "D": "Natrium gibt 1 Elektron ab und bildet Ionenverbindungen ($Na^+$)."
+    }
+   },
+   "en": {
+    "why": "Carbon is a non-metal with 4 valence electrons and medium electronegativity (2.5). It completes its octet by **sharing electron pairs** – i.e. [[covalent-bond|covalent bonds]].",
+    "wrong": {
+     "A": "Caesium is a very reactive alkali metal and forms ionic compounds ($Cs^+$).",
+     "C": "Magnesium loses 2 electrons and forms ionic compounds ($Mg^2+$).",
+     "D": "Sodium loses 1 electron and forms ionic compounds ($Na^+$)."
+    }
+   }
+  },
+  "glossary": [
+   "covalent-bond"
+  ]
+ },
+ {
+  "id": "chem-t1-a06",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "C05",
+  "syllabusTopic": "I.5",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A6"
+  },
+  "stem": "Which molecule is [[polarity|non-polar]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "$CH4$"
+   },
+   {
+    "id": "B",
+    "text": "$PCl3$"
+   },
+   {
+    "id": "C",
+    "text": "$H2S$"
+   },
+   {
+    "id": "D",
+    "text": "$H2O$"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "$CH4$ ist tetraedrisch und völlig symmetrisch: Die schwachen Bindungsdipole heben sich auf → **unpolares** Molekül (Dipolmoment 0, [[polarity|Polarität]]).",
+    "wrong": {
+     "B": "$PCl3$ ist trigonal-pyramidal (freies Elektronenpaar am P) → Dipole heben sich nicht auf → polar.",
+     "C": "$H2S$ ist gewinkelt → polar.",
+     "D": "$H2O$ ist gewinkelt (104,5°) mit stark polaren O–H-Bindungen → deutlich polar."
+    }
+   },
+   "en": {
+    "why": "$CH4$ is tetrahedral and fully symmetrical: the weak bond dipoles cancel → **non-polar** molecule (dipole moment 0, [[polarity]]).",
+    "wrong": {
+     "B": "$PCl3$ is trigonal pyramidal (lone pair on P) → dipoles do not cancel → polar.",
+     "C": "$H2S$ is bent → polar.",
+     "D": "$H2O$ is bent (104.5°) with strongly polar O–H bonds → clearly polar."
+    }
+   }
+  },
+  "glossary": [
+   "dipole-moment",
+   "polarity"
+  ]
+ },
+ {
+  "id": "chem-t1-a07",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "C05",
+  "syllabusTopic": "I.5",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A7"
+  },
+  "stem": "How does calcium obey the [[octet-rule|octet rule]] when reacting to form compounds?",
+  "options": [
+   {
+    "id": "A",
+    "text": "it gains electrons"
+   },
+   {
+    "id": "B",
+    "text": "it gives up electrons"
+   },
+   {
+    "id": "C",
+    "text": "it does not change its number of electrons"
+   },
+   {
+    "id": "D",
+    "text": "calcium does not obey the octet rule"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Calcium (Gruppe 2) hat 2 Valenzelektronen. Es **gibt beide ab** und wird zu $Ca^2+$ mit der Edelgaskonfiguration von Argon ([[octet-rule|Oktettregel]]).",
+    "wrong": {
+     "A": "Metalle nehmen keine Elektronen auf; Elektronen aufnehmen tun Nichtmetalle (z. B. Cl → $Cl^-$).",
+     "C": "Die Elektronenzahl ändert sich: aus Ca wird $Ca^2+$.",
+     "D": "Calcium erreicht durch die Abgabe von 2 Elektronen ein Oktett."
+    }
+   },
+   "en": {
+    "why": "Calcium (group 2) has 2 valence electrons. It **gives up both** and becomes $Ca^2+$ with the noble-gas configuration of argon ([[octet-rule|octet rule]]).",
+    "wrong": {
+     "A": "Metals do not gain electrons; non-metals do (e.g. Cl → $Cl^-$).",
+     "C": "The number of electrons changes: Ca becomes $Ca^2+$.",
+     "D": "Calcium does reach an octet by losing 2 electrons."
+    }
+   }
+  },
+  "glossary": [
+   "octet-rule"
+  ]
+ },
+ {
+  "id": "chem-t1-a09",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "C05",
+  "syllabusTopic": "I.5",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A9"
+  },
+  "stem": "[[hydrogen-bond|Hydrogen bonding]] occurs in molecules when:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a hydrogen atom forms a covalent bond with one other atom"
+   },
+   {
+    "id": "B",
+    "text": "a hydrogen atom forms covalent bonds with more than one atom"
+   },
+   {
+    "id": "C",
+    "text": "a hydrogen atom bonded to a small [[electronegativity|electronegative atom]] is attracted to an electron pair on an electronegative atom of an adjacent molecule"
+   },
+   {
+    "id": "D",
+    "text": "a hydrogen atom forms an ionic bond with one other atom"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Eine [[hydrogen-bond|Wasserstoffbrücke]] entsteht, wenn ein H-Atom an ein kleines, stark [[electronegativity|elektronegatives]] Atom (F, O, N) gebunden ist und vom freien Elektronenpaar eines elektronegativen Atoms eines **Nachbarmoleküls** angezogen wird.",
+    "wrong": {
+     "A": "Das beschreibt eine gewöhnliche kovalente Bindung des H-Atoms.",
+     "B": "H bildet normalerweise nur **eine** kovalente Bindung; eine H-Brücke ist eine zusätzliche, schwache Anziehung.",
+     "D": "Eine H-Brücke ist keine Ionenbindung."
+    }
+   },
+   "en": {
+    "why": "A [[hydrogen-bond|hydrogen bond]] forms when an H atom bonded to a small, highly [[electronegativity|electronegative]] atom (F, O, N) is attracted to a lone pair on an electronegative atom of an **adjacent molecule**.",
+    "wrong": {
+     "A": "This describes an ordinary covalent bond of hydrogen.",
+     "B": "H normally forms only **one** covalent bond; a hydrogen bond is an additional weak attraction.",
+     "D": "A hydrogen bond is not an ionic bond."
+    }
+   }
+  },
+  "glossary": [
+   "electronegativity",
+   "hydrogen-bond"
+  ]
+ }
+]

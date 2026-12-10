@@ -1,0 +1,110 @@
+[
+ {
+  "id": "chem-t1-a30",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "O08",
+  "syllabusTopic": "II.14",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A30"
+  },
+  "stem": "Which compound can be [[esterification|esterified]] with acetic acid?",
+  "options": [
+   {
+    "id": "A",
+    "text": "$C2H5OH$"
+   },
+   {
+    "id": "B",
+    "text": "$C3H7Br$"
+   },
+   {
+    "id": "C",
+    "text": "$CH3COCH3$"
+   },
+   {
+    "id": "D",
+    "text": "$CH3CHO$"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[esterification|Veresterung]] = Carbonsäure + **Alkohol** → Ester + Wasser. Nur $C2H5OH$ ist ein Alkohol: $CH3COOH + C2H5OH <=> CH3COOC2H5 + H2O$ (Ethylacetat).",
+    "wrong": {
+     "B": "$C3H7Br$ ist ein Halogenalkan ohne OH-Gruppe.",
+     "C": "$CH3COCH3$ ist ein Keton ohne OH-Gruppe.",
+     "D": "$CH3CHO$ ist ein Aldehyd ohne OH-Gruppe."
+    }
+   },
+   "en": {
+    "why": "[[esterification|Esterification]] = carboxylic acid + **alcohol** → ester + water. Only $C2H5OH$ is an alcohol: $CH3COOH + C2H5OH <=> CH3COOC2H5 + H2O$ (ethyl acetate).",
+    "wrong": {
+     "B": "$C3H7Br$ is a haloalkane without an OH group.",
+     "C": "$CH3COCH3$ is a ketone without an OH group.",
+     "D": "$CH3CHO$ is an aldehyde without an OH group."
+    }
+   }
+  },
+  "glossary": [
+   "esterification"
+  ]
+ },
+ {
+  "id": "chem-t1-b04",
+  "subject": "chemistry",
+  "part": "B",
+  "type": "short",
+  "chapter": "O08",
+  "syllabusTopic": "II.14",
+  "difficulty": 3,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "B4"
+  },
+  "stem": "Complete the following equation and [[esterification|name the products]] of the reaction: $CH3-CH2-COOH + CH3-OH <=>$",
+  "shuffle": false,
+  "short": {
+   "mode": "self",
+   "fields": [
+    {
+     "keywords": [
+      [
+       "CH3CH2COOCH3",
+       "CH3-CH2-COO-CH3",
+       "CH3CH2COOCH3",
+       "C2H5COOCH3"
+      ],
+      [
+       "methyl propanoate",
+       "methyl propionate",
+       "methylpropanoate"
+      ],
+      [
+       "H2O",
+       "water"
+      ]
+     ]
+    }
+   ],
+   "sample": "$CH3-CH2-COOH + CH3-OH <=> CH3-CH2-COO-CH3 + H2O$ – products: methyl propanoate (an ester) and water"
+  },
+  "explanation": {
+   "de": {
+    "why": "[[esterification|Veresterung]]: Carbonsäure + Alkohol ⇄ Ester + Wasser (säurekatalysiert, umkehrbar). Aus Propansäure und Methanol entstehen **Methylpropanoat** $CH3-CH2-COO-CH3$ und **Wasser**."
+   },
+   "en": {
+    "why": "[[esterification|Esterification]]: carboxylic acid + alcohol ⇄ ester + water (acid-catalysed, reversible). Propanoic acid and methanol give **methyl propanoate** $CH3-CH2-COO-CH3$ and **water**."
+   }
+  },
+  "glossary": [
+   "esterification"
+  ]
+ }
+]

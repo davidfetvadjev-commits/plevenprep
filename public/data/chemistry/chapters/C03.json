@@ -1,0 +1,58 @@
+[
+ {
+  "id": "chem-t1-a21",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "C03",
+  "syllabusTopic": "I.3",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A21"
+  },
+  "stem": "Which are the four [[biogenic-elements|most abundant elements in the human body]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "H, C, N, O"
+   },
+   {
+    "id": "B",
+    "text": "H, C, O, Fe"
+   },
+   {
+    "id": "C",
+    "text": "C, O, P, S"
+   },
+   {
+    "id": "D",
+    "text": "N, O, P, Ca"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "O, C, H und N machen zusammen etwa 96 % der Körpermasse aus ([[biogenic-elements|Makroelemente]] der Biomoleküle).",
+    "wrong": {
+     "B": "Eisen ist ein Spurenelement (≈ 4 g im ganzen Körper).",
+     "C": "P und S sind wichtig, aber deutlich seltener als H und N.",
+     "D": "Ohne C und H kann es nicht stimmen; Ca und P sind vor allem in Knochen."
+    }
+   },
+   "en": {
+    "why": "O, C, H and N together make up about 96% of body mass (the [[biogenic-elements|major elements]] of biomolecules).",
+    "wrong": {
+     "B": "Iron is a trace element (≈ 4 g in the whole body).",
+     "C": "P and S are important but much less abundant than H and N.",
+     "D": "It cannot be right without C and H; Ca and P are mainly in bone."
+    }
+   }
+  },
+  "glossary": [
+   "biogenic-elements"
+  ]
+ }
+]

@@ -1,0 +1,193 @@
+[
+ {
+  "id": "chem-t1-a27",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "O03",
+  "syllabusTopic": "II.4",
+  "difficulty": 3,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A27"
+  },
+  "stem": "What is the predicted product of [[electrophilic-addition|addition of HCl]] to the benzene derivative according to the reaction shown?",
+  "options": [
+   {
+    "id": "A",
+    "text": "{{mol:a27-1-chloro-3-phenylpropane}}"
+   },
+   {
+    "id": "B",
+    "text": "{{mol:a27-ring-adduct-1}}"
+   },
+   {
+    "id": "C",
+    "text": "{{mol:a27-ring-adduct-2}}"
+   },
+   {
+    "id": "D",
+    "text": "{{mol:a27-2-chloro-1-phenylpropane}}"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "media": {
+   "scheme": "scheme-t1-a27"
+  },
+  "explanation": {
+   "de": {
+    "why": "HCl addiert an die C=C-Doppelbindung der Seitenkette ([[electrophilic-addition|elektrophile Addition]]). Nach der [[markovnikov-rule|Markownikow-Regel]] geht H an das C mit mehr H-Atomen (endständiges $CH2$), Cl an das mittlere C → $C6H5-CH2-CHCl-CH3$ (2-Chlor-1-phenylpropan).",
+    "wrong": {
+     "A": "Cl am endständigen C wäre das Anti-Markownikow-Produkt.",
+     "B": "Der Benzolring ist aromatisch stabilisiert und addiert kein HCl; HCl greift die Seitenketten-Doppelbindung an.",
+     "C": "Auch hier wäre HCl an den aromatischen Ring addiert – das geschieht nicht."
+    }
+   },
+   "en": {
+    "why": "HCl adds to the C=C double bond of the side chain ([[electrophilic-addition|electrophilic addition]]). By [[markovnikov-rule|Markovnikov’s rule]], H goes to the carbon with more H atoms (terminal $CH2$) and Cl to the middle carbon → $C6H5-CH2-CHCl-CH3$ (2-chloro-1-phenylpropane).",
+    "wrong": {
+     "A": "Cl on the terminal carbon would be the anti-Markovnikov product.",
+     "B": "The benzene ring is stabilised by aromaticity and does not add HCl; HCl attacks the side-chain double bond.",
+     "C": "This also shows HCl added to the aromatic ring – that does not happen."
+    }
+   }
+  },
+  "glossary": [
+   "aromaticity",
+   "electrophilic-addition",
+   "markovnikov-rule"
+  ]
+ },
+ {
+  "id": "chem-t1-a31",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc-combination",
+  "chapter": "O03",
+  "syllabusTopic": "II.4",
+  "difficulty": 3,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A31"
+  },
+  "stem": "For which of the isomers shown is [[cis-trans-isomerism|cis-trans isomerism]] possible?",
+  "statements": [
+   {
+    "label": "A",
+    "text": "1-hexene"
+   },
+   {
+    "label": "B",
+    "text": "2-methyl-2-pentene"
+   },
+   {
+    "label": "C",
+    "text": "3-hexene"
+   },
+   {
+    "label": "D",
+    "text": "4-methyl-1-pentene"
+   }
+  ],
+  "options": [
+   {
+    "id": "A",
+    "text": "A, B and C"
+   },
+   {
+    "id": "B",
+    "text": "C only"
+   },
+   {
+    "id": "C",
+    "text": "B only"
+   },
+   {
+    "id": "D",
+    "text": "B and D"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[cis-trans-isomerism|Cis-trans-Isomerie]] erfordert, dass **jedes** C-Atom der Doppelbindung zwei **verschiedene** Substituenten trägt. Nur 3-Hexen ($CH3CH2-CH=CH-CH2CH3$, je H und Ethyl) erfüllt das → **nur C**.",
+    "wrong": {
+     "A": "1-Hexen (C1 trägt 2 H) und 2-Methyl-2-penten (C2 trägt 2 $CH3$) haben keine cis-trans-Isomere.",
+     "C": "2-Methyl-2-penten: C2 trägt zwei gleiche $CH3$-Gruppen → keine cis-trans-Isomerie.",
+     "D": "Weder 2-Methyl-2-penten noch 4-Methyl-1-penten (endständige Doppelbindung, =$CH2$) zeigen cis-trans-Isomerie."
+    }
+   },
+   "en": {
+    "why": "[[cis-trans-isomerism|Cis-trans isomerism]] requires **each** carbon of the double bond to carry two **different** groups. Only 3-hexene ($CH3CH2-CH=CH-CH2CH3$, H and ethyl on each) qualifies → **C only**.",
+    "wrong": {
+     "A": "1-Hexene (C1 carries 2 H) and 2-methyl-2-pentene (C2 carries 2 $CH3$) have no cis-trans isomers.",
+     "C": "2-Methyl-2-pentene: C2 carries two identical $CH3$ groups → no cis-trans isomerism.",
+     "D": "Neither 2-methyl-2-pentene nor 4-methyl-1-pentene (terminal double bond, =$CH2$) shows cis-trans isomerism."
+    }
+   }
+  },
+  "glossary": [
+   "cis-trans-isomerism"
+  ]
+ },
+ {
+  "id": "chem-t1-a33",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "O03",
+  "syllabusTopic": "II.4",
+  "difficulty": 3,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A33"
+  },
+  "stem": "How many [[structural-isomer|structural isomers]] are possible for the alkene $C4H8$?",
+  "options": [
+   {
+    "id": "A",
+    "text": "two"
+   },
+   {
+    "id": "B",
+    "text": "three"
+   },
+   {
+    "id": "C",
+    "text": "four"
+   },
+   {
+    "id": "D",
+    "text": "five"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Alkene $C4H8$: **1-Buten**, **2-Buten** und **2-Methylpropen** → 3 [[structural-isomer|Strukturisomere]]. (cis-/trans-2-Buten sind Stereoisomere und zählen hier nicht extra.)",
+    "wrong": {
+     "A": "Zu wenig – das verzweigte 2-Methylpropen fehlt meist.",
+     "C": "Vier ergibt sich nur, wenn man cis- und trans-2-Buten getrennt zählt – das sind Stereo-, keine Strukturisomere.",
+     "D": "Fünf würde Cycloalkane (Cyclobutan, Methylcyclopropan) mitzählen; das sind keine Alkene."
+    }
+   },
+   "en": {
+    "why": "Alkenes $C4H8$: **1-butene**, **2-butene** and **2-methylpropene** → 3 [[structural-isomer|structural isomers]]. (cis-/trans-2-butene are stereoisomers and are not counted separately here.)",
+    "wrong": {
+     "A": "Too few – usually the branched 2-methylpropene is forgotten.",
+     "C": "Four only results if cis- and trans-2-butene are counted separately – they are stereoisomers, not structural isomers.",
+     "D": "Five would include cycloalkanes (cyclobutane, methylcyclopropane), which are not alkenes."
+    }
+   }
+  },
+  "glossary": [
+   "structural-isomer"
+  ]
+ }
+]

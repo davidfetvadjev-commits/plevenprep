@@ -1,0 +1,1165 @@
+[
+ {
+  "id": "bio-t1-a23",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B20",
+  "syllabusTopic": "52",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A23",
+   "variantGroup": "bio-t1-a23"
+  },
+  "stem": "What substance is stored in the [[nucleus|nucleus]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[dna|DNA]]."
+   },
+   {
+    "id": "B",
+    "text": "ATP."
+   },
+   {
+    "id": "C",
+    "text": "Enzymes."
+   },
+   {
+    "id": "D",
+    "text": "Protein."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Im [[nucleus|Zellkern]] liegt die Erbinformation als [[dna|DNA]] (in Chromosomen verpackt).",
+    "wrong": {
+     "B": "ATP entsteht v. a. in Mitochondrien und wird nicht gespeichert, sondern laufend verbraucht.",
+     "C": "Enzyme arbeiten überall in der Zelle; der Kern ist kein Enzymspeicher.",
+     "D": "Proteine werden an Ribosomen im Zytoplasma gebildet."
+    }
+   },
+   "en": {
+    "why": "The [[nucleus]] stores the genetic information as [[dna|DNA]] (packed into chromosomes).",
+    "wrong": {
+     "B": "ATP is made mainly in mitochondria and is used up continuously, not stored.",
+     "C": "Enzymes work throughout the cell; the nucleus is not an enzyme store.",
+     "D": "Proteins are made on ribosomes in the cytoplasm."
+    }
+   }
+  },
+  "glossary": [
+   "dna",
+   "nucleus"
+  ]
+ },
+ {
+  "id": "bio-t1-a24",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B20",
+  "syllabusTopic": "49",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A24"
+  },
+  "stem": "In what solution is the concentration of dissolved substances outside the cell higher than the concentration inside the cell?",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[hypotonic|Hypotonic solution]]."
+   },
+   {
+    "id": "B",
+    "text": "[[isotonic|Isotonic solution]]."
+   },
+   {
+    "id": "C",
+    "text": "[[hypertonic|Hypertonic solution]]."
+   },
+   {
+    "id": "D",
+    "text": "[[osmosis|Osmosis]]."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[hypertonic|Hypertonisch]] = außen höhere Konzentration gelöster Stoffe als innen. Wasser strömt dann durch [[osmosis|Osmose]] aus der Zelle, sie schrumpft.",
+    "wrong": {
+     "A": "Hypotonisch = außen **niedriger** konzentriert.",
+     "B": "Isotonisch = gleiche Konzentration innen und außen.",
+     "D": "Osmose ist ein Vorgang, keine Lösung."
+    }
+   },
+   "en": {
+    "why": "[[hypertonic|Hypertonic]] = higher concentration of solutes outside than inside; water then leaves the cell by [[osmosis]] and the cell shrinks.",
+    "wrong": {
+     "A": "Hypotonic = **lower** concentration outside.",
+     "B": "Isotonic = equal concentration inside and outside.",
+     "D": "Osmosis is a process, not a solution."
+    }
+   }
+  },
+  "glossary": [
+   "hypertonic",
+   "hypotonic",
+   "isotonic",
+   "osmosis"
+  ]
+ },
+ {
+  "id": "bio-t1-a25",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B20",
+  "syllabusTopic": "54",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A25"
+  },
+  "stem": "Which structure is a thin, flexible barrier around a cell?",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[plasma-membrane|Plasma membrane]]."
+   },
+   {
+    "id": "B",
+    "text": "[[cell-wall|Cell wall]]."
+   },
+   {
+    "id": "C",
+    "text": "Cell envelope."
+   },
+   {
+    "id": "D",
+    "text": "[[cytoplasm|Cytoplasm]]."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[plasma-membrane|Plasmamembran]] (Zellmembran) ist eine dünne, flexible Lipiddoppelschicht, die jede Zelle umgibt und den Stoffaustausch kontrolliert.",
+    "wrong": {
+     "B": "Die Zellwand (Pflanzen, Bakterien, Pilze) ist dick und starr, nicht flexibel.",
+     "C": "Die „Zellhülle“ (Bakterien) umfasst Membran und Wand – keine dünne, flexible Barriere.",
+     "D": "Zytoplasma ist der Zellinhalt, keine Grenze."
+    }
+   },
+   "en": {
+    "why": "The [[plasma-membrane|plasma (cell) membrane]] is a thin, flexible lipid bilayer that surrounds every cell and controls exchange of substances.",
+    "wrong": {
+     "B": "The cell wall (plants, bacteria, fungi) is thick and rigid, not flexible.",
+     "C": "The bacterial “cell envelope” includes membrane and wall – not a thin flexible barrier.",
+     "D": "Cytoplasm is the cell contents, not a boundary."
+    }
+   }
+  },
+  "glossary": [
+   "cell-wall",
+   "cytoplasm",
+   "plasma-membrane"
+  ]
+ },
+ {
+  "id": "bio-t1-a28",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B20",
+  "syllabusTopic": "50",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A28",
+   "variantGroup": "bio-t1-a28"
+  },
+  "stem": "[[ribosome|Ribosomes]]:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Are synthesized in the nucleus of prokaryotic cells"
+   },
+   {
+    "id": "B",
+    "text": "Are only found in prokaryotic cells"
+   },
+   {
+    "id": "C",
+    "text": "Can be free or bonded to the [[rough-er|endoplasmic reticulum]]"
+   },
+   {
+    "id": "D",
+    "text": "Are only found in eukaryotic cells"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[ribosome|Ribosomen]] kommen frei im Zytoplasma vor oder sitzen am [[rough-er|rauen ER]]. Freie Ribosomen bilden Proteine für das Zytosol, ER-gebundene Proteine für Membranen und Export.",
+    "wrong": {
+     "A": "Prokaryoten haben gar keinen Zellkern; bei Eukaryoten entstehen Ribosomen-Untereinheiten im Nukleolus.",
+     "B": "Ribosomen kommen in allen Zellen vor.",
+     "D": "Auch Prokaryoten haben Ribosomen (70S)."
+    }
+   },
+   "en": {
+    "why": "[[ribosome|Ribosomes]] occur free in the cytoplasm or bound to the [[rough-er|rough ER]]. Free ribosomes make cytosolic proteins, ER-bound ones make proteins for membranes and export.",
+    "wrong": {
+     "A": "Prokaryotes have no nucleus at all; in eukaryotes, ribosomal subunits are made in the nucleolus.",
+     "B": "Ribosomes occur in all cells.",
+     "D": "Prokaryotes also have ribosomes (70S)."
+    }
+   }
+  },
+  "glossary": [
+   "ribosome",
+   "rough-er"
+  ]
+ },
+ {
+  "id": "bio-t1-b04",
+  "subject": "biology",
+  "part": "B",
+  "type": "short",
+  "chapter": "B20",
+  "syllabusTopic": "51",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "B4"
+  },
+  "stem": "Name an organelle which serves as a primary packaging area for molecules that will be distributed throughout the cell.",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "Golgi complex",
+      "Golgi apparatus",
+      "Golgi",
+      "Golgi body",
+      "Golgi bodies",
+      "Golgi complex apparatus"
+     ]
+    }
+   ],
+   "sample": "[[golgi-apparatus|Golgi complex]] (Golgi apparatus)"
+  },
+  "explanation": {
+   "de": {
+    "why": "Der [[golgi-apparatus|Golgi-Apparat]] modifiziert, sortiert und verpackt Proteine und Lipide aus dem ER in Vesikel und verteilt sie in der Zelle bzw. zur Sekretion."
+   },
+   "en": {
+    "why": "The [[golgi-apparatus|Golgi apparatus]] modifies, sorts and packages proteins and lipids from the ER into vesicles and distributes them in the cell or for secretion."
+   }
+  },
+  "glossary": [
+   "golgi-apparatus"
+  ]
+ },
+ {
+  "id": "bio-t2-a14",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B20",
+  "syllabusTopic": "49",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A14"
+  },
+  "stem": "In what solution is the concentration of dissolved substances outside the cell equal to the concentration inside the cell?",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[hypotonic|Hypotonic solution]]"
+   },
+   {
+    "id": "B",
+    "text": "[[isotonic|Isotonic solution]]"
+   },
+   {
+    "id": "C",
+    "text": "[[hypertonic|Hypertonic solution]]"
+   },
+   {
+    "id": "D",
+    "text": "Osmotic solution"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[isotonic|Isotonisch]] = gleiche Konzentration gelöster Teilchen innen und außen; netto strömt kein Wasser, die Zelle behält ihre Form.",
+    "wrong": {
+     "A": "Hypotonisch = außen niedriger konzentriert, Wasser strömt in die Zelle.",
+     "C": "Hypertonisch = außen höher konzentriert, Wasser strömt aus der Zelle.",
+     "D": "„Osmotische Lösung“ ist kein Fachbegriff für eine Konzentrationsbeziehung."
+    }
+   },
+   "en": {
+    "why": "[[isotonic|Isotonic]] = equal solute concentration inside and outside; there is no net water flow and the cell keeps its shape.",
+    "wrong": {
+     "A": "Hypotonic = lower concentration outside, water flows into the cell.",
+     "C": "Hypertonic = higher concentration outside, water flows out of the cell.",
+     "D": "“Osmotic solution” is not a term for a concentration relationship."
+    }
+   }
+  },
+  "glossary": [
+   "hypertonic",
+   "hypotonic",
+   "isotonic"
+  ]
+ },
+ {
+  "id": "bio-t2-a20",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B20",
+  "syllabusTopic": "50",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A20",
+   "variantGroup": "bio-t1-a28"
+  },
+  "stem": "[[ribosome|Ribosomes]]:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Are synthesized in the nucleus of prokaryotic cells."
+   },
+   {
+    "id": "B",
+    "text": "Are only found in prokaryotic cells."
+   },
+   {
+    "id": "C",
+    "text": "Can be free or bonded to the [[rough-er|endoplasmic reticulum]]."
+   },
+   {
+    "id": "D",
+    "text": "Are only found in eukaryotic cells."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[ribosome|Ribosomen]] kommen frei im Zytoplasma vor oder sitzen am [[rough-er|rauen ER]]. Freie Ribosomen bilden Proteine für das Zytosol, ER-gebundene Proteine für Membranen und Export.",
+    "wrong": {
+     "A": "Prokaryoten haben gar keinen Zellkern; bei Eukaryoten entstehen Ribosomen-Untereinheiten im Nukleolus.",
+     "B": "Ribosomen kommen in allen Zellen vor.",
+     "D": "Auch Prokaryoten haben Ribosomen (70S)."
+    }
+   },
+   "en": {
+    "why": "[[ribosome|Ribosomes]] occur free in the cytoplasm or bound to the [[rough-er|rough ER]]. Free ribosomes make cytosolic proteins, ER-bound ones make proteins for membranes and export.",
+    "wrong": {
+     "A": "Prokaryotes have no nucleus at all; in eukaryotes, ribosomal subunits are made in the nucleolus.",
+     "B": "Ribosomes occur in all cells.",
+     "D": "Prokaryotes also have ribosomes (70S)."
+    }
+   }
+  },
+  "glossary": [
+   "ribosome",
+   "rough-er"
+  ]
+ },
+ {
+  "id": "bio-t2-a27",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B20",
+  "syllabusTopic": "49",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A27"
+  },
+  "stem": "The movement of materials against a [[concentration-gradient|concentration gradient]] is known as:",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[endocytosis|Endocytosis]]."
+   },
+   {
+    "id": "B",
+    "text": "[[facilitated-diffusion|Facilitated diffusion]]."
+   },
+   {
+    "id": "C",
+    "text": "[[active-transport|Active transport]]."
+   },
+   {
+    "id": "D",
+    "text": "Osmosis."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[active-transport|Aktiver Transport]] befördert Stoffe **gegen** das [[concentration-gradient|Konzentrationsgefälle]] und braucht dafür Energie (ATP), z. B. die Na⁺/K⁺-Pumpe.",
+    "wrong": {
+     "A": "Endozytose nimmt Partikel über Membranbläschen auf; sie ist nicht durch den Gradienten definiert.",
+     "B": "Erleichterte Diffusion verläuft **mit** dem Gefälle, über Carrier/Kanäle, ohne ATP.",
+     "D": "Osmose ist passive Wasserdiffusion."
+    }
+   },
+   "en": {
+    "why": "[[active-transport|Active transport]] moves substances **against** the [[concentration-gradient|concentration gradient]] and requires energy (ATP), e.g. the Na⁺/K⁺ pump.",
+    "wrong": {
+     "A": "Endocytosis takes in particles via membrane vesicles; it is not defined by the gradient.",
+     "B": "Facilitated diffusion runs **down** the gradient via carriers/channels, without ATP.",
+     "D": "Osmosis is passive diffusion of water."
+    }
+   }
+  },
+  "glossary": [
+   "active-transport",
+   "concentration-gradient",
+   "endocytosis",
+   "facilitated-diffusion"
+  ]
+ },
+ {
+  "id": "bio-t2-a29",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B20",
+  "syllabusTopic": "49",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A29"
+  },
+  "stem": "What is the solution called if the concentration of dissolved substances is lower in the solution outside the cell than the concentration inside the cell?",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[hypotonic|Hypotonic]]."
+   },
+   {
+    "id": "B",
+    "text": "[[hypertonic|Hypertonic]]."
+   },
+   {
+    "id": "C",
+    "text": "[[isotonic|Isotonic]]."
+   },
+   {
+    "id": "D",
+    "text": "Aquatic"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[hypotonic|Hypotonisch]] = außen **niedriger** konzentriert als innen. Wasser strömt durch Osmose in die Zelle (tierische Zellen schwellen und können platzen).",
+    "wrong": {
+     "B": "Hypertonisch = außen höher konzentriert.",
+     "C": "Isotonisch = gleich konzentriert.",
+     "D": "„Aquatisch“ heißt nur „im Wasser lebend“."
+    }
+   },
+   "en": {
+    "why": "[[hypotonic|Hypotonic]] = **lower** concentration outside than inside; water flows into the cell by osmosis (animal cells swell and may burst).",
+    "wrong": {
+     "B": "Hypertonic = higher concentration outside.",
+     "C": "Isotonic = equal concentration.",
+     "D": "“Aquatic” just means living in water."
+    }
+   }
+  },
+  "glossary": [
+   "hypertonic",
+   "hypotonic",
+   "isotonic"
+  ]
+ },
+ {
+  "id": "bio-t2-a31",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B20",
+  "syllabusTopic": "51",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A31"
+  },
+  "stem": "What is the function of the [[golgi-apparatus|Golgi apparatus]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Breaks down food."
+   },
+   {
+    "id": "B",
+    "text": "Makes proteins."
+   },
+   {
+    "id": "C",
+    "text": "Directs cell activity."
+   },
+   {
+    "id": "D",
+    "text": "Processes and packages [[macromolecule|macromolecules]]."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Der [[golgi-apparatus|Golgi-Apparat]] modifiziert (z. B. glykosyliert), sortiert und verpackt Proteine und Lipide in Vesikel.",
+    "wrong": {
+     "A": "Nahrungsbestandteile werden in Lysosomen bzw. im Verdauungstrakt abgebaut.",
+     "B": "Proteine werden an Ribosomen gebildet.",
+     "C": "Die Zellaktivität steuert der Zellkern."
+    }
+   },
+   "en": {
+    "why": "The [[golgi-apparatus|Golgi apparatus]] modifies (e.g. glycosylates), sorts and packages proteins and lipids into vesicles.",
+    "wrong": {
+     "A": "Food components are broken down in lysosomes or the digestive tract.",
+     "B": "Proteins are made on ribosomes.",
+     "C": "Cell activity is directed by the nucleus."
+    }
+   }
+  },
+  "glossary": [
+   "golgi-apparatus",
+   "macromolecule"
+  ]
+ },
+ {
+  "id": "bio-t2-a32",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B20",
+  "syllabusTopic": "50",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A32"
+  },
+  "stem": "Ribosomes are found:",
+  "options": [
+   {
+    "id": "A",
+    "text": "On the [[smooth-er|smooth endoplasmic reticulum]]."
+   },
+   {
+    "id": "B",
+    "text": "In the nucleus."
+   },
+   {
+    "id": "C",
+    "text": "On the Golgi apparatus."
+   },
+   {
+    "id": "D",
+    "text": "On the [[rough-er|rough endoplasmic reticulum]]."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das [[rough-er|raue ER]] heißt „rau“, weil Ribosomen auf seiner Oberfläche sitzen.",
+    "wrong": {
+     "A": "Das glatte ER trägt definitionsgemäß **keine** Ribosomen.",
+     "B": "Im Kern werden nur ihre Untereinheiten gebildet (Nukleolus); funktionsfähige Ribosomen arbeiten im Zytoplasma.",
+     "C": "Der Golgi-Apparat trägt keine Ribosomen."
+    }
+   },
+   "en": {
+    "why": "The [[rough-er|rough ER]] is called “rough” because ribosomes sit on its surface.",
+    "wrong": {
+     "A": "Smooth ER by definition has **no** ribosomes.",
+     "B": "Only the subunits are made in the nucleus (nucleolus); working ribosomes are in the cytoplasm.",
+     "C": "The Golgi apparatus has no ribosomes."
+    }
+   }
+  },
+  "glossary": [
+   "rough-er",
+   "smooth-er"
+  ]
+ },
+ {
+  "id": "bio-t2-a38",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B20",
+  "syllabusTopic": "50",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A38"
+  },
+  "stem": "The function of the [[endoplasmic-reticulum|endoplasmic reticulum]] is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "To digest lipids and proteins."
+   },
+   {
+    "id": "B",
+    "text": "To fold and transport various proteins and lipids."
+   },
+   {
+    "id": "C",
+    "text": "To contain important directions for the cell and cellular functions."
+   },
+   {
+    "id": "D",
+    "text": "To provide structure and support for the cell."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das [[endoplasmic-reticulum|ER]] faltet und modifiziert Proteine (raues ER), bildet Lipide (glattes ER) und transportiert beide weiter (zum Golgi).",
+    "wrong": {
+     "A": "Verdauung von Lipiden und Proteinen ist Aufgabe der Lysosomen.",
+     "C": "Die Steuerinformation enthält der Zellkern.",
+     "D": "Struktur und Stütze gibt das Zytoskelett."
+    }
+   },
+   "en": {
+    "why": "The [[endoplasmic-reticulum|ER]] folds and modifies proteins (rough ER), makes lipids (smooth ER) and transports both onwards (to the Golgi).",
+    "wrong": {
+     "A": "Digestion of lipids and proteins is done by lysosomes.",
+     "C": "The control information is in the nucleus.",
+     "D": "Structure and support come from the cytoskeleton."
+    }
+   }
+  },
+  "glossary": [
+   "endoplasmic-reticulum"
+  ]
+ },
+ {
+  "id": "bio-t2-a40",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B20",
+  "syllabusTopic": "49",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A40"
+  },
+  "stem": "In a cell, [[osmosis|water always moves]] to reach an equal concentration on both sides of the membrane.",
+  "options": [
+   {
+    "id": "A",
+    "text": "True."
+   },
+   {
+    "id": "B",
+    "text": "False."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Laut Schlüssel **wahr**: Durch [[osmosis|Osmose]] strömt Wasser von der niedriger zur höher konzentrierten Seite, bis sich die Konzentrationen angleichen (Gleichgewicht).",
+    "wrong": {
+     "B": "Der Lösungsschlüssel wertet die Aussage als wahr (Prinzip der Osmose)."
+    }
+   },
+   "en": {
+    "why": "**True** according to the key: by [[osmosis]] water moves from the less concentrated to the more concentrated side until the concentrations equalise (equilibrium).",
+    "wrong": {
+     "B": "The answer key treats the statement as true (principle of osmosis)."
+    }
+   }
+  },
+  "glossary": [
+   "osmosis"
+  ]
+ },
+ {
+  "id": "bio-t3-a18",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B20",
+  "syllabusTopic": "51",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A18"
+  },
+  "stem": "A major role in secretion is played by a membrane bound organelle, called:",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[lysosome|Lysosome]]"
+   },
+   {
+    "id": "B",
+    "text": "[[ribosome|Ribosome]]"
+   },
+   {
+    "id": "C",
+    "text": "[[golgi-apparatus|Golgi complex]]"
+   },
+   {
+    "id": "D",
+    "text": "Nucleus"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Der [[golgi-apparatus|Golgi-Komplex]] verpackt Sekretproteine in Vesikel, die per Exozytose ausgeschüttet werden – zentrale Rolle bei der [[secretion|Sekretion]].",
+    "wrong": {
+     "A": "Lysosomen verdauen Stoffe in der Zelle.",
+     "B": "Ribosomen haben keine Membran; sie synthetisieren Proteine, sezernieren aber nicht.",
+     "D": "Der Kern steuert die Zelle, verpackt aber keine Sekrete."
+    }
+   },
+   "en": {
+    "why": "The [[golgi-apparatus|Golgi complex]] packages secretory proteins into vesicles released by exocytosis – the key organelle in [[secretion]].",
+    "wrong": {
+     "A": "Lysosomes digest material inside the cell.",
+     "B": "Ribosomes have no membrane; they synthesise proteins but do not secrete.",
+     "D": "The nucleus controls the cell but does not package secretions."
+    }
+   }
+  },
+  "glossary": [
+   "golgi-apparatus",
+   "lysosome",
+   "ribosome",
+   "secretion"
+  ]
+ },
+ {
+  "id": "bio-t3-a24",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B20",
+  "syllabusTopic": "49",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A24"
+  },
+  "stem": "The [[active-transport|active transport]] is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Also called osmosis."
+   },
+   {
+    "id": "B",
+    "text": "An energy-dependent process."
+   },
+   {
+    "id": "C",
+    "text": "Directed from the higher toward the lower concentration."
+   },
+   {
+    "id": "D",
+    "text": "Also called diffusion."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[active-transport|Aktiver Transport]] verbraucht Energie (meist ATP), weil er gegen das Konzentrationsgefälle arbeitet.",
+    "wrong": {
+     "A": "Osmose ist passive Diffusion von Wasser.",
+     "C": "Von hoher zu niedriger Konzentration = passiver Transport.",
+     "D": "Diffusion ist passiv."
+    }
+   },
+   "en": {
+    "why": "[[active-transport|Active transport]] uses energy (usually ATP) because it works against the concentration gradient.",
+    "wrong": {
+     "A": "Osmosis is passive diffusion of water.",
+     "C": "From high to low concentration = passive transport.",
+     "D": "Diffusion is passive."
+    }
+   }
+  },
+  "glossary": [
+   "active-transport"
+  ]
+ },
+ {
+  "id": "bio-t3-a25",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B20",
+  "syllabusTopic": "50",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A25",
+   "variantGroup": "bio-t1-a28"
+  },
+  "stem": "[[ribosome|Ribosomes]]:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Are only found in prokaryotic cells."
+   },
+   {
+    "id": "B",
+    "text": "Can be free or bonded to the [[rough-er|endoplasmic reticulum]]."
+   },
+   {
+    "id": "C",
+    "text": "Are synthesized in the nucleus of prokaryotic cells."
+   },
+   {
+    "id": "D",
+    "text": "Are only found in eukaryotic cells."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[ribosome|Ribosomen]] kommen frei im Zytoplasma vor oder sitzen am [[rough-er|rauen ER]]. Freie Ribosomen bilden Proteine für das Zytosol, ER-gebundene Proteine für Membranen und Export.",
+    "wrong": {
+     "A": "Ribosomen kommen in allen Zellen vor.",
+     "C": "Prokaryoten haben gar keinen Zellkern; bei Eukaryoten entstehen Ribosomen-Untereinheiten im Nukleolus.",
+     "D": "Auch Prokaryoten haben Ribosomen (70S)."
+    }
+   },
+   "en": {
+    "why": "[[ribosome|Ribosomes]] occur free in the cytoplasm or bound to the [[rough-er|rough ER]]. Free ribosomes make cytosolic proteins, ER-bound ones make proteins for membranes and export.",
+    "wrong": {
+     "A": "Ribosomes occur in all cells.",
+     "C": "Prokaryotes have no nucleus at all; in eukaryotes, ribosomal subunits are made in the nucleolus.",
+     "D": "Prokaryotes also have ribosomes (70S)."
+    }
+   }
+  },
+  "glossary": [
+   "ribosome",
+   "rough-er"
+  ]
+ },
+ {
+  "id": "bio-t3-a26",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B20",
+  "syllabusTopic": "51",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A26"
+  },
+  "stem": "Main function of [[golgi-apparatus|Golgi complex]] is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The synthesis of proteins and lipids."
+   },
+   {
+    "id": "B",
+    "text": "Formation of ribosomes."
+   },
+   {
+    "id": "C",
+    "text": "[[secretion|Packing of secretions]]."
+   },
+   {
+    "id": "D",
+    "text": "Synthesis of sugars and proteins."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Hauptaufgabe des [[golgi-apparatus|Golgi-Komplexes]] ist das Verpacken (und Modifizieren) von Sekreten in Vesikel.",
+    "wrong": {
+     "A": "Proteine bildet das raue ER, Lipide das glatte ER.",
+     "B": "Ribosomen-Untereinheiten entstehen im Nukleolus.",
+     "D": "Proteinsynthese ist Aufgabe der Ribosomen; der Golgi hängt nur Zuckerketten an."
+    }
+   },
+   "en": {
+    "why": "The main function of the [[golgi-apparatus|Golgi complex]] is packaging (and modifying) secretions into vesicles.",
+    "wrong": {
+     "A": "Proteins are made by the rough ER, lipids by the smooth ER.",
+     "B": "Ribosomal subunits are made in the nucleolus.",
+     "D": "Protein synthesis is done by ribosomes; the Golgi only adds sugar chains."
+    }
+   }
+  },
+  "glossary": [
+   "golgi-apparatus",
+   "secretion"
+  ]
+ },
+ {
+  "id": "bio-t3-a27",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B20",
+  "syllabusTopic": "51",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A27"
+  },
+  "stem": "[[vesicle|Secretory vesicles]] are formed by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[golgi-apparatus|The Golgi complex]]."
+   },
+   {
+    "id": "B",
+    "text": "The lysosomes."
+   },
+   {
+    "id": "C",
+    "text": "The mitochondria."
+   },
+   {
+    "id": "D",
+    "text": "Nucleus."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Sekretorische [[vesicle|Vesikel]] schnüren sich von der Transseite des [[golgi-apparatus|Golgi-Komplexes]] ab.",
+    "wrong": {
+     "B": "Lysosomen gehen selbst aus Golgi-Vesikeln hervor; sie bilden keine Sekretvesikel.",
+     "C": "Mitochondrien bilden keine Vesikel.",
+     "D": "Der Kern exportiert RNA durch Kernporen, nicht in Vesikeln."
+    }
+   },
+   "en": {
+    "why": "Secretory [[vesicle|vesicles]] bud off from the trans face of the [[golgi-apparatus|Golgi complex]].",
+    "wrong": {
+     "B": "Lysosomes themselves arise from Golgi vesicles; they do not form secretory vesicles.",
+     "C": "Mitochondria do not form vesicles.",
+     "D": "The nucleus exports RNA through nuclear pores, not in vesicles."
+    }
+   }
+  },
+  "glossary": [
+   "golgi-apparatus",
+   "vesicle"
+  ]
+ },
+ {
+  "id": "bio-t4-a30",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B20",
+  "syllabusTopic": "52",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A30",
+   "variantGroup": "bio-t1-a23"
+  },
+  "stem": "What substance is stored in the [[nucleus|nucleus]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[dna|DNA]]"
+   },
+   {
+    "id": "B",
+    "text": "ATP"
+   },
+   {
+    "id": "C",
+    "text": "Enzymes"
+   },
+   {
+    "id": "D",
+    "text": "Protein"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Im [[nucleus|Zellkern]] liegt die Erbinformation als [[dna|DNA]] (in Chromosomen verpackt).",
+    "wrong": {
+     "B": "ATP entsteht v. a. in Mitochondrien und wird nicht gespeichert, sondern laufend verbraucht.",
+     "C": "Enzyme arbeiten überall in der Zelle; der Kern ist kein Enzymspeicher.",
+     "D": "Proteine werden an Ribosomen im Zytoplasma gebildet."
+    }
+   },
+   "en": {
+    "why": "The [[nucleus]] stores the genetic information as [[dna|DNA]] (packed into chromosomes).",
+    "wrong": {
+     "B": "ATP is made mainly in mitochondria and is used up continuously, not stored.",
+     "C": "Enzymes work throughout the cell; the nucleus is not an enzyme store.",
+     "D": "Proteins are made on ribosomes in the cytoplasm."
+    }
+   }
+  },
+  "glossary": [
+   "dna",
+   "nucleus"
+  ]
+ },
+ {
+  "id": "bio-t4-a36",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B20",
+  "syllabusTopic": "53",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A36"
+  },
+  "stem": "[[down-syndrome|Down’s syndrome]] is caused by ____ of the number ___ chromosome.",
+  "options": [
+   {
+    "id": "A",
+    "text": "monosomy, 23"
+   },
+   {
+    "id": "B",
+    "text": "deletion, 21"
+   },
+   {
+    "id": "C",
+    "text": "[[trisomy|trisomy, 21]]"
+   },
+   {
+    "id": "D",
+    "text": "trisomy, 23"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das [[down-syndrome|Down-Syndrom]] entsteht durch **[[trisomy|Trisomie]] 21**: Chromosom 21 liegt dreifach vor (meist Fehlverteilung in der Meiose).",
+    "wrong": {
+     "A": "Monosomie bedeutet ein fehlendes Chromosom; ein Chromosom 23 im autosomalen Sinn gibt es nicht (23. Paar = Geschlechtschromosomen).",
+     "B": "Es fehlt kein Abschnitt – es liegt ein **zusätzliches** Chromosom vor.",
+     "D": "Das 23. Paar sind die Geschlechtschromosomen."
+    }
+   },
+   "en": {
+    "why": "[[down-syndrome|Down syndrome]] is caused by **[[trisomy]] 21**: chromosome 21 is present three times (usually due to non-disjunction in meiosis).",
+    "wrong": {
+     "A": "Monosomy means a missing chromosome; the 23rd pair is the sex chromosomes.",
+     "B": "No segment is missing – there is an **extra** chromosome.",
+     "D": "The 23rd pair is the sex chromosomes."
+    }
+   }
+  },
+  "glossary": [
+   "down-syndrome",
+   "trisomy"
+  ]
+ },
+ {
+  "id": "bio-t4-b03",
+  "subject": "biology",
+  "part": "B",
+  "type": "short",
+  "chapter": "B20",
+  "syllabusTopic": "49",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "B3"
+  },
+  "stem": "Name the process in which water passes from a region of higher water concentration to a region of lower water concentration through a semipermeable membrane.",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "osmosis"
+     ]
+    }
+   ],
+   "sample": "[[osmosis|Osmosis]]"
+  },
+  "explanation": {
+   "de": {
+    "why": "[[osmosis|Osmose]] = Diffusion von Wasser durch eine semipermeable Membran zur Seite mit der höheren Konzentration gelöster Teilchen."
+   },
+   "en": {
+    "why": "[[osmosis|Osmosis]] = diffusion of water across a semipermeable membrane towards the side with the higher solute concentration."
+   }
+  },
+  "glossary": [
+   "osmosis"
+  ]
+ }
+]

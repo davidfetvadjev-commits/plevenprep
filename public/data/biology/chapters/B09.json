@@ -1,0 +1,163 @@
+[
+ {
+  "id": "bio-t1-a09",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B09",
+  "syllabusTopic": "17",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A9"
+  },
+  "stem": "The [[excretion|excretory system]] consists of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Rectum, lungs, skin and kidneys."
+   },
+   {
+    "id": "B",
+    "text": "Rectum, liver and kidneys."
+   },
+   {
+    "id": "C",
+    "text": "Lungs, liver, skin and kidneys."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Im Sinne der Prüfung scheiden **Lunge** ($CO2$, Wasser), **Leber** (Gallenfarbstoffe, Harnstoffbildung), **Haut** (Schweiß) und **Nieren** (Harn) Stoffwechselendprodukte aus.",
+    "wrong": {
+     "A": "Der Enddarm (rectum) gibt unverdaute Nahrungsreste ab – das ist Defäkation, keine Ausscheidung von Stoffwechselprodukten.",
+     "B": "Enthält ebenfalls den Enddarm und lässt Lunge und Haut weg."
+    }
+   },
+   "en": {
+    "why": "In the exam’s sense, the **lungs** ($CO2$, water), **liver** (bile pigments, urea formation), **skin** (sweat) and **kidneys** (urine) remove metabolic waste.",
+    "wrong": {
+     "A": "The rectum eliminates undigested food – that is egestion (defecation), not excretion of metabolic waste.",
+     "B": "Also includes the rectum and leaves out lungs and skin."
+    }
+   }
+  },
+  "glossary": [
+   "excretion"
+  ]
+ },
+ {
+  "id": "bio-t1-a10",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B09",
+  "syllabusTopic": "17",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A10",
+   "keyNote": {
+    "de": "Das offizielle Lösungsblatt markiert „D“ – diese Option existiert bei der Frage nicht (nur A–C). Inhaltlich richtig ist C; vermutlich ein Druckfehler im Lösungsblatt.",
+    "en": "The official answer sheet marks “D”, which does not exist for this question (only A–C). The correct answer by content is C – most likely a misprint on the answer sheet."
+   }
+  },
+  "stem": "The wastes excreted from the [[lung|lungs]] are:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Carbon dioxide and excess oxygen."
+   },
+   {
+    "id": "B",
+    "text": "Carbon dioxide and nitrogen."
+   },
+   {
+    "id": "C",
+    "text": "Water and carbon dioxide."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Mit der Ausatemluft gibt die Lunge $CO2$ (aus der Zellatmung) und Wasserdampf ab.",
+    "wrong": {
+     "A": "Sauerstoff ist kein Abfallprodukt; überschüssiger O₂ wird einfach wieder ausgeatmet, nicht „ausgeschieden“.",
+     "B": "Stickstoff wird nur unverändert ein- und ausgeatmet; stickstoffhaltige Abfälle (Harnstoff) gehen über die Niere."
+    }
+   },
+   "en": {
+    "why": "With exhaled air the lungs release $CO2$ (from cellular respiration) and water vapour.",
+    "wrong": {
+     "A": "Oxygen is not a waste product; it is simply breathed out unused, not excreted.",
+     "B": "Nitrogen gas is only breathed in and out unchanged; nitrogenous waste (urea) leaves via the kidneys."
+    }
+   }
+  },
+  "glossary": [
+   "lung"
+  ]
+ },
+ {
+  "id": "bio-t3-a10",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B09",
+  "syllabusTopic": "17",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A10"
+  },
+  "stem": "The basic structural and functional unit of the kidneys is the:",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[urethra|Urethra]]"
+   },
+   {
+    "id": "B",
+    "text": "Pelvis"
+   },
+   {
+    "id": "C",
+    "text": "[[nephron|Nephron]]"
+   },
+   {
+    "id": "D",
+    "text": "Bladder"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das [[nephron|Nephron]] (Nierenkörperchen + Tubulus) ist die kleinste Funktionseinheit der Niere; jede Niere hat ca. 1 Million davon.",
+    "wrong": {
+     "A": "Die Harnröhre leitet Harn aus der Blase nach außen.",
+     "B": "Das Nierenbecken sammelt Harn, ist aber keine Funktionseinheit.",
+     "D": "Die Harnblase speichert Harn."
+    }
+   },
+   "en": {
+    "why": "The [[nephron]] (renal corpuscle + tubule) is the smallest functional unit of the kidney; each kidney has about one million.",
+    "wrong": {
+     "A": "The urethra carries urine from the bladder to the outside.",
+     "B": "The renal pelvis collects urine but is not a functional unit.",
+     "D": "The bladder stores urine."
+    }
+   }
+  },
+  "glossary": [
+   "nephron",
+   "urethra"
+  ]
+ }
+]

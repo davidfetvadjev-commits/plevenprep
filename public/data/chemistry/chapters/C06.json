@@ -1,0 +1,229 @@
+[
+ {
+  "id": "chem-t1-a10",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "C06",
+  "syllabusTopic": "I.6",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A10"
+  },
+  "stem": "Given the reaction $2H2 + O2 -> 2H2O$, the [[reducing-agent|reducing agent]] in this reaction:",
+  "options": [
+   {
+    "id": "A",
+    "text": "gains protons"
+   },
+   {
+    "id": "B",
+    "text": "gains electrons"
+   },
+   {
+    "id": "C",
+    "text": "loses protons"
+   },
+   {
+    "id": "D",
+    "text": "loses electrons"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das [[reducing-agent|Reduktionsmittel]] ($H2$: 0 → +1) **gibt Elektronen ab** und wird dabei selbst oxidiert. $O2$ ist das Oxidationsmittel (0 → −2).",
+    "wrong": {
+     "A": "Redox bedeutet Elektronenübergang; Protonenübergänge gehören zu Säure-Base-Reaktionen.",
+     "B": "Elektronen aufnehmen tut das Oxidationsmittel ($O2$).",
+     "C": "Redox bedeutet Elektronenübergang; Protonenabgabe kennzeichnet Säuren."
+    }
+   },
+   "en": {
+    "why": "The [[reducing-agent|reducing agent]] ($H2$: 0 → +1) **loses electrons** and is itself oxidised. $O2$ is the oxidising agent (0 → −2).",
+    "wrong": {
+     "A": "Redox means electron transfer; proton transfer belongs to acid-base reactions.",
+     "B": "Gaining electrons is what the oxidising agent ($O2$) does.",
+     "C": "Redox means electron transfer; losing protons is typical of acids."
+    }
+   }
+  },
+  "glossary": [
+   "reducing-agent"
+  ]
+ },
+ {
+  "id": "chem-t1-a11",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "C06",
+  "syllabusTopic": "I.6",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A11"
+  },
+  "stem": "Which of the following ions has an incorrect charge?",
+  "options": [
+   {
+    "id": "A",
+    "text": "$PO4^3-$"
+   },
+   {
+    "id": "B",
+    "text": "$SO4^2+$"
+   },
+   {
+    "id": "C",
+    "text": "$OH^-$"
+   },
+   {
+    "id": "D",
+    "text": "$Ca^2+$"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Sulfat ist $SO4^2-$: S (+6) + 4 × O (−2) = −2. Eine positive Ladung $SO4^2+$ ist falsch.",
+    "wrong": {
+     "A": "Phosphat $PO4^3-$ ist korrekt: P (+5) + 4 × (−2) = −3.",
+     "C": "Hydroxid $OH^-$ ist korrekt.",
+     "D": "Calcium (Gruppe 2) bildet $Ca^2+$ – korrekt."
+    }
+   },
+   "en": {
+    "why": "Sulfate is $SO4^2-$: S (+6) + 4 × O (−2) = −2. A positive charge $SO4^2+$ is incorrect.",
+    "wrong": {
+     "A": "Phosphate $PO4^3-$ is correct: P (+5) + 4 × (−2) = −3.",
+     "C": "Hydroxide $OH^-$ is correct.",
+     "D": "Calcium (group 2) forms $Ca^2+$ – correct."
+    }
+   }
+  },
+  "glossary": [
+   "oxidation-state"
+  ]
+ },
+ {
+  "id": "chem-t1-a14",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "C06",
+  "syllabusTopic": "I.6",
+  "difficulty": 3,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A14"
+  },
+  "stem": "In which of the following compounds does carbon have the lowest [[oxidation-state|oxidation state]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "$CaCO3$"
+   },
+   {
+    "id": "B",
+    "text": "$C2H2$"
+   },
+   {
+    "id": "C",
+    "text": "$CH3Cl$"
+   },
+   {
+    "id": "D",
+    "text": "$CO$"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[oxidation-state|Oxidationszahlen]] von C: $CaCO3$ +4, $C2H2$ −1, $CH3Cl$ **−2**, $CO$ +2. In $CH3Cl$: 3 × H (+1) + Cl (−1) = +2 → C = −2. Das ist der niedrigste Wert.",
+    "wrong": {
+     "A": "In $CaCO3$ hat C +4 (höchste Stufe).",
+     "B": "In $C2H2$ hat jedes C −1 (2 C, 2 H).",
+     "D": "In $CO$ hat C +2."
+    }
+   },
+   "en": {
+    "why": "[[oxidation-state|Oxidation states]] of C: $CaCO3$ +4, $C2H2$ −1, $CH3Cl$ **−2**, $CO$ +2. In $CH3Cl$: 3 × H (+1) + Cl (−1) = +2 → C = −2. This is the lowest value.",
+    "wrong": {
+     "A": "In $CaCO3$ carbon is +4 (highest state).",
+     "B": "In $C2H2$ each C is −1 (2 C, 2 H).",
+     "D": "In $CO$ carbon is +2."
+    }
+   }
+  },
+  "glossary": [
+   "oxidation-state"
+  ]
+ },
+ {
+  "id": "chem-t1-b01",
+  "subject": "chemistry",
+  "part": "B",
+  "type": "short",
+  "chapter": "C06",
+  "syllabusTopic": "I.6",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "B1"
+  },
+  "stem": "Identify the reducing and oxidizing agents in the [[redox-reaction|redox reaction]]: $CH4 + Cl2 -> CH3Cl + HCl$",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "label": "reducing agent",
+     "accept": [
+      "CH4",
+      "methane",
+      "C-4",
+      "C^-4",
+      "C(-4)",
+      "C in CH4",
+      "carbon in CH4",
+      "carbon (-4)"
+     ]
+    },
+    {
+     "label": "oxidizing agent",
+     "accept": [
+      "Cl2",
+      "chlorine",
+      "Cl0",
+      "Cl(0)",
+      "Cl^0",
+      "Cl",
+      "Cl in Cl2",
+      "chlorine (0)"
+     ]
+    }
+   ],
+   "sample": "Reducing agent: $C^{-4}$ in $CH4$ (methane) · oxidizing agent: $Cl^{0}$ in $Cl2$ (chlorine)"
+  },
+  "explanation": {
+   "de": {
+    "why": "Oxidationszahlen: C in $CH4$ −4 → in $CH3Cl$ −2 (C wird oxidiert) → $CH4$ ist das **Reduktionsmittel**. Cl in $Cl2$ 0 → −1 in HCl bzw. $CH3Cl$ (wird reduziert) → $Cl2$ ist das **Oxidationsmittel**."
+   },
+   "en": {
+    "why": "Oxidation states: C in $CH4$ −4 → −2 in $CH3Cl$ (C is oxidised) → $CH4$ is the **reducing agent**. Cl in $Cl2$ 0 → −1 in HCl and $CH3Cl$ (reduced) → $Cl2$ is the **oxidizing agent**."
+   }
+  },
+  "glossary": [
+   "redox-reaction"
+  ]
+ }
+]

@@ -1,0 +1,1314 @@
+[
+ {
+  "id": "bio-t1-a01",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B02",
+  "syllabusTopic": "3",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A1"
+  },
+  "stem": "Choosing from the following list of [[connective-tissue|connective tissues]], which one consists of cells in a [[extracellular-matrix|fluid matrix]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[loose-connective-tissue|Loose connective tissue]]."
+   },
+   {
+    "id": "B",
+    "text": "[[adipose-tissue|Adipose tissue]]."
+   },
+   {
+    "id": "C",
+    "text": "Bone."
+   },
+   {
+    "id": "D",
+    "text": "Blood."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[blood|Blut]] (blood) gilt als flüssiges [[connective-tissue|Bindegewebe]]: Seine Zellen (Erythrozyten, Leukozyten, Thrombozyten) schwimmen in einer flüssigen Interzellularsubstanz, dem [[blood-plasma|Plasma]].",
+    "wrong": {
+     "A": "Lockeres Bindegewebe hat eine weiche, gelartige Matrix mit Fasern – nicht flüssig.",
+     "B": "Fettgewebe besteht fast nur aus dicht gepackten Fettzellen mit wenig Matrix.",
+     "C": "Knochen hat eine feste, mineralisierte Matrix (Calciumphosphat)."
+    }
+   },
+   "en": {
+    "why": "[[blood|Blood]] is a fluid [[connective-tissue|connective tissue]]: its cells (red cells, white cells, platelets) are suspended in a liquid matrix, the [[blood-plasma|plasma]].",
+    "wrong": {
+     "A": "Loose connective tissue has a soft, gel-like matrix with fibres – not a fluid.",
+     "B": "Adipose tissue consists mainly of tightly packed fat cells with little matrix.",
+     "C": "Bone has a solid, mineralised matrix (calcium phosphate)."
+    }
+   }
+  },
+  "glossary": [
+   "adipose-tissue",
+   "blood",
+   "blood-plasma",
+   "connective-tissue",
+   "extracellular-matrix",
+   "loose-connective-tissue"
+  ]
+ },
+ {
+  "id": "bio-t1-a02",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B02",
+  "syllabusTopic": "4",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A2",
+   "variantGroup": "bio-t1-a02"
+  },
+  "stem": "The only major type of tissue specialized for movement is the _____ tissue.",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nervous."
+   },
+   {
+    "id": "B",
+    "text": "Epithelial."
+   },
+   {
+    "id": "C",
+    "text": "[[muscle-tissue|Muscle]]."
+   },
+   {
+    "id": "D",
+    "text": "Connective."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Nur [[muscle-tissue|Muskelgewebe]] (muscle tissue) kann sich aktiv zusammenziehen (Kontraktilität) und so Bewegung erzeugen.",
+    "wrong": {
+     "A": "Nervengewebe leitet Erregungen, bewegt aber selbst nichts.",
+     "B": "Epithelgewebe schützt, sezerniert und resorbiert.",
+     "D": "Bindegewebe stützt, verbindet und speichert."
+    }
+   },
+   "en": {
+    "why": "Only [[muscle-tissue|muscle tissue]] can actively contract (contractility) and thereby produce movement.",
+    "wrong": {
+     "A": "Nervous tissue conducts impulses but does not move anything itself.",
+     "B": "Epithelial tissue protects, secretes and absorbs.",
+     "D": "Connective tissue supports, binds and stores."
+    }
+   }
+  },
+  "glossary": [
+   "muscle-tissue"
+  ]
+ },
+ {
+  "id": "bio-t1-a03",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B02",
+  "syllabusTopic": "3",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A3"
+  },
+  "stem": "The term _____ refers to the fact that an [[epithelial-tissue|epithelial tissue]] has only one layer of cells.",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[stratified-epithelium|Stratified]]."
+   },
+   {
+    "id": "B",
+    "text": "Cuboidal."
+   },
+   {
+    "id": "C",
+    "text": "[[simple-epithelium|Simple]]."
+   },
+   {
+    "id": "D",
+    "text": "Squamous."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "„Simple“ (einschichtig) bezeichnet ein [[epithelial-tissue|Epithel]] mit nur einer Zellschicht, z. B. einschichtiges Plattenepithel der Lungenbläschen.",
+    "wrong": {
+     "A": "„Stratified“ = mehrschichtig.",
+     "B": "„Cuboidal“ beschreibt die Zellform (würfelförmig), nicht die Schichtzahl.",
+     "D": "„Squamous“ beschreibt die Zellform (flach/Platten)."
+    }
+   },
+   "en": {
+    "why": "“Simple” describes an [[epithelial-tissue|epithelium]] with a single layer of cells, e.g. the simple squamous epithelium of the alveoli.",
+    "wrong": {
+     "A": "“Stratified” means several layers.",
+     "B": "“Cuboidal” describes cell shape (cube-like), not the number of layers.",
+     "D": "“Squamous” describes cell shape (flat)."
+    }
+   }
+  },
+  "glossary": [
+   "epithelial-tissue",
+   "simple-epithelium",
+   "stratified-epithelium"
+  ]
+ },
+ {
+  "id": "bio-t1-a04",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B02",
+  "syllabusTopic": "3",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A4"
+  },
+  "stem": "The only major type of tissue specialized for protection and secretion is the _____ tissue.",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nervous."
+   },
+   {
+    "id": "B",
+    "text": "[[epithelial-tissue|Epithelial]]."
+   },
+   {
+    "id": "C",
+    "text": "Muscle."
+   },
+   {
+    "id": "D",
+    "text": "Connective."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[epithelial-tissue|Epithelgewebe]] bedeckt Körperoberflächen und kleidet Hohlräume aus (Schutz) und bildet [[gland|Drüsen]] (Sekretion).",
+    "wrong": {
+     "A": "Nervengewebe: Erregungsbildung und -leitung.",
+     "C": "Muskelgewebe: Kontraktion und Bewegung.",
+     "D": "Bindegewebe: Stütze, Verbindung, Speicherung, Transport."
+    }
+   },
+   "en": {
+    "why": "[[epithelial-tissue|Epithelial tissue]] covers body surfaces and lines cavities (protection) and forms [[gland|glands]] (secretion).",
+    "wrong": {
+     "A": "Nervous tissue: generating and conducting impulses.",
+     "C": "Muscle tissue: contraction and movement.",
+     "D": "Connective tissue: support, binding, storage, transport."
+    }
+   }
+  },
+  "glossary": [
+   "epithelial-tissue",
+   "gland"
+  ]
+ },
+ {
+  "id": "bio-t1-b01",
+  "subject": "biology",
+  "part": "B",
+  "type": "short",
+  "chapter": "B02",
+  "syllabusTopic": "4",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "B1"
+  },
+  "stem": "What are the three properties of muscle tissue?",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "keywords": [
+      [
+       "contractility",
+       "contractile",
+       "contraction"
+      ],
+      [
+       "excitability",
+       "excitable",
+       "irritability"
+      ],
+      [
+       "conductivity",
+       "conductibility",
+       "conduction"
+      ]
+     ]
+    }
+   ],
+   "sample": "All muscle cells share three properties: [[contractility]], [[excitability]] and [[conductivity]]."
+  },
+  "explanation": {
+   "de": {
+    "why": "Muskelgewebe ist **kontraktil** (kann sich verkürzen), **erregbar** (reagiert auf Reize) und **leitfähig** (leitet die Erregung über die Zellmembran weiter). Für volle Punktzahl alle drei nennen."
+   },
+   "en": {
+    "why": "Muscle tissue is **contractile** (can shorten), **excitable** (responds to stimuli) and **conductive** (spreads the excitation along the membrane). Name all three for full credit."
+   }
+  },
+  "glossary": [
+   "conductivity",
+   "contractility",
+   "excitability"
+  ]
+ },
+ {
+  "id": "bio-t2-a01",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B02",
+  "syllabusTopic": "3",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A1"
+  },
+  "stem": "Connective tissue fibers that have great tensile strength and can be found in [[ligament|ligaments]] and [[tendon|tendons]] are:",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[elastic-fiber|Elastic fibers]]."
+   },
+   {
+    "id": "B",
+    "text": "[[collagen|Collagenous fibers]]."
+   },
+   {
+    "id": "C",
+    "text": "Reticular fibers."
+   },
+   {
+    "id": "D",
+    "text": "Yellow fibers."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[collagen|Kollagenfasern]] haben eine sehr hohe Zugfestigkeit. Deshalb bestehen [[tendon|Sehnen]] und [[ligament|Bänder]] überwiegend aus straffem, kollagenreichem Bindegewebe.",
+    "wrong": {
+     "A": "Elastische Fasern sind dehnbar, aber nicht besonders zugfest (z. B. in Arterienwänden, Lunge).",
+     "C": "Retikuläre Fasern bilden feine Netze, z. B. in Lymphknoten und Milz.",
+     "D": "„Gelbe Fasern“ ist ein alter Name für elastische Fasern."
+    }
+   },
+   "en": {
+    "why": "[[collagen|Collagen fibres]] have very high tensile strength, which is why [[tendon|tendons]] and [[ligament|ligaments]] consist mainly of dense, collagen-rich connective tissue.",
+    "wrong": {
+     "A": "Elastic fibres stretch but are not especially strong (e.g. artery walls, lungs).",
+     "C": "Reticular fibres form fine networks, e.g. in lymph nodes and spleen.",
+     "D": "“Yellow fibres” is an old name for elastic fibres."
+    }
+   }
+  },
+  "glossary": [
+   "collagen",
+   "elastic-fiber",
+   "ligament",
+   "tendon"
+  ]
+ },
+ {
+  "id": "bio-t2-a02",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B02",
+  "syllabusTopic": "4",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A2"
+  },
+  "stem": "[[neuroglia|Neuroglial cells]] help neurons in each of these ways, with the EXCEPTION of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Supporting and binding nervous tissue."
+   },
+   {
+    "id": "B",
+    "text": "Carrying on [[phagocytosis|phagocytosis]]."
+   },
+   {
+    "id": "C",
+    "text": "Playing a role in cell-to-cell communications."
+   },
+   {
+    "id": "D",
+    "text": "Transmitting nervous impulses."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Gesucht ist die Ausnahme: [[neuroglia|Gliazellen]] **leiten keine Nervenimpulse** – das tun nur [[neuron|Neuronen]]. Glia stützen, ernähren, isolieren und schützen die Neuronen.",
+    "wrong": {
+     "A": "Stimmt: Glia stützen und verbinden das Nervengewebe (z. B. Astrozyten).",
+     "B": "Stimmt: Mikroglia betreiben Phagozytose.",
+     "C": "Stimmt: Glia beeinflussen die Kommunikation zwischen Zellen (z. B. an Synapsen)."
+    }
+   },
+   "en": {
+    "why": "You need the exception: [[neuroglia|neuroglial cells]] **do not transmit nerve impulses** – only [[neuron|neurons]] do. Glia support, nourish, insulate and protect neurons.",
+    "wrong": {
+     "A": "True: glia support and bind nervous tissue (e.g. astrocytes).",
+     "B": "True: microglia carry out phagocytosis.",
+     "C": "True: glia influence cell-to-cell communication (e.g. at synapses)."
+    }
+   }
+  },
+  "glossary": [
+   "neuroglia",
+   "neuron",
+   "phagocytosis"
+  ]
+ },
+ {
+  "id": "bio-t2-a07",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B02",
+  "syllabusTopic": "3",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A7",
+   "variantGroup": "bio-t2-a07"
+  },
+  "stem": "The [[nephron|kidney tubules]] are lined with __________ epithelial cells.",
+  "options": [
+   {
+    "id": "A",
+    "text": "Columnar."
+   },
+   {
+    "id": "B",
+    "text": "[[cuboidal-epithelium|Cuboidal]]."
+   },
+   {
+    "id": "C",
+    "text": "Squamous."
+   },
+   {
+    "id": "D",
+    "text": "Ciliated."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die Nierenkanälchen sind mit einschichtigem [[cuboidal-epithelium|kubischem Epithel]] ausgekleidet; diese Zellen sind auf Resorption und Sekretion spezialisiert.",
+    "wrong": {
+     "A": "Zylinderepithel kleidet z. B. Magen und Darm aus.",
+     "C": "Plattenepithel findet sich z. B. in Lungenbläschen und Gefäßen (Endothel).",
+     "D": "Flimmerepithel (bewimpert) kleidet z. B. die Atemwege aus."
+    }
+   },
+   "en": {
+    "why": "Kidney tubules are lined with simple [[cuboidal-epithelium|cuboidal epithelium]], specialised for reabsorption and secretion.",
+    "wrong": {
+     "A": "Columnar epithelium lines e.g. stomach and intestine.",
+     "C": "Squamous epithelium is found e.g. in alveoli and blood vessels (endothelium).",
+     "D": "Ciliated epithelium lines e.g. the airways."
+    }
+   }
+  },
+  "glossary": [
+   "cuboidal-epithelium",
+   "nephron"
+  ]
+ },
+ {
+  "id": "bio-t2-a09",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B02",
+  "syllabusTopic": "4",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A9"
+  },
+  "stem": "A [[skeletal-muscle|skeletal muscle]] cell:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Has light and dark bands (striations)."
+   },
+   {
+    "id": "B",
+    "text": "Has only one nucleus."
+   },
+   {
+    "id": "C",
+    "text": "Is under involuntary control."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[skeletal-muscle|Skelettmuskelzellen]] sind **quergestreift** (helle und dunkle Banden durch Aktin und Myosin).",
+    "wrong": {
+     "B": "Skelettmuskelfasern sind vielkernig (Synzytium).",
+     "C": "Skelettmuskulatur ist willkürlich steuerbar."
+    }
+   },
+   "en": {
+    "why": "[[skeletal-muscle|Skeletal muscle cells]] are **striated** (light and dark bands from actin and myosin).",
+    "wrong": {
+     "B": "Skeletal muscle fibres are multinucleated (syncytium).",
+     "C": "Skeletal muscle is under voluntary control."
+    }
+   }
+  },
+  "glossary": [
+   "skeletal-muscle"
+  ]
+ },
+ {
+  "id": "bio-t2-a10",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B02",
+  "syllabusTopic": "4",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A10"
+  },
+  "stem": "Which muscle tissue is uninucleated and bears [[striated-muscle|striations]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[skeletal-muscle|Skeletal muscle]]."
+   },
+   {
+    "id": "B",
+    "text": "[[smooth-muscle|Smooth muscle]]."
+   },
+   {
+    "id": "C",
+    "text": "Multiunit smooth muscle."
+   },
+   {
+    "id": "D",
+    "text": "[[cardiac-muscle|Cardiac muscle]]."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[cardiac-muscle|Herzmuskelzellen]] sind **quergestreift**, haben aber meist **nur einen Kern** (zentral gelegen) und sind über Glanzstreifen verbunden.",
+    "wrong": {
+     "A": "Skelettmuskel: quergestreift, aber vielkernig.",
+     "B": "Glatte Muskulatur: einkernig, aber **nicht** quergestreift.",
+     "C": "Auch der Multi-Unit-Typ glatter Muskulatur ist nicht quergestreift."
+    }
+   },
+   "en": {
+    "why": "[[cardiac-muscle|Cardiac muscle cells]] are **striated** but usually have **one (central) nucleus**; they are joined by intercalated discs.",
+    "wrong": {
+     "A": "Skeletal muscle: striated but multinucleated.",
+     "B": "Smooth muscle: uninucleated but **not** striated.",
+     "C": "Multiunit smooth muscle is also not striated."
+    }
+   }
+  },
+  "glossary": [
+   "cardiac-muscle",
+   "skeletal-muscle",
+   "smooth-muscle",
+   "striated-muscle"
+  ]
+ },
+ {
+  "id": "bio-t2-a11",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B02",
+  "syllabusTopic": "3",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A11"
+  },
+  "stem": "[[microvilli|Microvilli]], that increase surface area, are more likely to be found in ____________ epithelium.",
+  "options": [
+   {
+    "id": "A",
+    "text": "Simple cuboidal."
+   },
+   {
+    "id": "B",
+    "text": "Simple squamous."
+   },
+   {
+    "id": "C",
+    "text": "Transitional."
+   },
+   {
+    "id": "D",
+    "text": "[[columnar-epithelium|Simple columnar]]."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[microvilli|Mikrovilli]] vergrößern die resorbierende Oberfläche und sitzen typischerweise auf einschichtigem [[columnar-epithelium|Zylinderepithel]] (z. B. im Dünndarm, „Bürstensaum“).",
+    "wrong": {
+     "A": "Kubisches Epithel (z. B. Niere) trägt teils auch Mikrovilli, typisch sind sie aber im Darm-Zylinderepithel.",
+     "B": "Plattenepithel ist auf Diffusion spezialisiert, nicht auf Resorption.",
+     "C": "Übergangsepithel (Harnblase) ist dehnbar, hat aber keine Mikrovilli."
+    }
+   },
+   "en": {
+    "why": "[[microvilli|Microvilli]] enlarge the absorptive surface and are typical of simple [[columnar-epithelium|columnar epithelium]] (e.g. small intestine, “brush border”).",
+    "wrong": {
+     "A": "Cuboidal epithelium (e.g. kidney) can have some microvilli, but they are most typical of intestinal columnar epithelium.",
+     "B": "Squamous epithelium is specialised for diffusion, not absorption.",
+     "C": "Transitional epithelium (bladder) is stretchable but has no microvilli."
+    }
+   }
+  },
+  "glossary": [
+   "columnar-epithelium",
+   "microvilli"
+  ]
+ },
+ {
+  "id": "bio-t3-a01",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B02",
+  "syllabusTopic": "3",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A1"
+  },
+  "stem": "The functions of [[connective-tissue|connective tissue]] are:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Storage, secretion, isolation"
+   },
+   {
+    "id": "B",
+    "text": "Protection, secretion, transport"
+   },
+   {
+    "id": "C",
+    "text": "Support, protection, storage, isolation"
+   },
+   {
+    "id": "D",
+    "text": "Contraction, transport, conductivity"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[connective-tissue|Bindegewebe]] **stützt** (Knochen, Knorpel), **schützt** (z. B. Organkapseln), **speichert** (Fettgewebe) und **isoliert** (Fettgewebe als Wärmeisolation).",
+    "wrong": {
+     "A": "Sekretion ist typisch für Epithel (Drüsen), nicht für Bindegewebe.",
+     "B": "Sekretion ist Epithel-Aufgabe; Transport passt nur zu Blut.",
+     "D": "Kontraktion = Muskel, Leitfähigkeit = Nerv/Muskel."
+    }
+   },
+   "en": {
+    "why": "[[connective-tissue|Connective tissue]] **supports** (bone, cartilage), **protects** (e.g. organ capsules), **stores** (adipose tissue) and **insulates** (fat as thermal insulation).",
+    "wrong": {
+     "A": "Secretion is typical of epithelium (glands), not connective tissue.",
+     "B": "Secretion is an epithelial function; transport only fits blood.",
+     "D": "Contraction = muscle, conductivity = nerve/muscle."
+    }
+   }
+  },
+  "glossary": [
+   "connective-tissue"
+  ]
+ },
+ {
+  "id": "bio-t3-a03",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B02",
+  "syllabusTopic": "3",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A3"
+  },
+  "stem": "[[epithelial-tissue|Epithelial tissue]] is characterized by each of these traits, EXCEPT that ____________.",
+  "options": [
+   {
+    "id": "A",
+    "text": "It lacks blood vessels."
+   },
+   {
+    "id": "B",
+    "text": "It functions in secretion, absorption, and excretion."
+   },
+   {
+    "id": "C",
+    "text": "Epithelial cells are loosely packed and have much intercellular material."
+   },
+   {
+    "id": "D",
+    "text": "It is anchored to a [[basement-membrane|basement membrane]]."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Gesucht ist die Ausnahme: Epithelzellen liegen **dicht gepackt** mit **sehr wenig** Interzellularsubstanz. Viel Zwischensubstanz ist typisch für Bindegewebe.",
+    "wrong": {
+     "A": "Stimmt: Epithel ist gefäßfrei und wird per Diffusion versorgt.",
+     "B": "Stimmt: Sekretion, Resorption, Ausscheidung sind Epithelfunktionen.",
+     "D": "Stimmt: Epithel sitzt einer [[basement-membrane|Basalmembran]] auf."
+    }
+   },
+   "en": {
+    "why": "You need the exception: epithelial cells are **tightly packed** with **very little** intercellular material. Lots of matrix is typical of connective tissue.",
+    "wrong": {
+     "A": "True: epithelium is avascular and nourished by diffusion.",
+     "B": "True: secretion, absorption and excretion are epithelial functions.",
+     "D": "True: epithelium rests on a [[basement-membrane|basement membrane]]."
+    }
+   }
+  },
+  "glossary": [
+   "basement-membrane",
+   "epithelial-tissue"
+  ]
+ },
+ {
+  "id": "bio-t3-a09",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B02",
+  "syllabusTopic": "3",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A9"
+  },
+  "stem": "The tongue is covered with:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cartilage"
+   },
+   {
+    "id": "B",
+    "text": "Periosteum"
+   },
+   {
+    "id": "C",
+    "text": "Connective tissue"
+   },
+   {
+    "id": "D",
+    "text": "[[epithelial-tissue|Epithelial tissue]]"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die Zunge ist (wie die ganze Mundhöhle) mit mehrschichtigem Plattenepithel, also [[epithelial-tissue|Epithelgewebe]], überzogen. Darin liegen auch die Geschmacksknospen.",
+    "wrong": {
+     "A": "Knorpel bildet keine Oberflächen von Organen.",
+     "B": "Periost überzieht Knochen.",
+     "C": "Bindegewebe liegt **unter** dem Epithel."
+    }
+   },
+   "en": {
+    "why": "The tongue (like the whole oral cavity) is covered with stratified squamous [[epithelial-tissue|epithelium]], which also contains the taste buds.",
+    "wrong": {
+     "A": "Cartilage does not form organ surfaces.",
+     "B": "Periosteum covers bone.",
+     "C": "Connective tissue lies **beneath** the epithelium."
+    }
+   }
+  },
+  "glossary": [
+   "epithelial-tissue"
+  ]
+ },
+ {
+  "id": "bio-t3-a11",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B02",
+  "syllabusTopic": "4",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A11",
+   "variantGroup": "bio-t3-a11"
+  },
+  "stem": "Which muscle tissue is multinucleate, voluntary, and bears striations?",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[skeletal-muscle|Skeletal muscle]]."
+   },
+   {
+    "id": "B",
+    "text": "[[smooth-muscle|Smooth muscle]]."
+   },
+   {
+    "id": "C",
+    "text": "Multiunit smooth muscle."
+   },
+   {
+    "id": "D",
+    "text": "[[cardiac-muscle|Cardiac muscle]]."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[skeletal-muscle|Skelettmuskulatur]] ist **vielkernig** (Fasern entstehen durch Verschmelzung vieler Zellen), **willkürlich** steuerbar und **quergestreift**.",
+    "wrong": {
+     "B": "Glatte Muskulatur: einkernig, unwillkürlich, nicht quergestreift.",
+     "C": "Multi-Unit-Glattmuskulatur: einkernig, nicht quergestreift.",
+     "D": "Herzmuskel: quergestreift, aber meist einkernig und unwillkürlich."
+    }
+   },
+   "en": {
+    "why": "[[skeletal-muscle|Skeletal muscle]] is **multinucleated** (fibres form by fusion of many cells), **voluntary** and **striated**.",
+    "wrong": {
+     "B": "Smooth muscle: uninucleated, involuntary, not striated.",
+     "C": "Multiunit smooth muscle: uninucleated, not striated.",
+     "D": "Cardiac muscle: striated but usually uninucleated and involuntary."
+    }
+   }
+  },
+  "glossary": [
+   "cardiac-muscle",
+   "skeletal-muscle",
+   "smooth-muscle"
+  ]
+ },
+ {
+  "id": "bio-t3-a12",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B02",
+  "syllabusTopic": "3",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A12",
+   "variantGroup": "bio-t2-a07"
+  },
+  "stem": "The [[nephron|kidney tubules]] are lined with _____ epithelial cells.",
+  "options": [
+   {
+    "id": "A",
+    "text": "Columnar."
+   },
+   {
+    "id": "B",
+    "text": "[[cuboidal-epithelium|Cuboidal]]."
+   },
+   {
+    "id": "C",
+    "text": "Squamous."
+   },
+   {
+    "id": "D",
+    "text": "Ciliated."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die Nierenkanälchen sind mit einschichtigem [[cuboidal-epithelium|kubischem Epithel]] ausgekleidet; diese Zellen sind auf Resorption und Sekretion spezialisiert.",
+    "wrong": {
+     "A": "Zylinderepithel kleidet z. B. Magen und Darm aus.",
+     "C": "Plattenepithel findet sich z. B. in Lungenbläschen und Gefäßen (Endothel).",
+     "D": "Flimmerepithel (bewimpert) kleidet z. B. die Atemwege aus."
+    }
+   },
+   "en": {
+    "why": "Kidney tubules are lined with simple [[cuboidal-epithelium|cuboidal epithelium]], specialised for reabsorption and secretion.",
+    "wrong": {
+     "A": "Columnar epithelium lines e.g. stomach and intestine.",
+     "C": "Squamous epithelium is found e.g. in alveoli and blood vessels (endothelium).",
+     "D": "Ciliated epithelium lines e.g. the airways."
+    }
+   }
+  },
+  "glossary": [
+   "cuboidal-epithelium",
+   "nephron"
+  ]
+ },
+ {
+  "id": "bio-t3-b01",
+  "subject": "biology",
+  "part": "B",
+  "type": "short",
+  "chapter": "B02",
+  "syllabusTopic": "4",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "B1"
+  },
+  "stem": "What are the two properties of nerve tissue?",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "keywords": [
+      [
+       "generation",
+       "generate",
+       "excitability",
+       "excitable",
+       "irritability",
+       "produce impulses"
+      ],
+      [
+       "conduction",
+       "conduct",
+       "conductivity",
+       "transmission",
+       "transmit"
+      ]
+     ]
+    }
+   ],
+   "sample": "Generation ([[excitability]]) and conduction ([[conductivity]]) of nerve impulses."
+  },
+  "explanation": {
+   "de": {
+    "why": "Nervengewebe kann Erregungen **bilden** (Erregbarkeit) und **weiterleiten** (Leitfähigkeit). Für volle Punktzahl beides nennen."
+   },
+   "en": {
+    "why": "Nervous tissue can **generate** impulses (excitability) and **conduct** them (conductivity). Name both for full credit."
+   }
+  },
+  "glossary": [
+   "conductivity",
+   "excitability"
+  ]
+ },
+ {
+  "id": "bio-t4-a01",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B02",
+  "syllabusTopic": "4",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A1",
+   "variantGroup": "bio-t1-a02"
+  },
+  "stem": "The only major type of tissue specialized for movement is the _____ tissue.",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nervous"
+   },
+   {
+    "id": "B",
+    "text": "Epithelial"
+   },
+   {
+    "id": "C",
+    "text": "[[muscle-tissue|Muscle]]"
+   },
+   {
+    "id": "D",
+    "text": "Connective"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Nur [[muscle-tissue|Muskelgewebe]] (muscle tissue) kann sich aktiv zusammenziehen (Kontraktilität) und so Bewegung erzeugen.",
+    "wrong": {
+     "A": "Nervengewebe leitet Erregungen, bewegt aber selbst nichts.",
+     "B": "Epithelgewebe schützt, sezerniert und resorbiert.",
+     "D": "Bindegewebe stützt, verbindet und speichert."
+    }
+   },
+   "en": {
+    "why": "Only [[muscle-tissue|muscle tissue]] can actively contract (contractility) and thereby produce movement.",
+    "wrong": {
+     "A": "Nervous tissue conducts impulses but does not move anything itself.",
+     "B": "Epithelial tissue protects, secretes and absorbs.",
+     "D": "Connective tissue supports, binds and stores."
+    }
+   }
+  },
+  "glossary": [
+   "muscle-tissue"
+  ]
+ },
+ {
+  "id": "bio-t4-a03",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B02",
+  "syllabusTopic": "4",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A3"
+  },
+  "stem": "[[striated-muscle|Striated muscle]] is also called:",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[cardiac-muscle|Cardiac muscle]]"
+   },
+   {
+    "id": "B",
+    "text": "Smooth muscle"
+   },
+   {
+    "id": "C",
+    "text": "[[skeletal-muscle|Skeletal muscle]]"
+   },
+   {
+    "id": "D",
+    "text": "Involuntary muscle"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "„Quergestreifte Muskulatur“ ist in der Prüfungslogik ein anderer Name für die [[skeletal-muscle|Skelettmuskulatur]] (willkürlich). Achtung: Der Herzmuskel ist ebenfalls quergestreift, wird aber als eigener Typ „Herzmuskel“ geführt.",
+    "wrong": {
+     "A": "Der Herzmuskel ist zwar quergestreift, gilt aber als eigener Muskeltyp; gemeint ist hier die Skelettmuskulatur.",
+     "B": "Glatte Muskulatur ist **nicht** quergestreift.",
+     "D": "„Unwillkürlich“ trifft auf glatte und Herzmuskulatur zu, nicht auf Skelettmuskeln."
+    }
+   },
+   "en": {
+    "why": "In exam terms, “striated muscle” is another name for [[skeletal-muscle|skeletal muscle]] (voluntary). Note: cardiac muscle is striated too, but it is treated as its own type.",
+    "wrong": {
+     "A": "Cardiac muscle is striated too but counts as a separate muscle type; skeletal muscle is meant here.",
+     "B": "Smooth muscle is **not** striated.",
+     "D": "“Involuntary” applies to smooth and cardiac muscle, not skeletal muscle."
+    }
+   }
+  },
+  "glossary": [
+   "cardiac-muscle",
+   "skeletal-muscle",
+   "striated-muscle"
+  ]
+ },
+ {
+  "id": "bio-t4-a04",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B02",
+  "syllabusTopic": "3",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A4"
+  },
+  "stem": "Which type of tissue builds [[gland|glands]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Connective"
+   },
+   {
+    "id": "B",
+    "text": "Nervous"
+   },
+   {
+    "id": "C",
+    "text": "Muscle"
+   },
+   {
+    "id": "D",
+    "text": "[[epithelial-tissue|Epithelial]]"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[gland|Drüsen]] entstehen aus [[epithelial-tissue|Epithelgewebe]] (Drüsenepithel), das in die Tiefe einwächst.",
+    "wrong": {
+     "A": "Bindegewebe bildet höchstens die Drüsenkapsel, nicht das sezernierende Gewebe.",
+     "B": "Nervengewebe bildet keine Drüsen (Neurosekretion ist ein Sonderfall).",
+     "C": "Muskelgewebe bildet keine Drüsen."
+    }
+   },
+   "en": {
+    "why": "[[gland|Glands]] develop from [[epithelial-tissue|epithelial tissue]] (glandular epithelium) growing into deeper layers.",
+    "wrong": {
+     "A": "Connective tissue forms at most the capsule, not the secreting tissue.",
+     "B": "Nervous tissue does not form glands (neurosecretion is a special case).",
+     "C": "Muscle tissue does not form glands."
+    }
+   }
+  },
+  "glossary": [
+   "epithelial-tissue",
+   "gland"
+  ]
+ },
+ {
+  "id": "bio-t4-a05",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B02",
+  "syllabusTopic": "3",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A5"
+  },
+  "stem": "[[ligament|Ligaments]] and [[tendon|tendons]] are formed of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Epithelial tissue"
+   },
+   {
+    "id": "B",
+    "text": "Muscle tissue"
+   },
+   {
+    "id": "C",
+    "text": "Cartilage"
+   },
+   {
+    "id": "D",
+    "text": "[[connective-tissue|Connective tissue]]"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[ligament|Bänder]] und [[tendon|Sehnen]] bestehen aus straffem, kollagenreichem [[connective-tissue|Bindegewebe]].",
+    "wrong": {
+     "A": "Epithel bedeckt Oberflächen.",
+     "B": "Muskeln setzen über Sehnen am Knochen an, Sehnen selbst sind kein Muskelgewebe.",
+     "C": "Knorpel ist eine eigene Bindegewebsart (Gelenkflächen, Ohr, Nase), nicht der Baustoff von Sehnen."
+    }
+   },
+   "en": {
+    "why": "[[ligament|Ligaments]] and [[tendon|tendons]] consist of dense, collagen-rich [[connective-tissue|connective tissue]].",
+    "wrong": {
+     "A": "Epithelium covers surfaces.",
+     "B": "Muscles attach to bone via tendons, but tendons are not muscle tissue.",
+     "C": "Cartilage is a separate connective tissue (joint surfaces, ear, nose), not the material of tendons."
+    }
+   }
+  },
+  "glossary": [
+   "connective-tissue",
+   "ligament",
+   "tendon"
+  ]
+ },
+ {
+  "id": "bio-t4-a06",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B02",
+  "syllabusTopic": "4",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A6"
+  },
+  "stem": "What type of tissue is found in the iris, hair follicle, and anus?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Skeletal tissue"
+   },
+   {
+    "id": "B",
+    "text": "Cardiac muscle tissue"
+   },
+   {
+    "id": "C",
+    "text": "[[smooth-muscle|Smooth muscle tissue]]"
+   },
+   {
+    "id": "D",
+    "text": "All of the above"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "In Iris (Pupillenweite), Haarbalg (Haaraufrichtermuskel) und innerem Afterschließmuskel arbeitet unwillkürliche [[smooth-muscle|glatte Muskulatur]].",
+    "wrong": {
+     "A": "„Skelettgewebe“ ist Knochen/Knorpel.",
+     "B": "Herzmuskel gibt es nur im Herzen.",
+     "D": "Nicht alle – nur glatte Muskulatur trifft zu."
+    }
+   },
+   "en": {
+    "why": "The iris (pupil size), hair follicle (arrector pili) and internal anal sphincter contain involuntary [[smooth-muscle|smooth muscle]].",
+    "wrong": {
+     "A": "“Skeletal tissue” means bone/cartilage.",
+     "B": "Cardiac muscle exists only in the heart.",
+     "D": "Not all – only smooth muscle is correct."
+    }
+   }
+  },
+  "glossary": [
+   "smooth-muscle"
+  ]
+ },
+ {
+  "id": "bio-t4-a08",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B02",
+  "syllabusTopic": "4",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A8",
+   "variantGroup": "bio-t3-a11"
+  },
+  "stem": "Which muscle tissue is multinucleated and bears striations?",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[skeletal-muscle|Skeletal muscle]]."
+   },
+   {
+    "id": "B",
+    "text": "[[smooth-muscle|Smooth muscle]]."
+   },
+   {
+    "id": "C",
+    "text": "Multiunit smooth muscle."
+   },
+   {
+    "id": "D",
+    "text": "[[cardiac-muscle|Cardiac muscle]]."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[skeletal-muscle|Skelettmuskulatur]] ist **vielkernig** (Fasern entstehen durch Verschmelzung vieler Zellen), **willkürlich** steuerbar und **quergestreift**.",
+    "wrong": {
+     "B": "Glatte Muskulatur: einkernig, unwillkürlich, nicht quergestreift.",
+     "C": "Multi-Unit-Glattmuskulatur: einkernig, nicht quergestreift.",
+     "D": "Herzmuskel: quergestreift, aber meist einkernig und unwillkürlich."
+    }
+   },
+   "en": {
+    "why": "[[skeletal-muscle|Skeletal muscle]] is **multinucleated** (fibres form by fusion of many cells), **voluntary** and **striated**.",
+    "wrong": {
+     "B": "Smooth muscle: uninucleated, involuntary, not striated.",
+     "C": "Multiunit smooth muscle: uninucleated, not striated.",
+     "D": "Cardiac muscle: striated but usually uninucleated and involuntary."
+    }
+   }
+  },
+  "glossary": [
+   "cardiac-muscle",
+   "skeletal-muscle",
+   "smooth-muscle"
+  ]
+ }
+]

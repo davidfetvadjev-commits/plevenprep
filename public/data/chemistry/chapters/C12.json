@@ -1,0 +1,115 @@
+[
+ {
+  "id": "chem-t1-a16",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "C12",
+  "syllabusTopic": "I.15",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A16"
+  },
+  "stem": "Which of the following pairs of species is not a [[conjugate-acid-base-pair|conjugate acid-base pair]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "$CO3^2-$ and $H^+$"
+   },
+   {
+    "id": "B",
+    "text": "$HSO4^-$ and $SO4^2-$"
+   },
+   {
+    "id": "C",
+    "text": "$H2O$ and $OH^-$"
+   },
+   {
+    "id": "D",
+    "text": "$HF$ and $F^-$"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Ein [[conjugate-acid-base-pair|korrespondierendes Säure-Base-Paar]] unterscheidet sich um **genau ein $H^+$** (z. B. HF / $F^-$). $CO3^2-$ und $H^+$ sind kein Paar: Die korrespondierende Säure von $CO3^2-$ wäre $HCO3^-$.",
+    "wrong": {
+     "B": "$HSO4^-$ / $SO4^2-$ unterscheiden sich um ein $H^+$ → Paar.",
+     "C": "$H2O$ / $OH^-$ unterscheiden sich um ein $H^+$ → Paar.",
+     "D": "HF / $F^-$ unterscheiden sich um ein $H^+$ → Paar."
+    }
+   },
+   "en": {
+    "why": "A [[conjugate-acid-base-pair|conjugate acid-base pair]] differs by **exactly one $H^+$** (e.g. HF / $F^-$). $CO3^2-$ and $H^+$ are not a pair: the conjugate acid of $CO3^2-$ would be $HCO3^-$.",
+    "wrong": {
+     "B": "$HSO4^-$ / $SO4^2-$ differ by one $H^+$ → a pair.",
+     "C": "$H2O$ / $OH^-$ differ by one $H^+$ → a pair.",
+     "D": "HF / $F^-$ differ by one $H^+$ → a pair."
+    }
+   }
+  },
+  "glossary": [
+   "conjugate-acid-base-pair"
+  ]
+ },
+ {
+  "id": "chem-t1-a17",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "C12",
+  "syllabusTopic": "I.15",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A17"
+  },
+  "stem": "Identify the acids and the bases in the reaction: $H2O + NH3 <=> NH4^+ + OH^-$",
+  "options": [
+   {
+    "id": "A",
+    "text": "$H2O$ and $NH3$ are bases; $NH4^+$ and $OH^-$ are acids"
+   },
+   {
+    "id": "B",
+    "text": "$H2O$ and $NH3$ are acids; $NH4^+$ and $OH^-$ are bases"
+   },
+   {
+    "id": "C",
+    "text": "$H2O$ and $NH4^+$ are acids; $NH3$ and $OH^-$ are bases"
+   },
+   {
+    "id": "D",
+    "text": "$H2O$ and $OH^-$ are bases; $NH3$ and $NH4^+$ are acids"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Nach [[bronsted-lowry-theory|Brønsted]]: $H2O$ gibt ein $H^+$ ab → **Säure**; $NH3$ nimmt es auf → **Base**. In der Rückreaktion ist $NH4^+$ die Säure und $OH^-$ die Base. Säuren: $H2O$, $NH4^+$; Basen: $NH3$, $OH^-$.",
+    "wrong": {
+     "A": "$H2O$ ist hier Protonendonator (Säure), $OH^-$ ist eine Base.",
+     "B": "$NH3$ nimmt ein Proton auf, ist also Base; $NH4^+$ ist Säure.",
+     "D": "$NH3$ ist eine Base, keine Säure."
+    }
+   },
+   "en": {
+    "why": "By [[bronsted-lowry-theory|Brønsted–Lowry]]: $H2O$ donates an $H^+$ → **acid**; $NH3$ accepts it → **base**. In the reverse reaction $NH4^+$ is the acid and $OH^-$ the base. Acids: $H2O$, $NH4^+$; bases: $NH3$, $OH^-$.",
+    "wrong": {
+     "A": "Here $H2O$ is the proton donor (acid), and $OH^-$ is a base.",
+     "B": "$NH3$ accepts a proton, so it is a base; $NH4^+$ is an acid.",
+     "D": "$NH3$ is a base, not an acid."
+    }
+   }
+  },
+  "glossary": [
+   "bronsted-lowry-theory",
+   "conjugate-acid-base-pair"
+  ]
+ }
+]

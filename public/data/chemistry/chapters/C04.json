@@ -1,0 +1,114 @@
+[
+ {
+  "id": "chem-t1-a08",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "C04",
+  "syllabusTopic": "I.4",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A8"
+  },
+  "stem": "Which of the following elements can form diatomic molecules held together by [[triple-bond|triple covalent bonds]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "fluorine"
+   },
+   {
+    "id": "B",
+    "text": "carbon"
+   },
+   {
+    "id": "C",
+    "text": "nitrogen"
+   },
+   {
+    "id": "D",
+    "text": "oxygen"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Stickstoff (5 Valenzelektronen) bildet $N2$ mit einer [[triple-bond|Dreifachbindung]] N≡N (1 σ + 2 π). Dadurch ist $N2$ sehr reaktionsträge.",
+    "wrong": {
+     "A": "$F2$ hat eine Einfachbindung F–F.",
+     "B": "Kohlenstoff bildet unter Normalbedingungen keine stabilen zweiatomigen Moleküle (sondern Diamant, Graphit usw.).",
+     "D": "$O2$ hat eine Doppelbindung O=O."
+    }
+   },
+   "en": {
+    "why": "Nitrogen (5 valence electrons) forms $N2$ with a [[triple-bond|triple bond]] N≡N (1 σ + 2 π). This makes $N2$ very unreactive.",
+    "wrong": {
+     "A": "$F2$ has a single bond F–F.",
+     "B": "Carbon does not form stable diatomic molecules under normal conditions (it forms diamond, graphite etc.).",
+     "D": "$O2$ has a double bond O=O."
+    }
+   }
+  },
+  "glossary": [
+   "triple-bond"
+  ]
+ },
+ {
+  "id": "chem-t1-a20",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "C04",
+  "syllabusTopic": "I.4",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A20"
+  },
+  "stem": "What is the [[hybridization|hybridization]] in a molecule with 120 degree bond angles exclusively?",
+  "options": [
+   {
+    "id": "A",
+    "text": "sp"
+   },
+   {
+    "id": "B",
+    "text": "$sp^{2}$"
+   },
+   {
+    "id": "C",
+    "text": "$sp^{3}$"
+   },
+   {
+    "id": "D",
+    "text": "$sp^{3}d$"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Ausschließlich 120° = trigonal-planar → [[hybridization|sp²-Hybridisierung]] (z. B. $BF3$, C in Ethen).",
+    "wrong": {
+     "A": "sp → linear, 180°.",
+     "C": "sp³ → tetraedrisch, 109,5°.",
+     "D": "sp³d → trigonal-bipyramidal mit 90° **und** 120°, also nicht ausschließlich 120°."
+    }
+   },
+   "en": {
+    "why": "Exclusively 120° = trigonal planar → [[hybridization|sp² hybridisation]] (e.g. $BF3$, C in ethene).",
+    "wrong": {
+     "A": "sp → linear, 180°.",
+     "C": "sp³ → tetrahedral, 109.5°.",
+     "D": "sp³d → trigonal bipyramidal with 90° **and** 120°, so not exclusively 120°."
+    }
+   }
+  },
+  "glossary": [
+   "hybridization"
+  ]
+ }
+]

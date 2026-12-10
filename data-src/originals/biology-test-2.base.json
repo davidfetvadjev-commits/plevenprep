@@ -1,0 +1,590 @@
+[
+ {
+  "n": "A1",
+  "stem": "Connective tissue fibers that have great tensile strength and can be found in ligaments and tendons are:",
+  "options": [
+   "Elastic fibers.",
+   "Collagenous fibers.",
+   "Reticular fibers.",
+   "Yellow fibers."
+  ],
+  "answer": "B",
+  "chapter": "B02",
+  "topic": "3",
+  "difficulty": 1
+ },
+ {
+  "n": "A2",
+  "stem": "Neuroglial cells help neurons in each of these ways, with the EXCEPTION of:",
+  "options": [
+   "Supporting and binding nervous tissue.",
+   "Carrying on phagocytosis.",
+   "Playing a role in cell-to-cell communications.",
+   "Transmitting nervous impulses."
+  ],
+  "answer": "D",
+  "chapter": "B02",
+  "topic": "4",
+  "difficulty": 2
+ },
+ {
+  "n": "A3",
+  "stem": "Which of the following is not one of the four major types of tissues?",
+  "options": [
+   "Epithelial.",
+   "Connective.",
+   "Nervous.",
+   "Skeletal muscle."
+  ],
+  "answer": "D",
+  "chapter": "B01",
+  "topic": "2",
+  "difficulty": 2
+ },
+ {
+  "n": "A4",
+  "stem": "The outer layer of the skin is the:",
+  "options": [
+   "Epiglottis.",
+   "Dermis.",
+   "Epidermis."
+  ],
+  "answer": "C",
+  "chapter": "B10",
+  "topic": "18",
+  "difficulty": 1
+ },
+ {
+  "n": "A5",
+  "stem": "Which bone protects the brain?",
+  "options": [
+   "Cranium.",
+   "Cerebrum.",
+   "Cerebellum.",
+   "Calcium."
+  ],
+  "answer": "A",
+  "chapter": "B03",
+  "topic": "5",
+  "difficulty": 1
+ },
+ {
+  "n": "A6",
+  "stem": "The spine is built up of vertebrae, grouped into:",
+  "options": [
+   "Cervical, thoracic and lumbar.",
+   "Cervical, thoracic, lumbar and sacral.",
+   "Cervical, thoracic, lumbar, sacral and the coccyx."
+  ],
+  "answer": "C",
+  "chapter": "B03",
+  "topic": "6",
+  "difficulty": 1
+ },
+ {
+  "n": "A7",
+  "stem": "The kidney tubules are lined with __________ epithelial cells.",
+  "options": [
+   "Columnar.",
+   "Cuboidal.",
+   "Squamous.",
+   "Ciliated."
+  ],
+  "answer": "B",
+  "chapter": "B02",
+  "topic": "3",
+  "difficulty": 1
+ },
+ {
+  "n": "A8",
+  "stem": "A sarcomere:",
+  "options": [
+   "Is a section of a myofibril.",
+   "Gets shorter when it contracts.",
+   "Has striations.",
+   "All of the choices are correct."
+  ],
+  "answer": "D",
+  "chapter": "B04",
+  "topic": "7",
+  "difficulty": 2
+ },
+ {
+  "n": "A9",
+  "stem": "A skeletal muscle cell:",
+  "options": [
+   "Has light and dark bands (striations).",
+   "Has only one nucleus.",
+   "Is under involuntary control."
+  ],
+  "answer": "A",
+  "chapter": "B02",
+  "topic": "4",
+  "difficulty": 2
+ },
+ {
+  "n": "A10",
+  "stem": "Which muscle tissue is uninucleated and bears striations?",
+  "options": [
+   "Skeletal muscle.",
+   "Smooth muscle.",
+   "Multiunit smooth muscle.",
+   "Cardiac muscle."
+  ],
+  "answer": "D",
+  "chapter": "B02",
+  "topic": "4",
+  "difficulty": 2
+ },
+ {
+  "n": "A11",
+  "stem": "Microvilli, that increase surface area, are more likely to be found in ____________ epithelium.",
+  "options": [
+   "Simple cuboidal.",
+   "Simple squamous.",
+   "Transitional.",
+   "Simple columnar."
+  ],
+  "answer": "D",
+  "chapter": "B02",
+  "topic": "3",
+  "difficulty": 2
+ },
+ {
+  "n": "A12",
+  "stem": "Choose the correct sequence of the pathway through which air travels after entering the body.",
+  "options": [
+   "Larynx, pharynx, trachea, bronchioles.",
+   "Pharynx, larynx, trachea, bronchioles.",
+   "Pharynx, larynx, bronchioles, trachea.",
+   "Pharynx, trachea, larynx, bronchioles."
+  ],
+  "answer": "B",
+  "chapter": "B07",
+  "topic": "13",
+  "difficulty": 2
+ },
+ {
+  "n": "A13",
+  "stem": "Which process DOES NOT occur in the nasal cavity?",
+  "options": [
+   "Trapping of large foreign bodies.",
+   "Exchange of gases.",
+   "Humidification of inhaled air.",
+   "Warming of inhaled air."
+  ],
+  "answer": "B",
+  "chapter": "B07",
+  "topic": "13",
+  "difficulty": 2
+ },
+ {
+  "n": "A14",
+  "stem": "In what solution is the concentration of dissolved substances outside the cell equal to the concentration inside the cell?",
+  "options": [
+   "Hypotonic solution",
+   "Isotonic solution",
+   "Hypertonic solution",
+   "Osmotic solution"
+  ],
+  "answer": "B",
+  "chapter": "B20",
+  "topic": "49",
+  "difficulty": 2
+ },
+ {
+  "n": "A15",
+  "stem": "What is the central nervous system (CNS)?",
+  "options": [
+   "The brain and the heart.",
+   "The brain and the spinal cord.",
+   "The heart and the spinal cord.",
+   "The spinal cord and the lungs."
+  ],
+  "answer": "B",
+  "chapter": "B12",
+  "topic": "24",
+  "difficulty": 1
+ },
+ {
+  "n": "A16",
+  "stem": "Which of the biopolymers have all of the following biological functions: storage of genetic information, transcription of genetic information, formation of inner cell structures, catalytic functions?",
+  "options": [
+   "DNA.",
+   "RNA.",
+   "proteins.",
+   "ATP"
+  ],
+  "answer": "B",
+  "chapter": "B18",
+  "topic": "44",
+  "difficulty": 2
+ },
+ {
+  "n": "A17",
+  "stem": "In terms of biochemistry, what type of process is the breakdown of glucose to $H2O$ and $CO2$?",
+  "options": [
+   "Anabolic.",
+   "Aerobic.",
+   "Catabolic",
+   "Autotrophic"
+  ],
+  "answer": "C",
+  "chapter": "B21",
+  "topic": "57",
+  "difficulty": 2
+ },
+ {
+  "n": "A18",
+  "stem": "DNA replication results in:",
+  "options": [
+   "1 new RNA and 1 new DNA molecules.",
+   "2 DNA molecules that each contains a strand of the original one.",
+   "1 new DNA molecule, 1 conserved old DNA.",
+   "1 new RNA molecule."
+  ],
+  "answer": "B",
+  "chapter": "B22",
+  "topic": "60",
+  "difficulty": 2
+ },
+ {
+  "n": "A19",
+  "stem": "Cristae are specific formations in the:",
+  "options": [
+   "Mitochondria",
+   "Nucleus",
+   "Ribosomes",
+   "Golgi Apparatus"
+  ],
+  "answer": "A",
+  "chapter": "B15",
+  "topic": "48",
+  "difficulty": 1
+ },
+ {
+  "n": "A20",
+  "stem": "Ribosomes:",
+  "options": [
+   "Are synthesized in the nucleus of prokaryotic cells.",
+   "Are only found in prokaryotic cells.",
+   "Can be free or bonded to the endoplasmic reticulum.",
+   "Are only found in eukaryotic cells."
+  ],
+  "answer": "C",
+  "chapter": "B20",
+  "topic": "50",
+  "difficulty": 2
+ },
+ {
+  "n": "A21",
+  "stem": "Catabolic processes:",
+  "options": [
+   "Are reduction processes.",
+   "Cause biosynthesis of macromolecules.",
+   "Are dissimilative processes.",
+   "Consume energy"
+  ],
+  "answer": "C",
+  "chapter": "B21",
+  "topic": "57",
+  "difficulty": 2
+ },
+ {
+  "n": "A22",
+  "stem": "Which of the following compounds are end products in the Krebs cycle and the respiratory chain?",
+  "options": [
+   "Oxalic acid.",
+   "Citric acid.",
+   "Carbon dioxide, water and ATP.",
+   "Hydrogen, oxygen and NAD"
+  ],
+  "answer": "C",
+  "chapter": "B21",
+  "topic": "58",
+  "difficulty": 2
+ },
+ {
+  "n": "A23",
+  "stem": "Coenzyme A is:",
+  "options": [
+   "A protein.",
+   "A strong reducer.",
+   "A key intermediate metabolite.",
+   "A compound that participates in the biosynthesis of proteins."
+  ],
+  "answer": "C",
+  "chapter": "B21",
+  "topic": "56",
+  "difficulty": 2
+ },
+ {
+  "n": "A24",
+  "stem": "Carbohydrates are broken down into simple sugars by:",
+  "options": [
+   "Polymerases",
+   "Amylases",
+   "Proteases",
+   "Lipases"
+  ],
+  "answer": "B",
+  "chapter": "B08",
+  "topic": "16",
+  "difficulty": 1
+ },
+ {
+  "n": "A25",
+  "stem": "Which of the following features do protists, fungi, plant, and animals share but bacteria lack?",
+  "options": [
+   "DNA.",
+   "A nucleus.",
+   "Reproduction.",
+   "A cell membrane."
+  ],
+  "answer": "B",
+  "chapter": "B15",
+  "topic": "47",
+  "difficulty": 2
+ },
+ {
+  "n": "A26",
+  "stem": "What three components make up the nucleotide subunits?",
+  "options": [
+   "DNA, ribose, and adenine.",
+   "Phosphate, sugar, and nitrogen base.",
+   "Sugar, DNA, and oxygen.",
+   "Phosphate, ribose, and deoxyribose."
+  ],
+  "answer": "B",
+  "chapter": "B18",
+  "topic": "43",
+  "difficulty": 1
+ },
+ {
+  "n": "A27",
+  "stem": "The movement of materials against a concentration gradient is known as:",
+  "options": [
+   "Endocytosis.",
+   "Facilitated diffusion.",
+   "Active transport.",
+   "Osmosis."
+  ],
+  "answer": "C",
+  "chapter": "B20",
+  "topic": "49",
+  "difficulty": 1
+ },
+ {
+  "n": "A28",
+  "stem": "Glycolysis takes place in the",
+  "options": [
+   "Cytosol.",
+   "Mitochondrial membrane",
+   "Mitochondrial matrix.",
+   "Nucleus"
+  ],
+  "answer": "A",
+  "chapter": "B21",
+  "topic": "56",
+  "difficulty": 1
+ },
+ {
+  "n": "A29",
+  "stem": "What is the solution called if the concentration of dissolved substances is lower in the solution outside the cell than the concentration inside the cell?",
+  "options": [
+   "Hypotonic.",
+   "Hypertonic.",
+   "Isotonic.",
+   "Aquatic"
+  ],
+  "answer": "A",
+  "chapter": "B20",
+  "topic": "49",
+  "difficulty": 2
+ },
+ {
+  "n": "A30",
+  "stem": "What is the function of mitochondria?",
+  "options": [
+   "Makes proteins.",
+   "Transports materials.",
+   "Breaks down substances and releases energy.",
+   "Stores food."
+  ],
+  "answer": "C",
+  "chapter": "B15",
+  "topic": "48",
+  "difficulty": 1
+ },
+ {
+  "n": "A31",
+  "stem": "What is the function of the Golgi apparatus?",
+  "options": [
+   "Breaks down food.",
+   "Makes proteins.",
+   "Directs cell activity.",
+   "Processes and packages macromolecules."
+  ],
+  "answer": "D",
+  "chapter": "B20",
+  "topic": "51",
+  "difficulty": 1
+ },
+ {
+  "n": "A32",
+  "stem": "Ribosomes are found:",
+  "options": [
+   "On the smooth endoplasmic reticulum.",
+   "In the nucleus.",
+   "On the Golgi apparatus.",
+   "On the rough endoplasmic reticulum."
+  ],
+  "answer": "D",
+  "chapter": "B20",
+  "topic": "50",
+  "difficulty": 1
+ },
+ {
+  "n": "A33",
+  "stem": "This is the gel-like substance found in a cell.",
+  "options": [
+   "Cytoplasm.",
+   "Chromosomes.",
+   "Vacuole.",
+   "Ribosomes."
+  ],
+  "answer": "A",
+  "chapter": "B15",
+  "topic": "48",
+  "difficulty": 1
+ },
+ {
+  "n": "A34",
+  "stem": "Which of the following organelles may be absent from eukaryotic cells?",
+  "options": [
+   "Nucleus.",
+   "Mitochondria.",
+   "Plasma membrane.",
+   "Chloroplast."
+  ],
+  "answer": "D",
+  "chapter": "B15",
+  "topic": "48",
+  "difficulty": 2
+ },
+ {
+  "n": "A35",
+  "stem": "Which cell structure stores food, nutrients, and waste in the cell?",
+  "options": [
+   "Vacuole.",
+   "Cell membrane.",
+   "Mitochondria.",
+   "Nucleus."
+  ],
+  "answer": "A",
+  "chapter": "B15",
+  "topic": "48",
+  "difficulty": 1
+ },
+ {
+  "n": "A36",
+  "stem": "Mendel's law of _______ states that a random assortment of maternally and paternally derived chromosomes in meiosis results in gametes that have different combinations of these genes.",
+  "options": [
+   "Particulate inheritance.",
+   "Dominance.",
+   "Segregation.",
+   "Independent assortment."
+  ],
+  "answer": "D",
+  "chapter": "B24",
+  "topic": "66",
+  "difficulty": 2
+ },
+ {
+  "n": "A37",
+  "stem": "Consider the cross AaBb x AaBb. If the alleles for both genes exhibit complete dominance, what phenotypic ratio is expected in the resulting offspring?",
+  "options": [
+   "1:1:1:1",
+   "9:3:3:1",
+   "3:6:3:1:2:1",
+   "1:2:1:2:4:2:1:2:1"
+  ],
+  "answer": "B",
+  "chapter": "B24",
+  "topic": "66",
+  "difficulty": 3
+ },
+ {
+  "n": "A38",
+  "stem": "The function of the endoplasmic reticulum is:",
+  "options": [
+   "To digest lipids and proteins.",
+   "To fold and transport various proteins and lipids.",
+   "To contain important directions for the cell and cellular functions.",
+   "To provide structure and support for the cell."
+  ],
+  "answer": "B",
+  "chapter": "B20",
+  "topic": "50",
+  "difficulty": 2
+ },
+ {
+  "n": "A39",
+  "stem": "Glycolysis yields a small amount of ATP.",
+  "options": [
+   "True.",
+   "False."
+  ],
+  "answer": "A",
+  "chapter": "B21",
+  "topic": "56",
+  "difficulty": 1
+ },
+ {
+  "n": "A40",
+  "stem": "In a cell, water always moves to reach an equal concentration on both sides of the membrane.",
+  "options": [
+   "True.",
+   "False."
+  ],
+  "answer": "A",
+  "chapter": "B20",
+  "topic": "49",
+  "difficulty": 2
+ },
+ {
+  "n": "B1",
+  "stem": "What is the connective tissue covering the surface of the bones called?",
+  "chapter": "B03",
+  "topic": "5",
+  "difficulty": 1
+ },
+ {
+  "n": "B2",
+  "stem": "Where are blood cells produced?",
+  "chapter": "B05",
+  "topic": "9",
+  "difficulty": 1
+ },
+ {
+  "n": "B3",
+  "stem": "What is the name of the process of synthesis of RNA?",
+  "chapter": "B22",
+  "topic": "61",
+  "difficulty": 1
+ },
+ {
+  "n": "B4",
+  "stem": "What types of cells do you know depending on the presence or absence of a nucleus and membrane-bound organelles?",
+  "chapter": "B15",
+  "topic": "47",
+  "difficulty": 2
+ },
+ {
+  "n": "B5",
+  "stem": "Round seeds are dominant to wrinkled seeds. What is the phenotype for a homozygous dominant offspring?",
+  "chapter": "B24",
+  "topic": "66",
+  "difficulty": 2
+ }
+]

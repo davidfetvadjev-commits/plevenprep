@@ -1,0 +1,335 @@
+[
+ {
+  "id": "bio-t2-b02",
+  "subject": "biology",
+  "part": "B",
+  "type": "short",
+  "chapter": "B05",
+  "syllabusTopic": "9",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "B2"
+  },
+  "stem": "Where are blood cells produced?",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "bone marrow",
+      "in the bone marrow",
+      "red bone marrow",
+      "in the red bone marrow",
+      "marrow"
+     ]
+    }
+   ],
+   "sample": "In the [[red-bone-marrow|(red) bone marrow]]."
+  },
+  "explanation": {
+   "de": {
+    "why": "Die Blutbildung (Hämatopoese) findet beim Erwachsenen im [[red-bone-marrow|roten Knochenmark]] statt (z. B. Becken, Brustbein, Wirbel)."
+   },
+   "en": {
+    "why": "Blood cell formation (haematopoiesis) takes place in adults in the [[red-bone-marrow|red bone marrow]] (e.g. pelvis, sternum, vertebrae)."
+   }
+  },
+  "glossary": [
+   "red-bone-marrow"
+  ]
+ },
+ {
+  "id": "bio-t3-a17",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B05",
+  "syllabusTopic": "9",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A17"
+  },
+  "stem": "The protein that makes [[erythrocyte|RBCs]] red is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Globulin"
+   },
+   {
+    "id": "B",
+    "text": "[[hemoglobin|Hemoglobin]]"
+   },
+   {
+    "id": "C",
+    "text": "[[myoglobin|Myoglobin]]"
+   },
+   {
+    "id": "D",
+    "text": "Albumin"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[hemoglobin|Hämoglobin]] enthält eisenhaltige Häm-Gruppen, die Sauerstoff binden und den [[erythrocyte|roten Blutkörperchen]] ihre Farbe geben.",
+    "wrong": {
+     "A": "Globuline sind Plasmaproteine (z. B. Antikörper).",
+     "C": "Myoglobin speichert O₂ im **Muskel**, nicht in Erythrozyten.",
+     "D": "Albumin ist das häufigste Plasmaprotein (kolloidosmotischer Druck)."
+    }
+   },
+   "en": {
+    "why": "[[hemoglobin|Haemoglobin]] contains iron-containing haem groups that bind oxygen and give [[erythrocyte|red blood cells]] their colour.",
+    "wrong": {
+     "A": "Globulins are plasma proteins (e.g. antibodies).",
+     "C": "Myoglobin stores O₂ in **muscle**, not in red blood cells.",
+     "D": "Albumin is the most abundant plasma protein (oncotic pressure)."
+    }
+   }
+  },
+  "glossary": [
+   "erythrocyte",
+   "hemoglobin",
+   "myoglobin"
+  ]
+ },
+ {
+  "id": "bio-t4-a07",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B05",
+  "syllabusTopic": "9",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A7"
+  },
+  "stem": "The oxygen transport from the lungs to all cells of the organism is a function of the:",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[platelet|Platelets]]"
+   },
+   {
+    "id": "B",
+    "text": "[[erythrocyte|Red blood cells]]"
+   },
+   {
+    "id": "C",
+    "text": "White blood cells"
+   },
+   {
+    "id": "D",
+    "text": "[[leukocyte|Leucocytes]]"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[erythrocyte|Rote Blutkörperchen]] transportieren O₂, gebunden an [[hemoglobin|Hämoglobin]].",
+    "wrong": {
+     "A": "Blutplättchen dienen der Blutgerinnung.",
+     "C": "Weiße Blutkörperchen dienen der Abwehr.",
+     "D": "Leukozyten = weiße Blutkörperchen (Abwehr)."
+    }
+   },
+   "en": {
+    "why": "[[erythrocyte|Red blood cells]] transport O₂ bound to [[hemoglobin|haemoglobin]].",
+    "wrong": {
+     "A": "Platelets function in blood clotting.",
+     "C": "White blood cells function in defence.",
+     "D": "Leucocytes = white blood cells (defence)."
+    }
+   }
+  },
+  "glossary": [
+   "erythrocyte",
+   "hemoglobin",
+   "leukocyte",
+   "platelet"
+  ]
+ },
+ {
+  "id": "bio-t4-a12",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B05",
+  "syllabusTopic": "8",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A12"
+  },
+  "stem": "The [[serum|blood serum]]:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Contains white blood cells"
+   },
+   {
+    "id": "B",
+    "text": "Does not contain [[fibrinogen|fibrinogen]]"
+   },
+   {
+    "id": "C",
+    "text": "Contains erythrocytes"
+   },
+   {
+    "id": "D",
+    "text": "Does not contain water"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[serum|Serum]] = Blutplasma **ohne Gerinnungsfaktoren**. Bei der Gerinnung wird [[fibrinogen|Fibrinogen]] zu Fibrin verbraucht, deshalb fehlt es im Serum.",
+    "wrong": {
+     "A": "Serum ist zellfrei.",
+     "C": "Erythrozyten werden mit dem Gerinnsel entfernt.",
+     "D": "Serum besteht zu ca. 90 % aus Wasser."
+    }
+   },
+   "en": {
+    "why": "[[serum|Serum]] = blood plasma **without clotting factors**. [[fibrinogen|Fibrinogen]] is used up (converted to fibrin) during clotting, so serum lacks it.",
+    "wrong": {
+     "A": "Serum is cell-free.",
+     "C": "Red cells are removed with the clot.",
+     "D": "Serum is about 90% water."
+    }
+   }
+  },
+  "glossary": [
+   "fibrinogen",
+   "serum"
+  ]
+ },
+ {
+  "id": "bio-t4-a17",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B05",
+  "syllabusTopic": "8",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A17"
+  },
+  "stem": "Fluid part of blood after removal of [[blood-cells|corpuscles]] is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[blood-plasma|Plasma]]"
+   },
+   {
+    "id": "B",
+    "text": "[[lymph|Lymph]]"
+   },
+   {
+    "id": "C",
+    "text": "Water"
+   },
+   {
+    "id": "D",
+    "text": "Vaccine"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Entfernt man die Blutzellen, bleibt das [[blood-plasma|Blutplasma]] – die flüssige Grundsubstanz des Blutes (inkl. Fibrinogen).",
+    "wrong": {
+     "B": "Lymphe ist Gewebsflüssigkeit in Lymphgefäßen.",
+     "C": "Plasma ist zwar zu ~90 % Wasser, enthält aber auch Proteine, Salze, Nährstoffe.",
+     "D": "Ein Impfstoff hat mit Blutbestandteilen nichts zu tun."
+    }
+   },
+   "en": {
+    "why": "When blood cells are removed, [[blood-plasma|blood plasma]] remains – the fluid matrix of blood (including fibrinogen).",
+    "wrong": {
+     "B": "Lymph is tissue fluid in lymphatic vessels.",
+     "C": "Plasma is ~90% water but also contains proteins, salts and nutrients.",
+     "D": "A vaccine has nothing to do with blood components."
+    }
+   }
+  },
+  "glossary": [
+   "blood-cells",
+   "blood-plasma",
+   "lymph"
+  ]
+ },
+ {
+  "id": "bio-t4-a18",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B05",
+  "syllabusTopic": "9",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A18"
+  },
+  "stem": "A type of nucleated blood cells are the:",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[erythrocyte|Red blood cells]]"
+   },
+   {
+    "id": "B",
+    "text": "[[hepatocyte|Hepatocytes]]"
+   },
+   {
+    "id": "C",
+    "text": "[[platelet|Platelets]]"
+   },
+   {
+    "id": "D",
+    "text": "[[monocyte|Monocytes]]"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[monocyte|Monozyten]] sind Leukozyten und haben – wie alle weißen Blutkörperchen – einen Zellkern.",
+    "wrong": {
+     "A": "Reife Erythrozyten des Menschen sind kernlos.",
+     "B": "Hepatozyten sind Leberzellen, keine Blutzellen.",
+     "C": "Blutplättchen sind kernlose Zellfragmente."
+    }
+   },
+   "en": {
+    "why": "[[monocyte|Monocytes]] are leucocytes and – like all white blood cells – have a nucleus.",
+    "wrong": {
+     "A": "Mature human red blood cells have no nucleus.",
+     "B": "Hepatocytes are liver cells, not blood cells.",
+     "C": "Platelets are cell fragments without a nucleus."
+    }
+   }
+  },
+  "glossary": [
+   "erythrocyte",
+   "hepatocyte",
+   "monocyte",
+   "platelet"
+  ]
+ }
+]

@@ -1,0 +1,812 @@
+{
+  "A1": {
+    "same": "bio-t1-a02"
+  },
+  "A2": {
+    "terms": {
+      "myocardium": "myocardium",
+      "Systole": "systole",
+      "Diastole": "diastole",
+      "Cardiac output": "cardiac-output"
+    },
+    "de": {
+      "why": "Die Kontraktionsphase des Herzmuskels heißt [[systole|Systole]]; die Erschlaffungs- und Füllungsphase heißt Diastole.",
+      "wrong": {
+        "A": "Diastole = Erschlaffung und Füllung.",
+        "B": "„Herzschlag“ umfasst Systole **und** Diastole.",
+        "D": "Herzzeitvolumen = Blutmenge pro Minute (Schlagvolumen × Frequenz)."
+      }
+    },
+    "en": {
+      "why": "The contraction phase of the heart muscle is called [[systole]]; the relaxation and filling phase is diastole.",
+      "wrong": {
+        "A": "Diastole = relaxation and filling.",
+        "B": "A “heart beat” includes systole **and** diastole.",
+        "D": "Cardiac output = blood volume per minute (stroke volume × rate)."
+      }
+    }
+  },
+  "A3": {
+    "terms": {
+      "Striated muscle": "striated-muscle",
+      "Skeletal muscle": "skeletal-muscle",
+      "Cardiac muscle": "cardiac-muscle"
+    },
+    "de": {
+      "why": "„Quergestreifte Muskulatur“ ist in der Prüfungslogik ein anderer Name für die [[skeletal-muscle|Skelettmuskulatur]] (willkürlich). Achtung: Der Herzmuskel ist ebenfalls quergestreift, wird aber als eigener Typ „Herzmuskel“ geführt.",
+      "wrong": {
+        "A": "Der Herzmuskel ist zwar quergestreift, gilt aber als eigener Muskeltyp; gemeint ist hier die Skelettmuskulatur.",
+        "B": "Glatte Muskulatur ist **nicht** quergestreift.",
+        "D": "„Unwillkürlich“ trifft auf glatte und Herzmuskulatur zu, nicht auf Skelettmuskeln."
+      }
+    },
+    "en": {
+      "why": "In exam terms, “striated muscle” is another name for [[skeletal-muscle|skeletal muscle]] (voluntary). Note: cardiac muscle is striated too, but it is treated as its own type.",
+      "wrong": {
+        "A": "Cardiac muscle is striated too but counts as a separate muscle type; skeletal muscle is meant here.",
+        "B": "Smooth muscle is **not** striated.",
+        "D": "“Involuntary” applies to smooth and cardiac muscle, not skeletal muscle."
+      }
+    }
+  },
+  "A4": {
+    "terms": {
+      "glands": "gland",
+      "Epithelial": "epithelial-tissue"
+    },
+    "de": {
+      "why": "[[gland|Drüsen]] entstehen aus [[epithelial-tissue|Epithelgewebe]] (Drüsenepithel), das in die Tiefe einwächst.",
+      "wrong": {
+        "A": "Bindegewebe bildet höchstens die Drüsenkapsel, nicht das sezernierende Gewebe.",
+        "B": "Nervengewebe bildet keine Drüsen (Neurosekretion ist ein Sonderfall).",
+        "C": "Muskelgewebe bildet keine Drüsen."
+      }
+    },
+    "en": {
+      "why": "[[gland|Glands]] develop from [[epithelial-tissue|epithelial tissue]] (glandular epithelium) growing into deeper layers.",
+      "wrong": {
+        "A": "Connective tissue forms at most the capsule, not the secreting tissue.",
+        "B": "Nervous tissue does not form glands (neurosecretion is a special case).",
+        "C": "Muscle tissue does not form glands."
+      }
+    }
+  },
+  "A5": {
+    "terms": {
+      "Ligaments": "ligament",
+      "tendons": "tendon",
+      "Connective tissue": "connective-tissue"
+    },
+    "de": {
+      "why": "[[ligament|Bänder]] und [[tendon|Sehnen]] bestehen aus straffem, kollagenreichem [[connective-tissue|Bindegewebe]].",
+      "wrong": {
+        "A": "Epithel bedeckt Oberflächen.",
+        "B": "Muskeln setzen über Sehnen am Knochen an, Sehnen selbst sind kein Muskelgewebe.",
+        "C": "Knorpel ist eine eigene Bindegewebsart (Gelenkflächen, Ohr, Nase), nicht der Baustoff von Sehnen."
+      }
+    },
+    "en": {
+      "why": "[[ligament|Ligaments]] and [[tendon|tendons]] consist of dense, collagen-rich [[connective-tissue|connective tissue]].",
+      "wrong": {
+        "A": "Epithelium covers surfaces.",
+        "B": "Muscles attach to bone via tendons, but tendons are not muscle tissue.",
+        "C": "Cartilage is a separate connective tissue (joint surfaces, ear, nose), not the material of tendons."
+      }
+    }
+  },
+  "A6": {
+    "terms": {
+      "Smooth muscle tissue": "smooth-muscle"
+    },
+    "de": {
+      "why": "In Iris (Pupillenweite), Haarbalg (Haaraufrichtermuskel) und innerem Afterschließmuskel arbeitet unwillkürliche [[smooth-muscle|glatte Muskulatur]].",
+      "wrong": {
+        "A": "„Skelettgewebe“ ist Knochen/Knorpel.",
+        "B": "Herzmuskel gibt es nur im Herzen.",
+        "D": "Nicht alle – nur glatte Muskulatur trifft zu."
+      }
+    },
+    "en": {
+      "why": "The iris (pupil size), hair follicle (arrector pili) and internal anal sphincter contain involuntary [[smooth-muscle|smooth muscle]].",
+      "wrong": {
+        "A": "“Skeletal tissue” means bone/cartilage.",
+        "B": "Cardiac muscle exists only in the heart.",
+        "D": "Not all – only smooth muscle is correct."
+      }
+    }
+  },
+  "A7": {
+    "terms": {
+      "Red blood cells": "erythrocyte",
+      "Platelets": "platelet",
+      "Leucocytes": "leukocyte"
+    },
+    "glossary": [
+      "hemoglobin"
+    ],
+    "de": {
+      "why": "[[erythrocyte|Rote Blutkörperchen]] transportieren O₂, gebunden an [[hemoglobin|Hämoglobin]].",
+      "wrong": {
+        "A": "Blutplättchen dienen der Blutgerinnung.",
+        "C": "Weiße Blutkörperchen dienen der Abwehr.",
+        "D": "Leukozyten = weiße Blutkörperchen (Abwehr)."
+      }
+    },
+    "en": {
+      "why": "[[erythrocyte|Red blood cells]] transport O₂ bound to [[hemoglobin|haemoglobin]].",
+      "wrong": {
+        "A": "Platelets function in blood clotting.",
+        "C": "White blood cells function in defence.",
+        "D": "Leucocytes = white blood cells (defence)."
+      }
+    }
+  },
+  "A8": {
+    "same": "bio-t3-a11"
+  },
+  "A9": {
+    "same": "bio-t3-a15"
+  },
+  "A10": {
+    "terms": {
+      "Femur": "femur",
+      "Humerus": "humerus"
+    },
+    "de": {
+      "why": "Der [[femur|Oberschenkelknochen]] (femur) ist der längste und kräftigste Knochen des Körpers.",
+      "wrong": {
+        "A": "Die Wirbelsäule ist kein einzelner Knochen, sondern besteht aus vielen Wirbeln.",
+        "C": "Der Oberarmknochen ist deutlich kürzer.",
+        "D": "Die Elle ist ein Unterarmknochen."
+      }
+    },
+    "en": {
+      "why": "The [[femur]] (thigh bone) is the longest and strongest bone in the body.",
+      "wrong": {
+        "A": "The spine is not a single bone but many vertebrae.",
+        "C": "The humerus is considerably shorter.",
+        "D": "The ulna is a forearm bone."
+      }
+    }
+  },
+  "A11": {
+    "terms": {
+      "Homeostasis": "homeostasis",
+      "Dynamic equilibrium": "dynamic-equilibrium"
+    },
+    "de": {
+      "why": "[[homeostasis|Homöostase]] ist ein **dynamisches Gleichgewicht**: Werte wie Temperatur, pH, Salz- und Glucosegehalt schwanken leicht und werden ständig nachgeregelt.",
+      "wrong": {
+        "A": "Nur ein Teilaspekt – und die Temperatur ist nicht völlig konstant.",
+        "B": "Nur ein Teilaspekt; Homöostase umfasst viele Größen.",
+        "D": "Gasaustausch ist ein Vorgang, kein Zustand des inneren Milieus."
+      }
+    },
+    "en": {
+      "why": "[[homeostasis|Homeostasis]] is a **dynamic equilibrium**: values such as temperature, pH, salt and glucose levels fluctuate slightly and are constantly readjusted.",
+      "wrong": {
+        "A": "Only one aspect – and temperature is not completely constant.",
+        "B": "Only one aspect; homeostasis covers many variables.",
+        "D": "Gas exchange is a process, not a state of the internal environment."
+      }
+    }
+  },
+  "A12": {
+    "terms": {
+      "blood serum": "serum",
+      "fibrinogen": "fibrinogen"
+    },
+    "de": {
+      "why": "[[serum|Serum]] = Blutplasma **ohne Gerinnungsfaktoren**. Bei der Gerinnung wird [[fibrinogen|Fibrinogen]] zu Fibrin verbraucht, deshalb fehlt es im Serum.",
+      "wrong": {
+        "A": "Serum ist zellfrei.",
+        "C": "Erythrozyten werden mit dem Gerinnsel entfernt.",
+        "D": "Serum besteht zu ca. 90 % aus Wasser."
+      }
+    },
+    "en": {
+      "why": "[[serum|Serum]] = blood plasma **without clotting factors**. [[fibrinogen|Fibrinogen]] is used up (converted to fibrin) during clotting, so serum lacks it.",
+      "wrong": {
+        "A": "Serum is cell-free.",
+        "C": "Red cells are removed with the clot.",
+        "D": "Serum is about 90% water."
+      }
+    }
+  },
+  "A13": {
+    "terms": {
+      "Saliva": "saliva",
+      "Bile": "bile",
+      "alimentary canal": "digestive-tract"
+    },
+    "de": {
+      "why": "Der [[saliva|Speichel]] ist der erste Verdauungssaft: Er wirkt schon im Mund und enthält Amylase (Stärkeabbau).",
+      "wrong": {
+        "A": "Salzsäure kommt erst im Magen hinzu.",
+        "C": "Pankreassaft wirkt im Dünndarm.",
+        "D": "Galle gelangt erst in den Zwölffingerdarm."
+      }
+    },
+    "en": {
+      "why": "[[saliva|Saliva]] is the first digestive juice: it acts in the mouth and contains amylase (starch digestion).",
+      "wrong": {
+        "A": "Hydrochloric acid is added only in the stomach.",
+        "C": "Pancreatic juice acts in the small intestine.",
+        "D": "Bile enters only in the duodenum."
+      }
+    }
+  },
+  "A14": {
+    "terms": {
+      "Pleura": "pleura",
+      "Pericardium": "pericardium",
+      "Periosteum": "periosteum"
+    },
+    "de": {
+      "why": "Das [[pleura|Lungenfell]] (Pleura visceralis) überzieht die Lunge; das Rippenfell (Pleura parietalis) kleidet die Brusthöhle aus.",
+      "wrong": {
+        "A": "„Viscera“ heißt nur „Eingeweide“.",
+        "C": "Das Perikard umgibt das Herz.",
+        "D": "Das Periost überzieht Knochen."
+      }
+    },
+    "en": {
+      "why": "The visceral [[pleura]] covers the lung; the parietal pleura lines the chest cavity.",
+      "wrong": {
+        "A": "“Viscera” just means internal organs.",
+        "C": "The pericardium surrounds the heart.",
+        "D": "The periosteum covers bone."
+      }
+    }
+  },
+  "A15": {
+    "terms": {
+      "Pituitary gland": "pituitary-gland"
+    },
+    "de": {
+      "why": "Die [[pituitary-gland|Hypophyse]] hat einen **Vorderlappen** (Adenohypophyse, bildet z. B. Wachstumshormon, TSH, ACTH) und einen **Hinterlappen** (Neurohypophyse, speichert ADH und Oxytocin).",
+      "wrong": {
+        "A": "Die Schilddrüse hat einen rechten und linken Lappen (verbunden durch den Isthmus).",
+        "B": "Die Nebenschilddrüsen sind vier kleine Körperchen.",
+        "D": "Die Nebennieren gliedern sich in Rinde und Mark, nicht in Lappen."
+      }
+    },
+    "en": {
+      "why": "The [[pituitary-gland|pituitary gland]] has an **anterior lobe** (adenohypophysis; e.g. growth hormone, TSH, ACTH) and a **posterior lobe** (neurohypophysis; stores ADH and oxytocin).",
+      "wrong": {
+        "A": "The thyroid has right and left lobes (joined by the isthmus).",
+        "B": "The parathyroids are four small bodies.",
+        "D": "The adrenal glands are divided into cortex and medulla, not lobes."
+      }
+    }
+  },
+  "A16": {
+    "same": "bio-t1-a13",
+    "de": {
+      "wrong": {
+        "D": "Die Pfortader bringt nährstoffreiches Blut vom Darm zur Leber, nicht zur Lunge."
+      }
+    },
+    "en": {
+      "wrong": {
+        "D": "The portal vein carries nutrient-rich blood from the intestine to the liver, not to the lungs."
+      }
+    }
+  },
+  "A17": {
+    "terms": {
+      "Plasma": "blood-plasma",
+      "Lymph": "lymph",
+      "corpuscles": "blood-cells"
+    },
+    "de": {
+      "why": "Entfernt man die Blutzellen, bleibt das [[blood-plasma|Blutplasma]] – die flüssige Grundsubstanz des Blutes (inkl. Fibrinogen).",
+      "wrong": {
+        "B": "Lymphe ist Gewebsflüssigkeit in Lymphgefäßen.",
+        "C": "Plasma ist zwar zu ~90 % Wasser, enthält aber auch Proteine, Salze, Nährstoffe.",
+        "D": "Ein Impfstoff hat mit Blutbestandteilen nichts zu tun."
+      }
+    },
+    "en": {
+      "why": "When blood cells are removed, [[blood-plasma|blood plasma]] remains – the fluid matrix of blood (including fibrinogen).",
+      "wrong": {
+        "B": "Lymph is tissue fluid in lymphatic vessels.",
+        "C": "Plasma is ~90% water but also contains proteins, salts and nutrients.",
+        "D": "A vaccine has nothing to do with blood components."
+      }
+    }
+  },
+  "A18": {
+    "terms": {
+      "Monocytes": "monocyte",
+      "Red blood cells": "erythrocyte",
+      "Platelets": "platelet",
+      "Hepatocytes": "hepatocyte"
+    },
+    "de": {
+      "why": "[[monocyte|Monozyten]] sind Leukozyten und haben – wie alle weißen Blutkörperchen – einen Zellkern.",
+      "wrong": {
+        "A": "Reife Erythrozyten des Menschen sind kernlos.",
+        "B": "Hepatozyten sind Leberzellen, keine Blutzellen.",
+        "C": "Blutplättchen sind kernlose Zellfragmente."
+      }
+    },
+    "en": {
+      "why": "[[monocyte|Monocytes]] are leucocytes and – like all white blood cells – have a nucleus.",
+      "wrong": {
+        "A": "Mature human red blood cells have no nucleus.",
+        "B": "Hepatocytes are liver cells, not blood cells.",
+        "C": "Platelets are cell fragments without a nucleus."
+      }
+    }
+  },
+  "A19": {
+    "terms": {
+      "Metabolism": "metabolism",
+      "Assimilation": "assimilation"
+    },
+    "de": {
+      "why": "[[metabolism|Stoffwechsel]] (Metabolismus) ist die Gesamtheit aller chemischen und physikalischen Vorgänge im Körper (Anabolismus + Katabolismus).",
+      "wrong": {
+        "B": "Physiologie ist die **Wissenschaft** von den Lebensvorgängen.",
+        "C": "Assimilation ist nur der Aufbau körpereigener Stoffe.",
+        "D": "Ausscheidung ist nur ein Teilvorgang."
+      }
+    },
+    "en": {
+      "why": "[[metabolism|Metabolism]] is the sum of all chemical and physical processes in the body (anabolism + catabolism).",
+      "wrong": {
+        "B": "Physiology is the **science** of body functions.",
+        "C": "Assimilation is only the build-up of body substances.",
+        "D": "Excretion is only one part."
+      }
+    }
+  },
+  "A20": {
+    "same": "bio-t2-a17"
+  },
+  "A21": {
+    "terms": {
+      "DNA transcription": "transcription"
+    },
+    "glossary": [
+      "rna"
+    ],
+    "de": {
+      "why": "Bei der [[transcription|Transkription]] wird ein DNA-Abschnitt in ein **RNA-Molekül** umgeschrieben (z. B. mRNA).",
+      "wrong": {
+        "B": "Zwei DNA-Moleküle mit je einem alten Strang entstehen bei der Replikation.",
+        "C": "Bei der Transkription entsteht keine neue DNA.",
+        "D": "Ein Polypeptid entsteht bei der Translation."
+      }
+    },
+    "en": {
+      "why": "In [[transcription]] a DNA segment is copied into an **RNA molecule** (e.g. mRNA).",
+      "wrong": {
+        "B": "Two DNA molecules each containing an old strand result from replication.",
+        "C": "No new DNA is produced in transcription.",
+        "D": "A polypeptide is produced in translation."
+      }
+    }
+  },
+  "A22": {
+    "terms": {
+      "homozygous": "homozygous",
+      "identical alleles": "allele"
+    },
+    "de": {
+      "why": "[[homozygous|Homozygot]] (reinerbig) bedeutet: Beide [[allele|Allele]] eines Gens sind **gleich** (AA oder aa).",
+      "wrong": {
+        "B": "„Mütterliche Moleküle“ ist kein genetischer Begriff.",
+        "C": "Codons sind Basentripletts der mRNA.",
+        "D": "Verschiedene Allele = heterozygot."
+      }
+    },
+    "en": {
+      "why": "[[homozygous|Homozygous]] means both [[allele|alleles]] of a gene are **identical** (AA or aa).",
+      "wrong": {
+        "B": "“Maternal molecules” is not a genetic term.",
+        "C": "Codons are mRNA base triplets.",
+        "D": "Different alleles = heterozygous."
+      }
+    }
+  },
+  "A23": {
+    "same": "bio-t1-a33"
+  },
+  "A24": {
+    "same": "bio-t1-a17"
+  },
+  "A25": {
+    "terms": {
+      "endoplasmic reticulum": "endoplasmic-reticulum",
+      "Cellular inclusion": "cell-inclusion"
+    },
+    "de": {
+      "why": "Das [[endoplasmic-reticulum|ER]] ist ein **Netzwerk miteinander verbundener Membranen** (Zisternen und Röhren), das mit der Kernhülle in Verbindung steht.",
+      "wrong": {
+        "A": "Das ER ist eine Membranstruktur, keine Flüssigkeit.",
+        "B": "Einschlüsse sind nicht-membranöse Ablagerungen (z. B. Glykogen, Fetttröpfchen).",
+        "D": "Ein einzelner Membransack beschreibt eher eine Vakuole oder ein Vesikel."
+      }
+    },
+    "en": {
+      "why": "The [[endoplasmic-reticulum|ER]] is a **network of interconnected membranes** (cisternae and tubules) continuous with the nuclear envelope.",
+      "wrong": {
+        "A": "The ER is a membrane structure, not a liquid.",
+        "B": "Inclusions are non-membranous deposits (e.g. glycogen, fat droplets).",
+        "D": "A single membranous sac describes a vacuole or vesicle rather than the ER."
+      }
+    }
+  },
+  "A26": {
+    "same": "bio-t1-a20",
+    "de": {
+      "wrong": {
+        "D": "Der Golgi-Komplex verpackt und sortiert Moleküle, gewinnt aber keine Energie."
+      }
+    },
+    "en": {
+      "wrong": {
+        "D": "The Golgi complex packages and sorts molecules but does not produce energy."
+      }
+    }
+  },
+  "A27": {
+    "same": "bio-t1-a21"
+  },
+  "A28": {
+    "terms": {
+      "Pepsin": "pepsin",
+      "Amylase": "amylase",
+      "Lipase": "lipase",
+      "bonds between amino acids": "peptide-bond"
+    },
+    "de": {
+      "why": "[[pepsin|Pepsin]] (Magen) ist eine Protease und spaltet [[peptide-bond|Peptidbindungen]] zwischen Aminosäuren.",
+      "wrong": {
+        "A": "Amylase spaltet Stärke.",
+        "C": "Lipase spaltet Fette (Esterbindungen).",
+        "D": "Nicht alle – nur Pepsin spaltet Peptidbindungen."
+      }
+    },
+    "en": {
+      "why": "[[pepsin|Pepsin]] (stomach) is a protease and cleaves [[peptide-bond|peptide bonds]] between amino acids.",
+      "wrong": {
+        "A": "Amylase digests starch.",
+        "C": "Lipase digests fats (ester bonds).",
+        "D": "Not all – only pepsin cleaves peptide bonds."
+      }
+    }
+  },
+  "A29": {
+    "terms": {
+      "ATP": "atp",
+      "nitrogen bases": "nitrogenous-base"
+    },
+    "de": {
+      "why": "[[atp|ATP]] = **Adenosin**triphosphat: Base **Adenin** + Ribose + drei Phosphatgruppen.",
+      "wrong": {
+        "B": "Cytosin kommt in CTP und Nukleinsäuren vor, nicht in ATP.",
+        "C": "Thymin kommt nur in DNA vor.",
+        "D": "Guanin kommt in GTP vor, nicht in ATP."
+      }
+    },
+    "en": {
+      "why": "[[atp|ATP]] = **adenosine** triphosphate: the base **adenine** + ribose + three phosphate groups.",
+      "wrong": {
+        "B": "Cytosine occurs in CTP and nucleic acids, not ATP.",
+        "C": "Thymine occurs only in DNA.",
+        "D": "Guanine occurs in GTP, not ATP."
+      }
+    }
+  },
+  "A30": {
+    "same": "bio-t1-a23"
+  },
+  "A31": {
+    "same": "bio-t1-a30"
+  },
+  "A32": {
+    "same": "bio-t3-a37"
+  },
+  "A33": {
+    "same": "bio-t1-a35"
+  },
+  "A34": {
+    "terms": {
+      "Crossing over": "crossing-over",
+      "meiosis": "meiosis"
+    },
+    "de": {
+      "why": "[[crossing-over|Crossing-over]] (Austausch zwischen homologen Chromosomen) findet in der Prophase I der [[meiosis|Meiose]] statt.",
+      "wrong": {
+        "B": "In der Mitose paaren sich homologe Chromosomen normalerweise nicht.",
+        "C": "Segregation ist die Trennung der Allele, kein Ort des Austauschs.",
+        "D": "Kopplung (linkage) beschreibt gemeinsam vererbte Gene, keinen Vorgang."
+      }
+    },
+    "en": {
+      "why": "[[crossing-over|Crossing over]] (exchange between homologous chromosomes) occurs in prophase I of [[meiosis]].",
+      "wrong": {
+        "B": "Homologous chromosomes normally do not pair in mitosis.",
+        "C": "Segregation is separation of alleles, not where exchange happens.",
+        "D": "Linkage describes genes inherited together, not a process stage."
+      }
+    }
+  },
+  "A35": {
+    "terms": {
+      "type A blood": "abo-blood-group"
+    },
+    "de": {
+      "why": "Die Mutter (AB = Iᴬ Iᴮ) gibt immer **Iᴬ oder Iᴮ** weiter. Ein Kind mit Blutgruppe **0 (ii)** bräuchte von beiden Eltern i – unmöglich.",
+      "wrong": {
+        "B": "Möglich: Iᴬ von der Mutter + Iᴬ oder i vom Vater.",
+        "C": "Möglich: Iᴮ von der Mutter + i vom Vater (falls er Iᴬi ist).",
+        "D": "Möglich: Iᴮ von der Mutter + Iᴬ vom Vater."
+      }
+    },
+    "en": {
+      "why": "The mother (AB = Iᴬ Iᴮ) always passes on **Iᴬ or Iᴮ**. A child with blood group **O (ii)** would need i from both parents – impossible.",
+      "wrong": {
+        "B": "Possible: Iᴬ from the mother + Iᴬ or i from the father.",
+        "C": "Possible: Iᴮ from the mother + i from the father (if he is Iᴬi).",
+        "D": "Possible: Iᴮ from the mother + Iᴬ from the father."
+      }
+    }
+  },
+  "A36": {
+    "terms": {
+      "Down’s syndrome": "down-syndrome",
+      "trisomy, 21": "trisomy"
+    },
+    "de": {
+      "why": "Das [[down-syndrome|Down-Syndrom]] entsteht durch **[[trisomy|Trisomie]] 21**: Chromosom 21 liegt dreifach vor (meist Fehlverteilung in der Meiose).",
+      "wrong": {
+        "A": "Monosomie bedeutet ein fehlendes Chromosom; ein Chromosom 23 im autosomalen Sinn gibt es nicht (23. Paar = Geschlechtschromosomen).",
+        "B": "Es fehlt kein Abschnitt – es liegt ein **zusätzliches** Chromosom vor.",
+        "D": "Das 23. Paar sind die Geschlechtschromosomen."
+      }
+    },
+    "en": {
+      "why": "[[down-syndrome|Down syndrome]] is caused by **[[trisomy]] 21**: chromosome 21 is present three times (usually due to non-disjunction in meiosis).",
+      "wrong": {
+        "A": "Monosomy means a missing chromosome; the 23rd pair is the sex chromosomes.",
+        "B": "No segment is missing – there is an **extra** chromosome.",
+        "D": "The 23rd pair is the sex chromosomes."
+      }
+    }
+  },
+  "A37": {
+    "terms": {
+      "Color blindness": "color-blindness",
+      "sex linked trait": "sex-linked"
+    },
+    "de": {
+      "why": "[[color-blindness|Rot-Grün-Blindheit]] wird X-chromosomal rezessiv vererbt ([[sex-linked|geschlechtsgebunden]]). Männer (XY) haben nur ein X → ein defektes Allel genügt. Daher sind **Männer häufiger** betroffen.",
+      "wrong": {
+        "B": "Frauen brauchen zwei defekte X-Allele – deshalb seltener.",
+        "C": "Ablenker ohne biologischen Bezug zur Frage.",
+        "D": "Es gibt einen klaren Geschlechtsunterschied."
+      }
+    },
+    "en": {
+      "why": "[[color-blindness|Colour blindness]] is X-linked recessive ([[sex-linked]]). Males (XY) have only one X, so one faulty allele is enough → **males** are affected more often.",
+      "wrong": {
+        "B": "Females need two faulty X alleles – so it is rarer in them.",
+        "C": "Distractor unrelated to the question.",
+        "D": "There is a clear sex difference."
+      }
+    }
+  },
+  "A38": {
+    "terms": {
+      "polygenic trait": "polygenic-inheritance",
+      "ABO blood type": "abo-blood-group"
+    },
+    "de": {
+      "why": "Die [[abo-blood-group|AB0-Blutgruppe]] wird von **einem einzigen Gen** mit drei Allelen bestimmt ([[multiple-alleles|multiple Allelie]]) – sie ist also nicht polygen.",
+      "wrong": {
+        "A": "Hautfarbe ist polygen (viele Gene, fließende Übergänge).",
+        "B": "Augenfarbe ist polygen.",
+        "C": "Körpergröße ist polygen (plus Umwelteinflüsse)."
+      }
+    },
+    "en": {
+      "why": "The [[abo-blood-group|ABO blood group]] is determined by **a single gene** with three alleles ([[multiple-alleles|multiple alleles]]) – so it is not polygenic.",
+      "wrong": {
+        "A": "Skin colour is polygenic (many genes, continuous variation).",
+        "B": "Eye colour is polygenic.",
+        "C": "Height is polygenic (plus environmental effects)."
+      }
+    }
+  },
+  "A39": {
+    "terms": {
+      "blood types": "abo-blood-group",
+      "multiple": "multiple-alleles"
+    },
+    "de": {
+      "why": "Das AB0-System wird durch **[[multiple-alleles|multiple Allele]]** gesteuert: Iᴬ, Iᴮ und i an einem Genort (Iᴬ und Iᴮ kodominant, i rezessiv).",
+      "wrong": {
+        "A": "„Verschiedene“ Allele ist unpräzise; der Fachbegriff für mehr als zwei Allele lautet „multiple“.",
+        "B": "Gleiche Allele würden keine Blutgruppenvielfalt erklären.",
+        "C": "Ein einziges Allel kann keine vier Blutgruppen erklären."
+      }
+    },
+    "en": {
+      "why": "The ABO system is controlled by **[[multiple-alleles|multiple alleles]]**: Iᴬ, Iᴮ and i at one locus (Iᴬ and Iᴮ codominant, i recessive).",
+      "wrong": {
+        "A": "“Different” alleles is imprecise; the term for more than two alleles is “multiple”.",
+        "B": "Identical alleles cannot explain the variety of blood groups.",
+        "C": "A single allele cannot explain four blood groups."
+      }
+    }
+  },
+  "A40": {
+    "terms": {
+      "monohybrid cross": "monohybrid-cross",
+      "F1 offspring": "f1-generation"
+    },
+    "de": {
+      "why": "AA × aa → alle Nachkommen Aa: **heterozygot**, und sie sehen aus wie der **dominante** Elternteil ([[monohybrid-cross|Uniformitätsregel]]).",
+      "wrong": {
+        "B": "Heterozygot stimmt, aber sie gleichen dem dominanten Elternteil.",
+        "C": "Die F1 ist nicht homozygot – sie erhält von jedem Elternteil ein anderes Allel.",
+        "D": "Weder homozygot noch rezessiv im Aussehen."
+      }
+    },
+    "en": {
+      "why": "AA × aa → all offspring are Aa: **heterozygous**, and they look like the **dominant** parent ([[monohybrid-cross|law of uniformity]]).",
+      "wrong": {
+        "B": "Heterozygous is right, but they resemble the dominant parent.",
+        "C": "The F1 is not homozygous – it gets a different allele from each parent.",
+        "D": "Neither homozygous nor recessive in appearance."
+      }
+    }
+  },
+  "B1": {
+    "short": {
+      "mode": "auto",
+      "fields": [
+        {
+          "keywords": [
+            [
+              "increase",
+              "increases",
+              "increased",
+              "raises",
+              "faster",
+              "stronger",
+              "accelerates",
+              "speeds up",
+              "enhances",
+              "stimulates"
+            ]
+          ]
+        }
+      ],
+      "sample": "[[adrenaline|Adrenaline]] increases the heart rate and the force of myocardial contraction."
+    },
+    "de": {
+      "why": "[[adrenaline|Adrenalin]] wirkt über β₁-Rezeptoren am Herzen: **Herzfrequenz und Kontraktionskraft steigen** (positiv chronotrop und inotrop)."
+    },
+    "en": {
+      "why": "[[adrenaline|Adrenaline]] acts on cardiac β₁ receptors: **heart rate and force of contraction increase** (positive chronotropic and inotropic effect)."
+    }
+  },
+  "B2": {
+    "short": {
+      "mode": "auto",
+      "fields": [
+        {
+          "keywords": [
+            [
+              "superior vena cava",
+              "upper vena cava",
+              "superior caval vein"
+            ],
+            [
+              "inferior vena cava",
+              "lower vena cava",
+              "inferior caval vein"
+            ]
+          ]
+        }
+      ],
+      "sample": "The [[vena-cava|superior vena cava]] and the [[vena-cava|inferior vena cava]] (deoxygenated blood)."
+    },
+    "de": {
+      "why": "In den rechten Vorhof münden die **obere und untere [[vena-cava|Hohlvene]]** mit sauerstoffarmem Blut aus dem Körperkreislauf (zusätzlich der Koronarsinus). Für volle Punktzahl beide nennen."
+    },
+    "en": {
+      "why": "The **superior and inferior [[vena-cava|venae cavae]]** bring deoxygenated blood from the systemic circulation into the right atrium (plus the coronary sinus). Name both for full credit."
+    }
+  },
+  "B3": {
+    "short": {
+      "mode": "auto",
+      "fields": [
+        {
+          "accept": [
+            "osmosis"
+          ]
+        }
+      ],
+      "sample": "[[osmosis|Osmosis]]"
+    },
+    "de": {
+      "why": "[[osmosis|Osmose]] = Diffusion von Wasser durch eine semipermeable Membran zur Seite mit der höheren Konzentration gelöster Teilchen."
+    },
+    "en": {
+      "why": "[[osmosis|Osmosis]] = diffusion of water across a semipermeable membrane towards the side with the higher solute concentration."
+    }
+  },
+  "B4": {
+    "short": {
+      "mode": "auto",
+      "fields": [
+        {
+          "accept": [
+            "mitochondria",
+            "mitochondrion",
+            "in the mitochondria",
+            "mitochondrial matrix",
+            "matrix of the mitochondria",
+            "in the mitochondrial matrix"
+          ]
+        }
+      ],
+      "sample": "In the [[mitochondrion|mitochondria]] (mitochondrial matrix)."
+    },
+    "de": {
+      "why": "Der [[krebs-cycle|Krebs-Zyklus]] läuft in der **Matrix der [[mitochondrion|Mitochondrien]]** ab."
+    },
+    "en": {
+      "why": "The [[krebs-cycle|Krebs cycle]] takes place in the **matrix of the [[mitochondrion|mitochondria]]**."
+    }
+  },
+  "B5": {
+    "short": {
+      "mode": "auto",
+      "fields": [
+        {
+          "keywords": [
+            [
+              "IA",
+              "I^A",
+              "Iᴬ",
+              "A allele",
+              "allele A"
+            ],
+            [
+              "IB",
+              "I^B",
+              "Iᴮ",
+              "B allele",
+              "allele B"
+            ],
+            [
+              "i",
+              "I0",
+              "IO",
+              "i0",
+              "O allele",
+              "allele O",
+              "I^0",
+              "Iº"
+            ]
+          ]
+        }
+      ],
+      "sample": "Three alleles: $I^{A}$, $I^{B}$ and $i$ ($I^{0}$) – [[multiple-alleles|multiple alleles]]."
+    },
+    "de": {
+      "why": "Das AB0-Gen hat **drei Allele**: Iᴬ, Iᴮ (kodominant) und i bzw. I⁰ (rezessiv). Für volle Punktzahl alle drei nennen."
+    },
+    "en": {
+      "why": "The ABO gene has **three alleles**: Iᴬ, Iᴮ (codominant) and i or I⁰ (recessive). Name all three for full credit."
+    }
+  }
+}

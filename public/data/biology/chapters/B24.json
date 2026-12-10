@@ -1,0 +1,1388 @@
+[
+ {
+  "id": "bio-t1-a15",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A15"
+  },
+  "stem": "Variants of genes are called __________ and arise by a process called __________ .",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[allele|Alleles, mutation]]."
+   },
+   {
+    "id": "B",
+    "text": "Mutants, mutation."
+   },
+   {
+    "id": "C",
+    "text": "Recessives, differentiation."
+   },
+   {
+    "id": "D",
+    "text": "Chromosomes, mitosis."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Verschiedene Varianten eines [[gene|Gens]] heißen [[allele|Allele]]; sie entstehen durch [[mutation|Mutation]] (Veränderung der DNA-Sequenz).",
+    "wrong": {
+     "B": "„Mutanten“ sind Organismen mit einer Mutation, nicht die Genvarianten.",
+     "C": "„Rezessiv“ beschreibt nur eine Eigenschaft eines Allels; Differenzierung ist Zellspezialisierung.",
+     "D": "Chromosomen tragen Gene; Mitose ist Zellteilung."
+    }
+   },
+   "en": {
+    "why": "Different variants of a [[gene]] are called [[allele|alleles]]; they arise by [[mutation]] (a change in the DNA sequence).",
+    "wrong": {
+     "B": "“Mutants” are organisms carrying a mutation, not the gene variants.",
+     "C": "“Recessive” is only a property of an allele; differentiation is cell specialisation.",
+     "D": "Chromosomes carry genes; mitosis is cell division."
+    }
+   }
+  },
+  "glossary": [
+   "allele",
+   "gene",
+   "mutation"
+  ]
+ },
+ {
+  "id": "bio-t1-a16",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A16"
+  },
+  "stem": "__________ are the units of heredity.",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cells."
+   },
+   {
+    "id": "B",
+    "text": "[[gene|Genes]]."
+   },
+   {
+    "id": "C",
+    "text": "Chromosomes."
+   },
+   {
+    "id": "D",
+    "text": "Alleles."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[gene|Gene]] sind die Erbeinheiten: DNA-Abschnitte, die die Information für ein Merkmal bzw. ein Protein tragen.",
+    "wrong": {
+     "A": "Zellen sind die Grundeinheiten des Lebens, nicht der Vererbung.",
+     "C": "Chromosomen sind Träger vieler Gene.",
+     "D": "Allele sind Varianten eines Gens."
+    }
+   },
+   "en": {
+    "why": "[[gene|Genes]] are the units of heredity: DNA segments carrying the information for a trait or a protein.",
+    "wrong": {
+     "A": "Cells are the units of life, not of heredity.",
+     "C": "Chromosomes carry many genes.",
+     "D": "Alleles are variants of a gene."
+    }
+   }
+  },
+  "glossary": [
+   "gene"
+  ]
+ },
+ {
+  "id": "bio-t1-a32",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 3,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A32"
+  },
+  "stem": "If a [[heterozygous|heterozygous dominant]] (Ee) parent with brown eyes is crossed with a [[homozygous|homozygous dominant]] (EE) parent with brown eyes, and blue eyes being [[recessive|recessive]], the offspring percentages will be ______.",
+  "options": [
+   {
+    "id": "A",
+    "text": "100% brown eyes"
+   },
+   {
+    "id": "B",
+    "text": "50% brown eyes, 50% blue eyes"
+   },
+   {
+    "id": "C",
+    "text": "100% blue eyes"
+   },
+   {
+    "id": "D",
+    "text": "75% blue eyes, 25% brown eyes"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Kreuzung Ee × EE: Der EE-Elternteil gibt immer E weiter → alle Nachkommen sind EE oder Ee und haben damit mindestens ein [[dominant|dominantes]] Allel → **100 % braune Augen**.",
+    "wrong": {
+     "B": "50:50 ergäbe sich bei Ee × ee (Rückkreuzung).",
+     "C": "Blaue Augen (ee) sind unmöglich, weil jeder ein E vom EE-Elternteil erhält.",
+     "D": "Kein solches Verhältnis bei einem Gen möglich; 3:1 (braun:blau) gilt für Ee × Ee."
+    }
+   },
+   "en": {
+    "why": "Cross Ee × EE: the EE parent always passes on E → all offspring are EE or Ee and carry at least one [[dominant]] allele → **100% brown eyes**.",
+    "wrong": {
+     "B": "50:50 results from Ee × ee (test cross).",
+     "C": "Blue eyes (ee) are impossible because every child gets an E from the EE parent.",
+     "D": "Not possible here; 3:1 (brown:blue) is the result of Ee × Ee."
+    }
+   }
+  },
+  "glossary": [
+   "dominant",
+   "heterozygous",
+   "homozygous",
+   "recessive"
+  ]
+ },
+ {
+  "id": "bio-t1-a33",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A33",
+   "variantGroup": "bio-t1-a33"
+  },
+  "stem": "When a [[dominant|dominant allele]] is present the offspring will show __________ characteristics.",
+  "options": [
+   {
+    "id": "A",
+    "text": "Recessive."
+   },
+   {
+    "id": "B",
+    "text": "[[dominant|Dominant]]."
+   },
+   {
+    "id": "C",
+    "text": "Homozygous."
+   },
+   {
+    "id": "D",
+    "text": "Heterozygous."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Ist ein [[dominant|dominantes]] Allel vorhanden, setzt es sich im Phänotyp durch – der Nachkomme zeigt das dominante Merkmal.",
+    "wrong": {
+     "A": "Rezessive Merkmale erscheinen nur bei zwei rezessiven Allelen.",
+     "C": "Homozygot beschreibt den Genotyp, keine Merkmalsausprägung.",
+     "D": "Heterozygot beschreibt den Genotyp, keine Merkmalsausprägung."
+    }
+   },
+   "en": {
+    "why": "If a [[dominant]] allele is present it is expressed in the phenotype – the offspring shows the dominant trait.",
+    "wrong": {
+     "A": "Recessive traits appear only with two recessive alleles.",
+     "C": "Homozygous describes a genotype, not a trait.",
+     "D": "Heterozygous describes a genotype, not a trait."
+    }
+   }
+  },
+  "glossary": [
+   "dominant"
+  ]
+ },
+ {
+  "id": "bio-t1-a34",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A34"
+  },
+  "stem": "The [[phenotype|phenotype]] displays __________characteristics.",
+  "options": [
+   {
+    "id": "A",
+    "text": "Chemical."
+   },
+   {
+    "id": "B",
+    "text": "Dominant."
+   },
+   {
+    "id": "C",
+    "text": "Recessive."
+   },
+   {
+    "id": "D",
+    "text": "Physical."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Der [[phenotype|Phänotyp]] ist das äußere Erscheinungsbild – die **sichtbaren, physischen** Merkmale (z. B. Augenfarbe).",
+    "wrong": {
+     "A": "„Chemisch“ beschreibt keine Merkmalsebene der Mendel-Genetik.",
+     "B": "Der Phänotyp zeigt nicht nur dominante Merkmale (aa zeigt das rezessive).",
+     "C": "Ebenso zeigt er nicht nur rezessive Merkmale."
+    }
+   },
+   "en": {
+    "why": "The [[phenotype]] is the outward appearance – the **visible, physical** traits (e.g. eye colour).",
+    "wrong": {
+     "A": "“Chemical” is not a trait level in Mendelian genetics.",
+     "B": "The phenotype does not show only dominant traits (aa shows the recessive one).",
+     "C": "Likewise it does not show only recessive traits."
+    }
+   }
+  },
+  "glossary": [
+   "phenotype"
+  ]
+ },
+ {
+  "id": "bio-t1-a35",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A35",
+   "variantGroup": "bio-t1-a35"
+  },
+  "stem": "The allele that masks the effects of the other is __________ and the masked allele is __________.",
+  "options": [
+   {
+    "id": "A",
+    "text": "Homozygous, heterozygous."
+   },
+   {
+    "id": "B",
+    "text": "Homozygous, recessive."
+   },
+   {
+    "id": "C",
+    "text": "[[dominant|Dominant, recessive]]."
+   },
+   {
+    "id": "D",
+    "text": "Dominant, incomplete."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das Allel, das die Wirkung des anderen überdeckt, ist [[dominant]]; das überdeckte Allel ist [[recessive|rezessiv]].",
+    "wrong": {
+     "A": "Homozygot/heterozygot beschreiben Genotypen, nicht das Verhältnis zweier Allele.",
+     "B": "„Homozygot“ ist kein Allel-Typ.",
+     "D": "„Unvollständig“ (incomplete dominance) ist ein eigener Erbgang ohne Überdeckung."
+    }
+   },
+   "en": {
+    "why": "The allele that masks the other is [[dominant]]; the masked allele is [[recessive]].",
+    "wrong": {
+     "A": "Homozygous/heterozygous describe genotypes, not the relation of two alleles.",
+     "B": "“Homozygous” is not a type of allele.",
+     "D": "“Incomplete” (incomplete dominance) is a separate inheritance pattern without masking."
+    }
+   }
+  },
+  "glossary": [
+   "dominant",
+   "recessive"
+  ]
+ },
+ {
+  "id": "bio-t1-a36",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A36"
+  },
+  "stem": "What is the most common outcome in the [[f2-generation|F2 generation]] of a cross between a tall plant and a dwarf plant?",
+  "options": [
+   {
+    "id": "A",
+    "text": "1 tall : 1 dwarf."
+   },
+   {
+    "id": "B",
+    "text": "3 tall : 1 dwarf."
+   },
+   {
+    "id": "C",
+    "text": "1 tall : 2 medium : 1 dwarf."
+   },
+   {
+    "id": "D",
+    "text": "All tall."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Hoch (TT) × zwergwüchsig (tt) → F1 alle Tt (hoch). F1 × F1 (Tt × Tt) → [[f2-generation|F2]]: TT : Tt : tt = 1 : 2 : 1 → phänotypisch **3 hoch : 1 zwergwüchsig** (Mendels Spaltungsregel).",
+    "wrong": {
+     "A": "1:1 ergibt eine Rückkreuzung Tt × tt.",
+     "C": "1:2:1 im Phänotyp gäbe es nur bei unvollständiger Dominanz.",
+     "D": "Nur die F1 ist einheitlich hoch (Uniformitätsregel)."
+    }
+   },
+   "en": {
+    "why": "Tall (TT) × dwarf (tt) → F1 all Tt (tall). F1 × F1 (Tt × Tt) → [[f2-generation|F2]]: TT : Tt : tt = 1 : 2 : 1 → phenotypically **3 tall : 1 dwarf** (Mendel’s law of segregation).",
+    "wrong": {
+     "A": "1:1 results from a test cross Tt × tt.",
+     "C": "A 1:2:1 phenotype ratio occurs only with incomplete dominance.",
+     "D": "Only the F1 is uniformly tall (law of uniformity)."
+    }
+   }
+  },
+  "glossary": [
+   "f2-generation"
+  ]
+ },
+ {
+  "id": "bio-t1-a37",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 3,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A37"
+  },
+  "stem": "Consider the cross AaBb x AaBb. If the alleles for both genes exhibit [[dominant|complete dominance]], what [[genotype|genotypic ratio]] is expected in the resulting offspring?",
+  "options": [
+   {
+    "id": "A",
+    "text": "1:1:1:1"
+   },
+   {
+    "id": "B",
+    "text": "9:3:3:1"
+   },
+   {
+    "id": "C",
+    "text": "3:6:3:1:2:1"
+   },
+   {
+    "id": "D",
+    "text": "1:2:1:2:4:2:1:2:1"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Ein [[dihybrid-cross|dihybrider Erbgang]] AaBb × AaBb ergibt pro Gen 1 AA : 2 Aa : 1 aa. Kombiniert: (1:2:1) × (1:2:1) = **1:2:1:2:4:2:1:2:1** – das sind die 9 verschiedenen [[genotype|Genotypen]].",
+    "wrong": {
+     "A": "1:1:1:1 ergibt die Rückkreuzung AaBb × aabb.",
+     "B": "9:3:3:1 ist das **phänotypische** Verhältnis.",
+     "C": "Ist kein gültiges Mendel-Verhältnis (Summe 16, aber falsche Klassen)."
+    }
+   },
+   "en": {
+    "why": "A [[dihybrid-cross|dihybrid cross]] AaBb × AaBb gives 1 AA : 2 Aa : 1 aa per gene. Combined: (1:2:1) × (1:2:1) = **1:2:1:2:4:2:1:2:1** – the 9 different [[genotype|genotypes]].",
+    "wrong": {
+     "A": "1:1:1:1 results from the test cross AaBb × aabb.",
+     "B": "9:3:3:1 is the **phenotypic** ratio.",
+     "C": "Not a valid Mendelian ratio (sums to 16 but wrong classes)."
+    }
+   }
+  },
+  "glossary": [
+   "dihybrid-cross",
+   "dominant",
+   "genotype"
+  ]
+ },
+ {
+  "id": "bio-t1-a39",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A39"
+  },
+  "stem": "A [[heterozygous|heterozygous]] diploid organism has two ____________ _____________ of a gene.",
+  "options": [
+   {
+    "id": "A",
+    "text": "identical alleles"
+   },
+   {
+    "id": "B",
+    "text": "maternal molecules"
+   },
+   {
+    "id": "C",
+    "text": "identical codons"
+   },
+   {
+    "id": "D",
+    "text": "[[allele|different alleles]]"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[heterozygous|Heterozygot]] (mischerbig) bedeutet: Die beiden [[allele|Allele]] eines Gens sind **verschieden** (z. B. Aa).",
+    "wrong": {
+     "A": "Zwei gleiche Allele = homozygot.",
+     "B": "„Mütterliche Moleküle“ ist kein genetischer Begriff.",
+     "C": "Codons sind Basentripletts der mRNA, keine Genvarianten."
+    }
+   },
+   "en": {
+    "why": "[[heterozygous|Heterozygous]] means the two [[allele|alleles]] of a gene are **different** (e.g. Aa).",
+    "wrong": {
+     "A": "Two identical alleles = homozygous.",
+     "B": "“Maternal molecules” is not a genetic term.",
+     "C": "Codons are mRNA base triplets, not gene variants."
+    }
+   }
+  },
+  "glossary": [
+   "allele",
+   "heterozygous"
+  ]
+ },
+ {
+  "id": "bio-t1-b05",
+  "subject": "biology",
+  "part": "B",
+  "type": "short",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "B5"
+  },
+  "stem": "Round seeds are dominant to wrinkled seeds. What is the phenotype for a homozygous recessive offspring?",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "wrinkled seeds",
+      "wrinkled",
+      "plants with wrinkled seeds",
+      "wrinkled seed"
+     ]
+    }
+   ],
+   "sample": "Plants with wrinkled seeds (rr)."
+  },
+  "explanation": {
+   "de": {
+    "why": "Homozygot rezessiv = rr. Ohne dominantes R-Allel zeigt sich das [[recessive|rezessive]] Merkmal: **runzelige Samen**."
+   },
+   "en": {
+    "why": "Homozygous recessive = rr. With no dominant R allele the [[recessive]] trait is expressed: **wrinkled seeds**."
+   }
+  },
+  "glossary": [
+   "recessive"
+  ]
+ },
+ {
+  "id": "bio-t2-a36",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A36"
+  },
+  "stem": "Mendel's law of _______ states that a random assortment of maternally and paternally derived chromosomes in [[meiosis|meiosis]] results in [[gamete|gametes]] that have different combinations of these genes.",
+  "options": [
+   {
+    "id": "A",
+    "text": "Particulate inheritance."
+   },
+   {
+    "id": "B",
+    "text": "Dominance."
+   },
+   {
+    "id": "C",
+    "text": "[[law-of-segregation|Segregation]]."
+   },
+   {
+    "id": "D",
+    "text": "[[independent-assortment|Independent assortment]]."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Mendels Gesetz der [[independent-assortment|unabhängigen Verteilung]]: Väterliche und mütterliche Chromosomen verteilen sich in der Meiose zufällig auf die Keimzellen → neue Genkombinationen.",
+    "wrong": {
+     "A": "„Partikuläre Vererbung“ ist die allgemeine Idee diskreter Erbeinheiten, kein Mendel-Gesetz zur Verteilung.",
+     "B": "Die Dominanzregel beschreibt Überdeckung eines Allels.",
+     "C": "Die Spaltungsregel beschreibt die Trennung der beiden Allele **eines** Gens."
+    }
+   },
+   "en": {
+    "why": "Mendel’s law of [[independent-assortment|independent assortment]]: paternal and maternal chromosomes are distributed randomly into gametes during meiosis → new gene combinations.",
+    "wrong": {
+     "A": "“Particulate inheritance” is the general idea of discrete hereditary units, not a law of distribution.",
+     "B": "The law of dominance describes masking of one allele.",
+     "C": "The law of segregation describes separation of the two alleles of **one** gene."
+    }
+   }
+  },
+  "glossary": [
+   "gamete",
+   "independent-assortment",
+   "law-of-segregation",
+   "meiosis"
+  ]
+ },
+ {
+  "id": "bio-t2-a37",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 3,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A37"
+  },
+  "stem": "Consider the cross AaBb x AaBb. If the alleles for both genes exhibit [[dominant|complete dominance]], what [[phenotype|phenotypic ratio]] is expected in the resulting offspring?",
+  "options": [
+   {
+    "id": "A",
+    "text": "1:1:1:1"
+   },
+   {
+    "id": "B",
+    "text": "9:3:3:1"
+   },
+   {
+    "id": "C",
+    "text": "3:6:3:1:2:1"
+   },
+   {
+    "id": "D",
+    "text": "1:2:1:2:4:2:1:2:1"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[dihybrid-cross|Dihybrider Erbgang]] AaBb × AaBb mit vollständiger Dominanz: (3 : 1) × (3 : 1) = **9 : 3 : 3 : 1** (A_B_ : A_bb : aaB_ : aabb).",
+    "wrong": {
+     "A": "1:1:1:1 ergibt die Rückkreuzung AaBb × aabb.",
+     "C": "Kein gültiges Mendel-Verhältnis.",
+     "D": "Das ist das **genotypische** Verhältnis (9 Genotypen)."
+    }
+   },
+   "en": {
+    "why": "[[dihybrid-cross|Dihybrid cross]] AaBb × AaBb with complete dominance: (3 : 1) × (3 : 1) = **9 : 3 : 3 : 1** (A_B_ : A_bb : aaB_ : aabb).",
+    "wrong": {
+     "A": "1:1:1:1 results from the test cross AaBb × aabb.",
+     "C": "Not a valid Mendelian ratio.",
+     "D": "That is the **genotypic** ratio (9 genotypes)."
+    }
+   }
+  },
+  "glossary": [
+   "dihybrid-cross",
+   "dominant",
+   "phenotype"
+  ]
+ },
+ {
+  "id": "bio-t2-b05",
+  "subject": "biology",
+  "part": "B",
+  "type": "short",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "B5"
+  },
+  "stem": "Round seeds are dominant to wrinkled seeds. What is the phenotype for a homozygous dominant offspring?",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "round seeds",
+      "round",
+      "plants with round seeds",
+      "round seed"
+     ]
+    }
+   ],
+   "sample": "Plants with round seeds (RR)."
+  },
+  "explanation": {
+   "de": {
+    "why": "Homozygot dominant = RR → das [[dominant|dominante]] Merkmal zeigt sich: **runde Samen**."
+   },
+   "en": {
+    "why": "Homozygous dominant = RR → the [[dominant]] trait is expressed: **round seeds**."
+   }
+  },
+  "glossary": [
+   "dominant"
+  ]
+ },
+ {
+  "id": "bio-t3-a36",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A36"
+  },
+  "stem": "A [[dominant|dominant gene]] usually shows itself over a:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Homozygous gene."
+   },
+   {
+    "id": "B",
+    "text": "Heterozygous gene."
+   },
+   {
+    "id": "C",
+    "text": "[[recessive|Recessive gene]]."
+   },
+   {
+    "id": "D",
+    "text": "Sex-linked trait."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Ein [[dominant|dominantes]] Allel setzt sich gegenüber einem [[recessive|rezessiven]] durch (Aa zeigt das Merkmal von A).",
+    "wrong": {
+     "A": "„Homozygot“ beschreibt einen Genotyp, kein Gen.",
+     "B": "„Heterozygot“ beschreibt einen Genotyp, kein Gen.",
+     "D": "Geschlechtsgebunden beschreibt die Lage auf dem X-Chromosom, keine Dominanzbeziehung."
+    }
+   },
+   "en": {
+    "why": "A [[dominant]] allele is expressed over a [[recessive]] one (Aa shows the trait of A).",
+    "wrong": {
+     "A": "“Homozygous” describes a genotype, not a gene.",
+     "B": "“Heterozygous” describes a genotype, not a gene.",
+     "D": "Sex-linked refers to location on the X chromosome, not dominance."
+    }
+   }
+  },
+  "glossary": [
+   "dominant",
+   "recessive"
+  ]
+ },
+ {
+  "id": "bio-t3-a39",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A39"
+  },
+  "stem": "An [[allele|allele]] is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A phenotype"
+   },
+   {
+    "id": "B",
+    "text": "A homozygous genotype"
+   },
+   {
+    "id": "C",
+    "text": "A heterozygous genotype"
+   },
+   {
+    "id": "D",
+    "text": "One of several possible forms of a gene"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Ein [[allele|Allel]] ist **eine von mehreren möglichen Formen eines Gens** (z. B. A oder a).",
+    "wrong": {
+     "A": "Der Phänotyp ist das Erscheinungsbild.",
+     "B": "Homozygot = zwei gleiche Allele.",
+     "C": "Heterozygot = zwei verschiedene Allele."
+    }
+   },
+   "en": {
+    "why": "An [[allele]] is **one of several possible forms of a gene** (e.g. A or a).",
+    "wrong": {
+     "A": "The phenotype is the appearance.",
+     "B": "Homozygous = two identical alleles.",
+     "C": "Heterozygous = two different alleles."
+    }
+   }
+  },
+  "glossary": [
+   "allele"
+  ]
+ },
+ {
+  "id": "bio-t3-b05",
+  "subject": "biology",
+  "part": "B",
+  "type": "short",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "B5"
+  },
+  "stem": "Round seeds are dominant to wrinkled seeds. What is the phenotype for a heterozygous offspring?",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "round seeds",
+      "round",
+      "plants with round seeds",
+      "round seed"
+     ]
+    }
+   ],
+   "sample": "Plants with round seeds (Rr)."
+  },
+  "explanation": {
+   "de": {
+    "why": "Heterozygot = Rr. Das [[dominant|dominante]] Allel R setzt sich durch → **runde Samen**."
+   },
+   "en": {
+    "why": "Heterozygous = Rr. The [[dominant]] R allele is expressed → **round seeds**."
+   }
+  },
+  "glossary": [
+   "dominant"
+  ]
+ },
+ {
+  "id": "bio-t4-a22",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A22"
+  },
+  "stem": "A [[homozygous|homozygous]] diploid organism has two ____________ _____________ of a gene.",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[allele|identical alleles]]"
+   },
+   {
+    "id": "B",
+    "text": "maternal molecules"
+   },
+   {
+    "id": "C",
+    "text": "identical codons"
+   },
+   {
+    "id": "D",
+    "text": "different alleles"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[homozygous|Homozygot]] (reinerbig) bedeutet: Beide [[allele|Allele]] eines Gens sind **gleich** (AA oder aa).",
+    "wrong": {
+     "B": "„Mütterliche Moleküle“ ist kein genetischer Begriff.",
+     "C": "Codons sind Basentripletts der mRNA.",
+     "D": "Verschiedene Allele = heterozygot."
+    }
+   },
+   "en": {
+    "why": "[[homozygous|Homozygous]] means both [[allele|alleles]] of a gene are **identical** (AA or aa).",
+    "wrong": {
+     "B": "“Maternal molecules” is not a genetic term.",
+     "C": "Codons are mRNA base triplets.",
+     "D": "Different alleles = heterozygous."
+    }
+   }
+  },
+  "glossary": [
+   "allele",
+   "homozygous"
+  ]
+ },
+ {
+  "id": "bio-t4-a23",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A23",
+   "variantGroup": "bio-t1-a33"
+  },
+  "stem": "When a [[dominant|dominant allele]] is present the offspring will show _________ characteristics.",
+  "options": [
+   {
+    "id": "A",
+    "text": "Recessive"
+   },
+   {
+    "id": "B",
+    "text": "[[dominant|Dominant]]"
+   },
+   {
+    "id": "C",
+    "text": "Homozygous"
+   },
+   {
+    "id": "D",
+    "text": "Heterozygous"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Ist ein [[dominant|dominantes]] Allel vorhanden, setzt es sich im Phänotyp durch – der Nachkomme zeigt das dominante Merkmal.",
+    "wrong": {
+     "A": "Rezessive Merkmale erscheinen nur bei zwei rezessiven Allelen.",
+     "C": "Homozygot beschreibt den Genotyp, keine Merkmalsausprägung.",
+     "D": "Heterozygot beschreibt den Genotyp, keine Merkmalsausprägung."
+    }
+   },
+   "en": {
+    "why": "If a [[dominant]] allele is present it is expressed in the phenotype – the offspring shows the dominant trait.",
+    "wrong": {
+     "A": "Recessive traits appear only with two recessive alleles.",
+     "C": "Homozygous describes a genotype, not a trait.",
+     "D": "Heterozygous describes a genotype, not a trait."
+    }
+   }
+  },
+  "glossary": [
+   "dominant"
+  ]
+ },
+ {
+  "id": "bio-t4-a33",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A33",
+   "variantGroup": "bio-t1-a35"
+  },
+  "stem": "The allele that masks the effects of the other is _________ and the masked allele is ________.",
+  "options": [
+   {
+    "id": "A",
+    "text": "Homozygous, heterozygous"
+   },
+   {
+    "id": "B",
+    "text": "Homozygous, recessive"
+   },
+   {
+    "id": "C",
+    "text": "[[dominant|Dominant, recessive]]"
+   },
+   {
+    "id": "D",
+    "text": "Dominant, incomplete"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das Allel, das die Wirkung des anderen überdeckt, ist [[dominant]]; das überdeckte Allel ist [[recessive|rezessiv]].",
+    "wrong": {
+     "A": "Homozygot/heterozygot beschreiben Genotypen, nicht das Verhältnis zweier Allele.",
+     "B": "„Homozygot“ ist kein Allel-Typ.",
+     "D": "„Unvollständig“ (incomplete dominance) ist ein eigener Erbgang ohne Überdeckung."
+    }
+   },
+   "en": {
+    "why": "The allele that masks the other is [[dominant]]; the masked allele is [[recessive]].",
+    "wrong": {
+     "A": "Homozygous/heterozygous describe genotypes, not the relation of two alleles.",
+     "B": "“Homozygous” is not a type of allele.",
+     "D": "“Incomplete” (incomplete dominance) is a separate inheritance pattern without masking."
+    }
+   }
+  },
+  "glossary": [
+   "dominant",
+   "recessive"
+  ]
+ },
+ {
+  "id": "bio-t4-a35",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 3,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A35"
+  },
+  "stem": "If a father has [[abo-blood-group|type A blood]] and the mother has type AB, they would NOT have a child with which of the following blood types?",
+  "options": [
+   {
+    "id": "A",
+    "text": "O"
+   },
+   {
+    "id": "B",
+    "text": "A"
+   },
+   {
+    "id": "C",
+    "text": "B"
+   },
+   {
+    "id": "D",
+    "text": "AB"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die Mutter (AB = Iᴬ Iᴮ) gibt immer **Iᴬ oder Iᴮ** weiter. Ein Kind mit Blutgruppe **0 (ii)** bräuchte von beiden Eltern i – unmöglich.",
+    "wrong": {
+     "B": "Möglich: Iᴬ von der Mutter + Iᴬ oder i vom Vater.",
+     "C": "Möglich: Iᴮ von der Mutter + i vom Vater (falls er Iᴬi ist).",
+     "D": "Möglich: Iᴮ von der Mutter + Iᴬ vom Vater."
+    }
+   },
+   "en": {
+    "why": "The mother (AB = Iᴬ Iᴮ) always passes on **Iᴬ or Iᴮ**. A child with blood group **O (ii)** would need i from both parents – impossible.",
+    "wrong": {
+     "B": "Possible: Iᴬ from the mother + Iᴬ or i from the father.",
+     "C": "Possible: Iᴮ from the mother + i from the father (if he is Iᴬi).",
+     "D": "Possible: Iᴮ from the mother + Iᴬ from the father."
+    }
+   }
+  },
+  "glossary": [
+   "abo-blood-group"
+  ]
+ },
+ {
+  "id": "bio-t4-a37",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B24",
+  "syllabusTopic": "67",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A37"
+  },
+  "stem": "[[color-blindness|Color blindness]], a [[sex-linked|sex linked trait]], appears more often in __________ than in ______________.",
+  "options": [
+   {
+    "id": "A",
+    "text": "males, females"
+   },
+   {
+    "id": "B",
+    "text": "females, males"
+   },
+   {
+    "id": "C",
+    "text": "dogs, cats"
+   },
+   {
+    "id": "D",
+    "text": "neither"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[color-blindness|Rot-Grün-Blindheit]] wird X-chromosomal rezessiv vererbt ([[sex-linked|geschlechtsgebunden]]). Männer (XY) haben nur ein X → ein defektes Allel genügt. Daher sind **Männer häufiger** betroffen.",
+    "wrong": {
+     "B": "Frauen brauchen zwei defekte X-Allele – deshalb seltener.",
+     "C": "Ablenker ohne biologischen Bezug zur Frage.",
+     "D": "Es gibt einen klaren Geschlechtsunterschied."
+    }
+   },
+   "en": {
+    "why": "[[color-blindness|Colour blindness]] is X-linked recessive ([[sex-linked]]). Males (XY) have only one X, so one faulty allele is enough → **males** are affected more often.",
+    "wrong": {
+     "B": "Females need two faulty X alleles – so it is rarer in them.",
+     "C": "Distractor unrelated to the question.",
+     "D": "There is a clear sex difference."
+    }
+   }
+  },
+  "glossary": [
+   "color-blindness",
+   "sex-linked"
+  ]
+ },
+ {
+  "id": "bio-t4-a38",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A38"
+  },
+  "stem": "Which of the following human traits is not a [[polygenic-inheritance|polygenic trait]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "skin color"
+   },
+   {
+    "id": "B",
+    "text": "eye color"
+   },
+   {
+    "id": "C",
+    "text": "height"
+   },
+   {
+    "id": "D",
+    "text": "[[abo-blood-group|ABO blood type]]"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[abo-blood-group|AB0-Blutgruppe]] wird von **einem einzigen Gen** mit drei Allelen bestimmt ([[multiple-alleles|multiple Allelie]]) – sie ist also nicht polygen.",
+    "wrong": {
+     "A": "Hautfarbe ist polygen (viele Gene, fließende Übergänge).",
+     "B": "Augenfarbe ist polygen.",
+     "C": "Körpergröße ist polygen (plus Umwelteinflüsse)."
+    }
+   },
+   "en": {
+    "why": "The [[abo-blood-group|ABO blood group]] is determined by **a single gene** with three alleles ([[multiple-alleles|multiple alleles]]) – so it is not polygenic.",
+    "wrong": {
+     "A": "Skin colour is polygenic (many genes, continuous variation).",
+     "B": "Eye colour is polygenic.",
+     "C": "Height is polygenic (plus environmental effects)."
+    }
+   }
+  },
+  "glossary": [
+   "abo-blood-group",
+   "multiple-alleles",
+   "polygenic-inheritance"
+  ]
+ },
+ {
+  "id": "bio-t4-a39",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A39"
+  },
+  "stem": "The inheritance of human [[abo-blood-group|blood types]] is controlled by __________ alleles.",
+  "options": [
+   {
+    "id": "A",
+    "text": "different"
+   },
+   {
+    "id": "B",
+    "text": "same"
+   },
+   {
+    "id": "C",
+    "text": "one"
+   },
+   {
+    "id": "D",
+    "text": "[[multiple-alleles|multiple]]"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das AB0-System wird durch **[[multiple-alleles|multiple Allele]]** gesteuert: Iᴬ, Iᴮ und i an einem Genort (Iᴬ und Iᴮ kodominant, i rezessiv).",
+    "wrong": {
+     "A": "„Verschiedene“ Allele ist unpräzise; der Fachbegriff für mehr als zwei Allele lautet „multiple“.",
+     "B": "Gleiche Allele würden keine Blutgruppenvielfalt erklären.",
+     "C": "Ein einziges Allel kann keine vier Blutgruppen erklären."
+    }
+   },
+   "en": {
+    "why": "The ABO system is controlled by **[[multiple-alleles|multiple alleles]]**: Iᴬ, Iᴮ and i at one locus (Iᴬ and Iᴮ codominant, i recessive).",
+    "wrong": {
+     "A": "“Different” alleles is imprecise; the term for more than two alleles is “multiple”.",
+     "B": "Identical alleles cannot explain the variety of blood groups.",
+     "C": "A single allele cannot explain four blood groups."
+    }
+   }
+  },
+  "glossary": [
+   "abo-blood-group",
+   "multiple-alleles"
+  ]
+ },
+ {
+  "id": "bio-t4-a40",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 3,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A40"
+  },
+  "stem": "In a [[monohybrid-cross|monohybrid cross]] between a homozygous dominant parent and a homozygous recessive parent, the [[f1-generation|F1 offspring]] will all have ________ genotypes, and the F1 phenotypes will resemble the _________ parent.",
+  "options": [
+   {
+    "id": "A",
+    "text": "heterozygous, dominant"
+   },
+   {
+    "id": "B",
+    "text": "heterozygous, recessive"
+   },
+   {
+    "id": "C",
+    "text": "homozygous, dominant"
+   },
+   {
+    "id": "D",
+    "text": "homozygous, recessive"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "AA × aa → alle Nachkommen Aa: **heterozygot**, und sie sehen aus wie der **dominante** Elternteil ([[monohybrid-cross|Uniformitätsregel]]).",
+    "wrong": {
+     "B": "Heterozygot stimmt, aber sie gleichen dem dominanten Elternteil.",
+     "C": "Die F1 ist nicht homozygot – sie erhält von jedem Elternteil ein anderes Allel.",
+     "D": "Weder homozygot noch rezessiv im Aussehen."
+    }
+   },
+   "en": {
+    "why": "AA × aa → all offspring are Aa: **heterozygous**, and they look like the **dominant** parent ([[monohybrid-cross|law of uniformity]]).",
+    "wrong": {
+     "B": "Heterozygous is right, but they resemble the dominant parent.",
+     "C": "The F1 is not homozygous – it gets a different allele from each parent.",
+     "D": "Neither homozygous nor recessive in appearance."
+    }
+   }
+  },
+  "glossary": [
+   "f1-generation",
+   "monohybrid-cross"
+  ]
+ },
+ {
+  "id": "bio-t4-b05",
+  "subject": "biology",
+  "part": "B",
+  "type": "short",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "B5"
+  },
+  "stem": "What are the alleles of the gene that controls blood type?",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "keywords": [
+      [
+       "IA",
+       "I^A",
+       "Iᴬ",
+       "A allele",
+       "allele A"
+      ],
+      [
+       "IB",
+       "I^B",
+       "Iᴮ",
+       "B allele",
+       "allele B"
+      ],
+      [
+       "i",
+       "I0",
+       "IO",
+       "i0",
+       "O allele",
+       "allele O",
+       "I^0",
+       "Iº"
+      ]
+     ]
+    }
+   ],
+   "sample": "Three alleles: $I^{A}$, $I^{B}$ and $i$ ($I^{0}$) – [[multiple-alleles|multiple alleles]]."
+  },
+  "explanation": {
+   "de": {
+    "why": "Das AB0-Gen hat **drei Allele**: Iᴬ, Iᴮ (kodominant) und i bzw. I⁰ (rezessiv). Für volle Punktzahl alle drei nennen."
+   },
+   "en": {
+    "why": "The ABO gene has **three alleles**: Iᴬ, Iᴮ (codominant) and i or I⁰ (recessive). Name all three for full credit."
+   }
+  },
+  "glossary": [
+   "multiple-alleles"
+  ]
+ }
+]

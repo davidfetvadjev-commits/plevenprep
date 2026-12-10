@@ -1,0 +1,118 @@
+[
+ {
+  "id": "bio-t2-a15",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B12",
+  "syllabusTopic": "24",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A15",
+   "variantGroup": "bio-t2-a15"
+  },
+  "stem": "What is the [[central-nervous-system|central nervous system]] (CNS)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The brain and the heart."
+   },
+   {
+    "id": "B",
+    "text": "[[spinal-cord|The brain and the spinal cord]]."
+   },
+   {
+    "id": "C",
+    "text": "The heart and the spinal cord."
+   },
+   {
+    "id": "D",
+    "text": "The spinal cord and the lungs."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das [[central-nervous-system|Zentralnervensystem]] besteht aus **Gehirn und [[spinal-cord|Rückenmark]]**. Alle Nerven außerhalb bilden das periphere Nervensystem.",
+    "wrong": {
+     "A": "Das Herz ist ein Muskelorgan, kein Teil des Nervensystems.",
+     "C": "Das Herz gehört nicht dazu, das Gehirn fehlt.",
+     "D": "Die Lunge gehört nicht dazu, das Gehirn fehlt."
+    }
+   },
+   "en": {
+    "why": "The [[central-nervous-system|central nervous system]] consists of the **brain and [[spinal-cord|spinal cord]]**; all nerves outside form the peripheral nervous system.",
+    "wrong": {
+     "A": "The heart is a muscular organ, not part of the nervous system.",
+     "C": "The heart is not included and the brain is missing.",
+     "D": "The lungs are not included and the brain is missing."
+    }
+   }
+  },
+  "glossary": [
+   "central-nervous-system",
+   "spinal-cord"
+  ]
+ },
+ {
+  "id": "bio-t3-a19",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B12",
+  "syllabusTopic": "24",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A19",
+   "variantGroup": "bio-t2-a15"
+  },
+  "stem": "What is the [[central-nervous-system|central nervous system]] (CNS)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[spinal-cord|The brain and the spinal cord]]."
+   },
+   {
+    "id": "B",
+    "text": "The brain and the heart."
+   },
+   {
+    "id": "C",
+    "text": "The heart and the spinal cord."
+   },
+   {
+    "id": "D",
+    "text": "The spinal cord and the lungs."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das [[central-nervous-system|Zentralnervensystem]] besteht aus **Gehirn und [[spinal-cord|Rückenmark]]**. Alle Nerven außerhalb bilden das periphere Nervensystem.",
+    "wrong": {
+     "B": "Das Herz ist ein Muskelorgan, kein Teil des Nervensystems.",
+     "C": "Das Herz gehört nicht dazu, das Gehirn fehlt.",
+     "D": "Die Lunge gehört nicht dazu, das Gehirn fehlt."
+    }
+   },
+   "en": {
+    "why": "The [[central-nervous-system|central nervous system]] consists of the **brain and [[spinal-cord|spinal cord]]**; all nerves outside form the peripheral nervous system.",
+    "wrong": {
+     "B": "The heart is a muscular organ, not part of the nervous system.",
+     "C": "The heart is not included and the brain is missing.",
+     "D": "The lungs are not included and the brain is missing."
+    }
+   }
+  },
+  "glossary": [
+   "central-nervous-system",
+   "spinal-cord"
+  ]
+ }
+]

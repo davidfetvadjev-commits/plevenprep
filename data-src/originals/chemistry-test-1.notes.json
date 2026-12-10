@@ -1,0 +1,498 @@
+{
+  "A1": {
+    "terms": { "principal quantum number": "principal-quantum-number" },
+    "de": {
+      "why": "Die [[principal-quantum-number|Hauptquantenzahl]] n bezeichnet die Schale und nimmt nur positive ganze Werte an: n = 1, 2, 3 … Der kleinste Wert ist also **1** (K-Schale).",
+      "wrong": { "A": "n = 0 ist nicht erlaubt; 0 kommt nur bei der Nebenquantenzahl l (s-Orbital) und bei m vor.", "C": "n = 2 ist die zweite Schale (L-Schale), nicht die niedrigste.", "D": "n = 3 ist die dritte Schale (M-Schale)." }
+    },
+    "en": {
+      "why": "The [[principal-quantum-number|principal quantum number]] n labels the shell and takes only positive integers: n = 1, 2, 3 … The lowest value is therefore **1** (K shell).",
+      "wrong": { "A": "n = 0 is not allowed; 0 occurs only for the azimuthal quantum number l (s orbital) and for m.", "C": "n = 2 is the second shell (L shell), not the lowest.", "D": "n = 3 is the third shell (M shell)." }
+    }
+  },
+  "A2": {
+    "terms": { "dissociate into ions": "electrolytic-dissociation" },
+    "de": {
+      "why": "Nur Ionenverbindungen (und starke Säuren/Basen) zerfallen in Wasser in Ionen ([[electrolytic-dissociation|elektrolytische Dissoziation]]): $K2SO4 -> 2K^+ + SO4^2-$ und $NaCl -> Na^+ + Cl^-$. Glucose und Ethanol sind kovalente Nichtelektrolyte – sie lösen sich als ganze Moleküle. Also **B und C**.",
+      "wrong": { "A": "Glucose (A) und Ethanol (D) sind Nichtelektrolyte; die –OH-Gruppen spalten in Wasser praktisch kein $H^+$ ab.", "C": "A und D sind Nichtelektrolyte; nur C wäre richtig, und B fehlt.", "D": "Glucose und Ethanol dissoziieren nicht." }
+    },
+    "en": {
+      "why": "Only ionic compounds (and strong acids/bases) break up into ions in water ([[electrolytic-dissociation|electrolytic dissociation]]): $K2SO4 -> 2K^+ + SO4^2-$ and $NaCl -> Na^+ + Cl^-$. Glucose and ethanol are covalent non-electrolytes – they dissolve as whole molecules. So **B and C**.",
+      "wrong": { "A": "Glucose (A) and ethanol (D) are non-electrolytes; their –OH groups release practically no $H^+$ in water.", "C": "A and D are non-electrolytes; only C is right, and B is missing.", "D": "Glucose and ethanol do not dissociate." }
+    }
+  },
+  "A3": {
+    "glossary": ["isotope", "mass-number", "atomic-number"],
+    "de": {
+      "why": "Unten steht die [[atomic-number|Ordnungszahl]] Z = 17 → **17 Protonen**; im neutralen Atom auch **17 Elektronen**. Oben steht die [[mass-number|Massenzahl]] A = 35 → Neutronen = A − Z = 35 − 17 = **18**.",
+      "wrong": { "A": "35 ist die Massenzahl (Protonen + Neutronen), nicht die Protonenzahl.", "B": "Ein neutrales Atom hat so viele Elektronen wie Protonen, also 17, nicht 35.", "D": "Die Protonenzahl ist gleich der Ordnungszahl 17, nicht 18." }
+    },
+    "en": {
+      "why": "The lower number is the [[atomic-number|atomic number]] Z = 17 → **17 protons**; a neutral atom also has **17 electrons**. The upper number is the [[mass-number|mass number]] A = 35 → neutrons = A − Z = 35 − 17 = **18**.",
+      "wrong": { "A": "35 is the mass number (protons + neutrons), not the number of protons.", "B": "A neutral atom has as many electrons as protons – 17, not 35.", "D": "The number of protons equals the atomic number 17, not 18." }
+    }
+  },
+  "A4": {
+    "terms": { "atomic number": "atomic-number" },
+    "de": {
+      "why": "Die [[atomic-number|Ordnungszahl]] (Kernladungszahl) Z ist definiert als die **Zahl der Protonen im Kern**. Sie bestimmt das Element.",
+      "wrong": { "A": "Die Neutronenzahl kann bei gleichem Element verschieden sein (Isotope).", "C": "Protonen + Neutronen = Massenzahl A.", "D": "Protonen + Elektronen ergeben im neutralen Atom 2 Z, nicht Z." }
+    },
+    "en": {
+      "why": "The [[atomic-number|atomic number]] Z is defined as the **number of protons in the nucleus**. It determines the element.",
+      "wrong": { "A": "The number of neutrons can differ within one element (isotopes).", "C": "Protons + neutrons = mass number A.", "D": "Protons + electrons equal 2Z in a neutral atom, not Z." }
+    }
+  },
+  "A5": {
+    "terms": { "covalent compound": "covalent-bond" },
+    "de": {
+      "why": "Kohlenstoff ist ein Nichtmetall mit 4 Valenzelektronen und mittlerer Elektronegativität (2,5). Er erreicht das Oktett durch **gemeinsame Elektronenpaare** – also [[covalent-bond|kovalente Bindungen]].",
+      "wrong": { "A": "Caesium ist ein sehr unedles Alkalimetall und bildet Ionenverbindungen ($Cs^+$).", "C": "Magnesium gibt 2 Elektronen ab und bildet Ionenverbindungen ($Mg^2+$).", "D": "Natrium gibt 1 Elektron ab und bildet Ionenverbindungen ($Na^+$)." }
+    },
+    "en": {
+      "why": "Carbon is a non-metal with 4 valence electrons and medium electronegativity (2.5). It completes its octet by **sharing electron pairs** – i.e. [[covalent-bond|covalent bonds]].",
+      "wrong": { "A": "Caesium is a very reactive alkali metal and forms ionic compounds ($Cs^+$).", "C": "Magnesium loses 2 electrons and forms ionic compounds ($Mg^2+$).", "D": "Sodium loses 1 electron and forms ionic compounds ($Na^+$)." }
+    }
+  },
+  "A6": {
+    "terms": { "non-polar": "polarity" },
+    "glossary": ["dipole-moment"],
+    "de": {
+      "why": "$CH4$ ist tetraedrisch und völlig symmetrisch: Die schwachen Bindungsdipole heben sich auf → **unpolares** Molekül (Dipolmoment 0, [[polarity|Polarität]]).",
+      "wrong": { "B": "$PCl3$ ist trigonal-pyramidal (freies Elektronenpaar am P) → Dipole heben sich nicht auf → polar.", "C": "$H2S$ ist gewinkelt → polar.", "D": "$H2O$ ist gewinkelt (104,5°) mit stark polaren O–H-Bindungen → deutlich polar." }
+    },
+    "en": {
+      "why": "$CH4$ is tetrahedral and fully symmetrical: the weak bond dipoles cancel → **non-polar** molecule (dipole moment 0, [[polarity]]).",
+      "wrong": { "B": "$PCl3$ is trigonal pyramidal (lone pair on P) → dipoles do not cancel → polar.", "C": "$H2S$ is bent → polar.", "D": "$H2O$ is bent (104.5°) with strongly polar O–H bonds → clearly polar." }
+    }
+  },
+  "A7": {
+    "terms": { "octet rule": "octet-rule" },
+    "de": {
+      "why": "Calcium (Gruppe 2) hat 2 Valenzelektronen. Es **gibt beide ab** und wird zu $Ca^2+$ mit der Edelgaskonfiguration von Argon ([[octet-rule|Oktettregel]]).",
+      "wrong": { "A": "Metalle nehmen keine Elektronen auf; Elektronen aufnehmen tun Nichtmetalle (z. B. Cl → $Cl^-$).", "C": "Die Elektronenzahl ändert sich: aus Ca wird $Ca^2+$.", "D": "Calcium erreicht durch die Abgabe von 2 Elektronen ein Oktett." }
+    },
+    "en": {
+      "why": "Calcium (group 2) has 2 valence electrons. It **gives up both** and becomes $Ca^2+$ with the noble-gas configuration of argon ([[octet-rule|octet rule]]).",
+      "wrong": { "A": "Metals do not gain electrons; non-metals do (e.g. Cl → $Cl^-$).", "C": "The number of electrons changes: Ca becomes $Ca^2+$.", "D": "Calcium does reach an octet by losing 2 electrons." }
+    }
+  },
+  "A8": {
+    "terms": { "triple covalent bonds": "triple-bond" },
+    "de": {
+      "why": "Stickstoff (5 Valenzelektronen) bildet $N2$ mit einer [[triple-bond|Dreifachbindung]] N≡N (1 σ + 2 π). Dadurch ist $N2$ sehr reaktionsträge.",
+      "wrong": { "A": "$F2$ hat eine Einfachbindung F–F.", "B": "Kohlenstoff bildet unter Normalbedingungen keine stabilen zweiatomigen Moleküle (sondern Diamant, Graphit usw.).", "D": "$O2$ hat eine Doppelbindung O=O." }
+    },
+    "en": {
+      "why": "Nitrogen (5 valence electrons) forms $N2$ with a [[triple-bond|triple bond]] N≡N (1 σ + 2 π). This makes $N2$ very unreactive.",
+      "wrong": { "A": "$F2$ has a single bond F–F.", "B": "Carbon does not form stable diatomic molecules under normal conditions (it forms diamond, graphite etc.).", "D": "$O2$ has a double bond O=O." }
+    }
+  },
+  "A9": {
+    "terms": { "Hydrogen bonding": "hydrogen-bond", "electronegative atom": "electronegativity" },
+    "de": {
+      "why": "Eine [[hydrogen-bond|Wasserstoffbrücke]] entsteht, wenn ein H-Atom an ein kleines, stark [[electronegativity|elektronegatives]] Atom (F, O, N) gebunden ist und vom freien Elektronenpaar eines elektronegativen Atoms eines **Nachbarmoleküls** angezogen wird.",
+      "wrong": { "A": "Das beschreibt eine gewöhnliche kovalente Bindung des H-Atoms.", "B": "H bildet normalerweise nur **eine** kovalente Bindung; eine H-Brücke ist eine zusätzliche, schwache Anziehung.", "D": "Eine H-Brücke ist keine Ionenbindung." }
+    },
+    "en": {
+      "why": "A [[hydrogen-bond|hydrogen bond]] forms when an H atom bonded to a small, highly [[electronegativity|electronegative]] atom (F, O, N) is attracted to a lone pair on an electronegative atom of an **adjacent molecule**.",
+      "wrong": { "A": "This describes an ordinary covalent bond of hydrogen.", "B": "H normally forms only **one** covalent bond; a hydrogen bond is an additional weak attraction.", "D": "A hydrogen bond is not an ionic bond." }
+    }
+  },
+  "A10": {
+    "terms": { "reducing agent": "reducing-agent" },
+    "de": {
+      "why": "Das [[reducing-agent|Reduktionsmittel]] ($H2$: 0 → +1) **gibt Elektronen ab** und wird dabei selbst oxidiert. $O2$ ist das Oxidationsmittel (0 → −2).",
+      "wrong": { "A": "Redox bedeutet Elektronenübergang; Protonenübergänge gehören zu Säure-Base-Reaktionen.", "B": "Elektronen aufnehmen tut das Oxidationsmittel ($O2$).", "C": "Redox bedeutet Elektronenübergang; Protonenabgabe kennzeichnet Säuren." }
+    },
+    "en": {
+      "why": "The [[reducing-agent|reducing agent]] ($H2$: 0 → +1) **loses electrons** and is itself oxidised. $O2$ is the oxidising agent (0 → −2).",
+      "wrong": { "A": "Redox means electron transfer; proton transfer belongs to acid-base reactions.", "B": "Gaining electrons is what the oxidising agent ($O2$) does.", "C": "Redox means electron transfer; losing protons is typical of acids." }
+    }
+  },
+  "A11": {
+    "glossary": ["oxidation-state"],
+    "de": {
+      "why": "Sulfat ist $SO4^2-$: S (+6) + 4 × O (−2) = −2. Eine positive Ladung $SO4^2+$ ist falsch.",
+      "wrong": { "A": "Phosphat $PO4^3-$ ist korrekt: P (+5) + 4 × (−2) = −3.", "C": "Hydroxid $OH^-$ ist korrekt.", "D": "Calcium (Gruppe 2) bildet $Ca^2+$ – korrekt." }
+    },
+    "en": {
+      "why": "Sulfate is $SO4^2-$: S (+6) + 4 × O (−2) = −2. A positive charge $SO4^2+$ is incorrect.",
+      "wrong": { "A": "Phosphate $PO4^3-$ is correct: P (+5) + 4 × (−2) = −3.", "C": "Hydroxide $OH^-$ is correct.", "D": "Calcium (group 2) forms $Ca^2+$ – correct." }
+    }
+  },
+  "A12": {
+    "terms": { "rate constant": "rate-constant" },
+    "de": {
+      "why": "Die [[rate-constant|Geschwindigkeitskonstante]] k hängt von der **Art der Stoffe** (Aktivierungsenergie) und von der **Temperatur** ab (Arrhenius: k = A·e^(−Ea/RT)). Von den Konzentrationen hängt sie nicht ab.",
+      "wrong": { "A": "Unvollständig – die Temperatur fehlt.", "B": "Unvollständig – die Art der Stoffe fehlt.", "C": "Die Konzentration ändert die Reaktions**geschwindigkeit** v = k·[A]·[B], aber nicht k." }
+    },
+    "en": {
+      "why": "The [[rate-constant|rate constant]] k depends on the **nature of the substances** (activation energy) and on **temperature** (Arrhenius: k = A·e^(−Ea/RT)). It does not depend on concentrations.",
+      "wrong": { "A": "Incomplete – temperature is missing.", "B": "Incomplete – the nature of the substances is missing.", "C": "Concentration changes the reaction **rate** v = k·[A]·[B], but not k." }
+    }
+  },
+  "A13": {
+    "terms": { "catalyst": "catalyst", "equilibrium": "chemical-equilibrium" },
+    "de": {
+      "why": "Ein [[catalyst|Katalysator]] senkt die Aktivierungsenergie für Hin- **und** Rückreaktion gleich stark. Das [[chemical-equilibrium|Gleichgewicht]] stellt sich schneller ein, seine Lage ändert sich aber **nicht**.",
+      "wrong": { "A": "Er beschleunigt beide Richtungen, nicht nur die Hinreaktion.", "B": "Er beschleunigt beide Richtungen, nicht nur die Rückreaktion.", "D": "Die Gleichgewichtslage (und K) bleibt unverändert." }
+    },
+    "en": {
+      "why": "A [[catalyst]] lowers the activation energy of the forward **and** backward reactions equally. [[chemical-equilibrium|Equilibrium]] is reached faster, but its position does **not** change.",
+      "wrong": { "A": "It speeds up both directions, not just the forward reaction.", "B": "It speeds up both directions, not just the backward reaction.", "D": "The equilibrium position (and K) stays the same." }
+    }
+  },
+  "A14": {
+    "terms": { "oxidation state": "oxidation-state" },
+    "de": {
+      "why": "[[oxidation-state|Oxidationszahlen]] von C: $CaCO3$ +4, $C2H2$ −1, $CH3Cl$ **−2**, $CO$ +2. In $CH3Cl$: 3 × H (+1) + Cl (−1) = +2 → C = −2. Das ist der niedrigste Wert.",
+      "wrong": { "A": "In $CaCO3$ hat C +4 (höchste Stufe).", "B": "In $C2H2$ hat jedes C −1 (2 C, 2 H).", "D": "In $CO$ hat C +2." }
+    },
+    "en": {
+      "why": "[[oxidation-state|Oxidation states]] of C: $CaCO3$ +4, $C2H2$ −1, $CH3Cl$ **−2**, $CO$ +2. In $CH3Cl$: 3 × H (+1) + Cl (−1) = +2 → C = −2. This is the lowest value.",
+      "wrong": { "A": "In $CaCO3$ carbon is +4 (highest state).", "B": "In $C2H2$ each C is −1 (2 C, 2 H).", "D": "In $CO$ carbon is +2." }
+    }
+  },
+  "A15": {
+    "terms": { "shift the equilibrium": "le-chatelier-principle" },
+    "de": {
+      "why": "Nach dem [[le-chatelier-principle|Prinzip von Le Chatelier]]: **A** – mehr $O2$ (Edukt) verschiebt nach rechts. **C** – höherer Druck begünstigt die Seite mit weniger Gasteilchen (3 → 2), also rechts. B: Ein Katalysator verschiebt nicht. D: Die Hinreaktion ist exotherm (+Q), Erwärmen verschiebt nach **links**. → **A, C**.",
+      "wrong": { "A": "B (Katalysator) und D (Temperaturerhöhung) verschieben nicht nach rechts.", "B": "Weder B noch D verschiebt nach rechts.", "D": "D ist falsch: Bei einer exothermen Reaktion verschiebt Erwärmen nach links." }
+    },
+    "en": {
+      "why": "By [[le-chatelier-principle|Le Chatelier’s principle]]: **A** – more $O2$ (reactant) shifts to the right. **C** – higher pressure favours the side with fewer gas particles (3 → 2), i.e. the right. B: a catalyst causes no shift. D: the forward reaction is exothermic (+Q), so heating shifts it to the **left**. → **A, C**.",
+      "wrong": { "A": "B (catalyst) and D (raising temperature) do not shift it to the right.", "B": "Neither B nor D shifts it to the right.", "D": "D is wrong: for an exothermic reaction heating shifts the equilibrium to the left." }
+    }
+  },
+  "A16": {
+    "terms": { "conjugate acid-base pair": "conjugate-acid-base-pair" },
+    "de": {
+      "why": "Ein [[conjugate-acid-base-pair|korrespondierendes Säure-Base-Paar]] unterscheidet sich um **genau ein $H^+$** (z. B. HF / $F^-$). $CO3^2-$ und $H^+$ sind kein Paar: Die korrespondierende Säure von $CO3^2-$ wäre $HCO3^-$.",
+      "wrong": { "B": "$HSO4^-$ / $SO4^2-$ unterscheiden sich um ein $H^+$ → Paar.", "C": "$H2O$ / $OH^-$ unterscheiden sich um ein $H^+$ → Paar.", "D": "HF / $F^-$ unterscheiden sich um ein $H^+$ → Paar." }
+    },
+    "en": {
+      "why": "A [[conjugate-acid-base-pair|conjugate acid-base pair]] differs by **exactly one $H^+$** (e.g. HF / $F^-$). $CO3^2-$ and $H^+$ are not a pair: the conjugate acid of $CO3^2-$ would be $HCO3^-$.",
+      "wrong": { "B": "$HSO4^-$ / $SO4^2-$ differ by one $H^+$ → a pair.", "C": "$H2O$ / $OH^-$ differ by one $H^+$ → a pair.", "D": "HF / $F^-$ differ by one $H^+$ → a pair." }
+    }
+  },
+  "A17": {
+    "glossary": ["bronsted-lowry-theory", "conjugate-acid-base-pair"],
+    "de": {
+      "why": "Nach [[bronsted-lowry-theory|Brønsted]]: $H2O$ gibt ein $H^+$ ab → **Säure**; $NH3$ nimmt es auf → **Base**. In der Rückreaktion ist $NH4^+$ die Säure und $OH^-$ die Base. Säuren: $H2O$, $NH4^+$; Basen: $NH3$, $OH^-$.",
+      "wrong": { "A": "$H2O$ ist hier Protonendonator (Säure), $OH^-$ ist eine Base.", "B": "$NH3$ nimmt ein Proton auf, ist also Base; $NH4^+$ ist Säure.", "D": "$NH3$ ist eine Base, keine Säure." }
+    },
+    "en": {
+      "why": "By [[bronsted-lowry-theory|Brønsted–Lowry]]: $H2O$ donates an $H^+$ → **acid**; $NH3$ accepts it → **base**. In the reverse reaction $NH4^+$ is the acid and $OH^-$ the base. Acids: $H2O$, $NH4^+$; bases: $NH3$, $OH^-$.",
+      "wrong": { "A": "Here $H2O$ is the proton donor (acid), and $OH^-$ is a base.", "B": "$NH3$ accepts a proton, so it is a base; $NH4^+$ is an acid.", "D": "$NH3$ is a base, not an acid." }
+    }
+  },
+  "A18": {
+    "terms": { "litmus": "litmus" },
+    "glossary": ["salt-hydrolysis"],
+    "de": {
+      "why": "$KNO3$ ist das Salz einer starken Säure ($HNO3$) und einer starken Base (KOH). Es unterliegt keiner [[salt-hydrolysis|Hydrolyse]] → Lösung **neutral** → [[litmus|Lackmus]] bleibt violett.",
+      "wrong": { "A": "$H2S$ ist eine schwache Säure → Lackmus wird rot.", "C": "KOH ist eine starke Base → Lackmus wird blau.", "D": "Essigsäure ist eine Säure → Lackmus wird rot." }
+    },
+    "en": {
+      "why": "$KNO3$ is the salt of a strong acid ($HNO3$) and a strong base (KOH). It does not undergo [[salt-hydrolysis|hydrolysis]] → solution is **neutral** → [[litmus]] stays purple.",
+      "wrong": { "A": "$H2S$ is a weak acid → litmus turns red.", "C": "KOH is a strong base → litmus turns blue.", "D": "Acetic acid is an acid → litmus turns red." }
+    }
+  },
+  "A19": {
+    "terms": { "pOH": "poh" },
+    "glossary": ["ph", "ion-product-of-water"],
+    "de": {
+      "why": "pH + [[poh|pOH]] = 14 → pH = 14 − 8 = 6 → $[H^+]$ = $10^{-6}$ mol/L.",
+      "wrong": { "A": "$10^{-8}$ mol/L ist $[OH^-]$, nicht $[H^+]$.", "B": "Der pOH-Wert ist ein Logarithmus, keine Konzentration.", "C": "$10^{-14}$ ist das Ionenprodukt des Wassers $K_{w}$." }
+    },
+    "en": {
+      "why": "pH + [[poh|pOH]] = 14 → pH = 14 − 8 = 6 → $[H^+]$ = $10^{-6}$ mol/L.",
+      "wrong": { "A": "$10^{-8}$ mol/L is $[OH^-]$, not $[H^+]$.", "B": "pOH is a logarithm, not a concentration.", "C": "$10^{-14}$ is the ion product of water $K_{w}$." }
+    }
+  },
+  "A20": {
+    "terms": { "hybridization": "hybridization" },
+    "de": {
+      "why": "Ausschließlich 120° = trigonal-planar → [[hybridization|sp²-Hybridisierung]] (z. B. $BF3$, C in Ethen).",
+      "wrong": { "A": "sp → linear, 180°.", "C": "sp³ → tetraedrisch, 109,5°.", "D": "sp³d → trigonal-bipyramidal mit 90° **und** 120°, also nicht ausschließlich 120°." }
+    },
+    "en": {
+      "why": "Exclusively 120° = trigonal planar → [[hybridization|sp² hybridisation]] (e.g. $BF3$, C in ethene).",
+      "wrong": { "A": "sp → linear, 180°.", "C": "sp³ → tetrahedral, 109.5°.", "D": "sp³d → trigonal bipyramidal with 90° **and** 120°, so not exclusively 120°." }
+    }
+  },
+  "A21": {
+    "terms": { "most abundant elements in the human body": "biogenic-elements" },
+    "de": {
+      "why": "O, C, H und N machen zusammen etwa 96 % der Körpermasse aus ([[biogenic-elements|Makroelemente]] der Biomoleküle).",
+      "wrong": { "B": "Eisen ist ein Spurenelement (≈ 4 g im ganzen Körper).", "C": "P und S sind wichtig, aber deutlich seltener als H und N.", "D": "Ohne C und H kann es nicht stimmen; Ca und P sind vor allem in Knochen." }
+    },
+    "en": {
+      "why": "O, C, H and N together make up about 96% of body mass (the [[biogenic-elements|major elements]] of biomolecules).",
+      "wrong": { "B": "Iron is a trace element (≈ 4 g in the whole body).", "C": "P and S are important but much less abundant than H and N.", "D": "It cannot be right without C and H; Ca and P are mainly in bone." }
+    }
+  },
+  "A22": {
+    "terms": { "saturated compound": "saturated-compound", "sigma bonds": "sigma-bond" },
+    "de": {
+      "why": "Eine [[saturated-compound|gesättigte Verbindung]] enthält zwischen den C-Atomen nur Einfachbindungen, also nur [[sigma-bond|σ-Bindungen]] (z. B. Alkane).",
+      "wrong": { "B": "Eine π-Bindung bedeutet eine Mehrfachbindung → ungesättigt.", "C": "Eine C=C-Doppelbindung → ungesättigt (Alkene).", "D": "Eine C≡C-Dreifachbindung → ungesättigt (Alkine)." }
+    },
+    "en": {
+      "why": "A [[saturated-compound|saturated compound]] contains only single bonds between carbon atoms, i.e. only [[sigma-bond|σ bonds]] (e.g. alkanes).",
+      "wrong": { "B": "A π bond means a multiple bond → unsaturated.", "C": "A C=C double bond → unsaturated (alkenes).", "D": "A C≡C triple bond → unsaturated (alkynes)." }
+    }
+  },
+  "A23": {
+    "terms": { "Isomers": "isomer" },
+    "de": {
+      "why": "[[isomer|Isomere]] haben die **gleiche Summenformel** (gleiche Art und Zahl der Atome), aber eine **unterschiedliche Struktur**.",
+      "wrong": { "A": "Unterschiedliche H-Zahl → verschiedene Summenformeln → keine Isomere.", "B": "Unterschiedliche C-Zahl → verschiedene Summenformeln.", "D": "Unterschiedliche Atomzahlen → verschiedene Summenformeln (eher homologe Reihe)." }
+    },
+    "en": {
+      "why": "[[isomer|Isomers]] have the **same molecular formula** (same kind and number of atoms) but a **different structure**.",
+      "wrong": { "A": "A different number of H atoms → different molecular formulas → not isomers.", "B": "A different number of C atoms → different molecular formulas.", "D": "Different numbers of atoms → different molecular formulas (rather a homologous series)." }
+    }
+  },
+  "A24": {
+    "terms": { "methanal": "aldehyde" },
+    "de": {
+      "why": "Methanal (Formaldehyd) ist das einfachste [[aldehyde|Aldehyd]]: $HCHO$ (H–CHO). Endung **-al** = Aldehyd.",
+      "wrong": { "A": "$C2H5OH$ ist Ethanol (Alkohol, -ol).", "B": "$CH3COCH3$ ist Propanon/Aceton (Keton, -on).", "C": "$CH3OH$ ist Methanol (Alkohol)." }
+    },
+    "en": {
+      "why": "Methanal (formaldehyde) is the simplest [[aldehyde]]: $HCHO$ (H–CHO). The ending **-al** means aldehyde.",
+      "wrong": { "A": "$C2H5OH$ is ethanol (an alcohol, -ol).", "B": "$CH3COCH3$ is propanone/acetone (a ketone, -one).", "C": "$CH3OH$ is methanol (an alcohol)." }
+    }
+  },
+  "A25": {
+    "terms": { "basic solutions": "base" },
+    "glossary": ["amine"],
+    "de": {
+      "why": "I: NaOH ist eine starke Base. III: Methylamin ist eine schwache [[base|Base]]: Das freie Elektronenpaar am N nimmt ein $H^+$ auf ($CH3NH2 + H2O <=> CH3NH3^+ + OH^-$). II: Methanol reagiert in Wasser praktisch neutral. → **I und III**.",
+      "wrong": { "A": "Unvollständig – auch Methylamin (III) ist basisch.", "B": "Methanol (II) bildet keine basische Lösung.", "C": "Methanol (II) ist nicht basisch, und NaOH (I) fehlt." }
+    },
+    "en": {
+      "why": "I: NaOH is a strong base. III: methylamine is a weak [[base]]: the lone pair on N accepts an $H^+$ ($CH3NH2 + H2O <=> CH3NH3^+ + OH^-$). II: methanol is practically neutral in water. → **I and III**.",
+      "wrong": { "A": "Incomplete – methylamine (III) is basic too.", "B": "Methanol (II) does not form a basic solution.", "C": "Methanol (II) is not basic, and NaOH (I) is missing." }
+    }
+  },
+  "A26": {
+    "terms": { "nitration": "nitration", "toluene": "toluene" },
+    "glossary": ["electrophilic-substitution"],
+    "de": {
+      "why": "Die $CH3$-Gruppe von [[toluene|Toluol]] ist ein aktivierender **ortho/para-dirigierender** Substituent. Die [[nitration|Nitrierung]] ($HNO3$/$H2SO4$) liefert daher hauptsächlich **o- und p-Nitrotoluol**.",
+      "wrong": { "A": "meta-Produkte entstehen nur in Spuren (meta-dirigierend wären z. B. $-NO2$, –COOH).", "B": "Bei einfacher Nitrierung entsteht kein Dinitroprodukt; 2,3-Substitution ist zudem nicht bevorzugt.", "D": "meta ist nicht bevorzugt." }
+    },
+    "en": {
+      "why": "The $CH3$ group of [[toluene]] is an activating **ortho/para-directing** substituent. [[nitration|Nitration]] ($HNO3$/$H2SO4$) therefore gives mainly **o- and p-nitrotoluene**.",
+      "wrong": { "A": "Meta products form only in traces (meta-directing groups are e.g. $-NO2$, –COOH).", "B": "Simple nitration does not give a dinitro product; 2,3-substitution is not favoured either.", "D": "Meta is not favoured." }
+    }
+  },
+  "A27": {
+    "terms": { "addition of HCl": "electrophilic-addition" },
+    "glossary": ["markovnikov-rule", "aromaticity"],
+    "de": {
+      "why": "HCl addiert an die C=C-Doppelbindung der Seitenkette ([[electrophilic-addition|elektrophile Addition]]). Nach der [[markovnikov-rule|Markownikow-Regel]] geht H an das C mit mehr H-Atomen (endständiges $CH2$), Cl an das mittlere C → $C6H5-CH2-CHCl-CH3$ (2-Chlor-1-phenylpropan).",
+      "wrong": { "A": "Cl am endständigen C wäre das Anti-Markownikow-Produkt.", "B": "Der Benzolring ist aromatisch stabilisiert und addiert kein HCl; HCl greift die Seitenketten-Doppelbindung an.", "C": "Auch hier wäre HCl an den aromatischen Ring addiert – das geschieht nicht." }
+    },
+    "en": {
+      "why": "HCl adds to the C=C double bond of the side chain ([[electrophilic-addition|electrophilic addition]]). By [[markovnikov-rule|Markovnikov’s rule]], H goes to the carbon with more H atoms (terminal $CH2$) and Cl to the middle carbon → $C6H5-CH2-CHCl-CH3$ (2-chloro-1-phenylpropane).",
+      "wrong": { "A": "Cl on the terminal carbon would be the anti-Markovnikov product.", "B": "The benzene ring is stabilised by aromaticity and does not add HCl; HCl attacks the side-chain double bond.", "C": "This also shows HCl added to the aromatic ring – that does not happen." }
+    }
+  },
+  "A28": {
+    "terms": { "primary alcohols": "primary-alcohol", "Fehling’s (Benedict’s) test": "fehling-test" },
+    "de": {
+      "why": "[[aldehyde|Aldehyde]] werden zu [[primary-alcohol|primären Alkoholen]] reduziert ($R-CHO + H2 -> R-CH2OH$). Sie sind auch leicht oxidierbar und geben eine positive [[fehling-test|Fehling-Probe]] (roter $Cu2O$-Niederschlag).",
+      "wrong": { "A": "Carbonsäuren geben keine Fehling-Probe und lassen sich nur schwer (z. B. mit $LiAlH4$) reduzieren.", "B": "Ketone werden zu **sekundären** Alkoholen reduziert und sind Fehling-negativ.", "D": "Ether werden weder reduziert noch reagieren sie mit Fehling." }
+    },
+    "en": {
+      "why": "[[aldehyde|Aldehydes]] are reduced to [[primary-alcohol|primary alcohols]] ($R-CHO + H2 -> R-CH2OH$). They are also easily oxidised and give a positive [[fehling-test|Fehling’s test]] (red $Cu2O$ precipitate).",
+      "wrong": { "A": "Carboxylic acids give no Fehling’s test and are hard to reduce (e.g. only with $LiAlH4$).", "B": "Ketones are reduced to **secondary** alcohols and are Fehling-negative.", "D": "Ethers are neither reduced nor do they react with Fehling’s solution." }
+    }
+  },
+  "A29": {
+    "terms": { "Reduction of an aldehyde": "reduction", "primary alcohol": "primary-alcohol" },
+    "de": {
+      "why": "[[reduction|Reduktion]] (Hydrierung) eines Aldehyds: $R-CHO + H2 -> R-CH2-OH$ → [[primary-alcohol|primärer Alkohol]].",
+      "wrong": { "A": "Ether entstehen durch Kondensation zweier Alkohole.", "C": "Sekundäre Alkohole entstehen durch Reduktion von **Ketonen**.", "D": "Ketone entstehen durch Oxidation sekundärer Alkohole." }
+    },
+    "en": {
+      "why": "[[reduction|Reduction]] (hydrogenation) of an aldehyde: $R-CHO + H2 -> R-CH2-OH$ → [[primary-alcohol|primary alcohol]].",
+      "wrong": { "A": "Ethers form by condensation of two alcohols.", "C": "Secondary alcohols form by reduction of **ketones**.", "D": "Ketones form by oxidation of secondary alcohols." }
+    }
+  },
+  "A30": {
+    "terms": { "esterified": "esterification" },
+    "de": {
+      "why": "[[esterification|Veresterung]] = Carbonsäure + **Alkohol** → Ester + Wasser. Nur $C2H5OH$ ist ein Alkohol: $CH3COOH + C2H5OH <=> CH3COOC2H5 + H2O$ (Ethylacetat).",
+      "wrong": { "B": "$C3H7Br$ ist ein Halogenalkan ohne OH-Gruppe.", "C": "$CH3COCH3$ ist ein Keton ohne OH-Gruppe.", "D": "$CH3CHO$ ist ein Aldehyd ohne OH-Gruppe." }
+    },
+    "en": {
+      "why": "[[esterification|Esterification]] = carboxylic acid + **alcohol** → ester + water. Only $C2H5OH$ is an alcohol: $CH3COOH + C2H5OH <=> CH3COOC2H5 + H2O$ (ethyl acetate).",
+      "wrong": { "B": "$C3H7Br$ is a haloalkane without an OH group.", "C": "$CH3COCH3$ is a ketone without an OH group.", "D": "$CH3CHO$ is an aldehyde without an OH group." }
+    }
+  },
+  "A31": {
+    "terms": { "cis-trans isomerism": "cis-trans-isomerism" },
+    "de": {
+      "why": "[[cis-trans-isomerism|Cis-trans-Isomerie]] erfordert, dass **jedes** C-Atom der Doppelbindung zwei **verschiedene** Substituenten trägt. Nur 3-Hexen ($CH3CH2-CH=CH-CH2CH3$, je H und Ethyl) erfüllt das → **nur C**.",
+      "wrong": { "A": "1-Hexen (C1 trägt 2 H) und 2-Methyl-2-penten (C2 trägt 2 $CH3$) haben keine cis-trans-Isomere.", "C": "2-Methyl-2-penten: C2 trägt zwei gleiche $CH3$-Gruppen → keine cis-trans-Isomerie.", "D": "Weder 2-Methyl-2-penten noch 4-Methyl-1-penten (endständige Doppelbindung, =$CH2$) zeigen cis-trans-Isomerie." }
+    },
+    "en": {
+      "why": "[[cis-trans-isomerism|Cis-trans isomerism]] requires **each** carbon of the double bond to carry two **different** groups. Only 3-hexene ($CH3CH2-CH=CH-CH2CH3$, H and ethyl on each) qualifies → **C only**.",
+      "wrong": { "A": "1-Hexene (C1 carries 2 H) and 2-methyl-2-pentene (C2 carries 2 $CH3$) have no cis-trans isomers.", "C": "2-Methyl-2-pentene: C2 carries two identical $CH3$ groups → no cis-trans isomerism.", "D": "Neither 2-methyl-2-pentene nor 4-methyl-1-pentene (terminal double bond, =$CH2$) shows cis-trans isomerism." }
+    }
+  },
+  "A32": {
+    "terms": { "IUPAC name": "iupac-nomenclature" },
+    "de": {
+      "why": "Hauptkette: 7 C (Heptan) mit OH-Gruppe → Heptanol. Die OH-Gruppe (Hauptfunktion) bekommt die **kleinste** Nummer → OH an C2, $CH3$ an C4, Br an C6 → **6-Brom-4-methyl-2-heptanol** (6-Brom-4-methylheptan-2-ol), nach den [[iupac-nomenclature|IUPAC-Regeln]].",
+      "wrong": { "A": "Die Stellung der OH-Gruppe fehlt; „heptanol“ allein bedeutet 1-Heptanol.", "B": "Falsche Nummerierung: Die OH-Gruppe muss die kleinere Nummer (2, nicht 6) erhalten.", "C": "Der Substituent an C4 ist Methyl, nicht Ethyl." }
+    },
+    "en": {
+      "why": "Main chain: 7 C (heptane) with an OH group → heptanol. The OH group (principal function) gets the **lowest** number → OH on C2, $CH3$ on C4, Br on C6 → **6-bromo-4-methyl-2-heptanol** (6-bromo-4-methylheptan-2-ol), following the [[iupac-nomenclature|IUPAC rules]].",
+      "wrong": { "A": "The OH position is missing; “heptanol” alone means 1-heptanol.", "B": "Wrong numbering: the OH group must get the lower number (2, not 6).", "C": "The substituent on C4 is methyl, not ethyl." }
+    }
+  },
+  "A33": {
+    "terms": { "structural isomers": "structural-isomer" },
+    "de": {
+      "why": "Alkene $C4H8$: **1-Buten**, **2-Buten** und **2-Methylpropen** → 3 [[structural-isomer|Strukturisomere]]. (cis-/trans-2-Buten sind Stereoisomere und zählen hier nicht extra.)",
+      "wrong": { "A": "Zu wenig – das verzweigte 2-Methylpropen fehlt meist.", "C": "Vier ergibt sich nur, wenn man cis- und trans-2-Buten getrennt zählt – das sind Stereo-, keine Strukturisomere.", "D": "Fünf würde Cycloalkane (Cyclobutan, Methylcyclopropan) mitzählen; das sind keine Alkene." }
+    },
+    "en": {
+      "why": "Alkenes $C4H8$: **1-butene**, **2-butene** and **2-methylpropene** → 3 [[structural-isomer|structural isomers]]. (cis-/trans-2-butene are stereoisomers and are not counted separately here.)",
+      "wrong": { "A": "Too few – usually the branched 2-methylpropene is forgotten.", "C": "Four only results if cis- and trans-2-butene are counted separately – they are stereoisomers, not structural isomers.", "D": "Five would include cycloalkanes (cyclobutane, methylcyclopropane), which are not alkenes." }
+    }
+  },
+  "A34": {
+    "terms": { "Trimethylamine": "amine" },
+    "de": {
+      "why": "In Trimethylamin $N(CH3)3$ ist das N-Atom an **drei** C-Atome gebunden → **tertiäres** [[amine|Amin]].",
+      "wrong": { "A": "Primär = N an 1 C gebunden (z. B. Methylamin $CH3NH2$).", "C": "Sekundär = N an 2 C gebunden (z. B. Dimethylamin $(CH3)2NH$).", "D": "Quartär = Ammoniumion mit 4 organischen Resten ($NR4^+$)." }
+    },
+    "en": {
+      "why": "In trimethylamine $N(CH3)3$ the N atom is bonded to **three** carbon atoms → **tertiary** [[amine]].",
+      "wrong": { "A": "Primary = N bonded to 1 C (e.g. methylamine $CH3NH2$).", "C": "Secondary = N bonded to 2 C (e.g. dimethylamine $(CH3)2NH$).", "D": "Quaternary = ammonium ion with 4 organic groups ($NR4^+$)." }
+    }
+  },
+  "A35": {
+    "terms": { "secondary alcohol": "secondary-alcohol" },
+    "de": {
+      "why": "In $(CH3)2CHOH$ (2-Propanol) trägt das C mit der OH-Gruppe **zwei** C-Nachbarn → [[secondary-alcohol|sekundärer Alkohol]].",
+      "wrong": { "A": "Ethanol: das OH-tragende C hat einen C-Nachbarn → primär.", "C": "2-Methyl-1-propanol: OH an einem $CH2$ mit einem C-Nachbarn → primär.", "D": "2-Methyl-2-propanol: das OH-tragende C hat drei C-Nachbarn → tertiär." }
+    },
+    "en": {
+      "why": "In $(CH3)2CHOH$ (2-propanol) the carbon bearing the OH has **two** carbon neighbours → [[secondary-alcohol|secondary alcohol]].",
+      "wrong": { "A": "Ethanol: the OH-bearing carbon has one carbon neighbour → primary.", "C": "2-Methyl-1-propanol: OH on a $CH2$ with one carbon neighbour → primary.", "D": "2-Methyl-2-propanol: the OH-bearing carbon has three carbon neighbours → tertiary." }
+    }
+  },
+  "A36": {
+    "terms": { "glucose": "glucose", "fructose": "fructose" },
+    "glossary": ["fehling-test", "tollens-test"],
+    "de": {
+      "why": "Bromwasser oxidiert nur **Aldosen** ([[glucose|Glucose]] → Gluconsäure, Entfärbung), nicht aber Ketosen wie [[fructose|Fructose]]. Damit lassen sich beide unterscheiden.",
+      "wrong": { "A": "$Cu(OH)2$ (Fehling) reagiert mit beiden positiv: Fructose lagert sich im alkalischen Milieu (über ein Endiol) in eine Aldose um.", "B": "$Ag2O$ (Tollens, Silberspiegel) reagiert aus demselben Grund mit beiden positiv.", "C": "Beide Reagenzien sind mit Glucose **und** Fructose positiv, unterscheiden also nicht." }
+    },
+    "en": {
+      "why": "Bromine water oxidises only **aldoses** ([[glucose]] → gluconic acid, decolourisation), not ketoses such as [[fructose]]. This distinguishes the two.",
+      "wrong": { "A": "$Cu(OH)2$ (Fehling) is positive with both: in alkaline solution fructose isomerises (via an enediol) to an aldose.", "B": "$Ag2O$ (Tollens, silver mirror) is positive with both for the same reason.", "C": "Both reagents are positive with glucose **and** fructose, so they cannot distinguish them." }
+    }
+  },
+  "A37": {
+    "terms": { "peptide bond": "peptide-bond", "α-amino acids": "amino-acid" },
+    "de": {
+      "why": "Eine [[peptide-bond|Peptidbindung]] (–CO–NH–) entsteht durch Kondensation der Carboxylgruppe einer [[amino-acid|α-Aminosäure]] mit der Aminogruppe einer zweiten, unter Abspaltung von Wasser.",
+      "wrong": { "B": "Aldehyd + Alkohol → Halbacetal/Acetal.", "C": "Ein Lipid und ein Alkohol bilden keine Peptidbindung (Lipide enthalten Esterbindungen).", "D": "Zwei Carbonsäuren → Säureanhydrid." }
+    },
+    "en": {
+      "why": "A [[peptide-bond|peptide bond]] (–CO–NH–) forms by condensation of the carboxyl group of one [[amino-acid|α-amino acid]] with the amino group of another, releasing water.",
+      "wrong": { "B": "Aldehyde + alcohol → hemiacetal/acetal.", "C": "A lipid and an alcohol do not form a peptide bond (lipids contain ester bonds).", "D": "Two carboxylic acids → acid anhydride." }
+    }
+  },
+  "A38": {
+    "terms": { "hydrolyzed": "hydrolysis" },
+    "glossary": ["polysaccharide", "monosaccharide"],
+    "de": {
+      "why": "Stärke ist ein [[polysaccharide|Polysaccharid]] aus vielen Glucose-Einheiten und wird durch [[hydrolysis|Hydrolyse]] (Säure oder Amylase) bis zur Glucose gespalten.",
+      "wrong": { "A": "Fructose ist ein Monosaccharid und kann nicht weiter hydrolysiert werden.", "B": "Glucose ist ein Monosaccharid.", "D": "Ribose ist ein Monosaccharid (Pentose)." }
+    },
+    "en": {
+      "why": "Starch is a [[polysaccharide]] made of many glucose units and is broken down by [[hydrolysis]] (acid or amylase) to glucose.",
+      "wrong": { "A": "Fructose is a monosaccharide and cannot be hydrolysed further.", "B": "Glucose is a monosaccharide.", "D": "Ribose is a monosaccharide (pentose)." }
+    }
+  },
+  "A39": {
+    "terms": { "Haworth structure": "haworth-projection" },
+    "glossary": ["deoxyribose", "anomer"],
+    "de": {
+      "why": "Fünfring (4 C + O) mit $CH2OH$ außerhalb → 5 C = **Pentose**. An C2 stehen zwei H → 2-**Desoxy**ribose → in **DNA**. Die OH-Gruppe an C1 steht auf derselben Seite (oben) wie die $CH2OH$-Gruppe → **β-Form** ([[anomer|Anomer]]). In der [[haworth-projection|Haworth-Projektion]] ist das gut ablesbar.",
+      "wrong": { "A": "Es sind nur 5 C-Atome (Pentose), und Desoxyribose kommt nicht in RNA vor.", "B": "RNA enthält Ribose mit OH an C2; hier trägt C2 zwei H (Desoxyribose).", "D": "In der α-Form zeigt die C1-OH-Gruppe nach unten, also entgegen der $CH2OH$-Gruppe." }
+    },
+    "en": {
+      "why": "Five-membered ring (4 C + O) with $CH2OH$ outside → 5 C = **pentose**. C2 carries two H → 2-**deoxy**ribose → found in **DNA**. The OH at C1 is on the same side (up) as the $CH2OH$ group → **β form** ([[anomer]]). The [[haworth-projection|Haworth projection]] shows this clearly.",
+      "wrong": { "A": "There are only 5 carbon atoms (pentose), and deoxyribose does not occur in RNA.", "B": "RNA contains ribose with an OH at C2; here C2 carries two H (deoxyribose).", "D": "In the α form the C1–OH points down, opposite to the $CH2OH$ group." }
+    }
+  },
+  "A40": {
+    "terms": { "proteins": "protein" },
+    "glossary": ["amino-acid", "peptide-bond"],
+    "de": {
+      "why": "[[protein|Proteine]] sind Makromoleküle aus vielen **α-Aminosäure-Resten**, die über Peptidbindungen verknüpft sind.",
+      "wrong": { "A": "Amide aromatischer Carbonsäuren sind z. B. Benzamid – kleine Moleküle, keine Proteine.", "C": "Das beschreibt Fette (Triacylglycerine).", "D": "Das beschreibt Polysaccharide wie Stärke, Glykogen oder Cellulose." }
+    },
+    "en": {
+      "why": "[[protein|Proteins]] are macromolecules made of many **α-amino acid residues** linked by peptide bonds.",
+      "wrong": { "A": "Amides of aromatic carboxylic acids are e.g. benzamide – small molecules, not proteins.", "C": "This describes fats (triacylglycerols).", "D": "This describes polysaccharides such as starch, glycogen or cellulose." }
+    }
+  },
+  "B1": {
+    "terms": { "redox reaction": "redox-reaction" },
+    "short": {
+      "mode": "auto",
+      "fields": [
+        { "label": "reducing agent", "accept": ["CH4", "methane", "C-4", "C^-4", "C(-4)", "C in CH4", "carbon in CH4", "carbon (-4)"] },
+        { "label": "oxidizing agent", "accept": ["Cl2", "chlorine", "Cl0", "Cl(0)", "Cl^0", "Cl", "Cl in Cl2", "chlorine (0)"] }
+      ],
+      "sample": "Reducing agent: $C^{-4}$ in $CH4$ (methane) · oxidizing agent: $Cl^{0}$ in $Cl2$ (chlorine)"
+    },
+    "de": { "why": "Oxidationszahlen: C in $CH4$ −4 → in $CH3Cl$ −2 (C wird oxidiert) → $CH4$ ist das **Reduktionsmittel**. Cl in $Cl2$ 0 → −1 in HCl bzw. $CH3Cl$ (wird reduziert) → $Cl2$ ist das **Oxidationsmittel**." },
+    "en": { "why": "Oxidation states: C in $CH4$ −4 → −2 in $CH3Cl$ (C is oxidised) → $CH4$ is the **reducing agent**. Cl in $Cl2$ 0 → −1 in HCl and $CH3Cl$ (reduced) → $Cl2$ is the **oxidizing agent**." }
+  },
+  "B2": {
+    "terms": { "equilibrium constant expression": "equilibrium-constant" },
+    "short": {
+      "mode": "self",
+      "fields": [{ "accept": ["Kc=[CO]^2[O2]/[CO2]^2", "Kc=[CO]2[O2]/[CO2]2", "[CO]^2[O2]/[CO2]^2", "[CO]2[O2]/[CO2]2", "[CO]^2*[O2]/[CO2]^2", "[O2][CO]^2/[CO2]^2"] }],
+      "sample": "$K_{c} = [CO]^{2}·[O2] / [CO2]^{2}$"
+    },
+    "de": { "why": "[[equilibrium-constant|Massenwirkungsgesetz]]: Produkte im Zähler, Edukte im Nenner, jede Konzentration hoch ihrem stöchiometrischen Koeffizienten: $K_{c} = [CO]^{2}·[O2] / [CO2]^{2}$." },
+    "en": { "why": "[[equilibrium-constant|Law of mass action]]: products in the numerator, reactants in the denominator, each concentration raised to its stoichiometric coefficient: $K_{c} = [CO]^{2}·[O2] / [CO2]^{2}$." }
+  },
+  "B3": {
+    "terms": { "propanal": "aldehyde", "propanone": "ketone" },
+    "short": {
+      "mode": "auto",
+      "fields": [
+        { "label": "propanal", "accept": ["CH3-CH2-CHO", "CH3CH2CHO", "CH3-CH2-CH=O", "C2H5-CHO", "C2H5CHO", "CH3CH2CH=O"] },
+        { "label": "propanone", "accept": ["CH3-CO-CH3", "CH3COCH3", "CH3-C(=O)-CH3", "CH3C(=O)CH3", "(CH3)2CO", "(CH3)2C=O", "CH3C(O)CH3"] }
+      ],
+      "sample": "Propanal: $CH3-CH2-CHO$ · propanone: $CH3-CO-CH3$"
+    },
+    "de": { "why": "Propanal ist ein Aldehyd (–CHO am Kettenende): $CH3-CH2-CHO$. Propanon (Aceton) ist ein Keton (C=O in der Kettenmitte): $CH3-CO-CH3$. Beide haben die Summenformel $C3H6O$ → Funktionsisomere." },
+    "en": { "why": "Propanal is an aldehyde (–CHO at the chain end): $CH3-CH2-CHO$. Propanone (acetone) is a ketone (C=O in the middle of the chain): $CH3-CO-CH3$. Both are $C3H6O$ → functional isomers." }
+  },
+  "B4": {
+    "terms": { "name the products": "esterification" },
+    "short": {
+      "mode": "self",
+      "fields": [{ "keywords": [["CH3CH2COOCH3", "CH3-CH2-COO-CH3", "CH3CH2COOCH3", "C2H5COOCH3"], ["methyl propanoate", "methyl propionate", "methylpropanoate"], ["H2O", "water"]] }],
+      "sample": "$CH3-CH2-COOH + CH3-OH <=> CH3-CH2-COO-CH3 + H2O$ – products: methyl propanoate (an ester) and water"
+    },
+    "de": { "why": "[[esterification|Veresterung]]: Carbonsäure + Alkohol ⇄ Ester + Wasser (säurekatalysiert, umkehrbar). Aus Propansäure und Methanol entstehen **Methylpropanoat** $CH3-CH2-COO-CH3$ und **Wasser**." },
+    "en": { "why": "[[esterification|Esterification]]: carboxylic acid + alcohol ⇄ ester + water (acid-catalysed, reversible). Propanoic acid and methanol give **methyl propanoate** $CH3-CH2-COO-CH3$ and **water**." }
+  }
+}

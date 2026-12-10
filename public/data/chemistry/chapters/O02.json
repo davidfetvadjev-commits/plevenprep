@@ -1,0 +1,58 @@
+[
+ {
+  "id": "chem-t1-a23",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "O02",
+  "syllabusTopic": "II.2",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A23"
+  },
+  "stem": "[[isomer|Isomers]] are compounds that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "have the same number of carbon atoms but a different number of hydrogen atoms"
+   },
+   {
+    "id": "B",
+    "text": "have the same number of hydrogen atoms but a different number of carbon atoms"
+   },
+   {
+    "id": "C",
+    "text": "have the same number and kind of atoms in a molecule but differ in structure"
+   },
+   {
+    "id": "D",
+    "text": "have the same kind of atoms in their molecular formulas but differ in the number of these atoms present"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[isomer|Isomere]] haben die **gleiche Summenformel** (gleiche Art und Zahl der Atome), aber eine **unterschiedliche Struktur**.",
+    "wrong": {
+     "A": "Unterschiedliche H-Zahl → verschiedene Summenformeln → keine Isomere.",
+     "B": "Unterschiedliche C-Zahl → verschiedene Summenformeln.",
+     "D": "Unterschiedliche Atomzahlen → verschiedene Summenformeln (eher homologe Reihe)."
+    }
+   },
+   "en": {
+    "why": "[[isomer|Isomers]] have the **same molecular formula** (same kind and number of atoms) but a **different structure**.",
+    "wrong": {
+     "A": "A different number of H atoms → different molecular formulas → not isomers.",
+     "B": "A different number of C atoms → different molecular formulas.",
+     "D": "Different numbers of atoms → different molecular formulas (rather a homologous series)."
+    }
+   }
+  },
+  "glossary": [
+   "isomer"
+  ]
+ }
+]

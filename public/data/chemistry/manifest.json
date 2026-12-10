@@ -1,0 +1,341 @@
+{
+ "subject": "chemistry",
+ "title": {
+  "de": "Chemie",
+  "en": "Chemistry"
+ },
+ "chapters": [
+  {
+   "id": "C01",
+   "subject": "chemistry",
+   "section": "general",
+   "title": {
+    "de": "Atombau, Quantenzahlen, Orbitale",
+    "en": "Atomic structure, quantum numbers, orbitals"
+   },
+   "syllabusTopics": [
+    "I.1"
+   ]
+  },
+  {
+   "id": "C02",
+   "subject": "chemistry",
+   "section": "general",
+   "title": {
+    "de": "Elektronenkonfiguration & Atomeigenschaften",
+    "en": "Electron configuration and atomic properties"
+   },
+   "syllabusTopics": [
+    "I.2"
+   ]
+  },
+  {
+   "id": "C03",
+   "subject": "chemistry",
+   "section": "general",
+   "title": {
+    "de": "Periodensystem",
+    "en": "Periodic table"
+   },
+   "syllabusTopics": [
+    "I.3"
+   ]
+  },
+  {
+   "id": "C04",
+   "subject": "chemistry",
+   "section": "general",
+   "title": {
+    "de": "Kovalente Bindung & Hybridisierung",
+    "en": "Covalent bond and hybridisation"
+   },
+   "syllabusTopics": [
+    "I.4"
+   ]
+  },
+  {
+   "id": "C05",
+   "subject": "chemistry",
+   "section": "general",
+   "title": {
+    "de": "Polarität, Ionenbindung, H-Brücken",
+    "en": "Polarity, ionic bond, hydrogen bond"
+   },
+   "syllabusTopics": [
+    "I.5"
+   ]
+  },
+  {
+   "id": "C06",
+   "subject": "chemistry",
+   "section": "general",
+   "title": {
+    "de": "Oxidationszahl & Redox",
+    "en": "Oxidation state and redox"
+   },
+   "syllabusTopics": [
+    "I.6"
+   ]
+  },
+  {
+   "id": "C07",
+   "subject": "chemistry",
+   "section": "general",
+   "title": {
+    "de": "Reaktionskinetik & Katalyse",
+    "en": "Reaction kinetics and catalysis"
+   },
+   "syllabusTopics": [
+    "I.7",
+    "I.8"
+   ]
+  },
+  {
+   "id": "C08",
+   "subject": "chemistry",
+   "section": "general",
+   "title": {
+    "de": "Chemisches Gleichgewicht",
+    "en": "Chemical equilibrium"
+   },
+   "syllabusTopics": [
+    "I.9",
+    "I.10"
+   ]
+  },
+  {
+   "id": "C09",
+   "subject": "chemistry",
+   "section": "general",
+   "title": {
+    "de": "Lösungen & Konzentration",
+    "en": "Solutions and concentration"
+   },
+   "syllabusTopics": [
+    "I.11"
+   ]
+  },
+  {
+   "id": "C10",
+   "subject": "chemistry",
+   "section": "general",
+   "title": {
+    "de": "Diffusion & Osmose",
+    "en": "Diffusion and osmosis"
+   },
+   "syllabusTopics": [
+    "I.12"
+   ]
+  },
+  {
+   "id": "C11",
+   "subject": "chemistry",
+   "section": "general",
+   "title": {
+    "de": "Elektrolytische Dissoziation",
+    "en": "Electrolytic dissociation"
+   },
+   "syllabusTopics": [
+    "I.13",
+    "I.14"
+   ]
+  },
+  {
+   "id": "C12",
+   "subject": "chemistry",
+   "section": "general",
+   "title": {
+    "de": "Säuren & Basen",
+    "en": "Acids and bases"
+   },
+   "syllabusTopics": [
+    "I.15"
+   ]
+  },
+  {
+   "id": "C13",
+   "subject": "chemistry",
+   "section": "general",
+   "title": {
+    "de": "Ionenprodukt des Wassers & pH",
+    "en": "Ion product of water and pH"
+   },
+   "syllabusTopics": [
+    "I.16"
+   ]
+  },
+  {
+   "id": "C14",
+   "subject": "chemistry",
+   "section": "general",
+   "title": {
+    "de": "Salzhydrolyse",
+    "en": "Salt hydrolysis"
+   },
+   "syllabusTopics": [
+    "I.17"
+   ]
+  },
+  {
+   "id": "C15",
+   "subject": "chemistry",
+   "section": "general",
+   "title": {
+    "de": "Komplexverbindungen",
+    "en": "Coordination compounds"
+   },
+   "syllabusTopics": [
+    "I.18"
+   ]
+  },
+  {
+   "id": "C16",
+   "subject": "chemistry",
+   "section": "general",
+   "title": {
+    "de": "Kolloide",
+    "en": "Colloids"
+   },
+   "syllabusTopics": [
+    "I.19"
+   ]
+  },
+  {
+   "id": "O01",
+   "subject": "chemistry",
+   "section": "organic",
+   "title": {
+    "de": "Kohlenstoff & Bindung",
+    "en": "Carbon chains and bonding"
+   },
+   "syllabusTopics": [
+    "II.1"
+   ]
+  },
+  {
+   "id": "O02",
+   "subject": "chemistry",
+   "section": "organic",
+   "title": {
+    "de": "Alkane",
+    "en": "Alkanes"
+   },
+   "syllabusTopics": [
+    "II.2",
+    "II.3"
+   ]
+  },
+  {
+   "id": "O03",
+   "subject": "chemistry",
+   "section": "organic",
+   "title": {
+    "de": "Alkene & Alkine",
+    "en": "Alkenes and alkynes"
+   },
+   "syllabusTopics": [
+    "II.4",
+    "II.5"
+   ]
+  },
+  {
+   "id": "O04",
+   "subject": "chemistry",
+   "section": "organic",
+   "title": {
+    "de": "Arene",
+    "en": "Arenes (aromatic hydrocarbons)"
+   },
+   "syllabusTopics": [
+    "II.6",
+    "II.7"
+   ]
+  },
+  {
+   "id": "O05",
+   "subject": "chemistry",
+   "section": "organic",
+   "title": {
+    "de": "Alkohole & Phenole",
+    "en": "Hydroxyl derivatives (alcohols, phenols)"
+   },
+   "syllabusTopics": [
+    "II.8",
+    "II.9"
+   ]
+  },
+  {
+   "id": "O06",
+   "subject": "chemistry",
+   "section": "organic",
+   "title": {
+    "de": "Amine",
+    "en": "Amines"
+   },
+   "syllabusTopics": [
+    "II.10"
+   ]
+  },
+  {
+   "id": "O07",
+   "subject": "chemistry",
+   "section": "organic",
+   "title": {
+    "de": "Aldehyde & Ketone",
+    "en": "Carbonyl compounds"
+   },
+   "syllabusTopics": [
+    "II.11",
+    "II.12"
+   ]
+  },
+  {
+   "id": "O08",
+   "subject": "chemistry",
+   "section": "organic",
+   "title": {
+    "de": "Carbonsäuren & Ester",
+    "en": "Carboxylic acids and esters"
+   },
+   "syllabusTopics": [
+    "II.13",
+    "II.14"
+   ]
+  },
+  {
+   "id": "O09",
+   "subject": "chemistry",
+   "section": "organic",
+   "title": {
+    "de": "Kohlenhydrate",
+    "en": "Carbohydrates"
+   },
+   "syllabusTopics": [
+    "II.15",
+    "II.16",
+    "II.17",
+    "II.18",
+    "II.19"
+   ]
+  },
+  {
+   "id": "O10",
+   "subject": "chemistry",
+   "section": "organic",
+   "title": {
+    "de": "Aminosäuren & Peptide",
+    "en": "Amino acids and peptides"
+   },
+   "syllabusTopics": [
+    "II.20"
+   ]
+  }
+ ],
+ "tests": [
+  {
+   "id": "test-1",
+   "title": "Mustertest 1",
+   "file": "test-1.json"
+  }
+ ]
+}

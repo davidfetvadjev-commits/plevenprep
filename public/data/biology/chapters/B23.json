@@ -1,0 +1,522 @@
+[
+ {
+  "id": "bio-t1-a17",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B23",
+  "syllabusTopic": "64",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A17",
+   "variantGroup": "bio-t1-a17"
+  },
+  "stem": "In __________ , [[centromere|centromeres]] part and one set of chromosomes is pulled to each end of the cell.",
+  "options": [
+   {
+    "id": "A",
+    "text": "Prophase."
+   },
+   {
+    "id": "B",
+    "text": "Metaphase."
+   },
+   {
+    "id": "C",
+    "text": "[[anaphase|Anaphase]]."
+   },
+   {
+    "id": "D",
+    "text": "Telophase."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "In der [[anaphase|Anaphase]] teilen sich die [[centromere|Zentromere]], und die Schwesterchromatiden werden vom Spindelapparat zu den entgegengesetzten Zellpolen gezogen.",
+    "wrong": {
+     "A": "Prophase: Chromosomen kondensieren, Spindel entsteht.",
+     "B": "Metaphase: Chromosomen ordnen sich in der Äquatorialebene an.",
+     "D": "Telophase: neue Kernhüllen bilden sich, Chromosomen entspiralisieren."
+    }
+   },
+   "en": {
+    "why": "In [[anaphase]] the [[centromere|centromeres]] split and the sister chromatids are pulled by the spindle to opposite poles.",
+    "wrong": {
+     "A": "Prophase: chromosomes condense, spindle forms.",
+     "B": "Metaphase: chromosomes line up at the equator.",
+     "D": "Telophase: new nuclear envelopes form, chromosomes decondense."
+    }
+   }
+  },
+  "glossary": [
+   "anaphase",
+   "centromere"
+  ]
+ },
+ {
+  "id": "bio-t1-a18",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B23",
+  "syllabusTopic": "64",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A18"
+  },
+  "stem": "During __________ , replicated chromosomes condense, the [[mitotic-spindle|spindle]] forms, and the nuclear membrane breaks down.",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[prophase|Prophase]]."
+   },
+   {
+    "id": "B",
+    "text": "Metaphase."
+   },
+   {
+    "id": "C",
+    "text": "Anaphase."
+   },
+   {
+    "id": "D",
+    "text": "Telophase."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Kennzeichen der [[prophase|Prophase]]: Chromosomen kondensieren, der [[mitotic-spindle|Spindelapparat]] bildet sich, die Kernhülle zerfällt (späte Prophase/Prometaphase).",
+    "wrong": {
+     "B": "Metaphase: Anordnung in der Äquatorialebene.",
+     "C": "Anaphase: Trennung der Chromatiden.",
+     "D": "Telophase: Kernhülle bildet sich neu."
+    }
+   },
+   "en": {
+    "why": "Hallmarks of [[prophase]]: chromosomes condense, the [[mitotic-spindle|spindle]] forms and the nuclear envelope breaks down (late prophase/prometaphase).",
+    "wrong": {
+     "B": "Metaphase: alignment at the equator.",
+     "C": "Anaphase: separation of chromatids.",
+     "D": "Telophase: the nuclear envelope re-forms."
+    }
+   }
+  },
+  "glossary": [
+   "mitotic-spindle",
+   "prophase"
+  ]
+ },
+ {
+  "id": "bio-t1-a19",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B23",
+  "syllabusTopic": "64",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A19"
+  },
+  "stem": "In __________, chromosomes align down the center of the cell, held by the [[mitotic-spindle|spindle]].",
+  "options": [
+   {
+    "id": "A",
+    "text": "Prophase."
+   },
+   {
+    "id": "B",
+    "text": "[[metaphase|Metaphase]]."
+   },
+   {
+    "id": "C",
+    "text": "Anaphase."
+   },
+   {
+    "id": "D",
+    "text": "Telophase."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "In der [[metaphase|Metaphase]] liegen alle Chromosomen in der Mitte der Zelle (Äquatorialebene), an beiden Seiten an Spindelfasern befestigt.",
+    "wrong": {
+     "A": "Prophase: Kondensation, Spindelbildung.",
+     "C": "Anaphase: Bewegung zu den Polen.",
+     "D": "Telophase: Bildung zweier Kerne."
+    }
+   },
+   "en": {
+    "why": "In [[metaphase]] all chromosomes lie in the middle of the cell (equatorial plate), attached to spindle fibres from both sides.",
+    "wrong": {
+     "A": "Prophase: condensation, spindle formation.",
+     "C": "Anaphase: movement to the poles.",
+     "D": "Telophase: two nuclei form."
+    }
+   }
+  },
+  "glossary": [
+   "metaphase",
+   "mitotic-spindle"
+  ]
+ },
+ {
+  "id": "bio-t1-a30",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B23",
+  "syllabusTopic": "63",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A30",
+   "variantGroup": "bio-t1-a30"
+  },
+  "stem": "When is DNA copied?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Metaphase."
+   },
+   {
+    "id": "B",
+    "text": "[[interphase|Interphase]]."
+   },
+   {
+    "id": "C",
+    "text": "Anaphase."
+   },
+   {
+    "id": "D",
+    "text": "First phase."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die DNA wird in der [[interphase|Interphase]] (genauer: S-Phase) repliziert – also **vor** der Mitose.",
+    "wrong": {
+     "A": "In der Metaphase ist die DNA bereits verdoppelt (zwei Chromatiden).",
+     "C": "In der Anaphase werden die Kopien nur noch getrennt.",
+     "D": "„First phase“ ist kein Fachbegriff des Zellzyklus."
+    }
+   },
+   "en": {
+    "why": "DNA is replicated during [[interphase]] (more precisely the S phase) – i.e. **before** mitosis.",
+    "wrong": {
+     "A": "In metaphase the DNA is already duplicated (two chromatids).",
+     "C": "In anaphase the copies are only separated.",
+     "D": "“First phase” is not a cell-cycle term."
+    }
+   }
+  },
+  "glossary": [
+   "interphase"
+  ]
+ },
+ {
+  "id": "bio-t1-a38",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B23",
+  "syllabusTopic": "65",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A38"
+  },
+  "stem": "[[meiosis|Meiosis]] results in:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Two diploid cells"
+   },
+   {
+    "id": "B",
+    "text": "Two haploid cells"
+   },
+   {
+    "id": "C",
+    "text": "[[haploid|Four haploid cells]]"
+   },
+   {
+    "id": "D",
+    "text": "Four diploid cells"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[meiosis|Meiose]] besteht aus zwei Teilungen und macht aus einer [[diploid|diploiden]] Zelle **vier [[haploid|haploide]] Zellen** (Keimzellen).",
+    "wrong": {
+     "A": "Zwei diploide Zellen entstehen bei der Mitose.",
+     "B": "Nach der 1. meiotischen Teilung gibt es zwei Zellen, die Meiose ist dann aber nicht abgeschlossen.",
+     "D": "Meiose halbiert den Chromosomensatz, die Zellen sind also nicht diploid."
+    }
+   },
+   "en": {
+    "why": "[[meiosis|Meiosis]] has two divisions and turns one [[diploid]] cell into **four [[haploid]] cells** (gametes).",
+    "wrong": {
+     "A": "Two diploid cells are produced by mitosis.",
+     "B": "There are two cells after meiosis I, but meiosis is not finished then.",
+     "D": "Meiosis halves the chromosome number – the cells are not diploid."
+    }
+   }
+  },
+  "glossary": [
+   "diploid",
+   "haploid",
+   "meiosis"
+  ]
+ },
+ {
+  "id": "bio-t3-a40",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B23",
+  "syllabusTopic": "64",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A40"
+  },
+  "stem": "[[mitosis|Mitosis]] consists of the following phases in a specific order:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Interphase, prophase, metaphase, anaphase"
+   },
+   {
+    "id": "B",
+    "text": "Interphase, prophase, metaphase, telophase"
+   },
+   {
+    "id": "C",
+    "text": "Prophase I, prophase II, metaphase, anaphase"
+   },
+   {
+    "id": "D",
+    "text": "Prophase, metaphase, anaphase, telophase"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[mitosis|Mitose]] hat vier Phasen in dieser Reihenfolge: **Prophase → Metaphase → Anaphase → Telophase**. Die Interphase gehört zum Zellzyklus, nicht zur Mitose.",
+    "wrong": {
+     "A": "Die Interphase ist keine Mitosephase, und die Telophase fehlt.",
+     "B": "Die Interphase ist keine Mitosephase, und die Anaphase fehlt.",
+     "C": "Prophase I/II gehören zur Meiose."
+    }
+   },
+   "en": {
+    "why": "[[mitosis|Mitosis]] has four phases in this order: **prophase → metaphase → anaphase → telophase**. Interphase belongs to the cell cycle, not to mitosis.",
+    "wrong": {
+     "A": "Interphase is not a mitotic phase, and telophase is missing.",
+     "B": "Interphase is not a mitotic phase, and anaphase is missing.",
+     "C": "Prophase I/II belong to meiosis."
+    }
+   }
+  },
+  "glossary": [
+   "anaphase",
+   "interphase",
+   "metaphase",
+   "mitosis",
+   "prophase",
+   "telophase"
+  ]
+ },
+ {
+  "id": "bio-t4-a24",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B23",
+  "syllabusTopic": "64",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A24",
+   "variantGroup": "bio-t1-a17"
+  },
+  "stem": "In __________ , [[centromere|centromeres]] part and one set of chromosomes is pulled to each end of the cell.",
+  "options": [
+   {
+    "id": "A",
+    "text": "Prophase"
+   },
+   {
+    "id": "B",
+    "text": "Metaphase"
+   },
+   {
+    "id": "C",
+    "text": "[[anaphase|Anaphase]]"
+   },
+   {
+    "id": "D",
+    "text": "Telophase"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "In der [[anaphase|Anaphase]] teilen sich die [[centromere|Zentromere]], und die Schwesterchromatiden werden vom Spindelapparat zu den entgegengesetzten Zellpolen gezogen.",
+    "wrong": {
+     "A": "Prophase: Chromosomen kondensieren, Spindel entsteht.",
+     "B": "Metaphase: Chromosomen ordnen sich in der Äquatorialebene an.",
+     "D": "Telophase: neue Kernhüllen bilden sich, Chromosomen entspiralisieren."
+    }
+   },
+   "en": {
+    "why": "In [[anaphase]] the [[centromere|centromeres]] split and the sister chromatids are pulled by the spindle to opposite poles.",
+    "wrong": {
+     "A": "Prophase: chromosomes condense, spindle forms.",
+     "B": "Metaphase: chromosomes line up at the equator.",
+     "D": "Telophase: new nuclear envelopes form, chromosomes decondense."
+    }
+   }
+  },
+  "glossary": [
+   "anaphase",
+   "centromere"
+  ]
+ },
+ {
+  "id": "bio-t4-a31",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B23",
+  "syllabusTopic": "63",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A31",
+   "variantGroup": "bio-t1-a30"
+  },
+  "stem": "When is DNA copied?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Metaphase"
+   },
+   {
+    "id": "B",
+    "text": "[[interphase|Interphase]]"
+   },
+   {
+    "id": "C",
+    "text": "Anaphase"
+   },
+   {
+    "id": "D",
+    "text": "First phase"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die DNA wird in der [[interphase|Interphase]] (genauer: S-Phase) repliziert – also **vor** der Mitose.",
+    "wrong": {
+     "A": "In der Metaphase ist die DNA bereits verdoppelt (zwei Chromatiden).",
+     "C": "In der Anaphase werden die Kopien nur noch getrennt.",
+     "D": "„First phase“ ist kein Fachbegriff des Zellzyklus."
+    }
+   },
+   "en": {
+    "why": "DNA is replicated during [[interphase]] (more precisely the S phase) – i.e. **before** mitosis.",
+    "wrong": {
+     "A": "In metaphase the DNA is already duplicated (two chromatids).",
+     "C": "In anaphase the copies are only separated.",
+     "D": "“First phase” is not a cell-cycle term."
+    }
+   }
+  },
+  "glossary": [
+   "interphase"
+  ]
+ },
+ {
+  "id": "bio-t4-a34",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B23",
+  "syllabusTopic": "65",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A34"
+  },
+  "stem": "[[crossing-over|Crossing over]] takes place during________.",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[meiosis|meiosis]]"
+   },
+   {
+    "id": "B",
+    "text": "mitosis"
+   },
+   {
+    "id": "C",
+    "text": "segregation"
+   },
+   {
+    "id": "D",
+    "text": "linkage"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[crossing-over|Crossing-over]] (Austausch zwischen homologen Chromosomen) findet in der Prophase I der [[meiosis|Meiose]] statt.",
+    "wrong": {
+     "B": "In der Mitose paaren sich homologe Chromosomen normalerweise nicht.",
+     "C": "Segregation ist die Trennung der Allele, kein Ort des Austauschs.",
+     "D": "Kopplung (linkage) beschreibt gemeinsam vererbte Gene, keinen Vorgang."
+    }
+   },
+   "en": {
+    "why": "[[crossing-over|Crossing over]] (exchange between homologous chromosomes) occurs in prophase I of [[meiosis]].",
+    "wrong": {
+     "B": "Homologous chromosomes normally do not pair in mitosis.",
+     "C": "Segregation is separation of alleles, not where exchange happens.",
+     "D": "Linkage describes genes inherited together, not a process stage."
+    }
+   }
+  },
+  "glossary": [
+   "crossing-over",
+   "meiosis"
+  ]
+ }
+]

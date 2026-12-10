@@ -1,0 +1,495 @@
+[
+ {
+  "id": "bio-t1-a11",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B06",
+  "syllabusTopic": "12",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A11"
+  },
+  "stem": "The audible sounds that can be heard from the heart are made by the closing of the:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Arteries."
+   },
+   {
+    "id": "B",
+    "text": "[[heart-valve|Heart Valves]]."
+   },
+   {
+    "id": "C",
+    "text": "Veins."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die Herztöne („lub-dub“) entstehen beim **Schließen der [[heart-valve|Herzklappen]]**: 1. Ton = Segelklappen, 2. Ton = Taschenklappen.",
+    "wrong": {
+     "A": "Arterien pulsieren, erzeugen aber nicht die Herztöne.",
+     "C": "Venen haben zwar Klappen, deren Schließen ist aber nicht hörbar."
+    }
+   },
+   "en": {
+    "why": "Heart sounds (“lub-dub”) are produced by the **closing of the [[heart-valve|heart valves]]**: 1st sound = atrioventricular valves, 2nd sound = semilunar valves.",
+    "wrong": {
+     "A": "Arteries pulsate but do not create the heart sounds.",
+     "C": "Veins do have valves, but their closing is not audible."
+    }
+   }
+  },
+  "glossary": [
+   "heart-valve"
+  ]
+ },
+ {
+  "id": "bio-t1-a12",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B06",
+  "syllabusTopic": "11",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A12"
+  },
+  "stem": "The fluid filled sac that surrounds the heart and keeps it contained within the chest cavity is the:",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[pericardium|Pericardium]]."
+   },
+   {
+    "id": "B",
+    "text": "[[myocardium|Myocardium]]."
+   },
+   {
+    "id": "C",
+    "text": "[[endocardium|Endocardium]]."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Der [[pericardium|Herzbeutel]] (pericardium) ist ein flüssigkeitsgefüllter Sack, der das Herz umgibt, schützt und im Brustkorb fixiert.",
+    "wrong": {
+     "B": "Myokard = Herzmuskelschicht.",
+     "C": "Endokard = innere Auskleidung der Herzhöhlen und Klappen."
+    }
+   },
+   "en": {
+    "why": "The [[pericardium]] is a fluid-filled sac that surrounds, protects and anchors the heart in the chest cavity.",
+    "wrong": {
+     "B": "Myocardium = the heart muscle layer.",
+     "C": "Endocardium = the inner lining of the heart chambers and valves."
+    }
+   }
+  },
+  "glossary": [
+   "endocardium",
+   "myocardium",
+   "pericardium"
+  ]
+ },
+ {
+  "id": "bio-t1-a13",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B06",
+  "syllabusTopic": "11",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A13",
+   "variantGroup": "bio-t1-a13"
+  },
+  "stem": "This artery carries deoxygenated blood from the heart to the lungs.",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[aorta|Aorta]]."
+   },
+   {
+    "id": "B",
+    "text": "[[pulmonary-artery|Main Pulmonary Artery]]."
+   },
+   {
+    "id": "C",
+    "text": "Upper Vena Cava."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[pulmonary-artery|Lungenarterie]] (Truncus pulmonalis) führt sauerstoffarmes Blut aus der rechten Kammer zur Lunge – die einzige Arterie mit sauerstoffarmem Blut (Lungenkreislauf).",
+    "wrong": {
+     "A": "Die Aorta führt sauerstoffreiches Blut aus der linken Kammer in den Körper.",
+     "C": "Die obere Hohlvene ist eine Vene und bringt Blut **zum** Herzen."
+    }
+   },
+   "en": {
+    "why": "The [[pulmonary-artery|pulmonary trunk/artery]] carries deoxygenated blood from the right ventricle to the lungs – the only artery with deoxygenated blood (pulmonary circulation).",
+    "wrong": {
+     "A": "The aorta carries oxygenated blood from the left ventricle to the body.",
+     "C": "The superior vena cava is a vein and brings blood **to** the heart."
+    }
+   }
+  },
+  "glossary": [
+   "aorta",
+   "pulmonary-artery"
+  ]
+ },
+ {
+  "id": "bio-t3-a15",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B06",
+  "syllabusTopic": "11",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A15",
+   "variantGroup": "bio-t3-a15"
+  },
+  "stem": "The heart has ______ chambers.",
+  "options": [
+   {
+    "id": "A",
+    "text": "2"
+   },
+   {
+    "id": "B",
+    "text": "4"
+   },
+   {
+    "id": "C",
+    "text": "6"
+   },
+   {
+    "id": "D",
+    "text": "3"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das menschliche Herz hat **4 Kammern**: zwei [[atrium|Vorhöfe]] und zwei [[ventricle|Kammern]] (rechts und links).",
+    "wrong": {
+     "A": "Zwei Kammern hat das Fischherz.",
+     "C": "Sechs Herzkammern gibt es bei keinem Wirbeltier.",
+     "D": "Drei Kammern haben Amphibien und die meisten Reptilien."
+    }
+   },
+   "en": {
+    "why": "The human heart has **4 chambers**: two [[atrium|atria]] and two [[ventricle|ventricles]] (right and left).",
+    "wrong": {
+     "A": "Two chambers: fish heart.",
+     "C": "No vertebrate has six heart chambers.",
+     "D": "Three chambers: amphibians and most reptiles."
+    }
+   }
+  },
+  "glossary": [
+   "atrium",
+   "ventricle"
+  ]
+ },
+ {
+  "id": "bio-t3-a16",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B06",
+  "syllabusTopic": "11",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A16"
+  },
+  "stem": "The thickest layer of the heart, which comprises all cardiac muscle, is the:",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[pericardium|Pericardium]]"
+   },
+   {
+    "id": "B",
+    "text": "[[myocardium|Myocardium]]"
+   },
+   {
+    "id": "C",
+    "text": "[[endocardium|Endocardium]]"
+   },
+   {
+    "id": "D",
+    "text": "[[periosteum|Periosteum]]"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das [[myocardium|Myokard]] ist die dickste Schicht der Herzwand und besteht aus Herzmuskelgewebe.",
+    "wrong": {
+     "A": "Das Perikard (Herzbeutel) umhüllt das Herz von außen.",
+     "C": "Das Endokard ist die dünne innere Auskleidung.",
+     "D": "Das Periost überzieht Knochen, nicht das Herz."
+    }
+   },
+   "en": {
+    "why": "The [[myocardium]] is the thickest layer of the heart wall and consists of cardiac muscle tissue.",
+    "wrong": {
+     "A": "The pericardium surrounds the heart from outside.",
+     "C": "The endocardium is the thin inner lining.",
+     "D": "The periosteum covers bone, not the heart."
+    }
+   }
+  },
+  "glossary": [
+   "endocardium",
+   "myocardium",
+   "pericardium",
+   "periosteum"
+  ]
+ },
+ {
+  "id": "bio-t4-a02",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B06",
+  "syllabusTopic": "12",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A2"
+  },
+  "stem": "The contraction of the [[myocardium|myocardium]] of the heart atria and ventricles is called:",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[diastole|Diastole]]"
+   },
+   {
+    "id": "B",
+    "text": "Heart beat"
+   },
+   {
+    "id": "C",
+    "text": "[[systole|Systole]]"
+   },
+   {
+    "id": "D",
+    "text": "[[cardiac-output|Cardiac output]]"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die Kontraktionsphase des Herzmuskels heißt [[systole|Systole]]; die Erschlaffungs- und Füllungsphase heißt Diastole.",
+    "wrong": {
+     "A": "Diastole = Erschlaffung und Füllung.",
+     "B": "„Herzschlag“ umfasst Systole **und** Diastole.",
+     "D": "Herzzeitvolumen = Blutmenge pro Minute (Schlagvolumen × Frequenz)."
+    }
+   },
+   "en": {
+    "why": "The contraction phase of the heart muscle is called [[systole]]; the relaxation and filling phase is diastole.",
+    "wrong": {
+     "A": "Diastole = relaxation and filling.",
+     "B": "A “heart beat” includes systole **and** diastole.",
+     "D": "Cardiac output = blood volume per minute (stroke volume × rate)."
+    }
+   }
+  },
+  "glossary": [
+   "cardiac-output",
+   "diastole",
+   "myocardium",
+   "systole"
+  ]
+ },
+ {
+  "id": "bio-t4-a09",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B06",
+  "syllabusTopic": "11",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A9",
+   "variantGroup": "bio-t3-a15"
+  },
+  "stem": "The heart has ______ chambers.",
+  "options": [
+   {
+    "id": "A",
+    "text": "2"
+   },
+   {
+    "id": "B",
+    "text": "4"
+   },
+   {
+    "id": "C",
+    "text": "6"
+   },
+   {
+    "id": "D",
+    "text": "3"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das menschliche Herz hat **4 Kammern**: zwei [[atrium|Vorhöfe]] und zwei [[ventricle|Kammern]] (rechts und links).",
+    "wrong": {
+     "A": "Zwei Kammern hat das Fischherz.",
+     "C": "Sechs Herzkammern gibt es bei keinem Wirbeltier.",
+     "D": "Drei Kammern haben Amphibien und die meisten Reptilien."
+    }
+   },
+   "en": {
+    "why": "The human heart has **4 chambers**: two [[atrium|atria]] and two [[ventricle|ventricles]] (right and left).",
+    "wrong": {
+     "A": "Two chambers: fish heart.",
+     "C": "No vertebrate has six heart chambers.",
+     "D": "Three chambers: amphibians and most reptiles."
+    }
+   }
+  },
+  "glossary": [
+   "atrium",
+   "ventricle"
+  ]
+ },
+ {
+  "id": "bio-t4-a16",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B06",
+  "syllabusTopic": "11",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A16",
+   "variantGroup": "bio-t1-a13"
+  },
+  "stem": "This vessel carries deoxygenated blood from the heart to the lungs.",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[aorta|Aorta]]"
+   },
+   {
+    "id": "B",
+    "text": "[[pulmonary-artery|Main Pulmonary Artery]]"
+   },
+   {
+    "id": "C",
+    "text": "Upper Vena Cava"
+   },
+   {
+    "id": "D",
+    "text": "Portal vein"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[pulmonary-artery|Lungenarterie]] (Truncus pulmonalis) führt sauerstoffarmes Blut aus der rechten Kammer zur Lunge – die einzige Arterie mit sauerstoffarmem Blut (Lungenkreislauf).",
+    "wrong": {
+     "A": "Die Aorta führt sauerstoffreiches Blut aus der linken Kammer in den Körper.",
+     "C": "Die obere Hohlvene ist eine Vene und bringt Blut **zum** Herzen.",
+     "D": "Die Pfortader bringt nährstoffreiches Blut vom Darm zur Leber, nicht zur Lunge."
+    }
+   },
+   "en": {
+    "why": "The [[pulmonary-artery|pulmonary trunk/artery]] carries deoxygenated blood from the right ventricle to the lungs – the only artery with deoxygenated blood (pulmonary circulation).",
+    "wrong": {
+     "A": "The aorta carries oxygenated blood from the left ventricle to the body.",
+     "C": "The superior vena cava is a vein and brings blood **to** the heart.",
+     "D": "The portal vein carries nutrient-rich blood from the intestine to the liver, not to the lungs."
+    }
+   }
+  },
+  "glossary": [
+   "aorta",
+   "pulmonary-artery"
+  ]
+ },
+ {
+  "id": "bio-t4-b02",
+  "subject": "biology",
+  "part": "B",
+  "type": "short",
+  "chapter": "B06",
+  "syllabusTopic": "11",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "B2"
+  },
+  "stem": "What are the blood vessels that carry blood into the right atrium?",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "keywords": [
+      [
+       "superior vena cava",
+       "upper vena cava",
+       "superior caval vein"
+      ],
+      [
+       "inferior vena cava",
+       "lower vena cava",
+       "inferior caval vein"
+      ]
+     ]
+    }
+   ],
+   "sample": "The [[vena-cava|superior vena cava]] and the [[vena-cava|inferior vena cava]] (deoxygenated blood)."
+  },
+  "explanation": {
+   "de": {
+    "why": "In den rechten Vorhof münden die **obere und untere [[vena-cava|Hohlvene]]** mit sauerstoffarmem Blut aus dem Körperkreislauf (zusätzlich der Koronarsinus). Für volle Punktzahl beide nennen."
+   },
+   "en": {
+    "why": "The **superior and inferior [[vena-cava|venae cavae]]** bring deoxygenated blood from the systemic circulation into the right atrium (plus the coronary sinus). Name both for full credit."
+   }
+  },
+  "glossary": [
+   "vena-cava"
+  ]
+ }
+]

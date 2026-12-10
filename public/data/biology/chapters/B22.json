@@ -1,0 +1,316 @@
+[
+ {
+  "id": "bio-t1-a29",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B22",
+  "syllabusTopic": "62",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A29"
+  },
+  "stem": "The three major types of RNA act together in a process called:",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[replication|Replication]]"
+   },
+   {
+    "id": "B",
+    "text": "[[translation|Translation]]"
+   },
+   {
+    "id": "C",
+    "text": "[[transcription|Transcription]]"
+   },
+   {
+    "id": "D",
+    "text": "Recombination"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Bei der [[translation|Translation]] (Proteinbiosynthese) wirken alle drei RNA-Typen zusammen: [[mrna|mRNA]] (Bauplan), [[trna|tRNA]] (bringt Aminosäuren) und [[rrna|rRNA]] (Teil des Ribosoms).",
+    "wrong": {
+     "A": "Replikation = DNA-Verdopplung (DNA-Polymerase), keine RNA-Kooperation.",
+     "C": "Bei der Transkription entsteht RNA, die drei Typen wirken dabei nicht zusammen.",
+     "D": "Rekombination = Neukombination von Genen (z. B. Crossing-over)."
+    }
+   },
+   "en": {
+    "why": "In [[translation]] (protein synthesis) all three RNA types work together: [[mrna|mRNA]] (template), [[trna|tRNA]] (brings amino acids) and [[rrna|rRNA]] (part of the ribosome).",
+    "wrong": {
+     "A": "Replication = DNA copying (DNA polymerase), no RNA cooperation.",
+     "C": "Transcription produces RNA; the three types do not act together in it.",
+     "D": "Recombination = new combination of genes (e.g. crossing over)."
+    }
+   }
+  },
+  "glossary": [
+   "mrna",
+   "replication",
+   "rrna",
+   "transcription",
+   "translation",
+   "trna"
+  ]
+ },
+ {
+  "id": "bio-t1-b03",
+  "subject": "biology",
+  "part": "B",
+  "type": "short",
+  "chapter": "B22",
+  "syllabusTopic": "62",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "B3"
+  },
+  "stem": "Name the molecule that delivers the amino acids to the place of protein synthesis.",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "transfer RNA",
+      "tRNA",
+      "t-RNA",
+      "transfer ribonucleic acid",
+      "transfer-RNA"
+     ]
+    }
+   ],
+   "sample": "[[trna|Transfer RNA (tRNA)]]"
+  },
+  "explanation": {
+   "de": {
+    "why": "Die [[trna|tRNA]] bindet am einen Ende eine bestimmte Aminosäure und erkennt mit ihrem Anticodon das passende Codon der mRNA am Ribosom."
+   },
+   "en": {
+    "why": "[[trna|tRNA]] carries a specific amino acid at one end and recognises the matching mRNA codon at the ribosome with its anticodon."
+   }
+  },
+  "glossary": [
+   "trna"
+  ]
+ },
+ {
+  "id": "bio-t2-a18",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B22",
+  "syllabusTopic": "60",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A18",
+   "variantGroup": "bio-t2-a18"
+  },
+  "stem": "[[replication|DNA replication]] results in:",
+  "options": [
+   {
+    "id": "A",
+    "text": "1 new RNA and 1 new DNA molecules."
+   },
+   {
+    "id": "B",
+    "text": "2 DNA molecules that each contains a strand of the original one."
+   },
+   {
+    "id": "C",
+    "text": "1 new DNA molecule, 1 conserved old DNA."
+   },
+   {
+    "id": "D",
+    "text": "1 new RNA molecule."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[replication|Replikation]] ist [[semiconservative-replication|semikonservativ]]: Jedes der beiden neuen DNA-Moleküle besteht aus einem alten (Matrizen-) und einem neu synthetisierten Strang.",
+    "wrong": {
+     "A": "Bei der Replikation entsteht keine RNA (das wäre Transkription).",
+     "C": "Das beschreibt das widerlegte konservative Modell.",
+     "D": "Ein RNA-Molekül entsteht bei der Transkription."
+    }
+   },
+   "en": {
+    "why": "[[replication|Replication]] is [[semiconservative-replication|semiconservative]]: each of the two new DNA molecules consists of one old (template) strand and one newly synthesised strand.",
+    "wrong": {
+     "A": "Replication does not produce RNA (that would be transcription).",
+     "C": "This describes the disproved conservative model.",
+     "D": "An RNA molecule is produced by transcription."
+    }
+   }
+  },
+  "glossary": [
+   "replication",
+   "semiconservative-replication"
+  ]
+ },
+ {
+  "id": "bio-t2-b03",
+  "subject": "biology",
+  "part": "B",
+  "type": "short",
+  "chapter": "B22",
+  "syllabusTopic": "61",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "B3"
+  },
+  "stem": "What is the name of the process of synthesis of RNA?",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "transcription"
+     ]
+    }
+   ],
+   "sample": "[[transcription|Transcription]]"
+  },
+  "explanation": {
+   "de": {
+    "why": "Bei der [[transcription|Transkription]] liest die RNA-Polymerase einen DNA-Abschnitt ab und bildet eine komplementäre RNA."
+   },
+   "en": {
+    "why": "In [[transcription]], RNA polymerase reads a DNA segment and synthesises a complementary RNA."
+   }
+  },
+  "glossary": [
+   "transcription"
+  ]
+ },
+ {
+  "id": "bio-t3-a32",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B22",
+  "syllabusTopic": "60",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A32",
+   "variantGroup": "bio-t2-a18"
+  },
+  "stem": "[[replication|DNA replication]] results in:",
+  "options": [
+   {
+    "id": "A",
+    "text": "2 completely new DNA molecules."
+   },
+   {
+    "id": "B",
+    "text": "1 new DNA molecule, 1 old DNA molecule is conserved."
+   },
+   {
+    "id": "C",
+    "text": "2 DNA molecules that each contains a strand of the original."
+   },
+   {
+    "id": "D",
+    "text": "1 new RNA molecule"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[replication|Replikation]] ist [[semiconservative-replication|semikonservativ]]: Jedes der beiden neuen DNA-Moleküle besteht aus einem alten (Matrizen-) und einem neu synthetisierten Strang.",
+    "wrong": {
+     "D": "Ein RNA-Molekül entsteht bei der Transkription.",
+     "A": "Beide Moleküle enthalten je einen alten Strang – sie sind nicht „komplett neu“.",
+     "B": "Das beschreibt das widerlegte konservative Modell."
+    }
+   },
+   "en": {
+    "why": "[[replication|Replication]] is [[semiconservative-replication|semiconservative]]: each of the two new DNA molecules consists of one old (template) strand and one newly synthesised strand.",
+    "wrong": {
+     "D": "An RNA molecule is produced by transcription.",
+     "A": "Each molecule contains one old strand – they are not “completely new”.",
+     "B": "This describes the disproved conservative model."
+    }
+   }
+  },
+  "glossary": [
+   "replication",
+   "semiconservative-replication"
+  ]
+ },
+ {
+  "id": "bio-t4-a21",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B22",
+  "syllabusTopic": "61",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A21"
+  },
+  "stem": "[[transcription|DNA transcription]] results in:",
+  "options": [
+   {
+    "id": "A",
+    "text": "RNA molecule"
+   },
+   {
+    "id": "B",
+    "text": "2 DNA molecules that each contains a strand of the original one"
+   },
+   {
+    "id": "C",
+    "text": "1 new DNA molecule and 1 RNA molecule"
+   },
+   {
+    "id": "D",
+    "text": "Polypeptide molecule"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Bei der [[transcription|Transkription]] wird ein DNA-Abschnitt in ein **RNA-Molekül** umgeschrieben (z. B. mRNA).",
+    "wrong": {
+     "B": "Zwei DNA-Moleküle mit je einem alten Strang entstehen bei der Replikation.",
+     "C": "Bei der Transkription entsteht keine neue DNA.",
+     "D": "Ein Polypeptid entsteht bei der Translation."
+    }
+   },
+   "en": {
+    "why": "In [[transcription]] a DNA segment is copied into an **RNA molecule** (e.g. mRNA).",
+    "wrong": {
+     "B": "Two DNA molecules each containing an old strand result from replication.",
+     "C": "No new DNA is produced in transcription.",
+     "D": "A polypeptide is produced in translation."
+    }
+   }
+  },
+  "glossary": [
+   "rna",
+   "transcription"
+  ]
+ }
+]

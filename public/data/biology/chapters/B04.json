@@ -1,0 +1,59 @@
+[
+ {
+  "id": "bio-t2-a08",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B04",
+  "syllabusTopic": "7",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A8"
+  },
+  "stem": "A [[sarcomere|sarcomere]]:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Is a section of a [[myofibril|myofibril]]."
+   },
+   {
+    "id": "B",
+    "text": "Gets shorter when it contracts."
+   },
+   {
+    "id": "C",
+    "text": "Has striations."
+   },
+   {
+    "id": "D",
+    "text": "All of the choices are correct."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Ein [[sarcomere|Sarkomer]] ist der Abschnitt einer [[myofibril|Myofibrille]] zwischen zwei Z-Scheiben, ist quergestreift und verkürzt sich bei der Kontraktion → **alle Aussagen stimmen**.",
+    "wrong": {
+     "A": "Stimmt zwar, aber D umfasst alle richtigen Aussagen.",
+     "B": "Stimmt zwar, aber D umfasst alle richtigen Aussagen.",
+     "C": "Stimmt zwar, aber D umfasst alle richtigen Aussagen."
+    }
+   },
+   "en": {
+    "why": "A [[sarcomere]] is the section of a [[myofibril]] between two Z discs; it is striated and shortens during contraction → **all statements are correct**.",
+    "wrong": {
+     "A": "True, but D includes all correct statements.",
+     "B": "True, but D includes all correct statements.",
+     "C": "True, but D includes all correct statements."
+    }
+   }
+  },
+  "glossary": [
+   "myofibril",
+   "sarcomere"
+  ]
+ }
+]

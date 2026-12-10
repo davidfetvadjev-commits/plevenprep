@@ -1,0 +1,172 @@
+[
+ {
+  "id": "chem-t1-a01",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "C01",
+  "syllabusTopic": "I.1",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A1"
+  },
+  "stem": "The lowest [[principal-quantum-number|principal quantum number]] (n) for an electron is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "0"
+   },
+   {
+    "id": "B",
+    "text": "1"
+   },
+   {
+    "id": "C",
+    "text": "2"
+   },
+   {
+    "id": "D",
+    "text": "3"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[principal-quantum-number|Hauptquantenzahl]] n bezeichnet die Schale und nimmt nur positive ganze Werte an: n = 1, 2, 3 … Der kleinste Wert ist also **1** (K-Schale).",
+    "wrong": {
+     "A": "n = 0 ist nicht erlaubt; 0 kommt nur bei der Nebenquantenzahl l (s-Orbital) und bei m vor.",
+     "C": "n = 2 ist die zweite Schale (L-Schale), nicht die niedrigste.",
+     "D": "n = 3 ist die dritte Schale (M-Schale)."
+    }
+   },
+   "en": {
+    "why": "The [[principal-quantum-number|principal quantum number]] n labels the shell and takes only positive integers: n = 1, 2, 3 … The lowest value is therefore **1** (K shell).",
+    "wrong": {
+     "A": "n = 0 is not allowed; 0 occurs only for the azimuthal quantum number l (s orbital) and for m.",
+     "C": "n = 2 is the second shell (L shell), not the lowest.",
+     "D": "n = 3 is the third shell (M shell)."
+    }
+   }
+  },
+  "glossary": [
+   "principal-quantum-number"
+  ]
+ },
+ {
+  "id": "chem-t1-a03",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "C01",
+  "syllabusTopic": "I.1",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A3"
+  },
+  "stem": "The atom $^{35}_{17}Cl$ has:",
+  "options": [
+   {
+    "id": "A",
+    "text": "17 electrons, 35 protons, 18 neutrons"
+   },
+   {
+    "id": "B",
+    "text": "35 electrons, 17 protons, 18 neutrons"
+   },
+   {
+    "id": "C",
+    "text": "17 electrons, 17 protons, 18 neutrons"
+   },
+   {
+    "id": "D",
+    "text": "17 electrons, 18 protons, 18 neutrons"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Unten steht die [[atomic-number|Ordnungszahl]] Z = 17 → **17 Protonen**; im neutralen Atom auch **17 Elektronen**. Oben steht die [[mass-number|Massenzahl]] A = 35 → Neutronen = A − Z = 35 − 17 = **18**.",
+    "wrong": {
+     "A": "35 ist die Massenzahl (Protonen + Neutronen), nicht die Protonenzahl.",
+     "B": "Ein neutrales Atom hat so viele Elektronen wie Protonen, also 17, nicht 35.",
+     "D": "Die Protonenzahl ist gleich der Ordnungszahl 17, nicht 18."
+    }
+   },
+   "en": {
+    "why": "The lower number is the [[atomic-number|atomic number]] Z = 17 → **17 protons**; a neutral atom also has **17 electrons**. The upper number is the [[mass-number|mass number]] A = 35 → neutrons = A − Z = 35 − 17 = **18**.",
+    "wrong": {
+     "A": "35 is the mass number (protons + neutrons), not the number of protons.",
+     "B": "A neutral atom has as many electrons as protons – 17, not 35.",
+     "D": "The number of protons equals the atomic number 17, not 18."
+    }
+   }
+  },
+  "glossary": [
+   "atomic-number",
+   "isotope",
+   "mass-number"
+  ]
+ },
+ {
+  "id": "chem-t1-a04",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "C01",
+  "syllabusTopic": "I.1",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A4"
+  },
+  "stem": "The [[atomic-number|atomic number]] is always equal to the total number of",
+  "options": [
+   {
+    "id": "A",
+    "text": "neutrons in the nucleus"
+   },
+   {
+    "id": "B",
+    "text": "protons in the nucleus"
+   },
+   {
+    "id": "C",
+    "text": "neutrons plus protons in the atom"
+   },
+   {
+    "id": "D",
+    "text": "protons plus electrons in the atom"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[atomic-number|Ordnungszahl]] (Kernladungszahl) Z ist definiert als die **Zahl der Protonen im Kern**. Sie bestimmt das Element.",
+    "wrong": {
+     "A": "Die Neutronenzahl kann bei gleichem Element verschieden sein (Isotope).",
+     "C": "Protonen + Neutronen = Massenzahl A.",
+     "D": "Protonen + Elektronen ergeben im neutralen Atom 2 Z, nicht Z."
+    }
+   },
+   "en": {
+    "why": "The [[atomic-number|atomic number]] Z is defined as the **number of protons in the nucleus**. It determines the element.",
+    "wrong": {
+     "A": "The number of neutrons can differ within one element (isotopes).",
+     "C": "Protons + neutrons = mass number A.",
+     "D": "Protons + electrons equal 2Z in a neutral atom, not Z."
+    }
+   }
+  },
+  "glossary": [
+   "atomic-number"
+  ]
+ }
+]

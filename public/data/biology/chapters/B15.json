@@ -1,0 +1,972 @@
+[
+ {
+  "id": "bio-t1-a20",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B15",
+  "syllabusTopic": "48",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A20",
+   "variantGroup": "bio-t1-a20"
+  },
+  "stem": "Organelles called ________ provide energy from the products of digestion.",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[endoplasmic-reticulum|Endoplasmic reticulum]]."
+   },
+   {
+    "id": "B",
+    "text": "[[mitochondrion|Mitochondria]]."
+   },
+   {
+    "id": "C",
+    "text": "[[lysosome|Lysosomes]]."
+   },
+   {
+    "id": "D",
+    "text": "[[golgi-apparatus|Golgi bodies]]."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[mitochondrion|Mitochondrien]] („Kraftwerke der Zelle“) oxidieren Abbauprodukte der Nahrung (Krebs-Zyklus, Atmungskette) und gewinnen dabei [[atp|ATP]].",
+    "wrong": {
+     "A": "ER: Synthese und Transport von Proteinen und Lipiden.",
+     "C": "Lysosomen bauen Stoffe ab, gewinnen aber keine nutzbare Energie.",
+     "D": "Golgi-Apparat: Verpacken und Sortieren von Molekülen."
+    }
+   },
+   "en": {
+    "why": "[[mitochondrion|Mitochondria]] (“powerhouses of the cell”) oxidise breakdown products of food (Krebs cycle, respiratory chain) and produce [[atp|ATP]].",
+    "wrong": {
+     "A": "ER: synthesis and transport of proteins and lipids.",
+     "C": "Lysosomes digest substances but do not capture usable energy.",
+     "D": "Golgi apparatus: packaging and sorting of molecules."
+    }
+   }
+  },
+  "glossary": [
+   "atp",
+   "endoplasmic-reticulum",
+   "golgi-apparatus",
+   "lysosome",
+   "mitochondrion"
+  ]
+ },
+ {
+  "id": "bio-t1-a21",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B15",
+  "syllabusTopic": "35",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A21",
+   "variantGroup": "bio-t1-a21"
+  },
+  "stem": "The fundamental units of life are:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Genes."
+   },
+   {
+    "id": "B",
+    "text": "Alleles."
+   },
+   {
+    "id": "C",
+    "text": "Chromosomes."
+   },
+   {
+    "id": "D",
+    "text": "[[cell|Cells]]."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Laut Zelltheorie ist die [[cell|Zelle]] die kleinste Einheit, die alle Merkmale des Lebens zeigt.",
+    "wrong": {
+     "A": "Gene sind Erbeinheiten, keine lebenden Einheiten.",
+     "B": "Allele sind Genvarianten.",
+     "C": "Chromosomen sind Bestandteile der Zelle."
+    }
+   },
+   "en": {
+    "why": "According to the cell theory, the [[cell]] is the smallest unit that shows all characteristics of life.",
+    "wrong": {
+     "A": "Genes are units of heredity, not living units.",
+     "B": "Alleles are gene variants.",
+     "C": "Chromosomes are components of the cell."
+    }
+   }
+  },
+  "glossary": [
+   "cell"
+  ]
+ },
+ {
+  "id": "bio-t1-a26",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B15",
+  "syllabusTopic": "47",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A26"
+  },
+  "stem": "What is the difference between a [[prokaryote|prokaryotic cell]] and a [[eukaryote|eukaryotic cell]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The membrane is different."
+   },
+   {
+    "id": "B",
+    "text": "One doesn’t have a nucleus."
+   },
+   {
+    "id": "C",
+    "text": "One isn’t a real cell."
+   },
+   {
+    "id": "D",
+    "text": "One is only found in plant cells."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[prokaryote|Prokaryoten]] (Bakterien) haben **keinen echten Zellkern**; ihre DNA liegt frei im Zytoplasma (Nukleoid). [[eukaryote|Eukaryoten]] haben einen membranumhüllten Kern.",
+    "wrong": {
+     "A": "Beide haben eine sehr ähnlich gebaute Plasmamembran.",
+     "C": "Beide sind vollwertige Zellen.",
+     "D": "Eukaryotische Zellen gibt es bei Tieren, Pflanzen, Pilzen und Protisten; Prokaryoten sind keine Pflanzenzellen."
+    }
+   },
+   "en": {
+    "why": "[[prokaryote|Prokaryotes]] (bacteria) have **no true nucleus**; their DNA lies free in the cytoplasm (nucleoid). [[eukaryote|Eukaryotes]] have a membrane-bound nucleus.",
+    "wrong": {
+     "A": "Both have a plasma membrane of very similar structure.",
+     "C": "Both are true cells.",
+     "D": "Eukaryotic cells occur in animals, plants, fungi and protists; prokaryotes are not plant cells."
+    }
+   }
+  },
+  "glossary": [
+   "eukaryote",
+   "prokaryote"
+  ]
+ },
+ {
+  "id": "bio-t1-a27",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B15",
+  "syllabusTopic": "35",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A27"
+  },
+  "stem": "What is a [[cell|cell]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "An animal."
+   },
+   {
+    "id": "B",
+    "text": "A microscopic structure that is the basic unit of all living things."
+   },
+   {
+    "id": "C",
+    "text": "A small room."
+   },
+   {
+    "id": "D",
+    "text": "A small structure that creates living things."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[cell|Zelle]] ist eine mikroskopisch kleine Struktur und die Grundeinheit aller Lebewesen.",
+    "wrong": {
+     "A": "Ein Tier besteht aus vielen Zellen.",
+     "C": "Alltagsbedeutung von „cell“ (Gefängniszelle) – biologisch falsch.",
+     "D": "Zellen „erschaffen“ keine Lebewesen; sie sind selbst die Grundeinheit."
+    }
+   },
+   "en": {
+    "why": "The [[cell]] is a microscopic structure and the basic unit of all living things.",
+    "wrong": {
+     "A": "An animal consists of many cells.",
+     "C": "Everyday meaning of “cell” (a small room) – biologically wrong.",
+     "D": "Cells do not “create” living things; they are the basic unit themselves."
+    }
+   }
+  },
+  "glossary": [
+   "cell"
+  ]
+ },
+ {
+  "id": "bio-t2-a19",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B15",
+  "syllabusTopic": "48",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A19"
+  },
+  "stem": "[[cristae|Cristae]] are specific formations in the:",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[mitochondrion|Mitochondria]]"
+   },
+   {
+    "id": "B",
+    "text": "Nucleus"
+   },
+   {
+    "id": "C",
+    "text": "Ribosomes"
+   },
+   {
+    "id": "D",
+    "text": "Golgi Apparatus"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[cristae|Cristae]] sind Einfaltungen der inneren [[mitochondrion|Mitochondrienmembran]]. Sie vergrößern die Fläche für die Atmungskette und die ATP-Synthase.",
+    "wrong": {
+     "B": "Der Zellkern hat eine Doppelmembran mit Kernporen, aber keine Cristae.",
+     "C": "Ribosomen sind membranlos.",
+     "D": "Der Golgi-Apparat besteht aus flachen Zisternen, nicht aus Cristae."
+    }
+   },
+   "en": {
+    "why": "[[cristae|Cristae]] are folds of the inner [[mitochondrion|mitochondrial]] membrane that increase the surface for the respiratory chain and ATP synthase.",
+    "wrong": {
+     "B": "The nucleus has a double membrane with pores but no cristae.",
+     "C": "Ribosomes have no membrane.",
+     "D": "The Golgi apparatus consists of flat cisternae, not cristae."
+    }
+   }
+  },
+  "glossary": [
+   "cristae",
+   "mitochondrion"
+  ]
+ },
+ {
+  "id": "bio-t2-a25",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B15",
+  "syllabusTopic": "47",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A25"
+  },
+  "stem": "Which of the following features do [[eukaryote|protists]], fungi, plant, and animals share but bacteria lack?",
+  "options": [
+   {
+    "id": "A",
+    "text": "DNA."
+   },
+   {
+    "id": "B",
+    "text": "[[nucleus|A nucleus]]."
+   },
+   {
+    "id": "C",
+    "text": "Reproduction."
+   },
+   {
+    "id": "D",
+    "text": "A cell membrane."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Protisten, Pilze, Pflanzen und Tiere sind [[eukaryote|Eukaryoten]] und haben einen [[nucleus|Zellkern]]; Bakterien (Prokaryoten) nicht.",
+    "wrong": {
+     "A": "DNA haben alle Lebewesen.",
+     "C": "Fortpflanzung ist ein Merkmal aller Lebewesen.",
+     "D": "Eine Zellmembran haben alle Zellen."
+    }
+   },
+   "en": {
+    "why": "Protists, fungi, plants and animals are [[eukaryote|eukaryotes]] and have a [[nucleus]]; bacteria (prokaryotes) do not.",
+    "wrong": {
+     "A": "All living things have DNA.",
+     "C": "Reproduction is a feature of all living things.",
+     "D": "All cells have a cell membrane."
+    }
+   }
+  },
+  "glossary": [
+   "eukaryote",
+   "nucleus"
+  ]
+ },
+ {
+  "id": "bio-t2-a30",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B15",
+  "syllabusTopic": "48",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A30"
+  },
+  "stem": "What is the function of [[mitochondrion|mitochondria]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Makes proteins."
+   },
+   {
+    "id": "B",
+    "text": "Transports materials."
+   },
+   {
+    "id": "C",
+    "text": "Breaks down substances and releases energy."
+   },
+   {
+    "id": "D",
+    "text": "Stores food."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[mitochondrion|Mitochondrien]] bauen Stoffe oxidativ ab (Krebs-Zyklus, Atmungskette) und setzen dabei Energie als ATP frei.",
+    "wrong": {
+     "A": "Proteine werden an Ribosomen gebildet.",
+     "B": "Transport innerhalb der Zelle übernehmen ER, Vesikel und Zytoskelett.",
+     "D": "Speicherung ist Aufgabe von Vakuolen bzw. Einschlüssen (z. B. Glykogen)."
+    }
+   },
+   "en": {
+    "why": "[[mitochondrion|Mitochondria]] break down substances oxidatively (Krebs cycle, respiratory chain) and release energy as ATP.",
+    "wrong": {
+     "A": "Proteins are made on ribosomes.",
+     "B": "Transport within the cell is handled by ER, vesicles and the cytoskeleton.",
+     "D": "Storage is the job of vacuoles or inclusions (e.g. glycogen)."
+    }
+   }
+  },
+  "glossary": [
+   "mitochondrion"
+  ]
+ },
+ {
+  "id": "bio-t2-a33",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B15",
+  "syllabusTopic": "48",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A33"
+  },
+  "stem": "This is the gel-like substance found in a cell.",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[cytoplasm|Cytoplasm]]."
+   },
+   {
+    "id": "B",
+    "text": "Chromosomes."
+   },
+   {
+    "id": "C",
+    "text": "[[vacuole|Vacuole]]."
+   },
+   {
+    "id": "D",
+    "text": "Ribosomes."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das [[cytoplasm|Zytoplasma]] ist der gelartige Zellinhalt zwischen Membran und Kern (Zytosol plus Organellen).",
+    "wrong": {
+     "B": "Chromosomen sind DNA-Protein-Strukturen im Kern.",
+     "C": "Eine Vakuole ist ein membranumschlossener Raum, keine Grundsubstanz.",
+     "D": "Ribosomen sind kleine Partikel, keine Substanz."
+    }
+   },
+   "en": {
+    "why": "The [[cytoplasm]] is the gel-like content of the cell between membrane and nucleus (cytosol plus organelles).",
+    "wrong": {
+     "B": "Chromosomes are DNA–protein structures in the nucleus.",
+     "C": "A vacuole is a membrane-bound space, not the ground substance.",
+     "D": "Ribosomes are small particles, not a substance."
+    }
+   }
+  },
+  "glossary": [
+   "cytoplasm",
+   "vacuole"
+  ]
+ },
+ {
+  "id": "bio-t2-a34",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B15",
+  "syllabusTopic": "48",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A34"
+  },
+  "stem": "Which of the following organelles may be absent from eukaryotic cells?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nucleus."
+   },
+   {
+    "id": "B",
+    "text": "Mitochondria."
+   },
+   {
+    "id": "C",
+    "text": "Plasma membrane."
+   },
+   {
+    "id": "D",
+    "text": "[[chloroplast|Chloroplast]]."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[chloroplast|Chloroplasten]] haben nur Pflanzen und Algen; tierische und Pilzzellen sind eukaryotisch, aber ohne Chloroplasten.",
+    "wrong": {
+     "A": "Der Zellkern definiert Eukaryoten (Ausnahme: reife Erythrozyten – hier nicht gemeint).",
+     "B": "Mitochondrien haben praktisch alle eukaryotischen Zellen.",
+     "C": "Ohne Plasmamembran gibt es keine Zelle."
+    }
+   },
+   "en": {
+    "why": "Only plants and algae have [[chloroplast|chloroplasts]]; animal and fungal cells are eukaryotic but lack them.",
+    "wrong": {
+     "A": "The nucleus defines eukaryotes (mature red blood cells are an exception not meant here).",
+     "B": "Practically all eukaryotic cells have mitochondria.",
+     "C": "There is no cell without a plasma membrane."
+    }
+   }
+  },
+  "glossary": [
+   "chloroplast"
+  ]
+ },
+ {
+  "id": "bio-t2-a35",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B15",
+  "syllabusTopic": "48",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "A35"
+  },
+  "stem": "Which cell structure stores food, nutrients, and waste in the cell?",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[vacuole|Vacuole]]."
+   },
+   {
+    "id": "B",
+    "text": "Cell membrane."
+   },
+   {
+    "id": "C",
+    "text": "Mitochondria."
+   },
+   {
+    "id": "D",
+    "text": "Nucleus."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[vacuole|Vakuolen]] sind membranumschlossene Speicherräume für Wasser, Nährstoffe und Abfallstoffe (besonders groß in Pflanzenzellen).",
+    "wrong": {
+     "B": "Die Zellmembran begrenzt die Zelle, speichert aber nicht.",
+     "C": "Mitochondrien gewinnen Energie.",
+     "D": "Der Kern speichert die Erbinformation, keine Nährstoffe."
+    }
+   },
+   "en": {
+    "why": "[[vacuole|Vacuoles]] are membrane-bound storage spaces for water, nutrients and waste (very large in plant cells).",
+    "wrong": {
+     "B": "The cell membrane bounds the cell but does not store.",
+     "C": "Mitochondria produce energy.",
+     "D": "The nucleus stores genetic information, not nutrients."
+    }
+   }
+  },
+  "glossary": [
+   "vacuole"
+  ]
+ },
+ {
+  "id": "bio-t2-b04",
+  "subject": "biology",
+  "part": "B",
+  "type": "short",
+  "chapter": "B15",
+  "syllabusTopic": "47",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 2,
+   "number": "B4"
+  },
+  "stem": "What types of cells do you know depending on the presence or absence of a nucleus and membrane-bound organelles?",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "keywords": [
+      [
+       "prokaryote",
+       "prokaryotes",
+       "prokaryotic"
+      ],
+      [
+       "eukaryote",
+       "eukaryotes",
+       "eukaryotic"
+      ]
+     ]
+    }
+   ],
+   "sample": "[[prokaryote|Prokaryotes]] lack a nucleus and membrane-bound organelles; [[eukaryote|eukaryotes]] possess a nucleus and membrane-bound organelles."
+  },
+  "explanation": {
+   "de": {
+    "why": "Beide Zelltypen nennen: **Prokaryoten** (ohne Zellkern und membranumhüllte Organellen, z. B. Bakterien) und **Eukaryoten** (mit Kern und Organellen). Für volle Punktzahl beide nennen."
+   },
+   "en": {
+    "why": "Name both cell types: **prokaryotes** (no nucleus or membrane-bound organelles, e.g. bacteria) and **eukaryotes** (with nucleus and organelles). Name both for full credit."
+   }
+  },
+  "glossary": [
+   "eukaryote",
+   "prokaryote"
+  ]
+ },
+ {
+  "id": "bio-t3-a28",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B15",
+  "syllabusTopic": "48",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A28",
+   "keyNote": {
+    "de": "Fachlich ist auch B richtig: Sowohl Mitochondrien als auch Chloroplasten bilden ATP an Elektronentransportketten. Das Lösungsblatt wertet nur D.",
+    "en": "Strictly, B is also correct: both mitochondria and chloroplasts synthesise ATP using electron transport chains. The answer key accepts only D."
+   },
+   "ambiguous": true
+  },
+  "stem": "Which of the following characteristics are common for both [[mitochondrion|mitochondria]] and [[chloroplast|chloroplasts]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They are found in all organisms."
+   },
+   {
+    "id": "B",
+    "text": "The synthesis of ATP in electron-carrying chains takes place within them."
+   },
+   {
+    "id": "C",
+    "text": "They use equal energy sources for ATP synthesis."
+   },
+   {
+    "id": "D",
+    "text": "They contain DNA."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[mitochondrion|Mitochondrien]] und [[chloroplast|Chloroplasten]] besitzen **eigene ringförmige DNA** (und eigene Ribosomen) – ein Beleg für die [[endosymbiotic-theory|Endosymbiontentheorie]].",
+    "wrong": {
+     "A": "Chloroplasten fehlen bei Tieren und Pilzen, beide fehlen bei Bakterien.",
+     "B": "Fachlich ebenfalls zutreffend (siehe Hinweis), laut Lösungsblatt aber nicht die gesuchte Antwort.",
+     "C": "Mitochondrien nutzen chemische Energie (Nährstoffe), Chloroplasten Lichtenergie."
+    }
+   },
+   "en": {
+    "why": "[[mitochondrion|Mitochondria]] and [[chloroplast|chloroplasts]] both have **their own circular DNA** (and ribosomes) – evidence for the [[endosymbiotic-theory|endosymbiotic theory]].",
+    "wrong": {
+     "A": "Animals and fungi lack chloroplasts; bacteria lack both.",
+     "B": "Also true strictly speaking (see note), but not the answer the key expects.",
+     "C": "Mitochondria use chemical energy (nutrients), chloroplasts use light energy."
+    }
+   }
+  },
+  "glossary": [
+   "chloroplast",
+   "endosymbiotic-theory",
+   "mitochondrion"
+  ]
+ },
+ {
+  "id": "bio-t3-a29",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B15",
+  "syllabusTopic": "48",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A29"
+  },
+  "stem": "Which of the following structures is common for both plant and animal cells?",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[mitochondrion|Mitochondria]]."
+   },
+   {
+    "id": "B",
+    "text": "[[cell-wall|Cell wall]]."
+   },
+   {
+    "id": "C",
+    "text": "[[chloroplast|Chloroplast]]."
+   },
+   {
+    "id": "D",
+    "text": "[[glycocalyx|Glycocalyx]]."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[mitochondrion|Mitochondrien]] kommen in Pflanzen- **und** Tierzellen vor – beide betreiben Zellatmung.",
+    "wrong": {
+     "B": "Eine Zellwand haben nur Pflanzenzellen (nicht Tierzellen).",
+     "C": "Chloroplasten haben nur Pflanzenzellen.",
+     "D": "Die Glykokalyx ist typisch für tierische Zellen."
+    }
+   },
+   "en": {
+    "why": "[[mitochondrion|Mitochondria]] occur in both plant **and** animal cells – both carry out cellular respiration.",
+    "wrong": {
+     "B": "Only plant cells have a cell wall (not animal cells).",
+     "C": "Only plant cells have chloroplasts.",
+     "D": "The glycocalyx is typical of animal cells."
+    }
+   }
+  },
+  "glossary": [
+   "cell-wall",
+   "chloroplast",
+   "glycocalyx",
+   "mitochondrion"
+  ]
+ },
+ {
+  "id": "bio-t3-a30",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B15",
+  "syllabusTopic": "47",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A30"
+  },
+  "stem": "[[bacterium|Bacteria]]:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Are only unicellular."
+   },
+   {
+    "id": "B",
+    "text": "Have nuclei."
+   },
+   {
+    "id": "C",
+    "text": "Are eukaryotic organisms."
+   },
+   {
+    "id": "D",
+    "text": "Obtain energy only through the breaking down of substances in the absence of oxygen."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[bacterium|Bakterien]] sind Einzeller; jede Zelle ist ein eigenständiger Organismus.",
+    "wrong": {
+     "B": "Bakterien haben keinen echten Zellkern.",
+     "C": "Bakterien sind Prokaryoten.",
+     "D": "Viele Bakterien atmen aerob – nicht nur ohne Sauerstoff."
+    }
+   },
+   "en": {
+    "why": "[[bacterium|Bacteria]] are unicellular; each cell is an independent organism.",
+    "wrong": {
+     "B": "Bacteria have no true nucleus.",
+     "C": "Bacteria are prokaryotes.",
+     "D": "Many bacteria respire aerobically – not only without oxygen."
+    }
+   }
+  },
+  "glossary": [
+   "bacterium"
+  ]
+ },
+ {
+  "id": "bio-t4-a25",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B15",
+  "syllabusTopic": "48",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A25"
+  },
+  "stem": "The [[endoplasmic-reticulum|endoplasmic reticulum]] is best described as a:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Formless liquid"
+   },
+   {
+    "id": "B",
+    "text": "[[cell-inclusion|Cellular inclusion]]"
+   },
+   {
+    "id": "C",
+    "text": "Network of interconnected membranes"
+   },
+   {
+    "id": "D",
+    "text": "Membranous sac"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das [[endoplasmic-reticulum|ER]] ist ein **Netzwerk miteinander verbundener Membranen** (Zisternen und Röhren), das mit der Kernhülle in Verbindung steht.",
+    "wrong": {
+     "A": "Das ER ist eine Membranstruktur, keine Flüssigkeit.",
+     "B": "Einschlüsse sind nicht-membranöse Ablagerungen (z. B. Glykogen, Fetttröpfchen).",
+     "D": "Ein einzelner Membransack beschreibt eher eine Vakuole oder ein Vesikel."
+    }
+   },
+   "en": {
+    "why": "The [[endoplasmic-reticulum|ER]] is a **network of interconnected membranes** (cisternae and tubules) continuous with the nuclear envelope.",
+    "wrong": {
+     "A": "The ER is a membrane structure, not a liquid.",
+     "B": "Inclusions are non-membranous deposits (e.g. glycogen, fat droplets).",
+     "D": "A single membranous sac describes a vacuole or vesicle rather than the ER."
+    }
+   }
+  },
+  "glossary": [
+   "cell-inclusion",
+   "endoplasmic-reticulum"
+  ]
+ },
+ {
+  "id": "bio-t4-a26",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B15",
+  "syllabusTopic": "48",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A26",
+   "variantGroup": "bio-t1-a20"
+  },
+  "stem": "Organelles called ________ provide energy from the products of digestion.",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[endoplasmic-reticulum|Endoplasmic reticulum]]"
+   },
+   {
+    "id": "B",
+    "text": "[[mitochondrion|Mitochondria]]"
+   },
+   {
+    "id": "C",
+    "text": "[[lysosome|Lysosomes]]"
+   },
+   {
+    "id": "D",
+    "text": "Golgi complex"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[mitochondrion|Mitochondrien]] („Kraftwerke der Zelle“) oxidieren Abbauprodukte der Nahrung (Krebs-Zyklus, Atmungskette) und gewinnen dabei [[atp|ATP]].",
+    "wrong": {
+     "A": "ER: Synthese und Transport von Proteinen und Lipiden.",
+     "C": "Lysosomen bauen Stoffe ab, gewinnen aber keine nutzbare Energie.",
+     "D": "Der Golgi-Komplex verpackt und sortiert Moleküle, gewinnt aber keine Energie."
+    }
+   },
+   "en": {
+    "why": "[[mitochondrion|Mitochondria]] (“powerhouses of the cell”) oxidise breakdown products of food (Krebs cycle, respiratory chain) and produce [[atp|ATP]].",
+    "wrong": {
+     "A": "ER: synthesis and transport of proteins and lipids.",
+     "C": "Lysosomes digest substances but do not capture usable energy.",
+     "D": "The Golgi complex packages and sorts molecules but does not produce energy."
+    }
+   }
+  },
+  "glossary": [
+   "atp",
+   "endoplasmic-reticulum",
+   "lysosome",
+   "mitochondrion"
+  ]
+ },
+ {
+  "id": "bio-t4-a27",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B15",
+  "syllabusTopic": "35",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A27",
+   "variantGroup": "bio-t1-a21"
+  },
+  "stem": "The fundamental units of life are:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Genes"
+   },
+   {
+    "id": "B",
+    "text": "Alleles"
+   },
+   {
+    "id": "C",
+    "text": "Chromosomes"
+   },
+   {
+    "id": "D",
+    "text": "[[cell|Cells]]"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Laut Zelltheorie ist die [[cell|Zelle]] die kleinste Einheit, die alle Merkmale des Lebens zeigt.",
+    "wrong": {
+     "A": "Gene sind Erbeinheiten, keine lebenden Einheiten.",
+     "B": "Allele sind Genvarianten.",
+     "C": "Chromosomen sind Bestandteile der Zelle."
+    }
+   },
+   "en": {
+    "why": "According to the cell theory, the [[cell]] is the smallest unit that shows all characteristics of life.",
+    "wrong": {
+     "A": "Genes are units of heredity, not living units.",
+     "B": "Alleles are gene variants.",
+     "C": "Chromosomes are components of the cell."
+    }
+   }
+  },
+  "glossary": [
+   "cell"
+  ]
+ }
+]

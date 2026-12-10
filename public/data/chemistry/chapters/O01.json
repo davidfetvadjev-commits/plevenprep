@@ -1,0 +1,59 @@
+[
+ {
+  "id": "chem-t1-a22",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "O01",
+  "syllabusTopic": "II.1",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A22"
+  },
+  "stem": "A [[saturated-compound|saturated compound]] is one that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "contains only carbon-carbon [[sigma-bond|sigma bonds]]"
+   },
+   {
+    "id": "B",
+    "text": "contains at least one carbon-carbon pi bond"
+   },
+   {
+    "id": "C",
+    "text": "contains at least one carbon-carbon double bond"
+   },
+   {
+    "id": "D",
+    "text": "contains at least one carbon-carbon triple bond"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Eine [[saturated-compound|gesättigte Verbindung]] enthält zwischen den C-Atomen nur Einfachbindungen, also nur [[sigma-bond|σ-Bindungen]] (z. B. Alkane).",
+    "wrong": {
+     "B": "Eine π-Bindung bedeutet eine Mehrfachbindung → ungesättigt.",
+     "C": "Eine C=C-Doppelbindung → ungesättigt (Alkene).",
+     "D": "Eine C≡C-Dreifachbindung → ungesättigt (Alkine)."
+    }
+   },
+   "en": {
+    "why": "A [[saturated-compound|saturated compound]] contains only single bonds between carbon atoms, i.e. only [[sigma-bond|σ bonds]] (e.g. alkanes).",
+    "wrong": {
+     "B": "A π bond means a multiple bond → unsaturated.",
+     "C": "A C=C double bond → unsaturated (alkenes).",
+     "D": "A C≡C triple bond → unsaturated (alkynes)."
+    }
+   }
+  },
+  "glossary": [
+   "saturated-compound",
+   "sigma-bond"
+  ]
+ }
+]

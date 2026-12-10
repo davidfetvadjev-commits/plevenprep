@@ -1,0 +1,478 @@
+{
+  "A1": {
+    "terms": { "connective tissues": "connective-tissue", "fluid matrix": "extracellular-matrix", "Loose connective tissue.": "loose-connective-tissue", "Adipose tissue.": "adipose-tissue" },
+    "glossary": ["blood"],
+    "de": {
+      "why": "[[blood|Blut]] (blood) gilt als flüssiges [[connective-tissue|Bindegewebe]]: Seine Zellen (Erythrozyten, Leukozyten, Thrombozyten) schwimmen in einer flüssigen Interzellularsubstanz, dem [[blood-plasma|Plasma]].",
+      "wrong": { "A": "Lockeres Bindegewebe hat eine weiche, gelartige Matrix mit Fasern – nicht flüssig.", "B": "Fettgewebe besteht fast nur aus dicht gepackten Fettzellen mit wenig Matrix.", "C": "Knochen hat eine feste, mineralisierte Matrix (Calciumphosphat)." }
+    },
+    "en": {
+      "why": "[[blood|Blood]] is a fluid [[connective-tissue|connective tissue]]: its cells (red cells, white cells, platelets) are suspended in a liquid matrix, the [[blood-plasma|plasma]].",
+      "wrong": { "A": "Loose connective tissue has a soft, gel-like matrix with fibres – not a fluid.", "B": "Adipose tissue consists mainly of tightly packed fat cells with little matrix.", "C": "Bone has a solid, mineralised matrix (calcium phosphate)." }
+    }
+  },
+  "A2": {
+    "terms": { "Muscle.": "muscle-tissue" },
+    "de": {
+      "why": "Nur [[muscle-tissue|Muskelgewebe]] (muscle tissue) kann sich aktiv zusammenziehen (Kontraktilität) und so Bewegung erzeugen.",
+      "wrong": { "A": "Nervengewebe leitet Erregungen, bewegt aber selbst nichts.", "B": "Epithelgewebe schützt, sezerniert und resorbiert.", "D": "Bindegewebe stützt, verbindet und speichert." }
+    },
+    "en": {
+      "why": "Only [[muscle-tissue|muscle tissue]] can actively contract (contractility) and thereby produce movement.",
+      "wrong": { "A": "Nervous tissue conducts impulses but does not move anything itself.", "B": "Epithelial tissue protects, secretes and absorbs.", "D": "Connective tissue supports, binds and stores." }
+    }
+  },
+  "A3": {
+    "terms": { "epithelial tissue": "epithelial-tissue", "Simple.": "simple-epithelium", "Stratified.": "stratified-epithelium" },
+    "de": {
+      "why": "„Simple“ (einschichtig) bezeichnet ein [[epithelial-tissue|Epithel]] mit nur einer Zellschicht, z. B. einschichtiges Plattenepithel der Lungenbläschen.",
+      "wrong": { "A": "„Stratified“ = mehrschichtig.", "B": "„Cuboidal“ beschreibt die Zellform (würfelförmig), nicht die Schichtzahl.", "D": "„Squamous“ beschreibt die Zellform (flach/Platten)." }
+    },
+    "en": {
+      "why": "“Simple” describes an [[epithelial-tissue|epithelium]] with a single layer of cells, e.g. the simple squamous epithelium of the alveoli.",
+      "wrong": { "A": "“Stratified” means several layers.", "B": "“Cuboidal” describes cell shape (cube-like), not the number of layers.", "D": "“Squamous” describes cell shape (flat)." }
+    }
+  },
+  "A4": {
+    "terms": { "Epithelial.": "epithelial-tissue" },
+    "de": {
+      "why": "[[epithelial-tissue|Epithelgewebe]] bedeckt Körperoberflächen und kleidet Hohlräume aus (Schutz) und bildet [[gland|Drüsen]] (Sekretion).",
+      "wrong": { "A": "Nervengewebe: Erregungsbildung und -leitung.", "C": "Muskelgewebe: Kontraktion und Bewegung.", "D": "Bindegewebe: Stütze, Verbindung, Speicherung, Transport." }
+    },
+    "en": {
+      "why": "[[epithelial-tissue|Epithelial tissue]] covers body surfaces and lines cavities (protection) and forms [[gland|glands]] (secretion).",
+      "wrong": { "A": "Nervous tissue: generating and conducting impulses.", "C": "Muscle tissue: contraction and movement.", "D": "Connective tissue: support, binding, storage, transport." }
+    }
+  },
+  "A5": {
+    "terms": { "pectoral girdle": "pectoral-girdle", "Scapula and Clavicle": "scapula" },
+    "de": {
+      "why": "Der [[pectoral-girdle|Schultergürtel]] (pectoral girdle) besteht aus [[scapula|Schulterblatt]] (scapula) und [[clavicle|Schlüsselbein]] (clavicle). Er verbindet den Arm mit dem Rumpf.",
+      "wrong": { "A": "Oberarmknochen, Elle und Speiche bilden die freie obere Extremität, nicht den Gürtel.", "B": "Oberschenkelknochen und Schienbein gehören zum Bein.", "D": "Das sind Knochen von Arm und Hand (Handwurzel)." }
+    },
+    "en": {
+      "why": "The [[pectoral-girdle|pectoral (shoulder) girdle]] consists of the [[scapula]] and the [[clavicle]]; it attaches the arm to the trunk.",
+      "wrong": { "A": "Humerus, ulna and radius are bones of the free upper limb, not the girdle.", "B": "Femur and tibia belong to the leg.", "D": "These are bones of the arm and hand (carpals = wrist bones)." }
+    }
+  },
+  "A6": {
+    "terms": { "storehouse for various minerals": "bone" },
+    "glossary": ["red-bone-marrow"],
+    "de": {
+      "why": "Gesucht ist die **falsche** Aussage: Knochen ist **lebendes** Gewebe mit Zellen (Osteozyten), Blutgefäßen und Nerven, das ständig umgebaut wird – also weder „trocken“ noch „nicht lebend“.",
+      "wrong": { "A": "Stimmt: Im [[red-bone-marrow|roten Knochenmark]] entstehen die meisten Blutzellen.", "C": "Stimmt: Schutz (z. B. Schädel) und Stütze sind Hauptaufgaben.", "D": "Stimmt: Knochen speichert v. a. Calcium und Phosphat." }
+    },
+    "en": {
+      "why": "You need the **incorrect** statement: bone is **living** tissue with cells (osteocytes), blood vessels and nerves and is constantly remodelled – it is neither “dry” nor “non-living”.",
+      "wrong": { "A": "True: most blood cells are made in the [[red-bone-marrow|red bone marrow]].", "C": "True: protection (e.g. skull) and support are main functions.", "D": "True: bone stores mainly calcium and phosphate." }
+    }
+  },
+  "A7": {
+    "terms": { "transverse processes": "transverse-process", "vertebrae": "vertebra" },
+    "de": {
+      "why": "Jeder typische [[vertebra|Wirbel]] hat **zwei** [[transverse-process|Querfortsätze]] (rechts und links) und einen Dornfortsatz als Muskelansätze.",
+      "wrong": { "A": "Einer wäre der Dornfortsatz (spinous process), kein Querfortsatz.", "C": "Vier wären die Gelenkfortsätze (2 obere + 2 untere).", "D": "So viele Querfortsätze hat kein Wirbel." }
+    },
+    "en": {
+      "why": "A typical [[vertebra]] has **two** [[transverse-process|transverse processes]] (left and right) plus one spinous process for muscle attachment.",
+      "wrong": { "A": "One would be the spinous process, not a transverse process.", "C": "Four is the number of articular processes (2 superior + 2 inferior).", "D": "No vertebra has six transverse processes." }
+    }
+  },
+  "A8": {
+    "terms": { "Islets of Langerhans": "islets-of-langerhans", "Pancreas": "pancreas", "Thyroid gland": "thyroid-gland", "Adrenal glands": "adrenal-gland" },
+    "de": {
+      "why": "Die [[islets-of-langerhans|Langerhans-Inseln]] sind der endokrine Teil der [[pancreas|Bauchspeicheldrüse]]. Ihre Zellen bilden [[insulin|Insulin]] (β-Zellen) und [[glucagon|Glukagon]] (α-Zellen).",
+      "wrong": { "A": "Die Schilddrüse bildet Thyroxin und Calcitonin in Follikeln.", "B": "Die Nebenschilddrüsen bilden Parathormon.", "D": "Die Nebennieren bilden Adrenalin und Corticoide." }
+    },
+    "en": {
+      "why": "The [[islets-of-langerhans|islets of Langerhans]] are the endocrine part of the [[pancreas]]; their cells produce [[insulin]] (β-cells) and [[glucagon]] (α-cells).",
+      "wrong": { "A": "The thyroid gland produces thyroxine and calcitonin in follicles.", "B": "The parathyroid glands produce parathyroid hormone.", "D": "The adrenal glands produce adrenaline and corticosteroids." }
+    }
+  },
+  "A9": {
+    "terms": { "excretory system": "excretion" },
+    "de": {
+      "why": "Im Sinne der Prüfung scheiden **Lunge** ($CO2$, Wasser), **Leber** (Gallenfarbstoffe, Harnstoffbildung), **Haut** (Schweiß) und **Nieren** (Harn) Stoffwechselendprodukte aus.",
+      "wrong": { "A": "Der Enddarm (rectum) gibt unverdaute Nahrungsreste ab – das ist Defäkation, keine Ausscheidung von Stoffwechselprodukten.", "B": "Enthält ebenfalls den Enddarm und lässt Lunge und Haut weg." }
+    },
+    "en": {
+      "why": "In the exam’s sense, the **lungs** ($CO2$, water), **liver** (bile pigments, urea formation), **skin** (sweat) and **kidneys** (urine) remove metabolic waste.",
+      "wrong": { "A": "The rectum eliminates undigested food – that is egestion (defecation), not excretion of metabolic waste.", "B": "Also includes the rectum and leaves out lungs and skin." }
+    }
+  },
+  "A10": {
+    "answer": "C",
+    "keyNote": { "de": "Das offizielle Lösungsblatt markiert „D“ – diese Option existiert bei der Frage nicht (nur A–C). Inhaltlich richtig ist C; vermutlich ein Druckfehler im Lösungsblatt.", "en": "The official answer sheet marks “D”, which does not exist for this question (only A–C). The correct answer by content is C – most likely a misprint on the answer sheet." },
+    "terms": { "lungs": "lung" },
+    "de": {
+      "why": "Mit der Ausatemluft gibt die Lunge $CO2$ (aus der Zellatmung) und Wasserdampf ab.",
+      "wrong": { "A": "Sauerstoff ist kein Abfallprodukt; überschüssiger O₂ wird einfach wieder ausgeatmet, nicht „ausgeschieden“.", "B": "Stickstoff wird nur unverändert ein- und ausgeatmet; stickstoffhaltige Abfälle (Harnstoff) gehen über die Niere." }
+    },
+    "en": {
+      "why": "With exhaled air the lungs release $CO2$ (from cellular respiration) and water vapour.",
+      "wrong": { "A": "Oxygen is not a waste product; it is simply breathed out unused, not excreted.", "B": "Nitrogen gas is only breathed in and out unchanged; nitrogenous waste (urea) leaves via the kidneys." }
+    }
+  },
+  "A11": {
+    "terms": { "Heart Valves.": "heart-valve" },
+    "de": {
+      "why": "Die Herztöne („lub-dub“) entstehen beim **Schließen der [[heart-valve|Herzklappen]]**: 1. Ton = Segelklappen, 2. Ton = Taschenklappen.",
+      "wrong": { "A": "Arterien pulsieren, erzeugen aber nicht die Herztöne.", "C": "Venen haben zwar Klappen, deren Schließen ist aber nicht hörbar." }
+    },
+    "en": {
+      "why": "Heart sounds (“lub-dub”) are produced by the **closing of the [[heart-valve|heart valves]]**: 1st sound = atrioventricular valves, 2nd sound = semilunar valves.",
+      "wrong": { "A": "Arteries pulsate but do not create the heart sounds.", "C": "Veins do have valves, but their closing is not audible." }
+    }
+  },
+  "A12": {
+    "terms": { "Pericardium.": "pericardium", "Myocardium.": "myocardium", "Endocardium.": "endocardium" },
+    "de": {
+      "why": "Der [[pericardium|Herzbeutel]] (pericardium) ist ein flüssigkeitsgefüllter Sack, der das Herz umgibt, schützt und im Brustkorb fixiert.",
+      "wrong": { "B": "Myokard = Herzmuskelschicht.", "C": "Endokard = innere Auskleidung der Herzhöhlen und Klappen." }
+    },
+    "en": {
+      "why": "The [[pericardium]] is a fluid-filled sac that surrounds, protects and anchors the heart in the chest cavity.",
+      "wrong": { "B": "Myocardium = the heart muscle layer.", "C": "Endocardium = the inner lining of the heart chambers and valves." }
+    }
+  },
+  "A13": {
+    "terms": { "Main Pulmonary Artery.": "pulmonary-artery", "Aorta.": "aorta" },
+    "de": {
+      "why": "Die [[pulmonary-artery|Lungenarterie]] (Truncus pulmonalis) führt sauerstoffarmes Blut aus der rechten Kammer zur Lunge – die einzige Arterie mit sauerstoffarmem Blut (Lungenkreislauf).",
+      "wrong": { "A": "Die Aorta führt sauerstoffreiches Blut aus der linken Kammer in den Körper.", "C": "Die obere Hohlvene ist eine Vene und bringt Blut **zum** Herzen." }
+    },
+    "en": {
+      "why": "The [[pulmonary-artery|pulmonary trunk/artery]] carries deoxygenated blood from the right ventricle to the lungs – the only artery with deoxygenated blood (pulmonary circulation).",
+      "wrong": { "A": "The aorta carries oxygenated blood from the left ventricle to the body.", "C": "The superior vena cava is a vein and brings blood **to** the heart." }
+    }
+  },
+  "A14": {
+    "terms": { "Hypothalamus.": "hypothalamus", "Pituitary.": "pituitary-gland", "endocrine system": "endocrine-system" },
+    "de": {
+      "why": "Der [[hypothalamus|Hypothalamus]] ist die übergeordnete Steuerzentrale: Über Releasing- und Inhibiting-Hormone steuert er die [[pituitary-gland|Hypophyse]] und damit fast das ganze [[endocrine-system|Hormonsystem]].",
+      "wrong": { "A": "Die Großhirnrinde ist für bewusste Funktionen zuständig.", "B": "Der Thalamus ist die Umschaltstation für Sinneseindrücke.", "D": "Die Hypophyse ist selbst eine Hormondrüse und wird vom Hypothalamus gesteuert – sie ist kein Hirnbereich, der das System „reguliert“." }
+    },
+    "en": {
+      "why": "The [[hypothalamus]] is the top control centre: via releasing and inhibiting hormones it controls the [[pituitary-gland|pituitary]] and thus almost the whole [[endocrine-system|endocrine system]].",
+      "wrong": { "A": "The cerebral cortex handles conscious functions.", "B": "The thalamus relays sensory information.", "D": "The pituitary is itself an endocrine gland controlled by the hypothalamus – not the brain area that regulates the system." }
+    }
+  },
+  "A15": {
+    "terms": { "Alleles, mutation.": "allele" },
+    "glossary": ["mutation"],
+    "de": {
+      "why": "Verschiedene Varianten eines [[gene|Gens]] heißen [[allele|Allele]]; sie entstehen durch [[mutation|Mutation]] (Veränderung der DNA-Sequenz).",
+      "wrong": { "B": "„Mutanten“ sind Organismen mit einer Mutation, nicht die Genvarianten.", "C": "„Rezessiv“ beschreibt nur eine Eigenschaft eines Allels; Differenzierung ist Zellspezialisierung.", "D": "Chromosomen tragen Gene; Mitose ist Zellteilung." }
+    },
+    "en": {
+      "why": "Different variants of a [[gene]] are called [[allele|alleles]]; they arise by [[mutation]] (a change in the DNA sequence).",
+      "wrong": { "B": "“Mutants” are organisms carrying a mutation, not the gene variants.", "C": "“Recessive” is only a property of an allele; differentiation is cell specialisation.", "D": "Chromosomes carry genes; mitosis is cell division." }
+    }
+  },
+  "A16": {
+    "terms": { "Genes.": "gene" },
+    "de": {
+      "why": "[[gene|Gene]] sind die Erbeinheiten: DNA-Abschnitte, die die Information für ein Merkmal bzw. ein Protein tragen.",
+      "wrong": { "A": "Zellen sind die Grundeinheiten des Lebens, nicht der Vererbung.", "C": "Chromosomen sind Träger vieler Gene.", "D": "Allele sind Varianten eines Gens." }
+    },
+    "en": {
+      "why": "[[gene|Genes]] are the units of heredity: DNA segments carrying the information for a trait or a protein.",
+      "wrong": { "A": "Cells are the units of life, not of heredity.", "C": "Chromosomes carry many genes.", "D": "Alleles are variants of a gene." }
+    }
+  },
+  "A17": {
+    "terms": { "centromeres": "centromere", "Anaphase.": "anaphase" },
+    "de": {
+      "why": "In der [[anaphase|Anaphase]] teilen sich die [[centromere|Zentromere]], und die Schwesterchromatiden werden vom Spindelapparat zu den entgegengesetzten Zellpolen gezogen.",
+      "wrong": { "A": "Prophase: Chromosomen kondensieren, Spindel entsteht.", "B": "Metaphase: Chromosomen ordnen sich in der Äquatorialebene an.", "D": "Telophase: neue Kernhüllen bilden sich, Chromosomen entspiralisieren." }
+    },
+    "en": {
+      "why": "In [[anaphase]] the [[centromere|centromeres]] split and the sister chromatids are pulled by the spindle to opposite poles.",
+      "wrong": { "A": "Prophase: chromosomes condense, spindle forms.", "B": "Metaphase: chromosomes line up at the equator.", "D": "Telophase: new nuclear envelopes form, chromosomes decondense." }
+    }
+  },
+  "A18": {
+    "terms": { "spindle": "mitotic-spindle", "Prophase.": "prophase" },
+    "de": {
+      "why": "Kennzeichen der [[prophase|Prophase]]: Chromosomen kondensieren, der [[mitotic-spindle|Spindelapparat]] bildet sich, die Kernhülle zerfällt (späte Prophase/Prometaphase).",
+      "wrong": { "B": "Metaphase: Anordnung in der Äquatorialebene.", "C": "Anaphase: Trennung der Chromatiden.", "D": "Telophase: Kernhülle bildet sich neu." }
+    },
+    "en": {
+      "why": "Hallmarks of [[prophase]]: chromosomes condense, the [[mitotic-spindle|spindle]] forms and the nuclear envelope breaks down (late prophase/prometaphase).",
+      "wrong": { "B": "Metaphase: alignment at the equator.", "C": "Anaphase: separation of chromatids.", "D": "Telophase: the nuclear envelope re-forms." }
+    }
+  },
+  "A19": {
+    "terms": { "spindle": "mitotic-spindle", "Metaphase.": "metaphase" },
+    "de": {
+      "why": "In der [[metaphase|Metaphase]] liegen alle Chromosomen in der Mitte der Zelle (Äquatorialebene), an beiden Seiten an Spindelfasern befestigt.",
+      "wrong": { "A": "Prophase: Kondensation, Spindelbildung.", "C": "Anaphase: Bewegung zu den Polen.", "D": "Telophase: Bildung zweier Kerne." }
+    },
+    "en": {
+      "why": "In [[metaphase]] all chromosomes lie in the middle of the cell (equatorial plate), attached to spindle fibres from both sides.",
+      "wrong": { "A": "Prophase: condensation, spindle formation.", "C": "Anaphase: movement to the poles.", "D": "Telophase: two nuclei form." }
+    }
+  },
+  "A20": {
+    "terms": { "Mitochondria.": "mitochondrion", "Lysosomes.": "lysosome", "Endoplasmic reticulum.": "endoplasmic-reticulum", "Golgi bodies.": "golgi-apparatus" },
+    "de": {
+      "why": "[[mitochondrion|Mitochondrien]] („Kraftwerke der Zelle“) oxidieren Abbauprodukte der Nahrung (Krebs-Zyklus, Atmungskette) und gewinnen dabei [[atp|ATP]].",
+      "wrong": { "A": "ER: Synthese und Transport von Proteinen und Lipiden.", "C": "Lysosomen bauen Stoffe ab, gewinnen aber keine nutzbare Energie.", "D": "Golgi-Apparat: Verpacken und Sortieren von Molekülen." }
+    },
+    "en": {
+      "why": "[[mitochondrion|Mitochondria]] (“powerhouses of the cell”) oxidise breakdown products of food (Krebs cycle, respiratory chain) and produce [[atp|ATP]].",
+      "wrong": { "A": "ER: synthesis and transport of proteins and lipids.", "C": "Lysosomes digest substances but do not capture usable energy.", "D": "Golgi apparatus: packaging and sorting of molecules." }
+    }
+  },
+  "A21": {
+    "terms": { "Cells.": "cell" },
+    "de": {
+      "why": "Laut Zelltheorie ist die [[cell|Zelle]] die kleinste Einheit, die alle Merkmale des Lebens zeigt.",
+      "wrong": { "A": "Gene sind Erbeinheiten, keine lebenden Einheiten.", "B": "Allele sind Genvarianten.", "C": "Chromosomen sind Bestandteile der Zelle." }
+    },
+    "en": {
+      "why": "According to the cell theory, the [[cell]] is the smallest unit that shows all characteristics of life.",
+      "wrong": { "A": "Genes are units of heredity, not living units.", "B": "Alleles are gene variants.", "C": "Chromosomes are components of the cell." }
+    }
+  },
+  "A22": {
+    "terms": { "proteins": "protein", "carbohydrates": "carbohydrate" },
+    "de": {
+      "why": "Alle [[protein|Proteine]] enthalten **Stickstoff** in der Aminogruppe ($–NH2$) jeder [[amino-acid|Aminosäure]] und in der Peptidbindung.",
+      "wrong": { "A": "Schwefel kommt nur in manchen Aminosäuren vor (Cystein, Methionin) – nicht in allen Proteinen.", "C": "Fluor ist kein Baustein von Proteinen.", "D": "Chlor ist kein Baustein von Proteinen." }
+    },
+    "en": {
+      "why": "All [[protein|proteins]] contain **nitrogen** in the amino group ($–NH2$) of every [[amino-acid]] and in the peptide bond.",
+      "wrong": { "A": "Sulphur occurs only in some amino acids (cysteine, methionine) – not in all proteins.", "C": "Fluorine is not a building element of proteins.", "D": "Chlorine is not a building element of proteins." }
+    }
+  },
+  "A23": {
+    "terms": { "nucleus": "nucleus", "DNA.": "dna" },
+    "de": {
+      "why": "Im [[nucleus|Zellkern]] liegt die Erbinformation als [[dna|DNA]] (in Chromosomen verpackt).",
+      "wrong": { "B": "ATP entsteht v. a. in Mitochondrien und wird nicht gespeichert, sondern laufend verbraucht.", "C": "Enzyme arbeiten überall in der Zelle; der Kern ist kein Enzymspeicher.", "D": "Proteine werden an Ribosomen im Zytoplasma gebildet." }
+    },
+    "en": {
+      "why": "The [[nucleus]] stores the genetic information as [[dna|DNA]] (packed into chromosomes).",
+      "wrong": { "B": "ATP is made mainly in mitochondria and is used up continuously, not stored.", "C": "Enzymes work throughout the cell; the nucleus is not an enzyme store.", "D": "Proteins are made on ribosomes in the cytoplasm." }
+    }
+  },
+  "A24": {
+    "terms": { "Hypertonic solution.": "hypertonic", "Hypotonic solution.": "hypotonic", "Isotonic solution.": "isotonic", "Osmosis.": "osmosis" },
+    "de": {
+      "why": "[[hypertonic|Hypertonisch]] = außen höhere Konzentration gelöster Stoffe als innen. Wasser strömt dann durch [[osmosis|Osmose]] aus der Zelle, sie schrumpft.",
+      "wrong": { "A": "Hypotonisch = außen **niedriger** konzentriert.", "B": "Isotonisch = gleiche Konzentration innen und außen.", "D": "Osmose ist ein Vorgang, keine Lösung." }
+    },
+    "en": {
+      "why": "[[hypertonic|Hypertonic]] = higher concentration of solutes outside than inside; water then leaves the cell by [[osmosis]] and the cell shrinks.",
+      "wrong": { "A": "Hypotonic = **lower** concentration outside.", "B": "Isotonic = equal concentration inside and outside.", "D": "Osmosis is a process, not a solution." }
+    }
+  },
+  "A25": {
+    "terms": { "Plasma membrane.": "plasma-membrane", "Cell wall.": "cell-wall", "Cytoplasm.": "cytoplasm" },
+    "de": {
+      "why": "Die [[plasma-membrane|Plasmamembran]] (Zellmembran) ist eine dünne, flexible Lipiddoppelschicht, die jede Zelle umgibt und den Stoffaustausch kontrolliert.",
+      "wrong": { "B": "Die Zellwand (Pflanzen, Bakterien, Pilze) ist dick und starr, nicht flexibel.", "C": "Die „Zellhülle“ (Bakterien) umfasst Membran und Wand – keine dünne, flexible Barriere.", "D": "Zytoplasma ist der Zellinhalt, keine Grenze." }
+    },
+    "en": {
+      "why": "The [[plasma-membrane|plasma (cell) membrane]] is a thin, flexible lipid bilayer that surrounds every cell and controls exchange of substances.",
+      "wrong": { "B": "The cell wall (plants, bacteria, fungi) is thick and rigid, not flexible.", "C": "The bacterial “cell envelope” includes membrane and wall – not a thin flexible barrier.", "D": "Cytoplasm is the cell contents, not a boundary." }
+    }
+  },
+  "A26": {
+    "terms": { "prokaryotic cell": "prokaryote", "eukaryotic cell": "eukaryote" },
+    "de": {
+      "why": "[[prokaryote|Prokaryoten]] (Bakterien) haben **keinen echten Zellkern**; ihre DNA liegt frei im Zytoplasma (Nukleoid). [[eukaryote|Eukaryoten]] haben einen membranumhüllten Kern.",
+      "wrong": { "A": "Beide haben eine sehr ähnlich gebaute Plasmamembran.", "C": "Beide sind vollwertige Zellen.", "D": "Eukaryotische Zellen gibt es bei Tieren, Pflanzen, Pilzen und Protisten; Prokaryoten sind keine Pflanzenzellen." }
+    },
+    "en": {
+      "why": "[[prokaryote|Prokaryotes]] (bacteria) have **no true nucleus**; their DNA lies free in the cytoplasm (nucleoid). [[eukaryote|Eukaryotes]] have a membrane-bound nucleus.",
+      "wrong": { "A": "Both have a plasma membrane of very similar structure.", "C": "Both are true cells.", "D": "Eukaryotic cells occur in animals, plants, fungi and protists; prokaryotes are not plant cells." }
+    }
+  },
+  "A27": {
+    "terms": { "cell": "cell" },
+    "de": {
+      "why": "Die [[cell|Zelle]] ist eine mikroskopisch kleine Struktur und die Grundeinheit aller Lebewesen.",
+      "wrong": { "A": "Ein Tier besteht aus vielen Zellen.", "C": "Alltagsbedeutung von „cell“ (Gefängniszelle) – biologisch falsch.", "D": "Zellen „erschaffen“ keine Lebewesen; sie sind selbst die Grundeinheit." }
+    },
+    "en": {
+      "why": "The [[cell]] is a microscopic structure and the basic unit of all living things.",
+      "wrong": { "A": "An animal consists of many cells.", "C": "Everyday meaning of “cell” (a small room) – biologically wrong.", "D": "Cells do not “create” living things; they are the basic unit themselves." }
+    }
+  },
+  "A28": {
+    "terms": { "Ribosomes": "ribosome", "endoplasmic reticulum": "rough-er" },
+    "de": {
+      "why": "[[ribosome|Ribosomen]] kommen frei im Zytoplasma vor oder sitzen am [[rough-er|rauen ER]]. Freie Ribosomen bilden Proteine für das Zytosol, ER-gebundene Proteine für Membranen und Export.",
+      "wrong": { "A": "Prokaryoten haben gar keinen Zellkern; bei Eukaryoten entstehen Ribosomen-Untereinheiten im Nukleolus.", "B": "Ribosomen kommen in allen Zellen vor.", "D": "Auch Prokaryoten haben Ribosomen (70S)." }
+    },
+    "en": {
+      "why": "[[ribosome|Ribosomes]] occur free in the cytoplasm or bound to the [[rough-er|rough ER]]. Free ribosomes make cytosolic proteins, ER-bound ones make proteins for membranes and export.",
+      "wrong": { "A": "Prokaryotes have no nucleus at all; in eukaryotes, ribosomal subunits are made in the nucleolus.", "B": "Ribosomes occur in all cells.", "D": "Prokaryotes also have ribosomes (70S)." }
+    }
+  },
+  "A29": {
+    "terms": { "Translation": "translation", "Transcription": "transcription", "Replication": "replication" },
+    "glossary": ["mrna", "trna", "rrna"],
+    "de": {
+      "why": "Bei der [[translation|Translation]] (Proteinbiosynthese) wirken alle drei RNA-Typen zusammen: [[mrna|mRNA]] (Bauplan), [[trna|tRNA]] (bringt Aminosäuren) und [[rrna|rRNA]] (Teil des Ribosoms).",
+      "wrong": { "A": "Replikation = DNA-Verdopplung (DNA-Polymerase), keine RNA-Kooperation.", "C": "Bei der Transkription entsteht RNA, die drei Typen wirken dabei nicht zusammen.", "D": "Rekombination = Neukombination von Genen (z. B. Crossing-over)." }
+    },
+    "en": {
+      "why": "In [[translation]] (protein synthesis) all three RNA types work together: [[mrna|mRNA]] (template), [[trna|tRNA]] (brings amino acids) and [[rrna|rRNA]] (part of the ribosome).",
+      "wrong": { "A": "Replication = DNA copying (DNA polymerase), no RNA cooperation.", "C": "Transcription produces RNA; the three types do not act together in it.", "D": "Recombination = new combination of genes (e.g. crossing over)." }
+    }
+  },
+  "A30": {
+    "terms": { "Interphase.": "interphase" },
+    "de": {
+      "why": "Die DNA wird in der [[interphase|Interphase]] (genauer: S-Phase) repliziert – also **vor** der Mitose.",
+      "wrong": { "A": "In der Metaphase ist die DNA bereits verdoppelt (zwei Chromatiden).", "C": "In der Anaphase werden die Kopien nur noch getrennt.", "D": "„First phase“ ist kein Fachbegriff des Zellzyklus." }
+    },
+    "en": {
+      "why": "DNA is replicated during [[interphase]] (more precisely the S phase) – i.e. **before** mitosis.",
+      "wrong": { "A": "In metaphase the DNA is already duplicated (two chromatids).", "C": "In anaphase the copies are only separated.", "D": "“First phase” is not a cell-cycle term." }
+    }
+  },
+  "A31": {
+    "terms": { "RNA": "rna", "DNA": "dna", "Ribose, deoxyribose.": "ribose" },
+    "glossary": ["deoxyribose"],
+    "de": {
+      "why": "RNA enthält den Zucker [[ribose|Ribose]], DNA die [[deoxyribose|Desoxyribose]] (an C2 fehlt eine OH-Gruppe – daher „Desoxy“).",
+      "wrong": { "A": "Genau vertauscht.", "C": "Phosphat ist kein Zucker.", "D": "Uracil ist eine Base, kein Zucker." }
+    },
+    "en": {
+      "why": "RNA contains the sugar [[ribose]], DNA contains [[deoxyribose]] (it lacks an OH group at C2 – hence “deoxy”).",
+      "wrong": { "A": "Exactly reversed.", "C": "Phosphate is not a sugar.", "D": "Uracil is a base, not a sugar." }
+    }
+  },
+  "A32": {
+    "terms": { "heterozygous dominant": "heterozygous", "homozygous dominant": "homozygous", "recessive": "recessive" },
+    "de": {
+      "why": "Kreuzung Ee × EE: Der EE-Elternteil gibt immer E weiter → alle Nachkommen sind EE oder Ee und haben damit mindestens ein [[dominant|dominantes]] Allel → **100 % braune Augen**.",
+      "wrong": { "B": "50:50 ergäbe sich bei Ee × ee (Rückkreuzung).", "C": "Blaue Augen (ee) sind unmöglich, weil jeder ein E vom EE-Elternteil erhält.", "D": "Kein solches Verhältnis bei einem Gen möglich; 3:1 (braun:blau) gilt für Ee × Ee." }
+    },
+    "en": {
+      "why": "Cross Ee × EE: the EE parent always passes on E → all offspring are EE or Ee and carry at least one [[dominant]] allele → **100% brown eyes**.",
+      "wrong": { "B": "50:50 results from Ee × ee (test cross).", "C": "Blue eyes (ee) are impossible because every child gets an E from the EE parent.", "D": "Not possible here; 3:1 (brown:blue) is the result of Ee × Ee." }
+    }
+  },
+  "A33": {
+    "terms": { "dominant allele": "dominant", "Dominant.": "dominant" },
+    "de": {
+      "why": "Ist ein [[dominant|dominantes]] Allel vorhanden, setzt es sich im Phänotyp durch – der Nachkomme zeigt das dominante Merkmal.",
+      "wrong": { "A": "Rezessive Merkmale erscheinen nur bei zwei rezessiven Allelen.", "C": "Homozygot beschreibt den Genotyp, keine Merkmalsausprägung.", "D": "Heterozygot beschreibt den Genotyp, keine Merkmalsausprägung." }
+    },
+    "en": {
+      "why": "If a [[dominant]] allele is present it is expressed in the phenotype – the offspring shows the dominant trait.",
+      "wrong": { "A": "Recessive traits appear only with two recessive alleles.", "C": "Homozygous describes a genotype, not a trait.", "D": "Heterozygous describes a genotype, not a trait." }
+    }
+  },
+  "A34": {
+    "terms": { "phenotype": "phenotype" },
+    "de": {
+      "why": "Der [[phenotype|Phänotyp]] ist das äußere Erscheinungsbild – die **sichtbaren, physischen** Merkmale (z. B. Augenfarbe).",
+      "wrong": { "A": "„Chemisch“ beschreibt keine Merkmalsebene der Mendel-Genetik.", "B": "Der Phänotyp zeigt nicht nur dominante Merkmale (aa zeigt das rezessive).", "C": "Ebenso zeigt er nicht nur rezessive Merkmale." }
+    },
+    "en": {
+      "why": "The [[phenotype]] is the outward appearance – the **visible, physical** traits (e.g. eye colour).",
+      "wrong": { "A": "“Chemical” is not a trait level in Mendelian genetics.", "B": "The phenotype does not show only dominant traits (aa shows the recessive one).", "C": "Likewise it does not show only recessive traits." }
+    }
+  },
+  "A35": {
+    "terms": { "Dominant, recessive.": "dominant" },
+    "glossary": ["recessive"],
+    "de": {
+      "why": "Das Allel, das die Wirkung des anderen überdeckt, ist [[dominant]]; das überdeckte Allel ist [[recessive|rezessiv]].",
+      "wrong": { "A": "Homozygot/heterozygot beschreiben Genotypen, nicht das Verhältnis zweier Allele.", "B": "„Homozygot“ ist kein Allel-Typ.", "D": "„Unvollständig“ (incomplete dominance) ist ein eigener Erbgang ohne Überdeckung." }
+    },
+    "en": {
+      "why": "The allele that masks the other is [[dominant]]; the masked allele is [[recessive]].",
+      "wrong": { "A": "Homozygous/heterozygous describe genotypes, not the relation of two alleles.", "B": "“Homozygous” is not a type of allele.", "D": "“Incomplete” (incomplete dominance) is a separate inheritance pattern without masking." }
+    }
+  },
+  "A36": {
+    "terms": { "F2 generation": "f2-generation" },
+    "de": {
+      "why": "Hoch (TT) × zwergwüchsig (tt) → F1 alle Tt (hoch). F1 × F1 (Tt × Tt) → [[f2-generation|F2]]: TT : Tt : tt = 1 : 2 : 1 → phänotypisch **3 hoch : 1 zwergwüchsig** (Mendels Spaltungsregel).",
+      "wrong": { "A": "1:1 ergibt eine Rückkreuzung Tt × tt.", "C": "1:2:1 im Phänotyp gäbe es nur bei unvollständiger Dominanz.", "D": "Nur die F1 ist einheitlich hoch (Uniformitätsregel)." }
+    },
+    "en": {
+      "why": "Tall (TT) × dwarf (tt) → F1 all Tt (tall). F1 × F1 (Tt × Tt) → [[f2-generation|F2]]: TT : Tt : tt = 1 : 2 : 1 → phenotypically **3 tall : 1 dwarf** (Mendel’s law of segregation).",
+      "wrong": { "A": "1:1 results from a test cross Tt × tt.", "C": "A 1:2:1 phenotype ratio occurs only with incomplete dominance.", "D": "Only the F1 is uniformly tall (law of uniformity)." }
+    }
+  },
+  "A37": {
+    "terms": { "complete dominance": "dominant", "genotypic ratio": "genotype" },
+    "glossary": ["dihybrid-cross"],
+    "de": {
+      "why": "Ein [[dihybrid-cross|dihybrider Erbgang]] AaBb × AaBb ergibt pro Gen 1 AA : 2 Aa : 1 aa. Kombiniert: (1:2:1) × (1:2:1) = **1:2:1:2:4:2:1:2:1** – das sind die 9 verschiedenen [[genotype|Genotypen]].",
+      "wrong": { "A": "1:1:1:1 ergibt die Rückkreuzung AaBb × aabb.", "B": "9:3:3:1 ist das **phänotypische** Verhältnis.", "C": "Ist kein gültiges Mendel-Verhältnis (Summe 16, aber falsche Klassen)." }
+    },
+    "en": {
+      "why": "A [[dihybrid-cross|dihybrid cross]] AaBb × AaBb gives 1 AA : 2 Aa : 1 aa per gene. Combined: (1:2:1) × (1:2:1) = **1:2:1:2:4:2:1:2:1** – the 9 different [[genotype|genotypes]].",
+      "wrong": { "A": "1:1:1:1 results from the test cross AaBb × aabb.", "B": "9:3:3:1 is the **phenotypic** ratio.", "C": "Not a valid Mendelian ratio (sums to 16 but wrong classes)." }
+    }
+  },
+  "A38": {
+    "terms": { "Meiosis": "meiosis", "Four haploid cells": "haploid" },
+    "glossary": ["diploid"],
+    "de": {
+      "why": "Die [[meiosis|Meiose]] besteht aus zwei Teilungen und macht aus einer [[diploid|diploiden]] Zelle **vier [[haploid|haploide]] Zellen** (Keimzellen).",
+      "wrong": { "A": "Zwei diploide Zellen entstehen bei der Mitose.", "B": "Nach der 1. meiotischen Teilung gibt es zwei Zellen, die Meiose ist dann aber nicht abgeschlossen.", "D": "Meiose halbiert den Chromosomensatz, die Zellen sind also nicht diploid." }
+    },
+    "en": {
+      "why": "[[meiosis|Meiosis]] has two divisions and turns one [[diploid]] cell into **four [[haploid]] cells** (gametes).",
+      "wrong": { "A": "Two diploid cells are produced by mitosis.", "B": "There are two cells after meiosis I, but meiosis is not finished then.", "D": "Meiosis halves the chromosome number – the cells are not diploid." }
+    }
+  },
+  "A39": {
+    "terms": { "heterozygous": "heterozygous", "different alleles": "allele" },
+    "de": {
+      "why": "[[heterozygous|Heterozygot]] (mischerbig) bedeutet: Die beiden [[allele|Allele]] eines Gens sind **verschieden** (z. B. Aa).",
+      "wrong": { "A": "Zwei gleiche Allele = homozygot.", "B": "„Mütterliche Moleküle“ ist kein genetischer Begriff.", "C": "Codons sind Basentripletts der mRNA, keine Genvarianten." }
+    },
+    "en": {
+      "why": "[[heterozygous|Heterozygous]] means the two [[allele|alleles]] of a gene are **different** (e.g. Aa).",
+      "wrong": { "A": "Two identical alleles = homozygous.", "B": "“Maternal molecules” is not a genetic term.", "C": "Codons are mRNA base triplets, not gene variants." }
+    }
+  },
+  "A40": {
+    "terms": { "Krebs cycle": "krebs-cycle", "respiratory chain": "respiratory-chain" },
+    "glossary": ["atp"],
+    "de": {
+      "why": "Im [[krebs-cycle|Krebs-Zyklus]] wird der Kohlenstoff als $CO2$ abgegeben; in der [[respiratory-chain|Atmungskette]] reagieren Elektronen mit O₂ zu Wasser, und dabei entsteht [[atp|ATP]]. Endprodukte: **$CO2$, $H2O$ und ATP**.",
+      "wrong": { "B": "Oxalsäure ist kein Produkt der Zellatmung (gemeint wäre allenfalls Oxalacetat – ein Zwischenprodukt).", "C": "Citrat ist ein Zwischenprodukt am Anfang des Krebs-Zyklus.", "D": "Einfache Zucker und Aminosäuren sind Ausgangsstoffe des Abbaus, keine Endprodukte." }
+    },
+    "en": {
+      "why": "In the [[krebs-cycle|Krebs cycle]] carbon is released as $CO2$; in the [[respiratory-chain|respiratory chain]] electrons react with O₂ to form water while [[atp|ATP]] is produced. End products: **$CO2$, $H2O$ and ATP**.",
+      "wrong": { "B": "Oxalic acid is not a product of cellular respiration (oxaloacetate is only an intermediate).", "C": "Citric acid (citrate) is an intermediate at the start of the Krebs cycle.", "D": "Simple sugars and amino acids are starting materials of breakdown, not end products." }
+    }
+  },
+  "B1": {
+    "short": { "mode": "auto", "fields": [{ "keywords": [["contractility", "contractile", "contraction"], ["excitability", "excitable", "irritability"], ["conductivity", "conductibility", "conduction"]] }], "sample": "All muscle cells share three properties: [[contractility]], [[excitability]] and [[conductivity]]." },
+    "de": { "why": "Muskelgewebe ist **kontraktil** (kann sich verkürzen), **erregbar** (reagiert auf Reize) und **leitfähig** (leitet die Erregung über die Zellmembran weiter). Für volle Punktzahl alle drei nennen." },
+    "en": { "why": "Muscle tissue is **contractile** (can shorten), **excitable** (responds to stimuli) and **conductive** (spreads the excitation along the membrane). Name all three for full credit." }
+  },
+  "B2": {
+    "short": { "mode": "auto", "fields": [{ "accept": ["hormones", "hormone"] }], "sample": "[[hormone|Hormones]]" },
+    "de": { "why": "[[endocrine-gland|Endokrine Drüsen]] geben ihre Sekrete – die [[hormone|Hormone]] – direkt ins Blut ab (im Gegensatz zu exokrinen Drüsen mit Ausführungsgang)." },
+    "en": { "why": "[[endocrine-gland|Endocrine glands]] release their secretions – [[hormone|hormones]] – directly into the blood (unlike exocrine glands, which have ducts)." }
+  },
+  "B3": {
+    "short": { "mode": "auto", "fields": [{ "accept": ["transfer RNA", "tRNA", "t-RNA", "transfer ribonucleic acid", "transfer-RNA"] }], "sample": "[[trna|Transfer RNA (tRNA)]]" },
+    "de": { "why": "Die [[trna|tRNA]] bindet am einen Ende eine bestimmte Aminosäure und erkennt mit ihrem Anticodon das passende Codon der mRNA am Ribosom." },
+    "en": { "why": "[[trna|tRNA]] carries a specific amino acid at one end and recognises the matching mRNA codon at the ribosome with its anticodon." }
+  },
+  "B4": {
+    "short": { "mode": "auto", "fields": [{ "accept": ["Golgi complex", "Golgi apparatus", "Golgi", "Golgi body", "Golgi bodies", "Golgi complex apparatus"] }], "sample": "[[golgi-apparatus|Golgi complex]] (Golgi apparatus)" },
+    "de": { "why": "Der [[golgi-apparatus|Golgi-Apparat]] modifiziert, sortiert und verpackt Proteine und Lipide aus dem ER in Vesikel und verteilt sie in der Zelle bzw. zur Sekretion." },
+    "en": { "why": "The [[golgi-apparatus|Golgi apparatus]] modifies, sorts and packages proteins and lipids from the ER into vesicles and distributes them in the cell or for secretion." }
+  },
+  "B5": {
+    "short": { "mode": "auto", "fields": [{ "accept": ["wrinkled seeds", "wrinkled", "plants with wrinkled seeds", "wrinkled seed"] }], "sample": "Plants with wrinkled seeds (rr)." },
+    "de": { "why": "Homozygot rezessiv = rr. Ohne dominantes R-Allel zeigt sich das [[recessive|rezessive]] Merkmal: **runzelige Samen**." },
+    "en": { "why": "Homozygous recessive = rr. With no dominant R allele the [[recessive]] trait is expressed: **wrinkled seeds**." }
+  }
+}

@@ -1,0 +1,183 @@
+[
+  { "n": "A1", "stem": "The lowest principal quantum number (n) for an electron is:", "options": ["0", "1", "2", "3"], "answer": "B", "chapter": "C01", "topic": "I.1", "difficulty": 1 },
+  {
+    "n": "A2", "type": "mc-combination",
+    "stem": "Which compounds dissociate into ions when dissolved in water?",
+    "statements": [
+      { "label": "A", "text": "glucose, $C6H12O6$" },
+      { "label": "B", "text": "potassium sulfate, $K2SO4$" },
+      { "label": "C", "text": "sodium chloride, $NaCl$" },
+      { "label": "D", "text": "ethanol, $CH3CH2OH$" }
+    ],
+    "options": ["A and D", "B and C", "A, C and D", "all of them"], "answer": "B", "chapter": "C11", "topic": "I.13", "difficulty": 2
+  },
+  {
+    "n": "A3", "stem": "The atom $^{35}_{17}Cl$ has:",
+    "options": ["17 electrons, 35 protons, 18 neutrons", "35 electrons, 17 protons, 18 neutrons", "17 electrons, 17 protons, 18 neutrons", "17 electrons, 18 protons, 18 neutrons"],
+    "answer": "C", "chapter": "C01", "topic": "I.1", "difficulty": 2
+  },
+  {
+    "n": "A4", "stem": "The atomic number is always equal to the total number of",
+    "options": ["neutrons in the nucleus", "protons in the nucleus", "neutrons plus protons in the atom", "protons plus electrons in the atom"],
+    "answer": "B", "chapter": "C01", "topic": "I.1", "difficulty": 1
+  },
+  { "n": "A5", "stem": "Which element is most likely to form a covalent compound?", "options": ["cesium", "carbon", "magnesium", "sodium"], "answer": "B", "chapter": "C05", "topic": "I.5", "difficulty": 2 },
+  { "n": "A6", "stem": "Which molecule is non-polar?", "options": ["$CH4$", "$PCl3$", "$H2S$", "$H2O$"], "answer": "A", "chapter": "C05", "topic": "I.5", "difficulty": 2 },
+  {
+    "n": "A7", "stem": "How does calcium obey the octet rule when reacting to form compounds?",
+    "options": ["it gains electrons", "it gives up electrons", "it does not change its number of electrons", "calcium does not obey the octet rule"],
+    "answer": "B", "chapter": "C05", "topic": "I.5", "difficulty": 2
+  },
+  {
+    "n": "A8", "stem": "Which of the following elements can form diatomic molecules held together by triple covalent bonds?",
+    "options": ["fluorine", "carbon", "nitrogen", "oxygen"], "answer": "C", "chapter": "C04", "topic": "I.4", "difficulty": 1
+  },
+  {
+    "n": "A9", "stem": "Hydrogen bonding occurs in molecules when:",
+    "options": [
+      "a hydrogen atom forms a covalent bond with one other atom",
+      "a hydrogen atom forms covalent bonds with more than one atom",
+      "a hydrogen atom bonded to a small electronegative atom is attracted to an electron pair on an electronegative atom of an adjacent molecule",
+      "a hydrogen atom forms an ionic bond with one other atom"
+    ],
+    "answer": "C", "chapter": "C05", "topic": "I.5", "difficulty": 2
+  },
+  {
+    "n": "A10", "stem": "Given the reaction $2H2 + O2 -> 2H2O$, the reducing agent in this reaction:",
+    "options": ["gains protons", "gains electrons", "loses protons", "loses electrons"], "answer": "D", "chapter": "C06", "topic": "I.6", "difficulty": 2
+  },
+  { "n": "A11", "stem": "Which of the following ions has an incorrect charge?", "options": ["$PO4^3-$", "$SO4^2+$", "$OH^-$", "$Ca^2+$"], "answer": "B", "chapter": "C06", "topic": "I.6", "difficulty": 2 },
+  {
+    "n": "A12", "stem": "The rate constant of a chemical reaction depends on:",
+    "options": ["the nature of the substances only", "the temperature", "the reactants’ concentration", "both the temperature and the nature of the substances"],
+    "answer": "D", "chapter": "C07", "topic": "I.7", "difficulty": 2
+  },
+  {
+    "n": "A13", "stem": "When a catalyst is added to a system at equilibrium, it:",
+    "options": ["increases the rate of the forward reaction only", "increases the rate of the backward reaction only", "has no influence on the position of equilibrium", "changes the position of equilibrium"],
+    "answer": "C", "chapter": "C08", "topic": "I.10", "difficulty": 2
+  },
+  { "n": "A14", "stem": "In which of the following compounds does carbon have the lowest oxidation state?", "options": ["$CaCO3$", "$C2H2$", "$CH3Cl$", "$CO$"], "answer": "C", "chapter": "C06", "topic": "I.6", "difficulty": 3 },
+  {
+    "n": "A15", "type": "mc-combination",
+    "stem": "Given the reaction at equilibrium: $2CO(g) + O2(g) <=> 2CO2(g) + Q$. Which change will shift the equilibrium to the right?",
+    "statements": [
+      { "label": "A", "text": "increasing the concentration of oxygen" },
+      { "label": "B", "text": "adding a catalyst" },
+      { "label": "C", "text": "increasing the pressure" },
+      { "label": "D", "text": "increasing the temperature" }
+    ],
+    "options": ["A, B, C, D", "B, D", "A, C", "C, D"], "answer": "C", "chapter": "C08", "topic": "I.10", "difficulty": 3
+  },
+  {
+    "n": "A16", "stem": "Which of the following pairs of species is not a conjugate acid-base pair?",
+    "options": ["$CO3^2-$ and $H^+$", "$HSO4^-$ and $SO4^2-$", "$H2O$ and $OH^-$", "$HF$ and $F^-$"], "answer": "A", "chapter": "C12", "topic": "I.15", "difficulty": 2
+  },
+  {
+    "n": "A17", "stem": "Identify the acids and the bases in the reaction: $H2O + NH3 <=> NH4^+ + OH^-$",
+    "options": [
+      "$H2O$ and $NH3$ are bases; $NH4^+$ and $OH^-$ are acids",
+      "$H2O$ and $NH3$ are acids; $NH4^+$ and $OH^-$ are bases",
+      "$H2O$ and $NH4^+$ are acids; $NH3$ and $OH^-$ are bases",
+      "$H2O$ and $OH^-$ are bases; $NH3$ and $NH4^+$ are acids"
+    ],
+    "answer": "C", "chapter": "C12", "topic": "I.15", "difficulty": 2
+  },
+  { "n": "A18", "stem": "Which aqueous solution does not change the color of purple (neutral) litmus paper?", "options": ["$H2S$", "$KNO3$", "$KOH$", "$CH3COOH$"], "answer": "B", "chapter": "C14", "topic": "I.17", "difficulty": 2 },
+  {
+    "n": "A19", "stem": "If the pOH of a solution is 8, what is the molar concentration of hydrogen ions $[H^+]$?",
+    "options": ["$1.0×10^{-8}$ mol/L", "8.0 mol/L", "$1.0×10^{-14}$ mol/L", "$1.0×10^{-6}$ mol/L"], "answer": "D", "chapter": "C13", "topic": "I.16", "difficulty": 3
+  },
+  { "n": "A20", "stem": "What is the hybridization in a molecule with 120 degree bond angles exclusively?", "options": ["sp", "$sp^{2}$", "$sp^{3}$", "$sp^{3}d$"], "answer": "B", "chapter": "C04", "topic": "I.4", "difficulty": 2 },
+  { "n": "A21", "stem": "Which are the four most abundant elements in the human body?", "options": ["H, C, N, O", "H, C, O, Fe", "C, O, P, S", "N, O, P, Ca"], "answer": "A", "chapter": "C03", "topic": "I.3", "difficulty": 1 },
+  {
+    "n": "A22", "stem": "A saturated compound is one that:",
+    "options": ["contains only carbon-carbon sigma bonds", "contains at least one carbon-carbon pi bond", "contains at least one carbon-carbon double bond", "contains at least one carbon-carbon triple bond"],
+    "answer": "A", "chapter": "O01", "topic": "II.1", "difficulty": 1
+  },
+  {
+    "n": "A23", "stem": "Isomers are compounds that:",
+    "options": [
+      "have the same number of carbon atoms but a different number of hydrogen atoms",
+      "have the same number of hydrogen atoms but a different number of carbon atoms",
+      "have the same number and kind of atoms in a molecule but differ in structure",
+      "have the same kind of atoms in their molecular formulas but differ in the number of these atoms present"
+    ],
+    "answer": "C", "chapter": "O02", "topic": "II.2", "difficulty": 1
+  },
+  { "n": "A24", "stem": "Which of the following compounds is named methanal?", "options": ["$C2H5OH$", "$CH3COCH3$", "$CH3OH$", "$HCHO$"], "answer": "D", "chapter": "O07", "topic": "II.11", "difficulty": 1 },
+  {
+    "n": "A25", "type": "mc-combination",
+    "stem": "Given the compounds (I)–(III), which one or ones form basic solutions when dissolved in water?",
+    "statements": [
+      { "label": "I", "text": "$NaOH$" },
+      { "label": "II", "text": "$CH3OH$" },
+      { "label": "III", "text": "$CH3-NH2$" }
+    ],
+    "options": ["I", "I and II", "II and III", "I and III"], "answer": "D", "chapter": "O06", "topic": "II.10", "difficulty": 2
+  },
+  {
+    "n": "A26", "stem": "Which are the major products of nitration of toluene?",
+    "options": ["ortho- and meta-nitrotoluene", "2,3-dinitrotoluene", "ortho- and para-nitrotoluene", "meta- and para-nitrotoluene"], "answer": "C", "chapter": "O04", "topic": "II.7", "difficulty": 2
+  },
+  {
+    "n": "A27", "stem": "What is the predicted product of addition of HCl to the benzene derivative according to the reaction shown?",
+    "media": { "scheme": "scheme-t1-a27" },
+    "options": ["{{mol:a27-1-chloro-3-phenylpropane}}", "{{mol:a27-ring-adduct-1}}", "{{mol:a27-ring-adduct-2}}", "{{mol:a27-2-chloro-1-phenylpropane}}"],
+    "answer": "D", "chapter": "O03", "topic": "II.4", "difficulty": 3
+  },
+  {
+    "n": "A28", "stem": "The class of compounds that are reduced to primary alcohols and also respond to Fehling’s (Benedict’s) test is known as:",
+    "options": ["carboxylic acids", "ketones", "aldehydes", "ethers"], "answer": "C", "chapter": "O07", "topic": "II.12", "difficulty": 2
+  },
+  { "n": "A29", "stem": "Reduction of an aldehyde gives:", "options": ["ether", "primary alcohol", "secondary alcohol", "ketone"], "answer": "B", "chapter": "O07", "topic": "II.12", "difficulty": 1 },
+  { "n": "A30", "stem": "Which compound can be esterified with acetic acid?", "options": ["$C2H5OH$", "$C3H7Br$", "$CH3COCH3$", "$CH3CHO$"], "answer": "A", "chapter": "O08", "topic": "II.14", "difficulty": 2 },
+  {
+    "n": "A31", "type": "mc-combination",
+    "stem": "For which of the isomers shown is cis-trans isomerism possible?",
+    "statements": [
+      { "label": "A", "text": "1-hexene" },
+      { "label": "B", "text": "2-methyl-2-pentene" },
+      { "label": "C", "text": "3-hexene" },
+      { "label": "D", "text": "4-methyl-1-pentene" }
+    ],
+    "options": ["A, B and C", "C only", "B only", "B and D"], "answer": "B", "chapter": "O03", "topic": "II.4", "difficulty": 3
+  },
+  {
+    "n": "A32", "stem": "The correct IUPAC name for the following compound is:",
+    "media": { "molecule": "t1-a32-6-bromo-4-methylheptan-2-ol" },
+    "options": ["6-bromo-4-methylheptanol", "2-bromo-4-methyl-6-heptanol", "6-bromo-4-ethyl-2-heptanol", "6-bromo-4-methyl-2-heptanol"], "answer": "D", "chapter": "O05", "topic": "II.8", "difficulty": 3
+  },
+  { "n": "A33", "stem": "How many structural isomers are possible for the alkene $C4H8$?", "options": ["two", "three", "four", "five"], "answer": "B", "chapter": "O03", "topic": "II.4", "difficulty": 3 },
+  { "n": "A34", "stem": "Trimethylamine is an example of a:", "options": ["primary amine", "tertiary amine", "secondary amine", "quaternary amine"], "answer": "B", "chapter": "O06", "topic": "II.10", "difficulty": 1 },
+  { "n": "A35", "stem": "Which of the following is a secondary alcohol?", "options": ["$CH3CH2OH$", "$(CH3)2CHOH$", "$(CH3)2CHCH2OH$", "$(CH3)3COH$"], "answer": "B", "chapter": "O05", "topic": "II.8", "difficulty": 2 },
+  {
+    "n": "A36", "stem": "Which reagent can be used to distinguish between glucose and fructose?",
+    "options": ["$Cu(OH)2$", "$Ag2O$", "both $Ag2O$ and $Cu(OH)2$", "$Br2$-water"], "answer": "D", "chapter": "O09", "topic": "II.17", "difficulty": 2
+  },
+  {
+    "n": "A37", "stem": "A peptide bond is formed between:",
+    "options": ["two molecules of α-amino acids", "an aldehyde and an alcohol", "a lipid and an alcohol", "two molecules of carboxylic acids"], "answer": "A", "chapter": "O10", "topic": "II.20", "difficulty": 1
+  },
+  { "n": "A38", "stem": "Which carbohydrate can be hydrolyzed?", "options": ["fructose", "glucose", "starch", "ribose"], "answer": "C", "chapter": "O09", "topic": "II.19", "difficulty": 1 },
+  {
+    "n": "A39", "stem": "Choose the proper description of the Haworth structure shown below:",
+    "media": { "molecule": "haworth-2-deoxy-beta-d-ribose" },
+    "options": ["it is a hexose in its α-form included in RNA", "it is a pentose in its β-form included in RNA", "it is a pentose in its β-form included in DNA", "it is a pentose in its α-form included in DNA"],
+    "answer": "C", "chapter": "O09", "topic": "II.17", "difficulty": 3
+  },
+  {
+    "n": "A40", "stem": "What class of compounds does the term “proteins” describe?",
+    "options": [
+      "amides of aromatic carboxylic acids",
+      "large biological molecules consisting of many α-amino acid residues",
+      "solid triesters of long-chain carboxylic acids with glycerol",
+      "large biological molecules consisting of many glucose residues"
+    ],
+    "answer": "B", "chapter": "O10", "topic": "II.20", "difficulty": 1
+  },
+  { "n": "B1", "stem": "Identify the reducing and oxidizing agents in the redox reaction: $CH4 + Cl2 -> CH3Cl + HCl$", "chapter": "C06", "topic": "I.6", "difficulty": 2 },
+  { "n": "B2", "stem": "Write the equilibrium constant expression $K_{c}$ for the process: $2CO2(g) <=> 2CO(g) + O2(g)$", "chapter": "C08", "topic": "I.9", "difficulty": 2 },
+  { "n": "B3", "stem": "Draw the condensed structural (semi-structural) formulas of the compounds propanal and propanone.", "chapter": "O07", "topic": "II.11", "difficulty": 2 },
+  { "n": "B4", "stem": "Complete the following equation and name the products of the reaction: $CH3-CH2-COOH + CH3-OH <=>$", "chapter": "O08", "topic": "II.14", "difficulty": 3 }
+]

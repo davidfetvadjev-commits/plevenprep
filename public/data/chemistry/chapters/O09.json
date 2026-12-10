@@ -1,0 +1,180 @@
+[
+ {
+  "id": "chem-t1-a36",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "O09",
+  "syllabusTopic": "II.17",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A36"
+  },
+  "stem": "Which reagent can be used to distinguish between [[glucose|glucose]] and [[fructose|fructose]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "$Cu(OH)2$"
+   },
+   {
+    "id": "B",
+    "text": "$Ag2O$"
+   },
+   {
+    "id": "C",
+    "text": "both $Ag2O$ and $Cu(OH)2$"
+   },
+   {
+    "id": "D",
+    "text": "$Br2$-water"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Bromwasser oxidiert nur **Aldosen** ([[glucose|Glucose]] → Gluconsäure, Entfärbung), nicht aber Ketosen wie [[fructose|Fructose]]. Damit lassen sich beide unterscheiden.",
+    "wrong": {
+     "A": "$Cu(OH)2$ (Fehling) reagiert mit beiden positiv: Fructose lagert sich im alkalischen Milieu (über ein Endiol) in eine Aldose um.",
+     "B": "$Ag2O$ (Tollens, Silberspiegel) reagiert aus demselben Grund mit beiden positiv.",
+     "C": "Beide Reagenzien sind mit Glucose **und** Fructose positiv, unterscheiden also nicht."
+    }
+   },
+   "en": {
+    "why": "Bromine water oxidises only **aldoses** ([[glucose]] → gluconic acid, decolourisation), not ketoses such as [[fructose]]. This distinguishes the two.",
+    "wrong": {
+     "A": "$Cu(OH)2$ (Fehling) is positive with both: in alkaline solution fructose isomerises (via an enediol) to an aldose.",
+     "B": "$Ag2O$ (Tollens, silver mirror) is positive with both for the same reason.",
+     "C": "Both reagents are positive with glucose **and** fructose, so they cannot distinguish them."
+    }
+   }
+  },
+  "glossary": [
+   "fehling-test",
+   "fructose",
+   "glucose",
+   "tollens-test"
+  ]
+ },
+ {
+  "id": "chem-t1-a38",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "O09",
+  "syllabusTopic": "II.19",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A38"
+  },
+  "stem": "Which carbohydrate can be [[hydrolysis|hydrolyzed]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "fructose"
+   },
+   {
+    "id": "B",
+    "text": "glucose"
+   },
+   {
+    "id": "C",
+    "text": "starch"
+   },
+   {
+    "id": "D",
+    "text": "ribose"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Stärke ist ein [[polysaccharide|Polysaccharid]] aus vielen Glucose-Einheiten und wird durch [[hydrolysis|Hydrolyse]] (Säure oder Amylase) bis zur Glucose gespalten.",
+    "wrong": {
+     "A": "Fructose ist ein Monosaccharid und kann nicht weiter hydrolysiert werden.",
+     "B": "Glucose ist ein Monosaccharid.",
+     "D": "Ribose ist ein Monosaccharid (Pentose)."
+    }
+   },
+   "en": {
+    "why": "Starch is a [[polysaccharide]] made of many glucose units and is broken down by [[hydrolysis]] (acid or amylase) to glucose.",
+    "wrong": {
+     "A": "Fructose is a monosaccharide and cannot be hydrolysed further.",
+     "B": "Glucose is a monosaccharide.",
+     "D": "Ribose is a monosaccharide (pentose)."
+    }
+   }
+  },
+  "glossary": [
+   "hydrolysis",
+   "monosaccharide",
+   "polysaccharide"
+  ]
+ },
+ {
+  "id": "chem-t1-a39",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "O09",
+  "syllabusTopic": "II.17",
+  "difficulty": 3,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A39"
+  },
+  "stem": "Choose the proper description of the [[haworth-projection|Haworth structure]] shown below:",
+  "options": [
+   {
+    "id": "A",
+    "text": "it is a hexose in its α-form included in RNA"
+   },
+   {
+    "id": "B",
+    "text": "it is a pentose in its β-form included in RNA"
+   },
+   {
+    "id": "C",
+    "text": "it is a pentose in its β-form included in DNA"
+   },
+   {
+    "id": "D",
+    "text": "it is a pentose in its α-form included in DNA"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "media": {
+   "molecule": "haworth-2-deoxy-beta-d-ribose"
+  },
+  "explanation": {
+   "de": {
+    "why": "Fünfring (4 C + O) mit $CH2OH$ außerhalb → 5 C = **Pentose**. An C2 stehen zwei H → 2-**Desoxy**ribose → in **DNA**. Die OH-Gruppe an C1 steht auf derselben Seite (oben) wie die $CH2OH$-Gruppe → **β-Form** ([[anomer|Anomer]]). In der [[haworth-projection|Haworth-Projektion]] ist das gut ablesbar.",
+    "wrong": {
+     "A": "Es sind nur 5 C-Atome (Pentose), und Desoxyribose kommt nicht in RNA vor.",
+     "B": "RNA enthält Ribose mit OH an C2; hier trägt C2 zwei H (Desoxyribose).",
+     "D": "In der α-Form zeigt die C1-OH-Gruppe nach unten, also entgegen der $CH2OH$-Gruppe."
+    }
+   },
+   "en": {
+    "why": "Five-membered ring (4 C + O) with $CH2OH$ outside → 5 C = **pentose**. C2 carries two H → 2-**deoxy**ribose → found in **DNA**. The OH at C1 is on the same side (up) as the $CH2OH$ group → **β form** ([[anomer]]). The [[haworth-projection|Haworth projection]] shows this clearly.",
+    "wrong": {
+     "A": "There are only 5 carbon atoms (pentose), and deoxyribose does not occur in RNA.",
+     "B": "RNA contains ribose with an OH at C2; here C2 carries two H (deoxyribose).",
+     "D": "In the α form the C1–OH points down, opposite to the $CH2OH$ group."
+    }
+   }
+  },
+  "glossary": [
+   "anomer",
+   "deoxyribose",
+   "haworth-projection"
+  ]
+ }
+]

@@ -1,0 +1,457 @@
+{
+  "A1": {
+    "terms": { "Collagenous fibers.": "collagen", "ligaments": "ligament", "tendons": "tendon", "Elastic fibers.": "elastic-fiber" },
+    "de": {
+      "why": "[[collagen|Kollagenfasern]] haben eine sehr hohe Zugfestigkeit. Deshalb bestehen [[tendon|Sehnen]] und [[ligament|Bänder]] überwiegend aus straffem, kollagenreichem Bindegewebe.",
+      "wrong": { "A": "Elastische Fasern sind dehnbar, aber nicht besonders zugfest (z. B. in Arterienwänden, Lunge).", "C": "Retikuläre Fasern bilden feine Netze, z. B. in Lymphknoten und Milz.", "D": "„Gelbe Fasern“ ist ein alter Name für elastische Fasern." }
+    },
+    "en": {
+      "why": "[[collagen|Collagen fibres]] have very high tensile strength, which is why [[tendon|tendons]] and [[ligament|ligaments]] consist mainly of dense, collagen-rich connective tissue.",
+      "wrong": { "A": "Elastic fibres stretch but are not especially strong (e.g. artery walls, lungs).", "C": "Reticular fibres form fine networks, e.g. in lymph nodes and spleen.", "D": "“Yellow fibres” is an old name for elastic fibres." }
+    }
+  },
+  "A2": {
+    "terms": { "Neuroglial cells": "neuroglia", "phagocytosis": "phagocytosis" },
+    "glossary": ["neuron"],
+    "de": {
+      "why": "Gesucht ist die Ausnahme: [[neuroglia|Gliazellen]] **leiten keine Nervenimpulse** – das tun nur [[neuron|Neuronen]]. Glia stützen, ernähren, isolieren und schützen die Neuronen.",
+      "wrong": { "A": "Stimmt: Glia stützen und verbinden das Nervengewebe (z. B. Astrozyten).", "B": "Stimmt: Mikroglia betreiben Phagozytose.", "C": "Stimmt: Glia beeinflussen die Kommunikation zwischen Zellen (z. B. an Synapsen)." }
+    },
+    "en": {
+      "why": "You need the exception: [[neuroglia|neuroglial cells]] **do not transmit nerve impulses** – only [[neuron|neurons]] do. Glia support, nourish, insulate and protect neurons.",
+      "wrong": { "A": "True: glia support and bind nervous tissue (e.g. astrocytes).", "B": "True: microglia carry out phagocytosis.", "C": "True: glia influence cell-to-cell communication (e.g. at synapses)." }
+    }
+  },
+  "A3": {
+    "terms": { "four major types of tissues": "tissue" },
+    "de": {
+      "why": "Die vier Grundgewebe sind Epithel-, Binde-, Muskel- und Nervengewebe. **Skelettmuskulatur** ist nur eine Unterform des Muskelgewebes.",
+      "wrong": { "A": "Epithelgewebe ist ein Grundgewebe.", "B": "Bindegewebe ist ein Grundgewebe.", "C": "Nervengewebe ist ein Grundgewebe." }
+    },
+    "en": {
+      "why": "The four basic tissues are epithelial, connective, muscle and nervous tissue. **Skeletal muscle** is only a subtype of muscle tissue.",
+      "wrong": { "A": "Epithelial tissue is a basic tissue type.", "B": "Connective tissue is a basic tissue type.", "C": "Nervous tissue is a basic tissue type." }
+    }
+  },
+  "A4": {
+    "terms": { "Epidermis.": "epidermis", "Dermis.": "dermis" },
+    "de": {
+      "why": "Die [[epidermis|Oberhaut]] (epidermis) ist die äußerste Hautschicht aus mehrschichtigem verhorntem Plattenepithel.",
+      "wrong": { "A": "Die Epiglottis (Kehldeckel) verschließt beim Schlucken den Kehlkopf.", "B": "Die Lederhaut (dermis) liegt **unter** der Epidermis." }
+    },
+    "en": {
+      "why": "The [[epidermis]] is the outermost layer of the skin, made of keratinised stratified squamous epithelium.",
+      "wrong": { "A": "The epiglottis closes the larynx when swallowing.", "B": "The dermis lies **beneath** the epidermis." }
+    }
+  },
+  "A5": {
+    "terms": { "Cranium.": "cranium", "Cerebrum.": "cerebrum", "Cerebellum.": "cerebellum" },
+    "de": {
+      "why": "Der [[cranium|Hirnschädel]] (cranium) ist die knöcherne Kapsel um das Gehirn.",
+      "wrong": { "B": "Das Großhirn ist Teil des Gehirns, kein Knochen.", "C": "Das Kleinhirn ist Teil des Gehirns, kein Knochen.", "D": "Calcium ist ein Mineral im Knochen, kein Knochen." }
+    },
+    "en": {
+      "why": "The [[cranium]] is the bony case around the brain.",
+      "wrong": { "B": "The cerebrum is part of the brain, not a bone.", "C": "The cerebellum is part of the brain, not a bone.", "D": "Calcium is a mineral in bone, not a bone." }
+    }
+  },
+  "A6": {
+    "terms": { "vertebrae": "vertebra", "spine": "vertebral-column" },
+    "de": {
+      "why": "Die [[vertebral-column|Wirbelsäule]] gliedert sich in **Hals-, Brust-, Lenden-, Kreuzbein- und Steißbeinabschnitt** (cervical, thoracic, lumbar, sacral, coccygeal).",
+      "wrong": { "A": "Unvollständig: Kreuz- und Steißbein fehlen.", "B": "Unvollständig: das Steißbein fehlt." }
+    },
+    "en": {
+      "why": "The [[vertebral-column|vertebral column]] has **cervical, thoracic, lumbar, sacral and coccygeal** regions.",
+      "wrong": { "A": "Incomplete: sacrum and coccyx are missing.", "B": "Incomplete: the coccyx is missing." }
+    }
+  },
+  "A7": {
+    "terms": { "kidney tubules": "nephron", "Cuboidal.": "cuboidal-epithelium" },
+    "de": {
+      "why": "Die Nierenkanälchen sind mit einschichtigem [[cuboidal-epithelium|kubischem Epithel]] ausgekleidet; diese Zellen sind auf Resorption und Sekretion spezialisiert.",
+      "wrong": { "A": "Zylinderepithel kleidet z. B. Magen und Darm aus.", "C": "Plattenepithel findet sich z. B. in Lungenbläschen und Gefäßen (Endothel).", "D": "Flimmerepithel (bewimpert) kleidet z. B. die Atemwege aus." }
+    },
+    "en": {
+      "why": "Kidney tubules are lined with simple [[cuboidal-epithelium|cuboidal epithelium]], specialised for reabsorption and secretion.",
+      "wrong": { "A": "Columnar epithelium lines e.g. stomach and intestine.", "C": "Squamous epithelium is found e.g. in alveoli and blood vessels (endothelium).", "D": "Ciliated epithelium lines e.g. the airways." }
+    }
+  },
+  "A8": {
+    "terms": { "sarcomere": "sarcomere", "myofibril": "myofibril" },
+    "de": {
+      "why": "Ein [[sarcomere|Sarkomer]] ist der Abschnitt einer [[myofibril|Myofibrille]] zwischen zwei Z-Scheiben, ist quergestreift und verkürzt sich bei der Kontraktion → **alle Aussagen stimmen**.",
+      "wrong": { "A": "Stimmt zwar, aber D umfasst alle richtigen Aussagen.", "B": "Stimmt zwar, aber D umfasst alle richtigen Aussagen.", "C": "Stimmt zwar, aber D umfasst alle richtigen Aussagen." }
+    },
+    "en": {
+      "why": "A [[sarcomere]] is the section of a [[myofibril]] between two Z discs; it is striated and shortens during contraction → **all statements are correct**.",
+      "wrong": { "A": "True, but D includes all correct statements.", "B": "True, but D includes all correct statements.", "C": "True, but D includes all correct statements." }
+    }
+  },
+  "A9": {
+    "terms": { "skeletal muscle": "skeletal-muscle" },
+    "de": {
+      "why": "[[skeletal-muscle|Skelettmuskelzellen]] sind **quergestreift** (helle und dunkle Banden durch Aktin und Myosin).",
+      "wrong": { "B": "Skelettmuskelfasern sind vielkernig (Synzytium).", "C": "Skelettmuskulatur ist willkürlich steuerbar." }
+    },
+    "en": {
+      "why": "[[skeletal-muscle|Skeletal muscle cells]] are **striated** (light and dark bands from actin and myosin).",
+      "wrong": { "B": "Skeletal muscle fibres are multinucleated (syncytium).", "C": "Skeletal muscle is under voluntary control." }
+    }
+  },
+  "A10": {
+    "terms": { "Cardiac muscle.": "cardiac-muscle", "Smooth muscle.": "smooth-muscle", "Skeletal muscle.": "skeletal-muscle", "striations": "striated-muscle" },
+    "de": {
+      "why": "[[cardiac-muscle|Herzmuskelzellen]] sind **quergestreift**, haben aber meist **nur einen Kern** (zentral gelegen) und sind über Glanzstreifen verbunden.",
+      "wrong": { "A": "Skelettmuskel: quergestreift, aber vielkernig.", "B": "Glatte Muskulatur: einkernig, aber **nicht** quergestreift.", "C": "Auch der Multi-Unit-Typ glatter Muskulatur ist nicht quergestreift." }
+    },
+    "en": {
+      "why": "[[cardiac-muscle|Cardiac muscle cells]] are **striated** but usually have **one (central) nucleus**; they are joined by intercalated discs.",
+      "wrong": { "A": "Skeletal muscle: striated but multinucleated.", "B": "Smooth muscle: uninucleated but **not** striated.", "C": "Multiunit smooth muscle is also not striated." }
+    }
+  },
+  "A11": {
+    "terms": { "Microvilli": "microvilli", "Simple columnar.": "columnar-epithelium" },
+    "de": {
+      "why": "[[microvilli|Mikrovilli]] vergrößern die resorbierende Oberfläche und sitzen typischerweise auf einschichtigem [[columnar-epithelium|Zylinderepithel]] (z. B. im Dünndarm, „Bürstensaum“).",
+      "wrong": { "A": "Kubisches Epithel (z. B. Niere) trägt teils auch Mikrovilli, typisch sind sie aber im Darm-Zylinderepithel.", "B": "Plattenepithel ist auf Diffusion spezialisiert, nicht auf Resorption.", "C": "Übergangsepithel (Harnblase) ist dehnbar, hat aber keine Mikrovilli." }
+    },
+    "en": {
+      "why": "[[microvilli|Microvilli]] enlarge the absorptive surface and are typical of simple [[columnar-epithelium|columnar epithelium]] (e.g. small intestine, “brush border”).",
+      "wrong": { "A": "Cuboidal epithelium (e.g. kidney) can have some microvilli, but they are most typical of intestinal columnar epithelium.", "B": "Squamous epithelium is specialised for diffusion, not absorption.", "C": "Transitional epithelium (bladder) is stretchable but has no microvilli." }
+    }
+  },
+  "A12": {
+    "terms": { "Pharynx, larynx, trachea, bronchioles.": "pharynx" },
+    "glossary": ["larynx", "trachea", "bronchiole"],
+    "de": {
+      "why": "Luftweg: Nase/Mund → [[pharynx|Rachen]] (pharynx) → [[larynx|Kehlkopf]] (larynx) → [[trachea|Luftröhre]] → Bronchien → [[bronchiole|Bronchiolen]] → Alveolen.",
+      "wrong": { "A": "Kehlkopf und Rachen sind vertauscht.", "C": "Bronchiolen liegen nach der Luftröhre, nicht davor.", "D": "Die Luftröhre folgt erst nach dem Kehlkopf." }
+    },
+    "en": {
+      "why": "Airway: nose/mouth → [[pharynx]] → [[larynx]] → [[trachea]] → bronchi → [[bronchiole|bronchioles]] → alveoli.",
+      "wrong": { "A": "Larynx and pharynx are swapped.", "C": "Bronchioles come after the trachea, not before.", "D": "The trachea comes after the larynx." }
+    }
+  },
+  "A13": {
+    "terms": { "nasal cavity": "nasal-cavity", "Exchange of gases.": "gas-exchange" },
+    "de": {
+      "why": "Der [[gas-exchange|Gasaustausch]] findet nur in den **Alveolen** der Lunge statt. In der [[nasal-cavity|Nasenhöhle]] wird die Luft gefiltert, angefeuchtet und erwärmt.",
+      "wrong": { "A": "Findet statt: Nasenhaare und Schleim fangen Fremdkörper ab.", "C": "Findet statt: Die Schleimhaut befeuchtet die Luft.", "D": "Findet statt: Das gut durchblutete Gewebe wärmt die Luft." }
+    },
+    "en": {
+      "why": "[[gas-exchange|Gas exchange]] happens only in the **alveoli** of the lungs. In the [[nasal-cavity|nasal cavity]] air is filtered, humidified and warmed.",
+      "wrong": { "A": "Does occur: nasal hairs and mucus trap foreign particles.", "C": "Does occur: the mucosa humidifies the air.", "D": "Does occur: the well-perfused tissue warms the air." }
+    }
+  },
+  "A14": {
+    "terms": { "Isotonic solution": "isotonic", "Hypotonic solution": "hypotonic", "Hypertonic solution": "hypertonic" },
+    "de": {
+      "why": "[[isotonic|Isotonisch]] = gleiche Konzentration gelöster Teilchen innen und außen; netto strömt kein Wasser, die Zelle behält ihre Form.",
+      "wrong": { "A": "Hypotonisch = außen niedriger konzentriert, Wasser strömt in die Zelle.", "C": "Hypertonisch = außen höher konzentriert, Wasser strömt aus der Zelle.", "D": "„Osmotische Lösung“ ist kein Fachbegriff für eine Konzentrationsbeziehung." }
+    },
+    "en": {
+      "why": "[[isotonic|Isotonic]] = equal solute concentration inside and outside; there is no net water flow and the cell keeps its shape.",
+      "wrong": { "A": "Hypotonic = lower concentration outside, water flows into the cell.", "C": "Hypertonic = higher concentration outside, water flows out of the cell.", "D": "“Osmotic solution” is not a term for a concentration relationship." }
+    }
+  },
+  "A15": {
+    "terms": { "central nervous system": "central-nervous-system", "The brain and the spinal cord.": "spinal-cord" },
+    "de": {
+      "why": "Das [[central-nervous-system|Zentralnervensystem]] besteht aus **Gehirn und [[spinal-cord|Rückenmark]]**. Alle Nerven außerhalb bilden das periphere Nervensystem.",
+      "wrong": { "A": "Das Herz ist ein Muskelorgan, kein Teil des Nervensystems.", "C": "Das Herz gehört nicht dazu, das Gehirn fehlt.", "D": "Die Lunge gehört nicht dazu, das Gehirn fehlt." }
+    },
+    "en": {
+      "why": "The [[central-nervous-system|central nervous system]] consists of the **brain and [[spinal-cord|spinal cord]]**; all nerves outside form the peripheral nervous system.",
+      "wrong": { "A": "The heart is a muscular organ, not part of the nervous system.", "C": "The heart is not included and the brain is missing.", "D": "The lungs are not included and the brain is missing." }
+    }
+  },
+  "A16": {
+    "terms": { "biopolymers": "biopolymer", "RNA.": "rna" },
+    "glossary": ["ribozyme"],
+    "de": {
+      "why": "Nur [[rna|RNA]] erfüllt **alle vier**: speichert Erbinformation (RNA-Viren), überträgt sie (mRNA), baut Zellstrukturen (rRNA im Ribosom) und katalysiert Reaktionen ([[ribozyme|Ribozyme]]).",
+      "wrong": { "A": "DNA speichert Information, ist aber weder Strukturbaustein noch Katalysator.", "C": "Proteine katalysieren und bauen Strukturen, speichern aber keine Erbinformation.", "D": "ATP ist ein Energieträger (Nukleotid), kein Biopolymer." }
+    },
+    "en": {
+      "why": "Only [[rna|RNA]] fulfils **all four**: it stores genetic information (RNA viruses), transfers it (mRNA), forms cell structures (rRNA in ribosomes) and catalyses reactions ([[ribozyme|ribozymes]]).",
+      "wrong": { "A": "DNA stores information but is neither a structural component nor a catalyst.", "C": "Proteins catalyse and build structures but do not store genetic information.", "D": "ATP is an energy carrier (a nucleotide), not a biopolymer." }
+    }
+  },
+  "A17": {
+    "terms": { "Catabolic": "catabolism", "Anabolic.": "anabolism", "Autotrophic": "autotroph" },
+    "de": {
+      "why": "Der Abbau von Glucose zu $CO2$ und $H2O$ zerlegt ein großes Molekül in kleine und setzt Energie frei → **[[catabolism|katabol]]** (Abbaustoffwechsel). Gefragt ist der biochemische Prozesstyp.",
+      "wrong": { "A": "Anabol = Aufbau großer Moleküle unter Energieverbrauch.", "B": "Aerob beschreibt nur die Bedingung (mit O₂), nicht den Stoffwechseltyp Auf- oder Abbau – laut Prüfungsschlüssel nicht gemeint.", "D": "Autotroph bezeichnet Organismen, die organische Stoffe selbst aufbauen." }
+    },
+    "en": {
+      "why": "Breaking glucose down to $CO2$ and $H2O$ splits a large molecule into small ones and releases energy → **[[catabolism|catabolic]]**. The question asks for the biochemical type of process.",
+      "wrong": { "A": "Anabolic = building large molecules, using energy.", "B": "Aerobic only describes the condition (with O₂), not whether it is build-up or breakdown – not the intended answer according to the key.", "D": "Autotrophic refers to organisms that make their own organic compounds." }
+    }
+  },
+  "A18": {
+    "terms": { "DNA replication": "replication" },
+    "glossary": ["semiconservative-replication"],
+    "de": {
+      "why": "Die [[replication|Replikation]] ist [[semiconservative-replication|semikonservativ]]: Jedes der beiden neuen DNA-Moleküle besteht aus einem alten (Matrizen-) und einem neu synthetisierten Strang.",
+      "wrong": { "A": "Bei der Replikation entsteht keine RNA (das wäre Transkription).", "C": "Das beschreibt das widerlegte konservative Modell.", "D": "Ein RNA-Molekül entsteht bei der Transkription." }
+    },
+    "en": {
+      "why": "[[replication|Replication]] is [[semiconservative-replication|semiconservative]]: each of the two new DNA molecules consists of one old (template) strand and one newly synthesised strand.",
+      "wrong": { "A": "Replication does not produce RNA (that would be transcription).", "C": "This describes the disproved conservative model.", "D": "An RNA molecule is produced by transcription." }
+    }
+  },
+  "A19": {
+    "terms": { "Cristae": "cristae", "Mitochondria": "mitochondrion" },
+    "de": {
+      "why": "[[cristae|Cristae]] sind Einfaltungen der inneren [[mitochondrion|Mitochondrienmembran]]. Sie vergrößern die Fläche für die Atmungskette und die ATP-Synthase.",
+      "wrong": { "B": "Der Zellkern hat eine Doppelmembran mit Kernporen, aber keine Cristae.", "C": "Ribosomen sind membranlos.", "D": "Der Golgi-Apparat besteht aus flachen Zisternen, nicht aus Cristae." }
+    },
+    "en": {
+      "why": "[[cristae|Cristae]] are folds of the inner [[mitochondrion|mitochondrial]] membrane that increase the surface for the respiratory chain and ATP synthase.",
+      "wrong": { "B": "The nucleus has a double membrane with pores but no cristae.", "C": "Ribosomes have no membrane.", "D": "The Golgi apparatus consists of flat cisternae, not cristae." }
+    }
+  },
+  "A20": { "same": "bio-t1-a28" },
+  "A21": {
+    "terms": { "Catabolic processes": "catabolism", "dissimilative": "dissimilation" },
+    "de": {
+      "why": "Katabole Prozesse sind **dissimilatorisch**: Sie bauen körpereigene oder aufgenommene Stoffe ab ([[dissimilation|Dissimilation]]), meist durch Oxidation, und setzen Energie frei.",
+      "wrong": { "A": "Abbauprozesse sind überwiegend **Oxidationen**, keine Reduktionen.", "B": "Biosynthese von Makromolekülen ist Anabolismus.", "D": "Katabolismus **setzt** Energie frei, statt sie zu verbrauchen." }
+    },
+    "en": {
+      "why": "[[catabolism|Catabolic]] processes are **dissimilative**: they break down substances ([[dissimilation]]), mostly by oxidation, and release energy.",
+      "wrong": { "A": "Breakdown processes are mainly **oxidations**, not reductions.", "B": "Biosynthesis of macromolecules is anabolism.", "D": "Catabolism **releases** energy rather than consuming it." }
+    }
+  },
+  "A22": {
+    "same": "bio-t1-a40",
+    "de": { "wrong": { "D": "Wasserstoff und Sauerstoff sind keine Endprodukte; NAD⁺ wird in der Atmungskette nur regeneriert und wieder verwendet." } },
+    "en": { "wrong": { "D": "Hydrogen and oxygen are not end products; NAD⁺ is only regenerated in the respiratory chain and reused." } }
+  },
+  "A23": {
+    "terms": { "Coenzyme A": "coenzyme-a" },
+    "glossary": ["acetyl-coa"],
+    "de": {
+      "why": "[[coenzyme-a|Coenzym A]] überträgt Acylgruppen; als [[acetyl-coa|Acetyl-CoA]] ist es der zentrale Knotenpunkt des Stoffwechsels (aus Kohlenhydraten, Fetten und Aminosäuren → Krebs-Zyklus). Daher: „key intermediate metabolite“.",
+      "wrong": { "A": "CoA ist kein Protein, sondern ein Nukleotid-Derivat (enthält Pantothensäure).", "B": "Starke Reduktionsmittel/Elektronenträger sind NADH und FADH₂.", "D": "An der Proteinbiosynthese wirken tRNA, mRNA und Ribosomen mit, nicht CoA." }
+    },
+    "en": {
+      "why": "[[coenzyme-a|Coenzyme A]] carries acyl groups; as [[acetyl-coa|acetyl-CoA]] it is the central hub of metabolism (carbohydrates, fats and amino acids → Krebs cycle) – hence “key intermediate metabolite”.",
+      "wrong": { "A": "CoA is not a protein but a nucleotide derivative (contains pantothenic acid).", "B": "Strong reducing agents/electron carriers are NADH and FADH₂.", "D": "Protein synthesis involves tRNA, mRNA and ribosomes, not CoA." }
+    }
+  },
+  "A24": {
+    "terms": { "Amylases": "amylase", "Proteases": "protease", "Lipases": "lipase" },
+    "de": {
+      "why": "[[amylase|Amylasen]] (in Speichel und Pankreassaft) spalten Stärke und Glykogen in kleinere Zucker (Maltose → Glucose).",
+      "wrong": { "A": "Polymerasen **bauen** Nukleinsäuren auf.", "C": "Proteasen spalten Proteine.", "D": "Lipasen spalten Fette." }
+    },
+    "en": {
+      "why": "[[amylase|Amylases]] (in saliva and pancreatic juice) break starch and glycogen down into smaller sugars (maltose → glucose).",
+      "wrong": { "A": "Polymerases **build** nucleic acids.", "C": "Proteases split proteins.", "D": "Lipases split fats." }
+    }
+  },
+  "A25": {
+    "terms": { "A nucleus.": "nucleus", "protists": "eukaryote" },
+    "de": {
+      "why": "Protisten, Pilze, Pflanzen und Tiere sind [[eukaryote|Eukaryoten]] und haben einen [[nucleus|Zellkern]]; Bakterien (Prokaryoten) nicht.",
+      "wrong": { "A": "DNA haben alle Lebewesen.", "C": "Fortpflanzung ist ein Merkmal aller Lebewesen.", "D": "Eine Zellmembran haben alle Zellen." }
+    },
+    "en": {
+      "why": "Protists, fungi, plants and animals are [[eukaryote|eukaryotes]] and have a [[nucleus]]; bacteria (prokaryotes) do not.",
+      "wrong": { "A": "All living things have DNA.", "C": "Reproduction is a feature of all living things.", "D": "All cells have a cell membrane." }
+    }
+  },
+  "A26": {
+    "terms": { "nucleotide": "nucleotide", "nitrogen base": "nitrogenous-base" },
+    "de": {
+      "why": "Ein [[nucleotide|Nukleotid]] besteht aus **Phosphatrest, Zucker** (Ribose oder Desoxyribose) und **[[nitrogenous-base|stickstoffhaltiger Base]]**.",
+      "wrong": { "A": "DNA ist das Polymer aus Nukleotiden, kein Bestandteil eines Nukleotids.", "C": "DNA ist kein Bestandteil; Sauerstoff ist ein Element, kein Baustein.", "D": "Ribose und Desoxyribose kommen nie gemeinsam vor; die Base fehlt." }
+    },
+    "en": {
+      "why": "A [[nucleotide]] consists of a **phosphate group, a sugar** (ribose or deoxyribose) and a **[[nitrogenous-base|nitrogenous base]]**.",
+      "wrong": { "A": "DNA is the polymer of nucleotides, not a component of one.", "C": "DNA is not a component; oxygen is an element, not a building block.", "D": "Ribose and deoxyribose never occur together; the base is missing." }
+    }
+  },
+  "A27": {
+    "terms": { "Active transport.": "active-transport", "Facilitated diffusion.": "facilitated-diffusion", "Endocytosis.": "endocytosis", "concentration gradient": "concentration-gradient" },
+    "de": {
+      "why": "[[active-transport|Aktiver Transport]] befördert Stoffe **gegen** das [[concentration-gradient|Konzentrationsgefälle]] und braucht dafür Energie (ATP), z. B. die Na⁺/K⁺-Pumpe.",
+      "wrong": { "A": "Endozytose nimmt Partikel über Membranbläschen auf; sie ist nicht durch den Gradienten definiert.", "B": "Erleichterte Diffusion verläuft **mit** dem Gefälle, über Carrier/Kanäle, ohne ATP.", "D": "Osmose ist passive Wasserdiffusion." }
+    },
+    "en": {
+      "why": "[[active-transport|Active transport]] moves substances **against** the [[concentration-gradient|concentration gradient]] and requires energy (ATP), e.g. the Na⁺/K⁺ pump.",
+      "wrong": { "A": "Endocytosis takes in particles via membrane vesicles; it is not defined by the gradient.", "B": "Facilitated diffusion runs **down** the gradient via carriers/channels, without ATP.", "D": "Osmosis is passive diffusion of water." }
+    }
+  },
+  "A28": {
+    "terms": { "Glycolysis": "glycolysis", "Cytosol.": "cytosol" },
+    "de": {
+      "why": "Die [[glycolysis|Glykolyse]] (Glucose → 2 Pyruvat) läuft im [[cytosol|Zytosol]] ab und braucht keinen Sauerstoff.",
+      "wrong": { "B": "In der inneren Mitochondrienmembran sitzt die Atmungskette.", "C": "In der Mitochondrienmatrix laufen Krebs-Zyklus und Pyruvat-Oxidation ab.", "D": "Im Zellkern findet kein Glucoseabbau statt." }
+    },
+    "en": {
+      "why": "[[glycolysis|Glycolysis]] (glucose → 2 pyruvate) takes place in the [[cytosol]] and does not need oxygen.",
+      "wrong": { "B": "The respiratory chain is located in the inner mitochondrial membrane.", "C": "The mitochondrial matrix hosts the Krebs cycle and pyruvate oxidation.", "D": "No glucose breakdown takes place in the nucleus." }
+    }
+  },
+  "A29": {
+    "terms": { "Hypotonic.": "hypotonic", "Hypertonic.": "hypertonic", "Isotonic.": "isotonic" },
+    "de": {
+      "why": "[[hypotonic|Hypotonisch]] = außen **niedriger** konzentriert als innen. Wasser strömt durch Osmose in die Zelle (tierische Zellen schwellen und können platzen).",
+      "wrong": { "B": "Hypertonisch = außen höher konzentriert.", "C": "Isotonisch = gleich konzentriert.", "D": "„Aquatisch“ heißt nur „im Wasser lebend“." }
+    },
+    "en": {
+      "why": "[[hypotonic|Hypotonic]] = **lower** concentration outside than inside; water flows into the cell by osmosis (animal cells swell and may burst).",
+      "wrong": { "B": "Hypertonic = higher concentration outside.", "C": "Isotonic = equal concentration.", "D": "“Aquatic” just means living in water." }
+    }
+  },
+  "A30": {
+    "terms": { "mitochondria": "mitochondrion" },
+    "de": {
+      "why": "[[mitochondrion|Mitochondrien]] bauen Stoffe oxidativ ab (Krebs-Zyklus, Atmungskette) und setzen dabei Energie als ATP frei.",
+      "wrong": { "A": "Proteine werden an Ribosomen gebildet.", "B": "Transport innerhalb der Zelle übernehmen ER, Vesikel und Zytoskelett.", "D": "Speicherung ist Aufgabe von Vakuolen bzw. Einschlüssen (z. B. Glykogen)." }
+    },
+    "en": {
+      "why": "[[mitochondrion|Mitochondria]] break down substances oxidatively (Krebs cycle, respiratory chain) and release energy as ATP.",
+      "wrong": { "A": "Proteins are made on ribosomes.", "B": "Transport within the cell is handled by ER, vesicles and the cytoskeleton.", "D": "Storage is the job of vacuoles or inclusions (e.g. glycogen)." }
+    }
+  },
+  "A31": {
+    "terms": { "Golgi apparatus": "golgi-apparatus", "macromolecules": "macromolecule" },
+    "de": {
+      "why": "Der [[golgi-apparatus|Golgi-Apparat]] modifiziert (z. B. glykosyliert), sortiert und verpackt Proteine und Lipide in Vesikel.",
+      "wrong": { "A": "Nahrungsbestandteile werden in Lysosomen bzw. im Verdauungstrakt abgebaut.", "B": "Proteine werden an Ribosomen gebildet.", "C": "Die Zellaktivität steuert der Zellkern." }
+    },
+    "en": {
+      "why": "The [[golgi-apparatus|Golgi apparatus]] modifies (e.g. glycosylates), sorts and packages proteins and lipids into vesicles.",
+      "wrong": { "A": "Food components are broken down in lysosomes or the digestive tract.", "B": "Proteins are made on ribosomes.", "C": "Cell activity is directed by the nucleus." }
+    }
+  },
+  "A32": {
+    "terms": { "rough endoplasmic reticulum": "rough-er", "smooth endoplasmic reticulum": "smooth-er" },
+    "de": {
+      "why": "Das [[rough-er|raue ER]] heißt „rau“, weil Ribosomen auf seiner Oberfläche sitzen.",
+      "wrong": { "A": "Das glatte ER trägt definitionsgemäß **keine** Ribosomen.", "B": "Im Kern werden nur ihre Untereinheiten gebildet (Nukleolus); funktionsfähige Ribosomen arbeiten im Zytoplasma.", "C": "Der Golgi-Apparat trägt keine Ribosomen." }
+    },
+    "en": {
+      "why": "The [[rough-er|rough ER]] is called “rough” because ribosomes sit on its surface.",
+      "wrong": { "A": "Smooth ER by definition has **no** ribosomes.", "B": "Only the subunits are made in the nucleus (nucleolus); working ribosomes are in the cytoplasm.", "C": "The Golgi apparatus has no ribosomes." }
+    }
+  },
+  "A33": {
+    "terms": { "Cytoplasm.": "cytoplasm", "Vacuole.": "vacuole" },
+    "de": {
+      "why": "Das [[cytoplasm|Zytoplasma]] ist der gelartige Zellinhalt zwischen Membran und Kern (Zytosol plus Organellen).",
+      "wrong": { "B": "Chromosomen sind DNA-Protein-Strukturen im Kern.", "C": "Eine Vakuole ist ein membranumschlossener Raum, keine Grundsubstanz.", "D": "Ribosomen sind kleine Partikel, keine Substanz." }
+    },
+    "en": {
+      "why": "The [[cytoplasm]] is the gel-like content of the cell between membrane and nucleus (cytosol plus organelles).",
+      "wrong": { "B": "Chromosomes are DNA–protein structures in the nucleus.", "C": "A vacuole is a membrane-bound space, not the ground substance.", "D": "Ribosomes are small particles, not a substance." }
+    }
+  },
+  "A34": {
+    "terms": { "Chloroplast.": "chloroplast" },
+    "de": {
+      "why": "[[chloroplast|Chloroplasten]] haben nur Pflanzen und Algen; tierische und Pilzzellen sind eukaryotisch, aber ohne Chloroplasten.",
+      "wrong": { "A": "Der Zellkern definiert Eukaryoten (Ausnahme: reife Erythrozyten – hier nicht gemeint).", "B": "Mitochondrien haben praktisch alle eukaryotischen Zellen.", "C": "Ohne Plasmamembran gibt es keine Zelle." }
+    },
+    "en": {
+      "why": "Only plants and algae have [[chloroplast|chloroplasts]]; animal and fungal cells are eukaryotic but lack them.",
+      "wrong": { "A": "The nucleus defines eukaryotes (mature red blood cells are an exception not meant here).", "B": "Practically all eukaryotic cells have mitochondria.", "C": "There is no cell without a plasma membrane." }
+    }
+  },
+  "A35": {
+    "terms": { "Vacuole.": "vacuole" },
+    "de": {
+      "why": "[[vacuole|Vakuolen]] sind membranumschlossene Speicherräume für Wasser, Nährstoffe und Abfallstoffe (besonders groß in Pflanzenzellen).",
+      "wrong": { "B": "Die Zellmembran begrenzt die Zelle, speichert aber nicht.", "C": "Mitochondrien gewinnen Energie.", "D": "Der Kern speichert die Erbinformation, keine Nährstoffe." }
+    },
+    "en": {
+      "why": "[[vacuole|Vacuoles]] are membrane-bound storage spaces for water, nutrients and waste (very large in plant cells).",
+      "wrong": { "B": "The cell membrane bounds the cell but does not store.", "C": "Mitochondria produce energy.", "D": "The nucleus stores genetic information, not nutrients." }
+    }
+  },
+  "A36": {
+    "terms": { "Independent assortment.": "independent-assortment", "Segregation.": "law-of-segregation", "meiosis": "meiosis", "gametes": "gamete" },
+    "de": {
+      "why": "Mendels Gesetz der [[independent-assortment|unabhängigen Verteilung]]: Väterliche und mütterliche Chromosomen verteilen sich in der Meiose zufällig auf die Keimzellen → neue Genkombinationen.",
+      "wrong": { "A": "„Partikuläre Vererbung“ ist die allgemeine Idee diskreter Erbeinheiten, kein Mendel-Gesetz zur Verteilung.", "B": "Die Dominanzregel beschreibt Überdeckung eines Allels.", "C": "Die Spaltungsregel beschreibt die Trennung der beiden Allele **eines** Gens." }
+    },
+    "en": {
+      "why": "Mendel’s law of [[independent-assortment|independent assortment]]: paternal and maternal chromosomes are distributed randomly into gametes during meiosis → new gene combinations.",
+      "wrong": { "A": "“Particulate inheritance” is the general idea of discrete hereditary units, not a law of distribution.", "B": "The law of dominance describes masking of one allele.", "C": "The law of segregation describes separation of the two alleles of **one** gene." }
+    }
+  },
+  "A37": {
+    "terms": { "complete dominance": "dominant", "phenotypic ratio": "phenotype" },
+    "glossary": ["dihybrid-cross"],
+    "de": {
+      "why": "[[dihybrid-cross|Dihybrider Erbgang]] AaBb × AaBb mit vollständiger Dominanz: (3 : 1) × (3 : 1) = **9 : 3 : 3 : 1** (A_B_ : A_bb : aaB_ : aabb).",
+      "wrong": { "A": "1:1:1:1 ergibt die Rückkreuzung AaBb × aabb.", "C": "Kein gültiges Mendel-Verhältnis.", "D": "Das ist das **genotypische** Verhältnis (9 Genotypen)." }
+    },
+    "en": {
+      "why": "[[dihybrid-cross|Dihybrid cross]] AaBb × AaBb with complete dominance: (3 : 1) × (3 : 1) = **9 : 3 : 3 : 1** (A_B_ : A_bb : aaB_ : aabb).",
+      "wrong": { "A": "1:1:1:1 results from the test cross AaBb × aabb.", "C": "Not a valid Mendelian ratio.", "D": "That is the **genotypic** ratio (9 genotypes)." }
+    }
+  },
+  "A38": {
+    "terms": { "endoplasmic reticulum": "endoplasmic-reticulum" },
+    "de": {
+      "why": "Das [[endoplasmic-reticulum|ER]] faltet und modifiziert Proteine (raues ER), bildet Lipide (glattes ER) und transportiert beide weiter (zum Golgi).",
+      "wrong": { "A": "Verdauung von Lipiden und Proteinen ist Aufgabe der Lysosomen.", "C": "Die Steuerinformation enthält der Zellkern.", "D": "Struktur und Stütze gibt das Zytoskelett." }
+    },
+    "en": {
+      "why": "The [[endoplasmic-reticulum|ER]] folds and modifies proteins (rough ER), makes lipids (smooth ER) and transports both onwards (to the Golgi).",
+      "wrong": { "A": "Digestion of lipids and proteins is done by lysosomes.", "C": "The control information is in the nucleus.", "D": "Structure and support come from the cytoskeleton." }
+    }
+  },
+  "A39": {
+    "terms": { "Glycolysis": "glycolysis" },
+    "de": {
+      "why": "Richtig: Die [[glycolysis|Glykolyse]] liefert netto nur **2 ATP** pro Glucose. Die vollständige Oxidation in den Mitochondrien liefert rund 30–32 ATP.",
+      "wrong": { "B": "Falsch – verglichen mit der Atmungskette ist die ATP-Ausbeute der Glykolyse klein." }
+    },
+    "en": {
+      "why": "True: [[glycolysis]] yields a net of only **2 ATP** per glucose, compared with about 30–32 ATP from complete oxidation in the mitochondria.",
+      "wrong": { "B": "Wrong – compared with the respiratory chain, glycolysis yields little ATP." }
+    }
+  },
+  "A40": {
+    "terms": { "water always moves": "osmosis" },
+    "de": {
+      "why": "Laut Schlüssel **wahr**: Durch [[osmosis|Osmose]] strömt Wasser von der niedriger zur höher konzentrierten Seite, bis sich die Konzentrationen angleichen (Gleichgewicht).",
+      "wrong": { "B": "Der Lösungsschlüssel wertet die Aussage als wahr (Prinzip der Osmose)." }
+    },
+    "en": {
+      "why": "**True** according to the key: by [[osmosis]] water moves from the less concentrated to the more concentrated side until the concentrations equalise (equilibrium).",
+      "wrong": { "B": "The answer key treats the statement as true (principle of osmosis)." }
+    }
+  },
+  "B1": {
+    "short": { "mode": "auto", "fields": [{ "accept": ["periosteum", "the periosteum"] }], "sample": "[[periosteum|Periosteum]]" },
+    "de": { "why": "Die [[periosteum|Knochenhaut]] (periosteum) ist eine Bindegewebsschicht auf der Knochenoberfläche. Sie ist gut durchblutet und innerviert und wichtig für Dickenwachstum und Heilung." },
+    "en": { "why": "The [[periosteum]] is a connective tissue layer covering the bone surface; it is well supplied with blood vessels and nerves and important for growth in thickness and healing." }
+  },
+  "B2": {
+    "short": { "mode": "auto", "fields": [{ "accept": ["bone marrow", "in the bone marrow", "red bone marrow", "in the red bone marrow", "marrow"] }], "sample": "In the [[red-bone-marrow|(red) bone marrow]]." },
+    "de": { "why": "Die Blutbildung (Hämatopoese) findet beim Erwachsenen im [[red-bone-marrow|roten Knochenmark]] statt (z. B. Becken, Brustbein, Wirbel)." },
+    "en": { "why": "Blood cell formation (haematopoiesis) takes place in adults in the [[red-bone-marrow|red bone marrow]] (e.g. pelvis, sternum, vertebrae)." }
+  },
+  "B3": {
+    "short": { "mode": "auto", "fields": [{ "accept": ["transcription"] }], "sample": "[[transcription|Transcription]]" },
+    "de": { "why": "Bei der [[transcription|Transkription]] liest die RNA-Polymerase einen DNA-Abschnitt ab und bildet eine komplementäre RNA." },
+    "en": { "why": "In [[transcription]], RNA polymerase reads a DNA segment and synthesises a complementary RNA." }
+  },
+  "B4": {
+    "short": { "mode": "auto", "fields": [{ "keywords": [["prokaryote", "prokaryotes", "prokaryotic"], ["eukaryote", "eukaryotes", "eukaryotic"]] }], "sample": "[[prokaryote|Prokaryotes]] lack a nucleus and membrane-bound organelles; [[eukaryote|eukaryotes]] possess a nucleus and membrane-bound organelles." },
+    "de": { "why": "Beide Zelltypen nennen: **Prokaryoten** (ohne Zellkern und membranumhüllte Organellen, z. B. Bakterien) und **Eukaryoten** (mit Kern und Organellen). Für volle Punktzahl beide nennen." },
+    "en": { "why": "Name both cell types: **prokaryotes** (no nucleus or membrane-bound organelles, e.g. bacteria) and **eukaryotes** (with nucleus and organelles). Name both for full credit." }
+  },
+  "B5": {
+    "short": { "mode": "auto", "fields": [{ "accept": ["round seeds", "round", "plants with round seeds", "round seed"] }], "sample": "Plants with round seeds (RR)." },
+    "de": { "why": "Homozygot dominant = RR → das [[dominant|dominante]] Merkmal zeigt sich: **runde Samen**." },
+    "en": { "why": "Homozygous dominant = RR → the [[dominant]] trait is expressed: **round seeds**." }
+  }
+}

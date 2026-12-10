@@ -1,0 +1,117 @@
+[
+ {
+  "id": "chem-t1-a32",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "O05",
+  "syllabusTopic": "II.8",
+  "difficulty": 3,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A32"
+  },
+  "stem": "The correct [[iupac-nomenclature|IUPAC name]] for the following compound is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "6-bromo-4-methylheptanol"
+   },
+   {
+    "id": "B",
+    "text": "2-bromo-4-methyl-6-heptanol"
+   },
+   {
+    "id": "C",
+    "text": "6-bromo-4-ethyl-2-heptanol"
+   },
+   {
+    "id": "D",
+    "text": "6-bromo-4-methyl-2-heptanol"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "media": {
+   "molecule": "t1-a32-6-bromo-4-methylheptan-2-ol"
+  },
+  "explanation": {
+   "de": {
+    "why": "Hauptkette: 7 C (Heptan) mit OH-Gruppe → Heptanol. Die OH-Gruppe (Hauptfunktion) bekommt die **kleinste** Nummer → OH an C2, $CH3$ an C4, Br an C6 → **6-Brom-4-methyl-2-heptanol** (6-Brom-4-methylheptan-2-ol), nach den [[iupac-nomenclature|IUPAC-Regeln]].",
+    "wrong": {
+     "A": "Die Stellung der OH-Gruppe fehlt; „heptanol“ allein bedeutet 1-Heptanol.",
+     "B": "Falsche Nummerierung: Die OH-Gruppe muss die kleinere Nummer (2, nicht 6) erhalten.",
+     "C": "Der Substituent an C4 ist Methyl, nicht Ethyl."
+    }
+   },
+   "en": {
+    "why": "Main chain: 7 C (heptane) with an OH group → heptanol. The OH group (principal function) gets the **lowest** number → OH on C2, $CH3$ on C4, Br on C6 → **6-bromo-4-methyl-2-heptanol** (6-bromo-4-methylheptan-2-ol), following the [[iupac-nomenclature|IUPAC rules]].",
+    "wrong": {
+     "A": "The OH position is missing; “heptanol” alone means 1-heptanol.",
+     "B": "Wrong numbering: the OH group must get the lower number (2, not 6).",
+     "C": "The substituent on C4 is methyl, not ethyl."
+    }
+   }
+  },
+  "glossary": [
+   "iupac-nomenclature"
+  ]
+ },
+ {
+  "id": "chem-t1-a35",
+  "subject": "chemistry",
+  "part": "A",
+  "type": "mc",
+  "chapter": "O05",
+  "syllabusTopic": "II.8",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A35"
+  },
+  "stem": "Which of the following is a [[secondary-alcohol|secondary alcohol]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "$CH3CH2OH$"
+   },
+   {
+    "id": "B",
+    "text": "$(CH3)2CHOH$"
+   },
+   {
+    "id": "C",
+    "text": "$(CH3)2CHCH2OH$"
+   },
+   {
+    "id": "D",
+    "text": "$(CH3)3COH$"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "In $(CH3)2CHOH$ (2-Propanol) trägt das C mit der OH-Gruppe **zwei** C-Nachbarn → [[secondary-alcohol|sekundärer Alkohol]].",
+    "wrong": {
+     "A": "Ethanol: das OH-tragende C hat einen C-Nachbarn → primär.",
+     "C": "2-Methyl-1-propanol: OH an einem $CH2$ mit einem C-Nachbarn → primär.",
+     "D": "2-Methyl-2-propanol: das OH-tragende C hat drei C-Nachbarn → tertiär."
+    }
+   },
+   "en": {
+    "why": "In $(CH3)2CHOH$ (2-propanol) the carbon bearing the OH has **two** carbon neighbours → [[secondary-alcohol|secondary alcohol]].",
+    "wrong": {
+     "A": "Ethanol: the OH-bearing carbon has one carbon neighbour → primary.",
+     "C": "2-Methyl-1-propanol: OH on a $CH2$ with one carbon neighbour → primary.",
+     "D": "2-Methyl-2-propanol: the OH-bearing carbon has three carbon neighbours → tertiary."
+    }
+   }
+  },
+  "glossary": [
+   "secondary-alcohol"
+  ]
+ }
+]

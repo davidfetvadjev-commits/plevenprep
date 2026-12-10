@@ -1,0 +1,359 @@
+[
+ {
+  "id": "bio-t1-a08",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B13",
+  "syllabusTopic": "29",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A8"
+  },
+  "stem": "The [[islets-of-langerhans|Islets of Langerhans]] are found here:",
+  "options": [
+   {
+    "id": "A",
+    "text": "[[thyroid-gland|Thyroid gland]]"
+   },
+   {
+    "id": "B",
+    "text": "Parathyroid glands"
+   },
+   {
+    "id": "C",
+    "text": "[[pancreas|Pancreas]]"
+   },
+   {
+    "id": "D",
+    "text": "[[adrenal-gland|Adrenal glands]]"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[islets-of-langerhans|Langerhans-Inseln]] sind der endokrine Teil der [[pancreas|Bauchspeicheldrüse]]. Ihre Zellen bilden [[insulin|Insulin]] (β-Zellen) und [[glucagon|Glukagon]] (α-Zellen).",
+    "wrong": {
+     "A": "Die Schilddrüse bildet Thyroxin und Calcitonin in Follikeln.",
+     "B": "Die Nebenschilddrüsen bilden Parathormon.",
+     "D": "Die Nebennieren bilden Adrenalin und Corticoide."
+    }
+   },
+   "en": {
+    "why": "The [[islets-of-langerhans|islets of Langerhans]] are the endocrine part of the [[pancreas]]; their cells produce [[insulin]] (β-cells) and [[glucagon]] (α-cells).",
+    "wrong": {
+     "A": "The thyroid gland produces thyroxine and calcitonin in follicles.",
+     "B": "The parathyroid glands produce parathyroid hormone.",
+     "D": "The adrenal glands produce adrenaline and corticosteroids."
+    }
+   }
+  },
+  "glossary": [
+   "adrenal-gland",
+   "glucagon",
+   "insulin",
+   "islets-of-langerhans",
+   "pancreas",
+   "thyroid-gland"
+  ]
+ },
+ {
+  "id": "bio-t1-a14",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B13",
+  "syllabusTopic": "28",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "A14"
+  },
+  "stem": "Which area of the brain regulates the [[endocrine-system|endocrine system]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cerebral cortex."
+   },
+   {
+    "id": "B",
+    "text": "Thalamus."
+   },
+   {
+    "id": "C",
+    "text": "[[hypothalamus|Hypothalamus]]."
+   },
+   {
+    "id": "D",
+    "text": "[[pituitary-gland|Pituitary]]."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Der [[hypothalamus|Hypothalamus]] ist die übergeordnete Steuerzentrale: Über Releasing- und Inhibiting-Hormone steuert er die [[pituitary-gland|Hypophyse]] und damit fast das ganze [[endocrine-system|Hormonsystem]].",
+    "wrong": {
+     "A": "Die Großhirnrinde ist für bewusste Funktionen zuständig.",
+     "B": "Der Thalamus ist die Umschaltstation für Sinneseindrücke.",
+     "D": "Die Hypophyse ist selbst eine Hormondrüse und wird vom Hypothalamus gesteuert – sie ist kein Hirnbereich, der das System „reguliert“."
+    }
+   },
+   "en": {
+    "why": "The [[hypothalamus]] is the top control centre: via releasing and inhibiting hormones it controls the [[pituitary-gland|pituitary]] and thus almost the whole [[endocrine-system|endocrine system]].",
+    "wrong": {
+     "A": "The cerebral cortex handles conscious functions.",
+     "B": "The thalamus relays sensory information.",
+     "D": "The pituitary is itself an endocrine gland controlled by the hypothalamus – not the brain area that regulates the system."
+    }
+   }
+  },
+  "glossary": [
+   "endocrine-system",
+   "hypothalamus",
+   "pituitary-gland"
+  ]
+ },
+ {
+  "id": "bio-t1-b02",
+  "subject": "biology",
+  "part": "B",
+  "type": "short",
+  "chapter": "B13",
+  "syllabusTopic": "28",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 1,
+   "number": "B2"
+  },
+  "stem": "What are the secretions of endocrine glands called?",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "hormones",
+      "hormone"
+     ]
+    }
+   ],
+   "sample": "[[hormone|Hormones]]"
+  },
+  "explanation": {
+   "de": {
+    "why": "[[endocrine-gland|Endokrine Drüsen]] geben ihre Sekrete – die [[hormone|Hormone]] – direkt ins Blut ab (im Gegensatz zu exokrinen Drüsen mit Ausführungsgang)."
+   },
+   "en": {
+    "why": "[[endocrine-gland|Endocrine glands]] release their secretions – [[hormone|hormones]] – directly into the blood (unlike exocrine glands, which have ducts)."
+   }
+  },
+  "glossary": [
+   "endocrine-gland",
+   "hormone"
+  ]
+ },
+ {
+  "id": "bio-t3-a13",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B13",
+  "syllabusTopic": "29",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "A13"
+  },
+  "stem": "What are the two main functions of the [[pancreas|pancreas]]?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The manufacture of digestive juices and the production of the hormone [[insulin|insulin]]."
+   },
+   {
+    "id": "B",
+    "text": "The storage of bile and the production of the hormone oestrogen."
+   },
+   {
+    "id": "C",
+    "text": "The filtering of waste products and the manufacture of immune system cells."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[pancreas|Bauchspeicheldrüse]] ist exokrin (Verdauungssaft mit Enzymen in den Dünndarm) **und** endokrin ([[insulin|Insulin]] und Glukagon aus den Langerhans-Inseln).",
+    "wrong": {
+     "B": "Galle speichert die Gallenblase; Östrogen bilden v. a. die Eierstöcke.",
+     "C": "Filtern von Abfallstoffen = Niere; Immunzellen = Knochenmark und lymphatische Organe."
+    }
+   },
+   "en": {
+    "why": "The [[pancreas]] is exocrine (digestive juice with enzymes into the small intestine) **and** endocrine ([[insulin]] and glucagon from the islets of Langerhans).",
+    "wrong": {
+     "B": "Bile is stored in the gallbladder; oestrogen is made mainly by the ovaries.",
+     "C": "Filtering waste = kidneys; immune cells = bone marrow and lymphoid organs."
+    }
+   }
+  },
+  "glossary": [
+   "insulin",
+   "pancreas"
+  ]
+ },
+ {
+  "id": "bio-t3-b02",
+  "subject": "biology",
+  "part": "B",
+  "type": "short",
+  "chapter": "B13",
+  "syllabusTopic": "28",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 3,
+   "number": "B2"
+  },
+  "stem": "What are the organs that secrete hormones called?",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "endocrine glands",
+      "endocrine gland",
+      "ductless glands",
+      "glands of internal secretion",
+      "endocrine organs"
+     ]
+    }
+   ],
+   "sample": "[[endocrine-gland|Endocrine glands]]"
+  },
+  "explanation": {
+   "de": {
+    "why": "Hormonbildende Organe heißen [[endocrine-gland|endokrine Drüsen]] (Drüsen mit innerer Sekretion, ohne Ausführungsgang)."
+   },
+   "en": {
+    "why": "Hormone-secreting organs are called [[endocrine-gland|endocrine glands]] (ductless glands of internal secretion)."
+   }
+  },
+  "glossary": [
+   "endocrine-gland"
+  ]
+ },
+ {
+  "id": "bio-t4-a15",
+  "subject": "biology",
+  "part": "A",
+  "type": "mc",
+  "chapter": "B13",
+  "syllabusTopic": "28",
+  "difficulty": 1,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "A15"
+  },
+  "stem": "Anterior and posterior lobes are found in:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Thyroid gland"
+   },
+   {
+    "id": "B",
+    "text": "Parathyroid glands"
+   },
+   {
+    "id": "C",
+    "text": "[[pituitary-gland|Pituitary gland]]"
+   },
+   {
+    "id": "D",
+    "text": "Adrenal glands"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[pituitary-gland|Hypophyse]] hat einen **Vorderlappen** (Adenohypophyse, bildet z. B. Wachstumshormon, TSH, ACTH) und einen **Hinterlappen** (Neurohypophyse, speichert ADH und Oxytocin).",
+    "wrong": {
+     "A": "Die Schilddrüse hat einen rechten und linken Lappen (verbunden durch den Isthmus).",
+     "B": "Die Nebenschilddrüsen sind vier kleine Körperchen.",
+     "D": "Die Nebennieren gliedern sich in Rinde und Mark, nicht in Lappen."
+    }
+   },
+   "en": {
+    "why": "The [[pituitary-gland|pituitary gland]] has an **anterior lobe** (adenohypophysis; e.g. growth hormone, TSH, ACTH) and a **posterior lobe** (neurohypophysis; stores ADH and oxytocin).",
+    "wrong": {
+     "A": "The thyroid has right and left lobes (joined by the isthmus).",
+     "B": "The parathyroids are four small bodies.",
+     "D": "The adrenal glands are divided into cortex and medulla, not lobes."
+    }
+   }
+  },
+  "glossary": [
+   "pituitary-gland"
+  ]
+ },
+ {
+  "id": "bio-t4-b01",
+  "subject": "biology",
+  "part": "B",
+  "type": "short",
+  "chapter": "B13",
+  "syllabusTopic": "29",
+  "difficulty": 2,
+  "source": "original",
+  "origin": {
+   "test": 4,
+   "number": "B1"
+  },
+  "stem": "How does adrenaline affect myocardial contraction?",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "keywords": [
+      [
+       "increase",
+       "increases",
+       "increased",
+       "raises",
+       "faster",
+       "stronger",
+       "accelerates",
+       "speeds up",
+       "enhances",
+       "stimulates"
+      ]
+     ]
+    }
+   ],
+   "sample": "[[adrenaline|Adrenaline]] increases the heart rate and the force of myocardial contraction."
+  },
+  "explanation": {
+   "de": {
+    "why": "[[adrenaline|Adrenalin]] wirkt über β₁-Rezeptoren am Herzen: **Herzfrequenz und Kontraktionskraft steigen** (positiv chronotrop und inotrop)."
+   },
+   "en": {
+    "why": "[[adrenaline|Adrenaline]] acts on cardiac β₁ receptors: **heart rate and force of contraction increase** (positive chronotropic and inotropic effect)."
+   }
+  },
+  "glossary": [
+   "adrenaline"
+  ]
+ }
+]
