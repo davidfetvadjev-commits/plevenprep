@@ -247,8 +247,41 @@ for (const subject of ['biology', 'chemistry'] as Subject[]) {
 }
 
 if (glossary === null) console.log('Glossar: public/data/glossary.json fehlt noch (Phase c) – Begriffe werden nicht geprüft.');
-else if (missingTerms.size)
-  err(`Glossar: ${missingTerms.size} Begriff(e) fehlen in glossary.json: ${[...missingTerms.keys()].sort().join(', ')}`);
+else {
+  if (missingTerms.size)
+    err(`Glossar: ${missingTerms.size} Begriff(e) fehlen in glossary.json: ${[...missingTerms.keys()].sort().join(', ')}`);
+  // Glossar-Einträge selbst
+  const GlossaryEntry = z
+    .object({
+      id: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
+      en: z.string().min(1),
+      de: z.string().min(1),
+      def: z.object({ de: z.string().min(60).max(600), en: z.string().min(60).max(600) }),
+      formula: z.string().optional(),
+      related: z.array(z.string()).optional(),
+      subjects: z.array(z.enum(['biology', 'chemistry'])).min(1),
+      chapters: z.array(z.string()).min(1),
+      count: z.number().int().min(0),
+    })
+    .strict();
+  const entries = readJson(glossaryPath) as unknown[];
+  for (const raw of entries) {
+    const r = GlossaryEntry.safeParse(raw);
+    const id = (raw as { id?: string }).id ?? '?';
+    if (!r.success) {
+      err(`Glossar ${id}: ${r.error.issues.map((i) => `${i.path.join('.')}: ${i.message}`).join('; ')}`);
+      continue;
+    }
+    const g = r.data;
+    for (const rel of g.related ?? []) if (!glossary.has(rel)) err(`Glossar ${id}: verwandter Begriff ${rel} fehlt`);
+    for (const text of [g.def.de, g.def.en, g.formula ?? '']) {
+      checkMarkup(`Glossar ${id}`, text);
+      for (const t of termIds(text)) if (!glossary.has(t)) err(`Glossar ${id}: Verweis auf unbekannten Begriff ${t}`);
+    }
+    if (g.count === 0) warn(`Glossar ${id}: wird in keiner Frage verwendet`);
+  }
+  console.log(`Glossar: ${entries.length} Begriffe geprüft.`);
+}
 
 if (warnings.length) {
   console.warn(`\n${warnings.length} Hinweis(e):`);

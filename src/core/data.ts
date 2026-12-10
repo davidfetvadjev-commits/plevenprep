@@ -1,4 +1,4 @@
-import type { ChapterMeta, Question, Subject, TestManifest } from './types';
+import type { ChapterMeta, GlossaryEntry, Question, Subject, TestManifest } from './types';
 
 export interface SubjectManifest {
   subject: Subject;
@@ -40,6 +40,22 @@ export function loadSubject(subject: Subject): Promise<SubjectData> {
     cache.set(subject, p);
   }
   return p;
+}
+
+let glossaryPromise: Promise<Map<string, GlossaryEntry>> | null = null;
+
+/** Glossar (public/data/glossary.json), einmal geladen und zwischengespeichert. */
+export function loadGlossary(): Promise<Map<string, GlossaryEntry>> {
+  if (!glossaryPromise) {
+    glossaryPromise = getJSON<GlossaryEntry[]>('glossary.json').then((list) => new Map(list.map((g) => [g.id, g])));
+    glossaryPromise.catch(() => (glossaryPromise = null));
+  }
+  return glossaryPromise;
+}
+
+/** Kapitel eines Fachs erkennt man am Präfix: B = Biologie, C/O = Chemie. */
+export function chapterSubject(chapter: string): Subject {
+  return chapter.startsWith('B') ? 'biology' : 'chemistry';
 }
 
 export const SUBJECTS: Record<Subject, { de: string; short: string; icon: 'bio' | 'chem'; total: string }> = {

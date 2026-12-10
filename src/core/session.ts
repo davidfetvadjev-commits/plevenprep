@@ -64,10 +64,15 @@ export function newSession(init: Omit<Session, 'id' | 'answers' | 'index' | 'bre
   };
 }
 
-/** Startet einen neuen Durchgang und öffnet das Quiz. */
-export function startSession(init: Parameters<typeof newSession>[0]): void {
+/** Startet einen neuen Durchgang und öffnet das Quiz. Ein angefangener Durchgang wird nur nach Rückfrage ersetzt. */
+export function startSession(init: Parameters<typeof newSession>[0]): boolean {
+  const running = loadSession();
+  if (running && !running.finishedAt && Object.keys(running.answers).length > 0) {
+    if (!confirm(`Du hast einen angefangenen Durchgang („${running.title}“). Verwerfen und neu starten?`)) return false;
+  }
   saveSession(newSession(init));
   location.hash = '#/quiz';
+  return true;
 }
 
 /** Fragen mit offener Selbstbewertung */

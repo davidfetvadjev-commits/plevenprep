@@ -90,3 +90,22 @@ export interface AnswerRecord {
   /** Ergebnis der automatischen Prüfung (vor evtl. Korrektur durch Selbstbewertung) */
   auto?: Score;
 }
+
+/** Eintrag im Glossar (public/data/glossary.json) */
+export interface GlossaryEntry {
+  id: string;
+  /** Fachbegriff wie in der Prüfung (Englisch) */
+  en: string;
+  de: string;
+  /** 2–4 Sätze; Markup wie in Fragen erlaubt ($Formel$, [[begriff]]) */
+  def: Record<Lang, string>;
+  /** optionale Formel/Gleichung als Markup */
+  formula?: string;
+  related?: string[];
+  /** aus der Verwendung in den Fragen abgeleitet */
+  subjects: Subject[];
+  /** Kapitel, in denen der Begriff vorkommt (Syllabus-Reihenfolge) */
+  chapters: string[];
+  /** Anzahl der Fragen, in denen der Begriff markiert ist */
+  count: number;
+}

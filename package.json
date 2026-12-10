@@ -13,7 +13,8 @@
     "e2e": "node tests/e2e/run.mjs",
     "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.node.json",
     "build:svgs": "tsx tools/build-handmade-svgs.ts",
-    "check": "npm run typecheck && npm run validate && npm test"
+    "check": "npm run typecheck && npm run validate && npm test",
+    "build:glossary": "tsx tools/build-glossary.ts"
   },
   "devDependencies": {
     "@fontsource/inter": "^5.3.1",

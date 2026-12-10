@@ -1112,3 +1112,264 @@ details.err .err-body {
 .pending-q {
   margin: 0 0 var(--sp-2);
 }
+
+/* ───────────── Phase c: Glossar ───────────── */
+
+.term:hover {
+  background: rgba(139, 46, 42, 0.08);
+}
+
+html.gl-open {
+  overflow: hidden;
+}
+
+.gl-host {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+}
+.gl-host[hidden] {
+  display: none;
+}
+.gl-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(42, 21, 23, 0.45);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+.gl-host.is-open .gl-backdrop {
+  opacity: 1;
+}
+
+/* Handy: Bottom Sheet */
+.gl-sheet {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  max-height: 85vh;
+  max-height: 85dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--c-card);
+  color: var(--c-text);
+  border-radius: var(--radius-card) var(--radius-card) 0 0;
+  box-shadow: 0 -10px 30px rgba(78, 16, 20, 0.22);
+  padding: var(--sp-2) var(--sp-5) calc(var(--sp-5) + env(safe-area-inset-bottom));
+  transform: translateY(100%);
+  transition: transform 0.22s ease;
+  outline: none;
+}
+.gl-host.is-open .gl-sheet {
+  transform: translateY(0);
+}
+.gl-handle {
+  width: 44px;
+  height: 5px;
+  border-radius: var(--radius-pill);
+  background: var(--c-line);
+  margin: 2px auto var(--sp-3);
+}
+
+/* Desktop: Popover neben dem Begriff */
+.gl-host.is-popover .gl-backdrop {
+  background: rgba(42, 21, 23, 0.12);
+}
+.gl-host.is-popover .gl-sheet {
+  bottom: auto;
+  right: auto;
+  width: min(400px, calc(100vw - 32px));
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  padding: var(--sp-4) var(--sp-5) var(--sp-5);
+  transform: none;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+.gl-host.is-popover.is-open .gl-sheet {
+  opacity: 1;
+}
+.gl-host.is-popover .gl-handle {
+  display: none;
+}
+
+.gl-head {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-2);
+}
+.gl-titles {
+  flex: 1;
+  min-width: 0;
+  padding-top: var(--sp-1);
+}
+.gl-titles h2 {
+  font-size: var(--fs-xl);
+  margin: var(--sp-1) 0 2px;
+  overflow-wrap: anywhere;
+}
+.gl-de {
+  margin: 0;
+  color: var(--c-text-muted);
+  font-weight: 600;
+}
+.gl-head .icon-btn {
+  flex: none;
+  color: var(--c-text);
+  margin-right: calc(-1 * var(--sp-2));
+}
+.gl-head .gl-back {
+  margin: 0 0 0 calc(-1 * var(--sp-2));
+}
+.gl-head .icon-btn:hover {
+  background: var(--c-rose);
+}
+.gl-head .icon-btn:focus-visible {
+  outline: 3px solid var(--c-focus);
+  outline-offset: 0;
+}
+
+.gl-body {
+  margin-top: var(--sp-3);
+}
+.gl-body #gl-def {
+  line-height: 1.55;
+}
+.gl-formula {
+  font-size: var(--fs-lg);
+  text-align: center;
+  background: var(--c-rose);
+  border-radius: 14px;
+  padding: var(--sp-3) var(--sp-4);
+  margin: 0 0 var(--sp-4);
+  overflow-x: auto;
+}
+.gl-related {
+  margin-bottom: var(--sp-4);
+}
+.gl-related .chips {
+  margin-top: var(--sp-2);
+}
+.gl-related .chip {
+  font-weight: 600;
+}
+.gl-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  align-items: stretch;
+}
+.gl-chapters {
+  margin: 0 0 var(--sp-2);
+  text-align: center;
+}
+.gl-actions .btn-ghost {
+  align-self: center;
+}
+
+/* Glossar-Seite */
+.gl-filter {
+  margin: var(--sp-3) 0 0;
+}
+.gl-count {
+  margin: var(--sp-3) 0 0;
+}
+.az {
+  display: flex;
+  gap: 2px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  margin: 0 calc(-1 * var(--sp-2)) var(--sp-3);
+  padding: 0 var(--sp-2);
+}
+.az.is-scrollable {
+  -webkit-mask-image: linear-gradient(90deg, #000 82%, transparent);
+  mask-image: linear-gradient(90deg, #000 82%, transparent);
+}
+.az.is-scrollable.at-end {
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+.az::-webkit-scrollbar {
+  display: none;
+}
+.az-btn {
+  flex: none;
+  min-width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--c-accent);
+  font-weight: 700;
+}
+.az-btn:hover {
+  background: var(--c-rose);
+}
+.az-btn:focus-visible,
+.gl-item:focus-visible {
+  outline: 3px solid var(--c-focus);
+  outline-offset: -3px;
+}
+.gl-letter {
+  font-size: var(--fs-md);
+  color: var(--c-accent);
+  margin: var(--sp-4) 0 var(--sp-1);
+  padding-bottom: var(--sp-1);
+  border-bottom: 1px solid var(--c-line);
+  scroll-margin-top: calc(var(--header-h) + var(--sp-3));
+}
+.gl-letter:first-of-type {
+  margin-top: 0;
+}
+.gl-letter:focus {
+  outline: none;
+}
+.gl-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.gl-items li + li {
+  border-top: 1px solid var(--c-line);
+}
+.gl-item {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  min-height: var(--tap);
+  padding: var(--sp-2);
+  margin: 0 calc(-1 * var(--sp-2));
+  width: calc(100% + 2 * var(--sp-2));
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  text-align: left;
+}
+.gl-item:hover {
+  background: #fffafb;
+}
+.gl-item-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.gl-item-en {
+  font-weight: 650;
+}
+.gl-item-de {
+  font-size: var(--fs-sm);
+  color: var(--c-text-muted);
+}
+.gl-tag {
+  flex: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gl-sheet,
+  .gl-backdrop {
+    transition: none;
+  }
+}

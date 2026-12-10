@@ -26,7 +26,7 @@ export async function renderSetup(main: HTMLElement, subject: Subject, mode: Set
   // lokaler Zustand der Seite
   let count = mode === 'mc' ? 20 : mode === 'short' ? 5 : 20;
   let parts: Part[] = ['A', 'B'];
-  const selected = new Set<string>(preselect && data.manifest.chapters.some((c) => c.id === preselect) ? [preselect] : []);
+  const selected = new Set<string>((preselect ?? '').split(',').filter((id) => data.manifest.chapters.some((c) => c.id === id)));
 
   const options = (): BuildOptions => {
     const st = getSettings();

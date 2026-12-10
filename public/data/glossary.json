@@ -1,0 +1,5770 @@
+[
+ {
+  "id": "abo-blood-group",
+  "en": "ABO blood group system",
+  "de": "AB0-Blutgruppensystem",
+  "def": {
+   "de": "Blutgruppensystem mit drei Allelen: $I^{A}$ und $I^{B}$ sind kodominant, i ist rezessiv. Blutgruppe A: $I^{A}I^{A}$ oder $I^{A}i$; B: $I^{B}I^{B}$ oder $I^{B}i$; AB: $I^{A}I^{B}$; 0: ii. Die Allele bestimmen Antigene auf den Erythrozyten; im Plasma finden sich Antikörper gegen die fehlenden Antigene.",
+   "en": "A blood group system with three alleles: $I^{A}$ and $I^{B}$ are codominant, i is recessive. Group A: $I^{A}I^{A}$ or $I^{A}i$; B: $I^{B}I^{B}$ or $I^{B}i$; AB: $I^{A}I^{B}$; O: ii. The alleles determine antigens on the red blood cells; the plasma contains antibodies against the missing antigens."
+  },
+  "related": [
+   "multiple-alleles",
+   "glycocalyx",
+   "erythrocyte"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B24"
+  ],
+  "count": 3
+ },
+ {
+  "id": "acetyl-coa",
+  "en": "acetyl-CoA",
+  "de": "Acetyl-CoA (aktivierte Essigsäure)",
+  "def": {
+   "de": "Verbindung einer Acetylgruppe mit Coenzym A. Es entsteht in der Mitochondrienmatrix aus Pyruvat sowie beim Abbau von Fettsäuren und Aminosäuren und schleust deren Kohlenstoff in den Citratzyklus; außerdem ist es Ausgangsstoff für Fettsäuren und Cholesterin.",
+   "en": "A compound of an acetyl group with coenzyme A. It forms in the mitochondrial matrix from pyruvate and from the breakdown of fatty acids and amino acids, feeding their carbon into the Krebs cycle; it is also the starting material for fatty acids and cholesterol."
+  },
+  "formula": "$CH3–CO–S–CoA$",
+  "related": [
+   "coenzyme-a",
+   "krebs-cycle",
+   "glycolysis"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B21"
+  ],
+  "count": 2
+ },
+ {
+  "id": "active-transport",
+  "en": "active transport",
+  "de": "aktiver Transport",
+  "def": {
+   "de": "Transport von Stoffen durch die Membran gegen ihr Konzentrationsgefälle mithilfe von Carrierproteinen (Pumpen) unter Energieverbrauch, meist durch ATP. Beispiel ist die $Na^+/K^+$-Pumpe.",
+   "en": "Transport of substances across the membrane against their concentration gradient by carrier proteins (pumps), using energy, usually from ATP. An example is the $Na^+/K^+$ pump."
+  },
+  "related": [
+   "facilitated-diffusion",
+   "concentration-gradient",
+   "atp"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B20"
+  ],
+  "count": 2
+ },
+ {
+  "id": "adipose-tissue",
+  "en": "adipose tissue",
+  "de": "Fettgewebe",
+  "def": {
+   "de": "Spezialisiertes Bindegewebe aus Fettzellen (Adipozyten), die Triglyceride speichern. Es dient als Energiespeicher, Wärmeisolation und mechanisches Polster, z. B. um die Nieren.",
+   "en": "Specialised connective tissue made of fat cells (adipocytes) that store triglycerides. It serves as an energy store, thermal insulation and mechanical cushion, e.g. around the kidneys."
+  },
+  "related": [
+   "connective-tissue"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 1
+ },
+ {
+  "id": "adrenal-gland",
+  "en": "adrenal gland",
+  "de": "Nebenniere",
+  "def": {
+   "de": "Paarige Hormondrüse auf den oberen Nierenpolen. Die Rinde bildet Steroidhormone (Cortisol, Aldosteron, Androgene), das Mark die Stresshormone Adrenalin und Noradrenalin.",
+   "en": "A paired endocrine gland on top of each kidney. Its cortex produces steroid hormones (cortisol, aldosterone, androgens); its medulla produces the stress hormones adrenaline and noradrenaline."
+  },
+  "related": [
+   "adrenaline",
+   "endocrine-gland"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B13"
+  ],
+  "count": 1
+ },
+ {
+  "id": "adrenaline",
+  "en": "adrenaline (epinephrine)",
+  "de": "Adrenalin",
+  "def": {
+   "de": "Stresshormon aus dem Nebennierenmark für die „Kampf-oder-Flucht“-Reaktion. Es erhöht Herzfrequenz und Blutdruck, erweitert die Bronchien und steigert den Blutzucker durch Glykogenabbau in der Leber.",
+   "en": "A stress hormone from the adrenal medulla for the 'fight or flight' response. It raises heart rate and blood pressure, dilates the bronchi and increases blood glucose by breaking down glycogen in the liver."
+  },
+  "related": [
+   "adrenal-gland",
+   "glucagon",
+   "hormone"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B13"
+  ],
+  "count": 1
+ },
+ {
+  "id": "aldehyde",
+  "en": "aldehyde",
+  "de": "Aldehyd (Alkanal)",
+  "def": {
+   "de": "Organische Verbindung mit endständiger Aldehydgruppe $–CHO$, z. B. Methanal, Ethanal oder Propanal. Aldehyde werden leicht zu Carbonsäuren oxidiert (positive Fehling- und Tollens-Probe) und zu primären Alkoholen reduziert.",
+   "en": "An organic compound with a terminal aldehyde group $–CHO$, e.g. methanal, ethanal or propanal. Aldehydes are easily oxidised to carboxylic acids (positive Fehling's and Tollens' tests) and reduced to primary alcohols."
+  },
+  "formula": "$R–CHO$",
+  "related": [
+   "ketone",
+   "fehling-test",
+   "tollens-test",
+   "primary-alcohol"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O07"
+  ],
+  "count": 3
+ },
+ {
+  "id": "allele",
+  "en": "allele",
+  "de": "Allel",
+  "def": {
+   "de": "Eine von mehreren möglichen Ausprägungsformen eines Gens am gleichen Genort. Ein diploider Organismus trägt von jedem Gen zwei Allele, die gleich (homozygot) oder verschieden (heterozygot) sein können.",
+   "en": "One of several possible forms of a gene at the same locus. A diploid organism carries two alleles of each gene, which may be the same (homozygous) or different (heterozygous)."
+  },
+  "related": [
+   "gene",
+   "homozygous",
+   "heterozygous",
+   "multiple-alleles"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B24"
+  ],
+  "count": 4
+ },
+ {
+  "id": "amine",
+  "en": "amine",
+  "de": "Amin",
+  "def": {
+   "de": "Derivat des Ammoniaks, in dem H-Atome durch organische Reste ersetzt sind: primär ($R–NH2$), sekundär ($R2NH$) oder tertiär ($R3N$, z. B. Trimethylamin). Durch das freie Elektronenpaar am Stickstoff sind Amine schwache Basen.",
+   "en": "A derivative of ammonia in which H atoms are replaced by organic groups: primary ($R–NH2$), secondary ($R2NH$) or tertiary ($R3N$, e.g. trimethylamine). Because of the lone pair on nitrogen, amines are weak bases."
+  },
+  "related": [
+   "base",
+   "amino-acid"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O06"
+  ],
+  "count": 2
+ },
+ {
+  "id": "amino-acid",
+  "en": "amino acid",
+  "de": "Aminosäure",
+  "def": {
+   "de": "Organische Verbindung mit einer Aminogruppe ($–NH2$) und einer Carboxylgruppe ($–COOH$) am selben (α-)C-Atom sowie einer variablen Seitenkette R. 20 Aminosäuren bauen die Proteine auf; als Ampholyte liegen sie in Wasser meist als Zwitterionen vor.",
+   "en": "An organic compound with an amino group ($–NH2$) and a carboxyl group ($–COOH$) on the same (α) carbon and a variable side chain R. Twenty amino acids build proteins; being amphoteric, they exist in water mostly as zwitterions."
+  },
+  "formula": "$H2N–CHR–COOH$",
+  "related": [
+   "peptide-bond",
+   "polypeptide",
+   "protein"
+  ],
+  "subjects": [
+   "biology",
+   "chemistry"
+  ],
+  "chapters": [
+   "B17",
+   "O10"
+  ],
+  "count": 4
+ },
+ {
+  "id": "amylase",
+  "en": "amylase",
+  "de": "Amylase",
+  "def": {
+   "de": "Verdauungsenzym, das Stärke (und Glykogen) hydrolytisch in kürzere Ketten und das Disaccharid Maltose spaltet. Es wird von Speicheldrüsen und Bauchspeicheldrüse gebildet.",
+   "en": "A digestive enzyme that hydrolyses starch (and glycogen) into shorter chains and the disaccharide maltose. It is produced by the salivary glands and the pancreas."
+  },
+  "related": [
+   "saliva",
+   "enzyme",
+   "polysaccharide",
+   "hydrolysis"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B08"
+  ],
+  "count": 2
+ },
+ {
+  "id": "anabolism",
+  "en": "anabolism",
+  "de": "Anabolismus (Baustoffwechsel)",
+  "def": {
+   "de": "Stoffwechselwege, die aus einfachen Molekülen komplexe aufbauen, z. B. Proteine aus Aminosäuren oder Glykogen aus Glucose. Sie benötigen Energie, meist in Form von ATP.",
+   "en": "Metabolic pathways that build complex molecules from simple ones, e.g. proteins from amino acids or glycogen from glucose. They require energy, usually in the form of ATP."
+  },
+  "related": [
+   "catabolism",
+   "assimilation",
+   "metabolism"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B21"
+  ],
+  "count": 2
+ },
+ {
+  "id": "anaphase",
+  "en": "anaphase",
+  "de": "Anaphase",
+  "def": {
+   "de": "Phase der Kernteilung, in der die Spindelfasern die Chromosomenhälften zu den Zellpolen ziehen. In Mitose und Meiose II werden die Schwesterchromatiden getrennt, in der Meiose I die homologen Chromosomen.",
+   "en": "The phase of nuclear division in which the spindle fibres pull the chromosome halves to the poles. In mitosis and meiosis II the sister chromatids separate; in meiosis I the homologous chromosomes separate."
+  },
+  "related": [
+   "metaphase",
+   "telophase",
+   "mitotic-spindle"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B23"
+  ],
+  "count": 3
+ },
+ {
+  "id": "anomer",
+  "en": "anomers",
+  "de": "Anomere",
+  "def": {
+   "de": "Ringförmige Zucker, die sich nur in der Stellung der OH-Gruppe am anomeren C-Atom (bei Aldosen C-1) unterscheiden. In der Haworth-Projektion steht diese OH-Gruppe bei der α-Form unterhalb, bei der β-Form oberhalb der Ringebene; in Lösung wandeln sie sich über die offene Kette ineinander um.",
+   "en": "Ring-form sugars that differ only in the position of the OH group on the anomeric carbon (C-1 in aldoses). In the Haworth projection this OH is below the ring plane in the α form and above it in the β form; in solution they interconvert via the open chain."
+  },
+  "related": [
+   "haworth-projection",
+   "glucose",
+   "isomer"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O09"
+  ],
+  "count": 1
+ },
+ {
+  "id": "aorta",
+  "en": "aorta",
+  "de": "Aorta (Hauptschlagader)",
+  "def": {
+   "de": "Größte Arterie des Körpers; sie entspringt der linken Herzkammer und verteilt sauerstoffreiches Blut über ihre Äste in den gesamten Körperkreislauf. Ihre Wand ist reich an elastischen Fasern (Windkesselfunktion).",
+   "en": "The largest artery of the body; it leaves the left ventricle and distributes oxygenated blood through its branches to the entire systemic circulation. Its wall is rich in elastic fibres (Windkessel function)."
+  },
+  "related": [
+   "ventricle",
+   "pulmonary-artery",
+   "elastic-fiber"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B06"
+  ],
+  "count": 2
+ },
+ {
+  "id": "aromaticity",
+  "en": "aromaticity",
+  "de": "Aromatizität",
+  "def": {
+   "de": "Besondere Stabilität ebener, ringförmiger Moleküle mit einem durchgehend konjugierten π-System aus (4n + 2) π-Elektronen (Hückel-Regel). Im Benzol sind sechs π-Elektronen über den ganzen Ring delokalisiert; Aromaten reagieren deshalb bevorzugt durch Substitution statt Addition.",
+   "en": "The special stability of planar, cyclic molecules with a continuous conjugated π system of (4n + 2) π electrons (Hückel's rule). In benzene six π electrons are delocalised over the whole ring; aromatic compounds therefore react preferably by substitution rather than addition."
+  },
+  "related": [
+   "electrophilic-substitution",
+   "toluene"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O03"
+  ],
+  "count": 1
+ },
+ {
+  "id": "assimilation",
+  "en": "assimilation",
+  "de": "Assimilation",
+  "def": {
+   "de": "Umwandlung aufgenommener Stoffe in körpereigene Substanz unter Energieverbrauch – im Sinne des Anabolismus. Bei autotrophen Organismen bedeutet sie v. a. den Aufbau organischer Stoffe aus $CO2$ (z. B. Photosynthese).",
+   "en": "The conversion of absorbed substances into the body's own material using energy – in the sense of anabolism. In autotrophs it refers mainly to building organic substances from $CO2$ (e.g. photosynthesis)."
+  },
+  "related": [
+   "anabolism",
+   "dissimilation",
+   "autotroph"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B21"
+  ],
+  "count": 1
+ },
+ {
+  "id": "atomic-number",
+  "en": "atomic number (Z)",
+  "de": "Ordnungszahl (Kernladungszahl, Z)",
+  "def": {
+   "de": "Anzahl der Protonen im Atomkern; sie bestimmt das Element und seinen Platz im Periodensystem. Im neutralen Atom ist sie gleich der Zahl der Elektronen.",
+   "en": "The number of protons in the nucleus; it defines the element and its place in the periodic table. In a neutral atom it equals the number of electrons."
+  },
+  "related": [
+   "mass-number",
+   "isotope"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C01"
+  ],
+  "count": 2
+ },
+ {
+  "id": "atp",
+  "en": "ATP (adenosine triphosphate)",
+  "de": "ATP (Adenosintriphosphat)",
+  "def": {
+   "de": "Nukleotid aus Adenin, Ribose und drei Phosphatgruppen; universeller Energieträger der Zelle. Bei der Hydrolyse zu ADP und Phosphat wird Energie frei, die Muskelarbeit, aktiven Transport und Synthesen antreibt; gebildet wird ATP v. a. in den Mitochondrien.",
+   "en": "A nucleotide made of adenine, ribose and three phosphate groups; the universal energy carrier of the cell. Its hydrolysis to ADP and phosphate releases energy that drives muscle work, active transport and syntheses; ATP is made mainly in the mitochondria."
+  },
+  "formula": "$ATP + H2O -> ADP + P_{i}$",
+  "related": [
+   "nucleotide",
+   "oxidative-phosphorylation",
+   "mitochondrion",
+   "active-transport"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B15",
+   "B21"
+  ],
+  "count": 8
+ },
+ {
+  "id": "atrium",
+  "en": "atrium (pl. atria)",
+  "de": "Vorhof (Atrium)",
+  "def": {
+   "de": "Eine der beiden oberen, dünnwandigen Herzkammern, die das Blut aus den Venen aufnehmen. Der rechte Vorhof erhält sauerstoffarmes Blut aus den Hohlvenen, der linke sauerstoffreiches Blut aus den Lungenvenen.",
+   "en": "One of the two upper, thin-walled chambers of the heart that receive blood from the veins. The right atrium receives deoxygenated blood from the venae cavae, the left atrium oxygenated blood from the pulmonary veins."
+  },
+  "related": [
+   "ventricle",
+   "vena-cava",
+   "heart-valve"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B06"
+  ],
+  "count": 2
+ },
+ {
+  "id": "autotroph",
+  "en": "autotroph",
+  "de": "Autotropher Organismus",
+  "def": {
+   "de": "Lebewesen, das seine organischen Stoffe selbst aus anorganischen ($CO2$, Wasser, Mineralsalze) aufbaut. Die Energie stammt aus Licht (photoautotroph, z. B. Pflanzen) oder aus chemischen Reaktionen (chemoautotroph); Gegenteil: heterotroph.",
+   "en": "An organism that builds its organic substances itself from inorganic ones ($CO2$, water, mineral salts). The energy comes from light (photoautotrophs, e.g. plants) or from chemical reactions (chemoautotrophs); the opposite is heterotrophic."
+  },
+  "related": [
+   "photosynthesis",
+   "assimilation"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B21"
+  ],
+  "count": 3
+ },
+ {
+  "id": "bacterium",
+  "en": "bacterium (pl. bacteria)",
+  "de": "Bakterium",
+  "def": {
+   "de": "Prokaryotischer Einzeller mit ringförmigem Chromosom, oft zusätzlichen Plasmiden, 70S-Ribosomen und einer Zellwand aus Murein (Peptidoglycan). Bakterien vermehren sich durch Zweiteilung.",
+   "en": "A prokaryotic single-celled organism with a circular chromosome, often additional plasmids, 70S ribosomes and a cell wall of murein (peptidoglycan). Bacteria reproduce by binary fission."
+  },
+  "related": [
+   "prokaryote",
+   "cell-wall"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B15"
+  ],
+  "count": 1
+ },
+ {
+  "id": "base",
+  "en": "base",
+  "de": "Base",
+  "def": {
+   "de": "Nach Brønsted ein Protonenakzeptor, z. B. $OH^-$, $NH3$ oder Amine; nach Arrhenius ein Stoff, der in Wasser $OH^-$-Ionen bildet. Basische Lösungen haben einen pH-Wert über 7 und färben Lackmus blau.",
+   "en": "According to Brønsted, a proton acceptor, e.g. $OH^-$, $NH3$ or amines; according to Arrhenius, a substance that forms $OH^-$ ions in water. Basic solutions have a pH above 7 and turn litmus blue."
+  },
+  "related": [
+   "bronsted-lowry-theory",
+   "conjugate-acid-base-pair",
+   "amine",
+   "litmus"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O06"
+  ],
+  "count": 1
+ },
+ {
+  "id": "basement-membrane",
+  "en": "basement membrane",
+  "de": "Basalmembran",
+  "def": {
+   "de": "Dünne Schicht aus extrazellulärer Matrix (u. a. Kollagen), auf der jedes Epithel sitzt und die es mit dem darunterliegenden Bindegewebe verbindet. Sie ist keine Zellmembran, sondern eine Faserschicht.",
+   "en": "A thin layer of extracellular matrix (including collagen) on which every epithelium rests and which anchors it to the underlying connective tissue. It is not a cell membrane but a fibrous layer."
+  },
+  "related": [
+   "epithelial-tissue",
+   "extracellular-matrix"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 1
+ },
+ {
+  "id": "bile",
+  "en": "bile",
+  "de": "Galle",
+  "def": {
+   "de": "In der Leber gebildete, in der Gallenblase gespeicherte Flüssigkeit, die in den Zwölffingerdarm abgegeben wird. Ihre Gallensalze emulgieren Fette und erleichtern so die Arbeit der Lipase; Galle selbst enthält keine Verdauungsenzyme.",
+   "en": "A fluid produced in the liver, stored in the gallbladder and released into the duodenum. Its bile salts emulsify fats and thus aid lipase; bile itself contains no digestive enzymes."
+  },
+  "related": [
+   "liver",
+   "lipase",
+   "hepatocyte"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B08"
+  ],
+  "count": 2
+ },
+ {
+  "id": "biogenic-elements",
+  "en": "biogenic elements",
+  "de": "biogene Elemente",
+  "def": {
+   "de": "Chemische Elemente, die Lebewesen aufbauen und für sie unentbehrlich sind. Makroelemente wie C, H, O, N, P und S (dazu Ca, K, Na, Cl, Mg) machen fast die gesamte Körpermasse aus; Spurenelemente wie Fe, Zn, Cu oder I werden nur in kleinen Mengen gebraucht.",
+   "en": "Chemical elements that make up living organisms and are essential to them. Macroelements such as C, H, O, N, P and S (plus Ca, K, Na, Cl, Mg) account for almost all body mass; trace elements such as Fe, Zn, Cu or I are needed only in small amounts."
+  },
+  "related": [
+   "covalent-bond"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C03"
+  ],
+  "count": 1
+ },
+ {
+  "id": "biopolymer",
+  "en": "biopolymer",
+  "de": "Biopolymer",
+  "def": {
+   "de": "Von Lebewesen gebildetes Polymer aus vielen gleichartigen Monomeren: Proteine aus Aminosäuren, Nukleinsäuren aus Nukleotiden und Polysaccharide aus Monosacchariden.",
+   "en": "A polymer made by living organisms from many similar monomers: proteins from amino acids, nucleic acids from nucleotides and polysaccharides from monosaccharides."
+  },
+  "related": [
+   "monomer",
+   "macromolecule",
+   "polysaccharide",
+   "dna"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B18"
+  ],
+  "count": 2
+ },
+ {
+  "id": "blood",
+  "en": "blood",
+  "de": "Blut",
+  "def": {
+   "de": "Flüssiges Bindegewebe aus Blutzellen (rote und weiße Blutkörperchen, Blutplättchen) und dem Blutplasma als flüssiger Matrix. Es transportiert Gase, Nährstoffe, Hormone und Abfallstoffe und dient der Abwehr und Blutgerinnung.",
+   "en": "A fluid connective tissue consisting of blood cells (red and white blood cells, platelets) and blood plasma as its fluid matrix. It transports gases, nutrients, hormones and wastes and serves defence and clotting."
+  },
+  "related": [
+   "blood-plasma",
+   "blood-cells",
+   "erythrocyte",
+   "leukocyte",
+   "platelet"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 1
+ },
+ {
+  "id": "blood-cells",
+  "en": "blood cells (formed elements, corpuscles)",
+  "de": "Blutzellen (Blutkörperchen)",
+  "def": {
+   "de": "Die zellulären Bestandteile des Blutes (ca. 45 % des Volumens): rote Blutkörperchen (Erythrozyten), weiße Blutkörperchen (Leukozyten) und Blutplättchen (Thrombozyten). Alle entstehen im roten Knochenmark.",
+   "en": "The cellular components of blood (about 45 % of its volume): red blood cells (erythrocytes), white blood cells (leukocytes) and platelets (thrombocytes). All are produced in the red bone marrow."
+  },
+  "related": [
+   "erythrocyte",
+   "leukocyte",
+   "platelet",
+   "red-bone-marrow"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B05"
+  ],
+  "count": 1
+ },
+ {
+  "id": "blood-plasma",
+  "en": "blood plasma",
+  "de": "Blutplasma",
+  "def": {
+   "de": "Flüssiger Anteil des Blutes (ca. 55 %), bestehend zu etwa 90 % aus Wasser mit gelösten Proteinen (z. B. Albumin, Fibrinogen), Salzen, Nährstoffen und Hormonen. Plasma ohne Gerinnungsfaktoren nennt man Serum.",
+   "en": "The liquid part of blood (about 55 %), consisting of about 90 % water with dissolved proteins (e.g. albumin, fibrinogen), salts, nutrients and hormones. Plasma without clotting factors is called serum."
+  },
+  "related": [
+   "serum",
+   "fibrinogen",
+   "blood"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02",
+   "B05"
+  ],
+  "count": 2
+ },
+ {
+  "id": "bone",
+  "en": "bone",
+  "de": "Knochen",
+  "def": {
+   "de": "Hartes Stützgewebe aus Knochenzellen in einer Matrix aus Kollagenfasern und eingelagerten Calciumphosphatkristallen (Hydroxylapatit). Kollagen macht den Knochen elastisch und bruchfest, die Mineralien machen ihn hart.",
+   "en": "Hard supporting tissue made of bone cells in a matrix of collagen fibres with embedded calcium phosphate crystals (hydroxyapatite). Collagen makes bone flexible and resistant to fracture, the minerals make it hard."
+  },
+  "related": [
+   "hydroxyapatite",
+   "collagen",
+   "periosteum",
+   "red-bone-marrow"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B03"
+  ],
+  "count": 3
+ },
+ {
+  "id": "bronchiole",
+  "en": "bronchiole",
+  "de": "Bronchiole",
+  "def": {
+   "de": "Feinste Verzweigungen des Bronchialbaums (Durchmesser unter etwa 1 mm) ohne Knorpel in der Wand. Sie münden in die Lungenbläschen (Alveolen), in denen der Gasaustausch stattfindet.",
+   "en": "The finest branches of the bronchial tree (diameter below about 1 mm), with no cartilage in their walls. They lead into the alveoli, where gas exchange takes place."
+  },
+  "related": [
+   "trachea",
+   "gas-exchange",
+   "lung"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B07"
+  ],
+  "count": 1
+ },
+ {
+  "id": "bronsted-lowry-theory",
+  "en": "Brønsted–Lowry theory",
+  "de": "Säure-Base-Theorie nach Brønsted",
+  "def": {
+   "de": "Säuren sind Protonendonatoren ($H^+$-Abgeber), Basen sind Protonenakzeptoren. Eine Säure-Base-Reaktion ist eine Protonenübertragung, bei der aus jeder Säure ihre korrespondierende Base entsteht und umgekehrt.",
+   "en": "Acids are proton donors ($H^+$ donors), bases are proton acceptors. An acid–base reaction is a proton transfer in which each acid becomes its conjugate base and vice versa."
+  },
+  "formula": "$NH3 + H2O <=> NH4^+ + OH^-$",
+  "related": [
+   "conjugate-acid-base-pair",
+   "base",
+   "ph"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C12"
+  ],
+  "count": 1
+ },
+ {
+  "id": "carbohydrate",
+  "en": "carbohydrate",
+  "de": "Kohlenhydrat",
+  "def": {
+   "de": "Organische Verbindung aus C, H und O, chemisch ein Polyhydroxyaldehyd oder -keton, oft mit der Summenformel $C_{n}(H2O)_{m}$. Man unterscheidet Mono-, Di- und Polysaccharide; sie dienen als Energiequelle (Glucose, Stärke, Glykogen) und als Baustoff (Cellulose).",
+   "en": "An organic compound of C, H and O, chemically a polyhydroxy aldehyde or ketone, often with the general formula $C_{n}(H2O)_{m}$. There are mono-, di- and polysaccharides; they serve as energy sources (glucose, starch, glycogen) and as structural material (cellulose)."
+  },
+  "related": [
+   "monosaccharide",
+   "polysaccharide",
+   "glucose"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B17"
+  ],
+  "count": 1
+ },
+ {
+  "id": "cardiac-muscle",
+  "en": "cardiac muscle",
+  "de": "Herzmuskulatur",
+  "def": {
+   "de": "Quergestreifte, aber unwillkürlich arbeitende Muskulatur der Herzwand. Ihre verzweigten Zellen haben meist einen zentralen Kern und sind über Glanzstreifen elektrisch gekoppelt.",
+   "en": "Striated but involuntary muscle of the heart wall. Its branched cells usually have one central nucleus and are electrically coupled by intercalated discs."
+  },
+  "related": [
+   "myocardium",
+   "striated-muscle",
+   "skeletal-muscle"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 4
+ },
+ {
+  "id": "cardiac-output",
+  "en": "cardiac output",
+  "de": "Herzminutenvolumen (Herzzeitvolumen)",
+  "def": {
+   "de": "Blutmenge, die eine Herzkammer pro Minute auswirft: Schlagvolumen × Herzfrequenz. In Ruhe sind das etwa 70 ml × 70/min ≈ 5 l pro Minute; bei Belastung kann es auf ein Mehrfaches steigen.",
+   "en": "The volume of blood ejected by one ventricle per minute: stroke volume × heart rate. At rest this is about 70 ml × 70/min ≈ 5 l per minute; during exercise it can rise several-fold."
+  },
+  "related": [
+   "systole",
+   "ventricle"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B06"
+  ],
+  "count": 1
+ },
+ {
+  "id": "catabolism",
+  "en": "catabolism",
+  "de": "Katabolismus (Abbaustoffwechsel)",
+  "def": {
+   "de": "Stoffwechselwege, die komplexe Moleküle in einfachere zerlegen und dabei Energie freisetzen, die als ATP gespeichert wird. Beispiele sind Glykolyse, Citratzyklus und Atmungskette.",
+   "en": "Metabolic pathways that break complex molecules down into simpler ones, releasing energy that is stored as ATP. Examples are glycolysis, the Krebs cycle and the respiratory chain."
+  },
+  "related": [
+   "anabolism",
+   "dissimilation",
+   "glycolysis"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B21"
+  ],
+  "count": 4
+ },
+ {
+  "id": "catalyst",
+  "en": "catalyst",
+  "de": "Katalysator",
+  "def": {
+   "de": "Stoff, der eine Reaktion beschleunigt, indem er einen Weg mit niedrigerer Aktivierungsenergie ermöglicht, und dabei selbst unverändert bleibt. Er verschiebt nicht die Lage des Gleichgewichts, sondern stellt es nur schneller ein; Enzyme sind Biokatalysatoren.",
+   "en": "A substance that speeds up a reaction by providing a pathway with lower activation energy while remaining unchanged itself. It does not shift the position of equilibrium but only makes it establish faster; enzymes are biocatalysts."
+  },
+  "related": [
+   "enzyme",
+   "rate-constant",
+   "chemical-equilibrium"
+  ],
+  "subjects": [
+   "biology",
+   "chemistry"
+  ],
+  "chapters": [
+   "B17",
+   "C08"
+  ],
+  "count": 2
+ },
+ {
+  "id": "cell",
+  "en": "cell",
+  "de": "Zelle",
+  "def": {
+   "de": "Kleinste Einheit des Lebens, die sich selbst erhalten und vermehren kann. Jede Zelle ist von einer Plasmamembran umgeben, enthält Zytoplasma mit Ribosomen und trägt ihre Erbinformation als DNA.",
+   "en": "The smallest unit of life capable of maintaining and reproducing itself. Every cell is surrounded by a plasma membrane, contains cytoplasm with ribosomes and carries its genetic information as DNA."
+  },
+  "related": [
+   "prokaryote",
+   "eukaryote",
+   "plasma-membrane"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B15"
+  ],
+  "count": 3
+ },
+ {
+  "id": "cell-inclusion",
+  "en": "cell inclusion",
+  "de": "Zelleinschluss",
+  "def": {
+   "de": "Nicht lebender, oft nur vorübergehender Bestandteil des Zytoplasmas ohne eigene Membran, z. B. Glykogenkörnchen, Fetttröpfchen, Pigmente oder Kristalle. Einschlüsse sind Speicher- oder Abfallprodukte, keine Organellen.",
+   "en": "A non-living, often temporary component of the cytoplasm without its own membrane, e.g. glycogen granules, lipid droplets, pigments or crystals. Inclusions are storage or waste products, not organelles."
+  },
+  "related": [
+   "cytoplasm"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B15"
+  ],
+  "count": 1
+ },
+ {
+  "id": "cell-wall",
+  "en": "cell wall",
+  "de": "Zellwand",
+  "def": {
+   "de": "Feste Hülle außerhalb der Plasmamembran, die der Zelle Form und Schutz gibt und das Platzen bei Wasseraufnahme verhindert. Pflanzen haben Zellwände aus Cellulose, Pilze aus Chitin, Bakterien aus Murein; tierische Zellen haben keine.",
+   "en": "A rigid layer outside the plasma membrane that gives the cell shape and protection and prevents bursting when water enters. Plants have cellulose walls, fungi chitin walls, bacteria murein walls; animal cells have none."
+  },
+  "related": [
+   "plasma-membrane",
+   "bacterium",
+   "vacuole"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B15",
+   "B20"
+  ],
+  "count": 2
+ },
+ {
+  "id": "central-nervous-system",
+  "en": "central nervous system (CNS)",
+  "de": "Zentralnervensystem (ZNS)",
+  "def": {
+   "de": "Gehirn und Rückenmark zusammen. Das ZNS verarbeitet Informationen und steuert den Körper; die Nerven außerhalb davon bilden das periphere Nervensystem.",
+   "en": "The brain and spinal cord together. The CNS processes information and controls the body; the nerves outside it form the peripheral nervous system."
+  },
+  "related": [
+   "spinal-cord",
+   "cerebrum",
+   "cerebellum",
+   "neuron"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B12"
+  ],
+  "count": 2
+ },
+ {
+  "id": "centromere",
+  "en": "centromere",
+  "de": "Zentromer",
+  "def": {
+   "de": "Eingeschnürte Stelle eines Chromosoms, an der die beiden Schwesterchromatiden zusammengehalten werden. Hier sitzt das Kinetochor, an dem die Spindelfasern ansetzen.",
+   "en": "The constricted region of a chromosome where the two sister chromatids are held together. The kinetochore, to which the spindle fibres attach, is located here."
+  },
+  "related": [
+   "mitotic-spindle",
+   "metaphase"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B23"
+  ],
+  "count": 2
+ },
+ {
+  "id": "cerebellum",
+  "en": "cerebellum",
+  "de": "Kleinhirn",
+  "def": {
+   "de": "Hirnteil unter dem Hinterhauptlappen des Großhirns. Es koordiniert Bewegungen, steuert Gleichgewicht und Körperhaltung und ist am Erlernen von Bewegungsabläufen beteiligt.",
+   "en": "The part of the brain beneath the occipital lobes of the cerebrum. It coordinates movements, controls balance and posture and is involved in learning motor skills."
+  },
+  "related": [
+   "cerebrum",
+   "central-nervous-system"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B03"
+  ],
+  "count": 1
+ },
+ {
+  "id": "cerebrum",
+  "en": "cerebrum",
+  "de": "Großhirn",
+  "def": {
+   "de": "Größter Teil des Gehirns aus zwei Hemisphären mit gefurchter Großhirnrinde. Es ist Sitz von Bewusstsein, Denken, Gedächtnis, Sprache, willkürlicher Motorik und bewusster Wahrnehmung.",
+   "en": "The largest part of the brain, made of two hemispheres with a folded cerebral cortex. It is the seat of consciousness, thought, memory, language, voluntary movement and conscious perception."
+  },
+  "related": [
+   "cerebellum",
+   "central-nervous-system"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B03"
+  ],
+  "count": 1
+ },
+ {
+  "id": "chemical-equilibrium",
+  "en": "chemical equilibrium",
+  "de": "chemisches Gleichgewicht",
+  "def": {
+   "de": "Zustand einer umkehrbaren Reaktion, in dem Hin- und Rückreaktion gleich schnell ablaufen, sodass sich die Konzentrationen nicht mehr ändern. Das Gleichgewicht ist dynamisch: Beide Reaktionen laufen weiter.",
+   "en": "The state of a reversible reaction in which the forward and reverse reactions proceed at the same rate, so the concentrations no longer change. The equilibrium is dynamic: both reactions continue."
+  },
+  "related": [
+   "equilibrium-constant",
+   "le-chatelier-principle",
+   "dynamic-equilibrium"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C08"
+  ],
+  "count": 1
+ },
+ {
+  "id": "chloroplast",
+  "en": "chloroplast",
+  "de": "Chloroplast",
+  "def": {
+   "de": "Organell der Photosynthese in Pflanzen- und Algenzellen, umgeben von einer Doppelmembran. Die Thylakoidmembranen enthalten Chlorophyll für die Lichtreaktion, im Stroma läuft der Calvin-Zyklus; wie Mitochondrien besitzen Chloroplasten eigene DNA.",
+   "en": "The organelle of photosynthesis in plant and algal cells, surrounded by a double membrane. The thylakoid membranes contain chlorophyll for the light reactions, while the Calvin cycle runs in the stroma; like mitochondria, chloroplasts have their own DNA."
+  },
+  "related": [
+   "photosynthesis",
+   "endosymbiotic-theory",
+   "mitochondrion"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B15"
+  ],
+  "count": 3
+ },
+ {
+  "id": "cis-trans-isomerism",
+  "en": "cis–trans isomerism",
+  "de": "cis-trans-Isomerie",
+  "def": {
+   "de": "Stereoisomerie an einer C=C-Doppelbindung (oder in Ringen), weil um die Doppelbindung keine freie Drehung möglich ist. Sie tritt nur auf, wenn jedes der beiden C-Atome zwei verschiedene Substituenten trägt; bei cis stehen gleiche Gruppen auf derselben, bei trans auf gegenüberliegenden Seiten.",
+   "en": "Stereoisomerism at a C=C double bond (or in rings), because there is no free rotation about the double bond. It occurs only if each of the two carbon atoms carries two different substituents; in the cis isomer like groups are on the same side, in the trans isomer on opposite sides."
+  },
+  "related": [
+   "isomer",
+   "structural-isomer"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O03"
+  ],
+  "count": 1
+ },
+ {
+  "id": "clavicle",
+  "en": "clavicle (collarbone)",
+  "de": "Schlüsselbein (Clavicula)",
+  "def": {
+   "de": "S-förmiger Knochen zwischen Brustbein und Schulterblatt und Teil des Schultergürtels. Es hält die Schulter seitlich auf Abstand zum Brustkorb.",
+   "en": "An S-shaped bone between the sternum and the scapula and part of the pectoral girdle. It holds the shoulder away from the thorax."
+  },
+  "related": [
+   "pectoral-girdle",
+   "scapula"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B03"
+  ],
+  "count": 1
+ },
+ {
+  "id": "coenzyme-a",
+  "en": "coenzyme A (CoA)",
+  "de": "Coenzym A (CoA)",
+  "def": {
+   "de": "Coenzym, das Acylgruppen (z. B. Acetylgruppen) über seine Thiolgruppe ($–SH$) bindet und überträgt. Es enthält das Vitamin Pantothensäure (B5).",
+   "en": "A coenzyme that binds and transfers acyl groups (e.g. acetyl groups) through its thiol group ($–SH$). It contains the vitamin pantothenic acid (B5)."
+  },
+  "related": [
+   "acetyl-coa"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B21"
+  ],
+  "count": 2
+ },
+ {
+  "id": "collagen",
+  "en": "collagen",
+  "de": "Kollagen",
+  "def": {
+   "de": "Häufigstes Protein des Körpers; es bildet sehr zugfeste, kaum dehnbare Fasern im Bindegewebe. Kollagen gibt Sehnen, Bändern, Haut, Knorpel und Knochen ihre Festigkeit.",
+   "en": "The most abundant protein in the body; it forms very tough, barely stretchable fibres in connective tissue. Collagen gives tendons, ligaments, skin, cartilage and bone their strength."
+  },
+  "related": [
+   "elastic-fiber",
+   "connective-tissue",
+   "tendon"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 1
+ },
+ {
+  "id": "color-blindness",
+  "en": "colour blindness (red–green)",
+  "de": "Rot-Grün-Sehschwäche (Farbenblindheit)",
+  "def": {
+   "de": "X-chromosomal-rezessiv vererbte Störung des Farbensehens. Sie betrifft deutlich häufiger Männer ($X^{c}Y$), da sie nur ein X-Chromosom haben; heterozygote Frauen ($X^{C}X^{c}$) sehen normal, geben das Allel aber weiter.",
+   "en": "An X-linked recessive disorder of colour vision. It affects males ($X^{c}Y$) much more often because they have only one X chromosome; heterozygous females ($X^{C}X^{c}$) have normal vision but pass the allele on."
+  },
+  "related": [
+   "sex-linked",
+   "recessive"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B24"
+  ],
+  "count": 1
+ },
+ {
+  "id": "columnar-epithelium",
+  "en": "columnar epithelium",
+  "de": "Zylinderepithel (hochprismatisches Epithel)",
+  "def": {
+   "de": "Epithel aus hohen, säulenförmigen Zellen mit länglichen Kernen nahe der Basis. Einschichtig kleidet es Magen und Darm aus; im Dünndarm trägt es Mikrovilli zur Vergrößerung der Resorptionsfläche.",
+   "en": "Epithelium of tall, column-shaped cells with elongated nuclei near the base. As a single layer it lines the stomach and intestine; in the small intestine it bears microvilli that enlarge the absorptive surface."
+  },
+  "related": [
+   "simple-epithelium",
+   "microvilli",
+   "cuboidal-epithelium"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 1
+ },
+ {
+  "id": "concentration-gradient",
+  "en": "concentration gradient",
+  "de": "Konzentrationsgefälle (-gradient)",
+  "def": {
+   "de": "Unterschied in der Konzentration eines Stoffes zwischen zwei Bereichen. Ohne Energieaufwand bewegen sich Teilchen nur „bergab“, vom Ort hoher zum Ort niedriger Konzentration; Transport gegen das Gefälle erfordert Energie.",
+   "en": "A difference in the concentration of a substance between two regions. Without energy input, particles move only 'downhill', from high to low concentration; transport against the gradient requires energy."
+  },
+  "related": [
+   "facilitated-diffusion",
+   "active-transport",
+   "osmosis"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B20"
+  ],
+  "count": 1
+ },
+ {
+  "id": "conductivity",
+  "en": "conductivity",
+  "de": "Leitfähigkeit (Erregungsleitung)",
+  "def": {
+   "de": "In der Physiologie die Fähigkeit von Nervenzellen, eine Erregung entlang ihrer Fortsätze weiterzuleiten. In der Chemie bezeichnet derselbe Begriff die elektrische Leitfähigkeit eines Stoffes, etwa einer Elektrolytlösung.",
+   "en": "In physiology, the ability of nerve cells to transmit an impulse along their processes. In chemistry the same word means the electrical conductivity of a substance, such as an electrolyte solution."
+  },
+  "related": [
+   "excitability",
+   "neuron",
+   "electrolytic-dissociation"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 2
+ },
+ {
+  "id": "conjugate-acid-base-pair",
+  "en": "conjugate acid–base pair",
+  "de": "korrespondierendes Säure-Base-Paar",
+  "def": {
+   "de": "Säure und Base, die sich nur um ein Proton unterscheiden, z. B. $HCl/Cl^-$, $NH4^+/NH3$, $H3O^+/H2O$ oder $H2O/OH^-$. Je stärker die Säure, desto schwächer ist ihre korrespondierende Base.",
+   "en": "An acid and a base that differ by just one proton, e.g. $HCl/Cl^-$, $NH4^+/NH3$, $H3O^+/H2O$ or $H2O/OH^-$. The stronger the acid, the weaker its conjugate base."
+  },
+  "related": [
+   "bronsted-lowry-theory",
+   "base"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C12"
+  ],
+  "count": 2
+ },
+ {
+  "id": "connective-tissue",
+  "en": "connective tissue",
+  "de": "Bindegewebe",
+  "def": {
+   "de": "Gewebe aus relativ wenigen Zellen, die in viel extrazellulärer Matrix (Fasern und Grundsubstanz) liegen. Es verbindet, stützt und schützt Organe; zu ihm zählen auch Knochen, Knorpel, Fettgewebe und Blut.",
+   "en": "Tissue with relatively few cells embedded in abundant extracellular matrix (fibres and ground substance). It connects, supports and protects organs; bone, cartilage, adipose tissue and blood also belong to it."
+  },
+  "related": [
+   "extracellular-matrix",
+   "collagen",
+   "loose-connective-tissue",
+   "adipose-tissue",
+   "blood"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 3
+ },
+ {
+  "id": "contractility",
+  "en": "contractility",
+  "de": "Kontraktilität",
+  "def": {
+   "de": "Fähigkeit einer Zelle oder eines Gewebes, sich aktiv zu verkürzen und dabei Kraft zu erzeugen. Sie ist die kennzeichnende Eigenschaft des Muskelgewebes.",
+   "en": "The ability of a cell or tissue to actively shorten and generate force. It is the defining property of muscle tissue."
+  },
+  "related": [
+   "muscle-tissue",
+   "excitability"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 1
+ },
+ {
+  "id": "covalent-bond",
+  "en": "covalent bond",
+  "de": "kovalente Bindung (Elektronenpaarbindung)",
+  "def": {
+   "de": "Chemische Bindung durch ein oder mehrere gemeinsame Elektronenpaare zwischen zwei Atomen, typischerweise zwischen Nichtmetallen. Bei gleicher Elektronegativität ist sie unpolar (z. B. $Cl2$), bei unterschiedlicher polar (z. B. $H–Cl$).",
+   "en": "A chemical bond formed by one or more shared electron pairs between two atoms, typically between non-metals. With equal electronegativity it is non-polar (e.g. $Cl2$); with different electronegativities it is polar (e.g. $H–Cl$)."
+  },
+  "related": [
+   "electronegativity",
+   "polarity",
+   "octet-rule",
+   "sigma-bond"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C05"
+  ],
+  "count": 1
+ },
+ {
+  "id": "cranium",
+  "en": "cranium",
+  "de": "Hirnschädel (Cranium)",
+  "def": {
+   "de": "Teil des Schädels, der die Schädelhöhle bildet und das Gehirn schützt. Zu ihm gehören u. a. Stirnbein, Scheitelbeine, Schläfenbeine und Hinterhauptbein.",
+   "en": "The part of the skull that forms the cranial cavity and protects the brain. It includes the frontal, parietal, temporal and occipital bones, among others."
+  },
+  "related": [
+   "skull"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B03"
+  ],
+  "count": 1
+ },
+ {
+  "id": "cristae",
+  "en": "cristae",
+  "de": "Cristae",
+  "def": {
+   "de": "Falten der inneren Mitochondrienmembran, die deren Oberfläche stark vergrößern. In ihnen sitzen die Enzymkomplexe der Atmungskette und die ATP-Synthase.",
+   "en": "Folds of the inner mitochondrial membrane that greatly increase its surface area. They contain the enzyme complexes of the respiratory chain and ATP synthase."
+  },
+  "related": [
+   "mitochondrion",
+   "respiratory-chain",
+   "oxidative-phosphorylation"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B15"
+  ],
+  "count": 1
+ },
+ {
+  "id": "crossing-over",
+  "en": "crossing over",
+  "de": "Crossing-over",
+  "def": {
+   "de": "Austausch von Abschnitten zwischen Nicht-Schwesterchromatiden homologer Chromosomen in der Prophase I der Meiose (sichtbar als Chiasmata). Es führt zur Neukombination gekoppelter Gene und erhöht die genetische Vielfalt.",
+   "en": "The exchange of segments between non-sister chromatids of homologous chromosomes in prophase I of meiosis (visible as chiasmata). It recombines linked genes and increases genetic variation."
+  },
+  "related": [
+   "meiosis",
+   "prophase"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B23"
+  ],
+  "count": 1
+ },
+ {
+  "id": "cuboidal-epithelium",
+  "en": "cuboidal epithelium",
+  "de": "kubisches Epithel",
+  "def": {
+   "de": "Epithel aus würfelförmigen Zellen, etwa so hoch wie breit, mit rundem, zentralem Kern. Einschichtig kleidet es z. B. Nierenkanälchen und Drüsengänge aus und dient Sekretion und Resorption.",
+   "en": "Epithelium of cube-shaped cells, about as tall as they are wide, with a round central nucleus. As a single layer it lines e.g. kidney tubules and gland ducts and serves secretion and absorption."
+  },
+  "related": [
+   "simple-epithelium",
+   "columnar-epithelium",
+   "nephron"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 2
+ },
+ {
+  "id": "cytoplasm",
+  "en": "cytoplasm",
+  "de": "Zytoplasma",
+  "def": {
+   "de": "Gesamter Zellinhalt zwischen Plasmamembran und Zellkern: das flüssige Zytosol mit den darin liegenden Organellen, dem Zytoskelett und Einschlüssen.",
+   "en": "All the cell contents between the plasma membrane and the nucleus: the fluid cytosol with the organelles, cytoskeleton and inclusions it contains."
+  },
+  "related": [
+   "cytosol",
+   "cell-inclusion"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B15",
+   "B20"
+  ],
+  "count": 2
+ },
+ {
+  "id": "cytosol",
+  "en": "cytosol",
+  "de": "Zytosol",
+  "def": {
+   "de": "Flüssiger Anteil des Zytoplasmas ohne die Organellen – eine wässrige Lösung von Ionen, Enzymen und Stoffwechselprodukten. Hier laufen u. a. die Glykolyse und die Proteinsynthese an freien Ribosomen ab.",
+   "en": "The fluid part of the cytoplasm excluding the organelles – an aqueous solution of ions, enzymes and metabolites. Glycolysis and protein synthesis on free ribosomes take place here, among other processes."
+  },
+  "related": [
+   "cytoplasm",
+   "glycolysis",
+   "ribosome"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B21"
+  ],
+  "count": 1
+ },
+ {
+  "id": "deoxyribose",
+  "en": "deoxyribose (2-deoxyribose)",
+  "de": "Desoxyribose (2-Desoxyribose)",
+  "def": {
+   "de": "Pentose der DNA, die sich von der Ribose dadurch unterscheidet, dass am C-2 die OH-Gruppe durch ein H-Atom ersetzt ist („des-oxy“). In der Haworth-Projektion bildet sie einen Fünfring (Furanose).",
+   "en": "The pentose of DNA, which differs from ribose in that the OH group on C-2 is replaced by an H atom ('deoxy'). In the Haworth projection it forms a five-membered ring (furanose)."
+  },
+  "formula": "$C5H10O4$",
+  "related": [
+   "ribose",
+   "dna",
+   "haworth-projection"
+  ],
+  "subjects": [
+   "biology",
+   "chemistry"
+  ],
+  "chapters": [
+   "B18",
+   "O09"
+  ],
+  "count": 2
+ },
+ {
+  "id": "dermis",
+  "en": "dermis",
+  "de": "Lederhaut (Dermis)",
+  "def": {
+   "de": "Bindegewebsschicht der Haut unter der Epidermis, reich an Kollagen- und elastischen Fasern. Sie enthält Blutgefäße, Nerven, Rezeptoren, Haarwurzeln sowie Schweiß- und Talgdrüsen.",
+   "en": "The connective-tissue layer of the skin beneath the epidermis, rich in collagen and elastic fibres. It contains blood vessels, nerves, receptors, hair roots and sweat and sebaceous glands."
+  },
+  "related": [
+   "epidermis",
+   "collagen",
+   "connective-tissue"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B10"
+  ],
+  "count": 1
+ },
+ {
+  "id": "diastole",
+  "en": "diastole",
+  "de": "Diastole",
+  "def": {
+   "de": "Erschlaffungsphase des Herzens, in der sich die Kammern mit Blut aus den Vorhöfen füllen. Die Taschenklappen sind dabei geschlossen, die Segelklappen geöffnet.",
+   "en": "The relaxation phase of the heart, during which the ventricles fill with blood from the atria. The semilunar valves are closed and the atrioventricular valves open."
+  },
+  "related": [
+   "systole",
+   "ventricle",
+   "heart-valve"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B06"
+  ],
+  "count": 1
+ },
+ {
+  "id": "digestive-tract",
+  "en": "digestive tract (alimentary canal)",
+  "de": "Verdauungskanal",
+  "def": {
+   "de": "Durchgehender Schlauch vom Mund bis zum After: Mundhöhle, Rachen, Speiseröhre, Magen, Dünndarm, Dickdarm und Mastdarm. Hier wird Nahrung mechanisch und enzymatisch zerlegt und resorbiert; Leber und Bauchspeicheldrüse sind angeschlossene Drüsen.",
+   "en": "A continuous tube from mouth to anus: oral cavity, pharynx, oesophagus, stomach, small intestine, large intestine and rectum. Here food is broken down mechanically and enzymatically and absorbed; the liver and pancreas are associated glands."
+  },
+  "related": [
+   "saliva",
+   "pepsin",
+   "bile",
+   "pancreas"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B08"
+  ],
+  "count": 1
+ },
+ {
+  "id": "dihybrid-cross",
+  "en": "dihybrid cross",
+  "de": "dihybrider Erbgang",
+  "def": {
+   "de": "Kreuzung, bei der zwei Merkmale (zwei Genpaare) gleichzeitig betrachtet werden. Liegen die Gene auf verschiedenen Chromosomen, ergibt sich in der F2 das Phänotypverhältnis 9 : 3 : 3 : 1.",
+   "en": "A cross in which two traits (two gene pairs) are considered at the same time. If the genes lie on different chromosomes, the F2 shows a 9 : 3 : 3 : 1 phenotype ratio."
+  },
+  "related": [
+   "independent-assortment",
+   "monohybrid-cross",
+   "f2-generation"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B24"
+  ],
+  "count": 2
+ },
+ {
+  "id": "diploid",
+  "en": "diploid (2n)",
+  "de": "diploid (2n)",
+  "def": {
+   "de": "Mit zwei vollständigen Chromosomensätzen ausgestattet – je einem von Mutter und Vater. Die Körperzellen des Menschen sind diploid (2n = 46).",
+   "en": "Having two complete sets of chromosomes – one from the mother and one from the father. Human body cells are diploid (2n = 46)."
+  },
+  "related": [
+   "haploid",
+   "meiosis",
+   "mitosis"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B23"
+  ],
+  "count": 1
+ },
+ {
+  "id": "dipole-moment",
+  "en": "dipole moment",
+  "de": "Dipolmoment",
+  "def": {
+   "de": "Vektorielles Maß für die Polarität eines Moleküls, das Produkt aus Teilladung und Abstand der Ladungsschwerpunkte (μ = q · d). Symmetrische Moleküle wie $CO2$, $CH4$ oder $CCl4$ haben trotz polarer Bindungen das Dipolmoment null.",
+   "en": "A vector measure of a molecule's polarity: the product of the partial charge and the distance between the charge centres (μ = q · d). Symmetrical molecules such as $CO2$, $CH4$ or $CCl4$ have zero dipole moment despite polar bonds."
+  },
+  "related": [
+   "polarity",
+   "electronegativity"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C05"
+  ],
+  "count": 1
+ },
+ {
+  "id": "dissimilation",
+  "en": "dissimilation",
+  "de": "Dissimilation",
+  "def": {
+   "de": "Abbau körpereigener organischer Stoffe zur Energiegewinnung – im Sinne des Katabolismus. Wichtigste Form ist die Zellatmung, bei der Glucose zu $CO2$ und $H2O$ oxidiert und ATP gebildet wird.",
+   "en": "The breakdown of the body's own organic substances to release energy – in the sense of catabolism. The main form is cellular respiration, in which glucose is oxidised to $CO2$ and $H2O$ and ATP is made."
+  },
+  "related": [
+   "catabolism",
+   "assimilation",
+   "glycolysis"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B21"
+  ],
+  "count": 2
+ },
+ {
+  "id": "dna",
+  "en": "DNA (deoxyribonucleic acid)",
+  "de": "DNA (Desoxyribonukleinsäure, DNS)",
+  "def": {
+   "de": "Träger der Erbinformation: eine Doppelhelix aus zwei antiparallelen Polynukleotidsträngen mit Desoxyribose und den Basen A, T, G, C, die komplementär gepaart sind. Bei Eukaryoten liegt sie v. a. im Zellkern, außerdem in Mitochondrien und Chloroplasten.",
+   "en": "The carrier of genetic information: a double helix of two antiparallel polynucleotide strands containing deoxyribose and the bases A, T, G and C, which are complementarily paired. In eukaryotes it is found mainly in the nucleus and also in mitochondria and chloroplasts."
+  },
+  "related": [
+   "rna",
+   "nucleotide",
+   "replication",
+   "nitrogenous-base"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B18",
+   "B20"
+  ],
+  "count": 3
+ },
+ {
+  "id": "replication",
+  "en": "DNA replication",
+  "de": "Replikation (DNA-Verdopplung)",
+  "def": {
+   "de": "Identische Verdopplung der DNA vor jeder Zellteilung (in der S-Phase der Interphase). Die Doppelhelix wird von der Helikase entwunden, und die DNA-Polymerase baut an jedem Einzelstrang einen komplementären neuen Strang auf.",
+   "en": "The identical duplication of DNA before every cell division (in the S phase of interphase). The double helix is unwound by helicase, and DNA polymerase builds a complementary new strand on each single strand."
+  },
+  "related": [
+   "semiconservative-replication",
+   "dna",
+   "interphase"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B22"
+  ],
+  "count": 3
+ },
+ {
+  "id": "dominant",
+  "en": "dominant",
+  "de": "dominant",
+  "def": {
+   "de": "Ein Allel ist dominant, wenn es sich im Phänotyp auch dann durchsetzt, wenn es nur einmal vorhanden ist (heterozygot). Dominante Allele schreibt man mit Großbuchstaben (A).",
+   "en": "An allele is dominant if it shows in the phenotype even when present only once (heterozygous). Dominant alleles are written with capital letters (A)."
+  },
+  "related": [
+   "recessive",
+   "heterozygous",
+   "allele"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B24"
+  ],
+  "count": 10
+ },
+ {
+  "id": "down-syndrome",
+  "en": "Down syndrome",
+  "de": "Down-Syndrom",
+  "def": {
+   "de": "Durch Trisomie 21 verursachtes Syndrom: Das Chromosom 21 liegt dreifach vor, der Karyotyp hat 47 Chromosomen. Typisch sind geistige Behinderung unterschiedlichen Grades, charakteristische Gesichtszüge und häufig Herzfehler; das Risiko steigt mit dem Alter der Mutter.",
+   "en": "A syndrome caused by trisomy 21: chromosome 21 is present three times and the karyotype has 47 chromosomes. Typical features are intellectual disability of varying degree, characteristic facial features and often heart defects; the risk rises with maternal age."
+  },
+  "related": [
+   "trisomy",
+   "meiosis"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B20"
+  ],
+  "count": 1
+ },
+ {
+  "id": "dynamic-equilibrium",
+  "en": "dynamic equilibrium",
+  "de": "dynamisches Gleichgewicht",
+  "def": {
+   "de": "Zustand, in dem Größen im Körper nicht starr sind, sondern um einen Sollwert schwanken und ständig nachgeregelt werden. In der Physiologie beschreibt der Begriff das Wesen der Homöostase.",
+   "en": "A state in which body variables are not fixed but fluctuate around a set point and are continuously readjusted. In physiology the term describes the nature of homeostasis."
+  },
+  "related": [
+   "homeostasis",
+   "chemical-equilibrium"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B01"
+  ],
+  "count": 1
+ },
+ {
+  "id": "elastic-fiber",
+  "en": "elastic fibres",
+  "de": "elastische Fasern",
+  "def": {
+   "de": "Fasern aus dem Protein Elastin, die sich dehnen lassen und danach in ihre Ausgangsform zurückkehren. Sie kommen v. a. in der Wand großer Arterien, in der Lunge und in der Haut vor.",
+   "en": "Fibres made of the protein elastin that can be stretched and then return to their original shape. They occur mainly in the walls of large arteries, in the lungs and in the skin."
+  },
+  "related": [
+   "collagen",
+   "connective-tissue"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 1
+ },
+ {
+  "id": "electrolytic-dissociation",
+  "en": "electrolytic dissociation",
+  "de": "elektrolytische Dissoziation",
+  "def": {
+   "de": "Zerfall von Elektrolyten (Säuren, Basen, Salze) in frei bewegliche Ionen beim Lösen in Wasser oder in der Schmelze; die Lösung leitet dann den elektrischen Strom. Starke Elektrolyte dissoziieren vollständig, schwache nur teilweise (Dissoziationsgrad α < 1).",
+   "en": "The breakdown of electrolytes (acids, bases, salts) into freely moving ions when dissolved in water or melted; the solution then conducts electricity. Strong electrolytes dissociate completely, weak ones only partly (degree of dissociation α < 1)."
+  },
+  "formula": "$NaCl -> Na^+ + Cl^-$",
+  "related": [
+   "conductivity",
+   "bronsted-lowry-theory",
+   "salt-hydrolysis"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C11"
+  ],
+  "count": 1
+ },
+ {
+  "id": "electronegativity",
+  "en": "electronegativity",
+  "de": "Elektronegativität",
+  "def": {
+   "de": "Maß dafür, wie stark ein Atom in einer Bindung das gemeinsame Elektronenpaar an sich zieht (Pauling-Skala). Sie nimmt im Periodensystem innerhalb einer Periode nach rechts zu und innerhalb einer Gruppe nach unten ab; Fluor hat den höchsten Wert (4,0).",
+   "en": "A measure of how strongly an atom in a bond attracts the shared electron pair (Pauling scale). In the periodic table it increases from left to right across a period and decreases down a group; fluorine has the highest value (4.0)."
+  },
+  "related": [
+   "polarity",
+   "covalent-bond",
+   "hydrogen-bond"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C05"
+  ],
+  "count": 1
+ },
+ {
+  "id": "electrophilic-addition",
+  "en": "electrophilic addition",
+  "de": "elektrophile Addition",
+  "def": {
+   "de": "Typische Reaktion der Alkene und Alkine: Ein Elektrophil (z. B. $H^+$ aus HX oder $Br2$) greift die elektronenreiche π-Bindung an, es entsteht ein Carbokation, an das sich das Nukleophil anlagert. Aus der Mehrfachbindung wird dabei eine Einfachbindung, z. B. $CH2=CH2 + HBr -> CH3–CH2Br$.",
+   "en": "The typical reaction of alkenes and alkynes: an electrophile (e.g. $H^+$ from HX, or $Br2$) attacks the electron-rich π bond, forming a carbocation to which the nucleophile then adds. The multiple bond becomes a single bond, e.g. $CH2=CH2 + HBr -> CH3–CH2Br$."
+  },
+  "related": [
+   "markovnikov-rule",
+   "electrophilic-substitution",
+   "saturated-compound"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O03"
+  ],
+  "count": 1
+ },
+ {
+  "id": "electrophilic-substitution",
+  "en": "electrophilic aromatic substitution",
+  "de": "elektrophile (aromatische) Substitution",
+  "def": {
+   "de": "Typische Reaktion der Aromaten: Ein Elektrophil ersetzt ein H-Atom am Ring, wobei das aromatische System erhalten bleibt. Beispiele sind Nitrierung, Halogenierung mit $FeBr3$ als Katalysator und Sulfonierung.",
+   "en": "The typical reaction of aromatic compounds: an electrophile replaces an H atom on the ring while the aromatic system is preserved. Examples are nitration, halogenation with $FeBr3$ as catalyst, and sulfonation."
+  },
+  "related": [
+   "aromaticity",
+   "nitration",
+   "electrophilic-addition"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O04"
+  ],
+  "count": 1
+ },
+ {
+  "id": "endocardium",
+  "en": "endocardium",
+  "de": "Endokard (Herzinnenhaut)",
+  "def": {
+   "de": "Innerste Schicht der Herzwand: ein glattes Endothel auf dünnem Bindegewebe, das die Herzhöhlen auskleidet. Die Herzklappen sind Falten des Endokards.",
+   "en": "The innermost layer of the heart wall: a smooth endothelium on thin connective tissue lining the heart chambers. The heart valves are folds of the endocardium."
+  },
+  "related": [
+   "myocardium",
+   "heart-valve",
+   "pericardium"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B06"
+  ],
+  "count": 2
+ },
+ {
+  "id": "endocrine-gland",
+  "en": "endocrine gland",
+  "de": "endokrine Drüse (Hormondrüse)",
+  "def": {
+   "de": "Drüse ohne Ausführungsgang, die ihre Produkte – Hormone – direkt ins Blut abgibt. Beispiele sind Hypophyse, Schilddrüse, Nebennieren und die Langerhans-Inseln der Bauchspeicheldrüse.",
+   "en": "A ductless gland that releases its products – hormones – directly into the blood. Examples are the pituitary, thyroid, adrenal glands and the islets of Langerhans of the pancreas."
+  },
+  "related": [
+   "gland",
+   "hormone",
+   "endocrine-system"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B13"
+  ],
+  "count": 2
+ },
+ {
+  "id": "endocrine-system",
+  "en": "endocrine system",
+  "de": "Hormonsystem (endokrines System)",
+  "def": {
+   "de": "Gesamtheit der endokrinen Drüsen und hormonbildenden Zellen. Zusammen mit dem Nervensystem steuert es die Körperfunktionen, wirkt aber langsamer und länger anhaltend; übergeordnet sind Hypothalamus und Hypophyse.",
+   "en": "All the endocrine glands and hormone-producing cells. Together with the nervous system it controls body functions, but acts more slowly and for longer; the hypothalamus and pituitary are at the top of the hierarchy."
+  },
+  "related": [
+   "endocrine-gland",
+   "hormone",
+   "hypothalamus",
+   "pituitary-gland"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B13"
+  ],
+  "count": 1
+ },
+ {
+  "id": "endocytosis",
+  "en": "endocytosis",
+  "de": "Endozytose",
+  "def": {
+   "de": "Aufnahme von Stoffen in die Zelle, indem sich die Plasmamembran einstülpt und als Vesikel abschnürt. Formen sind Phagozytose (feste Partikel), Pinozytose (Flüssigkeit) und rezeptorvermittelte Endozytose; das Gegenstück ist die Exozytose.",
+   "en": "The uptake of substances into the cell by infolding of the plasma membrane, which pinches off as a vesicle. Forms are phagocytosis (solid particles), pinocytosis (fluid) and receptor-mediated endocytosis; the opposite process is exocytosis."
+  },
+  "related": [
+   "phagocytosis",
+   "vesicle",
+   "plasma-membrane",
+   "secretion"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B20"
+  ],
+  "count": 1
+ },
+ {
+  "id": "endoplasmic-reticulum",
+  "en": "endoplasmic reticulum (ER)",
+  "de": "endoplasmatisches Retikulum (ER)",
+  "def": {
+   "de": "Netz aus membranumhüllten Kanälen und Zisternen, das mit der Kernhülle verbunden ist. Das raue ER trägt Ribosomen und bildet Proteine für Sekretion und Membranen; das glatte ER bildet Lipide, entgiftet und speichert $Ca^2+$.",
+   "en": "A network of membrane-bound channels and cisternae continuous with the nuclear envelope. Rough ER carries ribosomes and makes proteins for secretion and membranes; smooth ER makes lipids, detoxifies and stores $Ca^2+$."
+  },
+  "related": [
+   "rough-er",
+   "smooth-er",
+   "golgi-apparatus"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B15",
+   "B20"
+  ],
+  "count": 4
+ },
+ {
+  "id": "endosymbiotic-theory",
+  "en": "endosymbiotic theory",
+  "de": "Endosymbiontentheorie",
+  "def": {
+   "de": "Theorie, nach der Mitochondrien und Chloroplasten von freilebenden Prokaryoten abstammen, die von einer Vorläuferzelle aufgenommen wurden. Belege: Doppelmembran, eigene ringförmige DNA, 70S-Ribosomen und Vermehrung durch Teilung.",
+   "en": "The theory that mitochondria and chloroplasts descend from free-living prokaryotes engulfed by an ancestral cell. Evidence: a double membrane, their own circular DNA, 70S ribosomes and reproduction by division."
+  },
+  "related": [
+   "mitochondrion",
+   "chloroplast",
+   "prokaryote"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B15"
+  ],
+  "count": 1
+ },
+ {
+  "id": "enzyme",
+  "en": "enzyme",
+  "de": "Enzym",
+  "def": {
+   "de": "Biokatalysator, meist ein Protein, der eine bestimmte Reaktion im Stoffwechsel beschleunigt. Das Substrat bindet im aktiven Zentrum; Temperatur, pH-Wert und Hemmstoffe beeinflussen die Aktivität. Enzymnamen enden meist auf „-ase“.",
+   "en": "A biocatalyst, usually a protein, that speeds up a specific metabolic reaction. The substrate binds at the active site; temperature, pH and inhibitors affect activity. Enzyme names usually end in '-ase'."
+  },
+  "related": [
+   "catalyst",
+   "enzyme-specificity",
+   "ribozyme",
+   "protein"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B17"
+  ],
+  "count": 2
+ },
+ {
+  "id": "enzyme-specificity",
+  "en": "enzyme specificity",
+  "de": "Enzymspezifität (Substrat- und Wirkungsspezifität)",
+  "def": {
+   "de": "Substratspezifität: Ein Enzym setzt nur ein bestimmtes Substrat (oder eine Gruppe ähnlicher Substrate) um, weil nur dieses ins aktive Zentrum passt (Schlüssel-Schloss- bzw. Induced-fit-Modell). Wirkungsspezifität: Es katalysiert nur eine bestimmte Art von Reaktion.",
+   "en": "Substrate specificity: an enzyme acts on only one substrate (or a group of similar substrates) because only that fits its active site (lock-and-key or induced-fit model). Reaction specificity: it catalyses only one particular type of reaction."
+  },
+  "related": [
+   "enzyme"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B17"
+  ],
+  "count": 1
+ },
+ {
+  "id": "epidermis",
+  "en": "epidermis",
+  "de": "Oberhaut (Epidermis)",
+  "def": {
+   "de": "Äußerste Hautschicht aus mehrschichtigem, verhornendem Plattenepithel ohne Blutgefäße. Sie erneuert sich ständig aus der Basalschicht und schützt vor Wasserverlust, Erregern und UV-Strahlung.",
+   "en": "The outermost layer of the skin, made of stratified keratinised squamous epithelium without blood vessels. It is constantly renewed from its basal layer and protects against water loss, pathogens and UV radiation."
+  },
+  "related": [
+   "dermis",
+   "stratified-epithelium"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B10"
+  ],
+  "count": 1
+ },
+ {
+  "id": "epithelial-tissue",
+  "en": "epithelial tissue",
+  "de": "Epithelgewebe",
+  "def": {
+   "de": "Gewebe aus dicht aneinanderliegenden Zellen mit wenig Interzellularsubstanz, das äußere und innere Oberflächen bedeckt und Drüsen bildet. Es sitzt auf einer Basalmembran und enthält keine Blutgefäße. Funktionen: Schutz, Resorption, Sekretion.",
+   "en": "Tissue of tightly packed cells with little intercellular material that covers external and internal surfaces and forms glands. It rests on a basement membrane and has no blood vessels. Functions: protection, absorption, secretion."
+  },
+  "related": [
+   "basement-membrane",
+   "simple-epithelium",
+   "stratified-epithelium",
+   "gland"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 5
+ },
+ {
+  "id": "equilibrium-constant",
+  "en": "equilibrium constant (Kc), law of mass action",
+  "de": "Gleichgewichtskonstante (Kc), Massenwirkungsgesetz",
+  "def": {
+   "de": "Nach dem Massenwirkungsgesetz ist im Gleichgewicht das Produkt der Konzentrationen der Produkte geteilt durch das der Edukte – jeweils hoch ihren stöchiometrischen Koeffizienten – konstant. Kc hängt nur von der Temperatur ab; reine Feststoffe und Flüssigkeiten erscheinen im Ausdruck nicht.",
+   "en": "According to the law of mass action, at equilibrium the product of the product concentrations divided by that of the reactant concentrations – each raised to its stoichiometric coefficient – is constant. Kc depends only on temperature; pure solids and liquids do not appear in the expression."
+  },
+  "formula": "$aA + bB <=> cC + dD$:  $K_{c} = [C]^{c}·[D]^{d} / ([A]^{a}·[B]^{b})$",
+  "related": [
+   "chemical-equilibrium",
+   "le-chatelier-principle"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C08"
+  ],
+  "count": 1
+ },
+ {
+  "id": "erythrocyte",
+  "en": "erythrocyte (red blood cell)",
+  "de": "Erythrozyt (rotes Blutkörperchen)",
+  "def": {
+   "de": "Bikonkave, beim Menschen kernlose Blutzelle, die mit Hämoglobin gefüllt ist und Sauerstoff transportiert. Erythrozyten entstehen im roten Knochenmark, leben etwa 120 Tage und werden in Milz und Leber abgebaut.",
+   "en": "A biconcave blood cell, without a nucleus in humans, that is filled with haemoglobin and carries oxygen. Erythrocytes are formed in the red bone marrow, live about 120 days and are broken down in the spleen and liver."
+  },
+  "related": [
+   "hemoglobin",
+   "blood-cells",
+   "red-bone-marrow"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B05"
+  ],
+  "count": 3
+ },
+ {
+  "id": "esterification",
+  "en": "esterification",
+  "de": "Veresterung",
+  "def": {
+   "de": "Umkehrbare Reaktion einer Carbonsäure mit einem Alkohol zu Ester und Wasser, katalysiert durch Säure (z. B. konz. $H2SO4$). Die Rückreaktion ist die Esterhydrolyse.",
+   "en": "The reversible reaction of a carboxylic acid with an alcohol to form an ester and water, catalysed by acid (e.g. conc. $H2SO4$). The reverse reaction is ester hydrolysis."
+  },
+  "formula": "$CH3COOH + C2H5OH <=> CH3COOC2H5 + H2O$",
+  "related": [
+   "hydrolysis",
+   "chemical-equilibrium"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O08"
+  ],
+  "count": 2
+ },
+ {
+  "id": "eukaryote",
+  "en": "eukaryote",
+  "de": "Eukaryot",
+  "def": {
+   "de": "Lebewesen, dessen Zellen einen echten, von einer Doppelmembran umhüllten Zellkern und membranumhüllte Organellen (z. B. Mitochondrien, ER, Golgi-Apparat) besitzen. Dazu gehören Tiere, Pflanzen, Pilze und Protisten; ihre Ribosomen sind 80S-Ribosomen.",
+   "en": "An organism whose cells have a true nucleus enclosed by a double membrane and membrane-bound organelles (e.g. mitochondria, ER, Golgi apparatus). Animals, plants, fungi and protists are eukaryotes; their ribosomes are 80S."
+  },
+  "related": [
+   "prokaryote",
+   "nucleus",
+   "mitochondrion"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B15"
+  ],
+  "count": 3
+ },
+ {
+  "id": "excitability",
+  "en": "excitability",
+  "de": "Erregbarkeit",
+  "def": {
+   "de": "Fähigkeit einer Zelle, auf einen Reiz mit einer elektrischen Antwort (Aktionspotenzial) zu reagieren. Besonders ausgeprägt ist sie bei Nerven- und Muskelzellen.",
+   "en": "The ability of a cell to respond to a stimulus with an electrical response (action potential). It is particularly marked in nerve and muscle cells."
+  },
+  "related": [
+   "conductivity",
+   "neuron",
+   "contractility"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 2
+ },
+ {
+  "id": "excretion",
+  "en": "excretion",
+  "de": "Ausscheidung (Exkretion)",
+  "def": {
+   "de": "Entfernung von Stoffwechselendprodukten und überschüssigen Stoffen aus dem Körper. Ausscheidungsorgane sind v. a. die Nieren (Harnstoff, Wasser, Salze), die Lunge ($CO2$, Wasser) und die Haut (Schweiß).",
+   "en": "The removal of metabolic waste products and excess substances from the body. The excretory organs are mainly the kidneys (urea, water, salts), the lungs ($CO2$, water) and the skin (sweat)."
+  },
+  "related": [
+   "nephron",
+   "lung",
+   "urethra"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B09"
+  ],
+  "count": 1
+ },
+ {
+  "id": "extracellular-matrix",
+  "en": "extracellular matrix",
+  "de": "extrazelluläre Matrix",
+  "def": {
+   "de": "Alles, was zwischen den Zellen eines Gewebes liegt: Fasern (z. B. Kollagen, elastische Fasern) und Grundsubstanz. Ihre Beschaffenheit bestimmt die Eigenschaften des Bindegewebes – flüssig beim Blut (Plasma), fest und mineralisiert beim Knochen.",
+   "en": "Everything that lies between the cells of a tissue: fibres (e.g. collagen, elastic fibres) and ground substance. Its nature determines the properties of a connective tissue – fluid in blood (plasma), solid and mineralised in bone."
+  },
+  "related": [
+   "connective-tissue",
+   "collagen",
+   "blood-plasma"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 1
+ },
+ {
+  "id": "f1-generation",
+  "en": "F1 generation (first filial generation)",
+  "de": "F1-Generation (erste Tochtergeneration)",
+  "def": {
+   "de": "Nachkommen der Kreuzung zweier Elternorganismen (P-Generation). Kreuzt man zwei reinerbige Eltern, die sich in einem Merkmal unterscheiden, sind alle F1-Nachkommen gleich (Uniformitätsregel).",
+   "en": "The offspring of a cross between two parents (P generation). When two homozygous parents differing in one trait are crossed, all F1 offspring are alike (law of uniformity)."
+  },
+  "related": [
+   "f2-generation",
+   "monohybrid-cross"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B24"
+  ],
+  "count": 1
+ },
+ {
+  "id": "f2-generation",
+  "en": "F2 generation (second filial generation)",
+  "de": "F2-Generation (zweite Tochtergeneration)",
+  "def": {
+   "de": "Nachkommen aus der Kreuzung von F1-Individuen untereinander. Im monohybriden Erbgang mit vollständiger Dominanz spalten sie im Phänotyp 3 : 1 und im Genotyp 1 : 2 : 1 auf; im dihybriden Erbgang 9 : 3 : 3 : 1.",
+   "en": "The offspring of crossing F1 individuals with each other. In a monohybrid cross with complete dominance they segregate 3 : 1 in phenotype and 1 : 2 : 1 in genotype; in a dihybrid cross 9 : 3 : 3 : 1."
+  },
+  "related": [
+   "f1-generation",
+   "law-of-segregation",
+   "dihybrid-cross"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B24"
+  ],
+  "count": 1
+ },
+ {
+  "id": "facilitated-diffusion",
+  "en": "facilitated diffusion",
+  "de": "erleichterte Diffusion",
+  "def": {
+   "de": "Passiver Transport durch die Membran mithilfe von Kanal- oder Carrierproteinen, immer entlang des Konzentrationsgefälles und ohne ATP-Verbrauch. So gelangen z. B. Glucose und viele Ionen in die Zelle.",
+   "en": "Passive transport across the membrane with the help of channel or carrier proteins, always down the concentration gradient and without using ATP. Glucose and many ions enter cells this way, for example."
+  },
+  "related": [
+   "active-transport",
+   "concentration-gradient",
+   "plasma-membrane"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B20"
+  ],
+  "count": 1
+ },
+ {
+  "id": "fehling-test",
+  "en": "Fehling's (Benedict's) test",
+  "de": "Fehling-Probe (Benedict-Probe)",
+  "def": {
+   "de": "Nachweis reduzierender Stoffe wie Aldehyde und reduzierender Zucker (z. B. Glucose). Beim Erwärmen mit der blauen, alkalischen $Cu^2+$-Lösung entsteht ein ziegelroter Niederschlag von $Cu2O$; der Aldehyd wird dabei zur Carbonsäure oxidiert.",
+   "en": "A test for reducing substances such as aldehydes and reducing sugars (e.g. glucose). On warming with the blue alkaline $Cu^2+$ solution, a brick-red precipitate of $Cu2O$ forms; the aldehyde is oxidised to a carboxylic acid."
+  },
+  "related": [
+   "tollens-test",
+   "aldehyde",
+   "glucose"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O07",
+   "O09"
+  ],
+  "count": 2
+ },
+ {
+  "id": "femur",
+  "en": "femur",
+  "de": "Oberschenkelknochen (Femur)",
+  "def": {
+   "de": "Längster und kräftigster Knochen des Körpers. Er bildet oben mit dem Becken das Hüftgelenk und unten mit dem Schienbein das Kniegelenk.",
+   "en": "The longest and strongest bone of the body. Above, it forms the hip joint with the pelvis; below, it forms the knee joint with the tibia."
+  },
+  "related": [
+   "humerus",
+   "skeleton"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B03"
+  ],
+  "count": 1
+ },
+ {
+  "id": "fibrinogen",
+  "en": "fibrinogen",
+  "de": "Fibrinogen",
+  "def": {
+   "de": "Lösliches Plasmaprotein, das in der Leber gebildet wird. Bei der Blutgerinnung wandelt das Enzym Thrombin es in unlösliches Fibrin um, dessen Fäden das Blutgerinnsel bilden.",
+   "en": "A soluble plasma protein made in the liver. During clotting the enzyme thrombin converts it into insoluble fibrin, whose threads form the blood clot."
+  },
+  "related": [
+   "blood-plasma",
+   "serum",
+   "platelet",
+   "liver"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B05"
+  ],
+  "count": 1
+ },
+ {
+  "id": "fructose",
+  "en": "fructose",
+  "de": "Fructose (Fruchtzucker)",
+  "def": {
+   "de": "Ketohexose $C6H12O6$, also ein Isomer der Glucose, mit der Ketogruppe am C-2. Im Ring bildet sie meist einen Fünfring (Furanose); zusammen mit Glucose baut sie das Disaccharid Saccharose auf.",
+   "en": "A ketohexose $C6H12O6$, i.e. an isomer of glucose, with its keto group on C-2. In ring form it is usually a five-membered ring (furanose); together with glucose it forms the disaccharide sucrose."
+  },
+  "formula": "$C6H12O6$",
+  "related": [
+   "glucose",
+   "monosaccharide",
+   "isomer"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O09"
+  ],
+  "count": 1
+ },
+ {
+  "id": "gamete",
+  "en": "gamete",
+  "de": "Gamete (Keimzelle)",
+  "def": {
+   "de": "Haploide Geschlechtszelle – Eizelle oder Spermium –, die durch Meiose entsteht. Bei der Befruchtung verschmelzen zwei Gameten zur diploiden Zygote; jede Gamete trägt von jedem Gen nur ein Allel.",
+   "en": "A haploid sex cell – egg or sperm – produced by meiosis. At fertilisation two gametes fuse to form a diploid zygote; each gamete carries only one allele of every gene."
+  },
+  "related": [
+   "haploid",
+   "meiosis",
+   "law-of-segregation"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B24"
+  ],
+  "count": 1
+ },
+ {
+  "id": "gas-exchange",
+  "en": "gas exchange",
+  "de": "Gasaustausch",
+  "def": {
+   "de": "Übertritt von $O2$ und $CO2$ zwischen Luft und Blut durch Diffusion entlang des Konzentrations- bzw. Partialdruckgefälles. Er findet in den Alveolen der Lunge statt (äußere Atmung) und zwischen Blut und Gewebe (innere Atmung).",
+   "en": "The movement of $O2$ and $CO2$ between air and blood by diffusion down their concentration (partial pressure) gradients. It occurs in the alveoli of the lungs (external respiration) and between blood and tissues (internal respiration)."
+  },
+  "related": [
+   "lung",
+   "concentration-gradient",
+   "hemoglobin"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B07"
+  ],
+  "count": 1
+ },
+ {
+  "id": "gene",
+  "en": "gene",
+  "de": "Gen",
+  "def": {
+   "de": "Abschnitt der DNA, der die Information für ein Protein oder eine funktionelle RNA enthält und damit ein Merkmal mitbestimmt. Jedes Gen hat einen festen Ort (Genlocus) auf einem bestimmten Chromosom.",
+   "en": "A section of DNA that contains the information for a protein or a functional RNA and thus helps determine a trait. Each gene has a fixed position (locus) on a particular chromosome."
+  },
+  "related": [
+   "allele",
+   "dna",
+   "genotype"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B24"
+  ],
+  "count": 2
+ },
+ {
+  "id": "genotype",
+  "en": "genotype",
+  "de": "Genotyp",
+  "def": {
+   "de": "Gesamtheit der Erbanlagen eines Lebewesens bzw. die Allelkombination für ein bestimmtes Merkmal, z. B. AA, Aa oder aa. Der Genotyp bestimmt zusammen mit der Umwelt den Phänotyp.",
+   "en": "The genetic make-up of an organism, or its combination of alleles for a particular trait, e.g. AA, Aa or aa. Together with the environment, the genotype determines the phenotype."
+  },
+  "related": [
+   "phenotype",
+   "allele"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B24"
+  ],
+  "count": 1
+ },
+ {
+  "id": "gland",
+  "en": "gland",
+  "de": "Drüse",
+  "def": {
+   "de": "Aus Epithelgewebe entstandenes Organ oder Zellverband, der Sekrete bildet und abgibt. Exokrine Drüsen geben ihr Sekret über Ausführungsgänge an Oberflächen ab (z. B. Speicheldrüsen), endokrine Drüsen geben Hormone direkt ins Blut ab.",
+   "en": "An organ or group of cells derived from epithelium that produces and releases secretions. Exocrine glands release their secretion through ducts onto surfaces (e.g. salivary glands); endocrine glands release hormones directly into the blood."
+  },
+  "related": [
+   "endocrine-gland",
+   "secretion",
+   "epithelial-tissue"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 2
+ },
+ {
+  "id": "glucagon",
+  "en": "glucagon",
+  "de": "Glukagon",
+  "def": {
+   "de": "Peptidhormon der Alpha-Zellen der Langerhans-Inseln und Gegenspieler des Insulins. Es erhöht den Blutzucker, indem es in der Leber den Glykogenabbau und die Neubildung von Glucose anregt.",
+   "en": "A peptide hormone of the alpha cells of the islets of Langerhans and the antagonist of insulin. It raises blood glucose by stimulating glycogen breakdown and the formation of new glucose in the liver."
+  },
+  "related": [
+   "insulin",
+   "islets-of-langerhans",
+   "liver"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B13"
+  ],
+  "count": 1
+ },
+ {
+  "id": "glucose",
+  "en": "glucose",
+  "de": "Glucose (Traubenzucker)",
+  "def": {
+   "de": "Aldohexose $C6H12O6$ und wichtigster Energielieferant der Zellen (Blutzucker). In Lösung liegt sie überwiegend als sechsgliedriger Ring (Pyranose) in der α- und β-Form vor; als reduzierender Zucker gibt sie eine positive Fehling-Probe.",
+   "en": "The aldohexose $C6H12O6$ and the cells' main energy source (blood sugar). In solution it exists mainly as a six-membered ring (pyranose) in α and β forms; as a reducing sugar it gives a positive Fehling's test."
+  },
+  "formula": "$C6H12O6$",
+  "related": [
+   "fructose",
+   "anomer",
+   "haworth-projection",
+   "monosaccharide"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O09"
+  ],
+  "count": 1
+ },
+ {
+  "id": "glycocalyx",
+  "en": "glycocalyx",
+  "de": "Glykokalyx",
+  "def": {
+   "de": "Kohlenhydratschicht auf der Außenseite der Plasmamembran, gebildet von den Zuckerketten der Glykoproteine und Glykolipide. Sie dient der Zellerkennung (z. B. Blutgruppenmerkmale), der Zellhaftung und dem Schutz.",
+   "en": "A carbohydrate coat on the outer surface of the plasma membrane, formed by the sugar chains of glycoproteins and glycolipids. It serves cell recognition (e.g. blood-group antigens), cell adhesion and protection."
+  },
+  "related": [
+   "plasma-membrane",
+   "abo-blood-group"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B15"
+  ],
+  "count": 1
+ },
+ {
+  "id": "glycolysis",
+  "en": "glycolysis",
+  "de": "Glykolyse",
+  "def": {
+   "de": "Erster Abschnitt des Glucoseabbaus im Zytosol: Ein Glucosemolekül wird in zwei Moleküle Pyruvat gespalten. Netto entstehen 2 ATP und 2 NADH; Sauerstoff wird dafür nicht benötigt.",
+   "en": "The first stage of glucose breakdown, in the cytosol: one glucose molecule is split into two molecules of pyruvate. The net yield is 2 ATP and 2 NADH; no oxygen is required."
+  },
+  "related": [
+   "krebs-cycle",
+   "cytosol",
+   "glucose",
+   "acetyl-coa"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B21"
+  ],
+  "count": 3
+ },
+ {
+  "id": "golgi-apparatus",
+  "en": "Golgi apparatus",
+  "de": "Golgi-Apparat",
+  "def": {
+   "de": "Stapel flacher Membransäckchen (Dictyosomen), der Proteine und Lipide aus dem ER verändert (z. B. Glykosylierung), sortiert und in Vesikel verpackt. Von ihm gehen Sekretvesikel und Lysosomen aus.",
+   "en": "A stack of flattened membrane sacs (dictyosomes) that modifies proteins and lipids from the ER (e.g. glycosylation), sorts them and packages them into vesicles. Secretory vesicles and lysosomes bud off from it."
+  },
+  "related": [
+   "rough-er",
+   "vesicle",
+   "lysosome",
+   "secretion"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B15",
+   "B20"
+  ],
+  "count": 6
+ },
+ {
+  "id": "hemoglobin",
+  "en": "haemoglobin",
+  "de": "Hämoglobin",
+  "def": {
+   "de": "Roter Blutfarbstoff in den Erythrozyten: ein Protein aus vier Untereinheiten, jede mit einer Häm-Gruppe, deren $Fe^2+$-Ion ein $O2$-Molekül reversibel bindet. Ein Hämoglobin transportiert also bis zu vier $O2$-Moleküle; außerdem bindet es einen Teil des $CO2$.",
+   "en": "The red pigment of erythrocytes: a protein of four subunits, each with a haem group whose $Fe^2+$ ion reversibly binds one $O2$ molecule. One haemoglobin therefore carries up to four $O2$ molecules; it also binds part of the $CO2$."
+  },
+  "related": [
+   "erythrocyte",
+   "myoglobin",
+   "protein-structure"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B05"
+  ],
+  "count": 2
+ },
+ {
+  "id": "haploid",
+  "en": "haploid (n)",
+  "de": "haploid (n)",
+  "def": {
+   "de": "Mit nur einem einfachen Chromosomensatz ausgestattet. Die menschlichen Keimzellen (Gameten) sind haploid (n = 23); bei der Befruchtung entsteht wieder eine diploide Zygote.",
+   "en": "Having only a single set of chromosomes. Human sex cells (gametes) are haploid (n = 23); fertilisation restores a diploid zygote."
+  },
+  "related": [
+   "diploid",
+   "gamete",
+   "meiosis"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B23"
+  ],
+  "count": 1
+ },
+ {
+  "id": "haworth-projection",
+  "en": "Haworth projection",
+  "de": "Haworth-Projektion",
+  "def": {
+   "de": "Darstellung ringförmiger Zucker als flaches Fünf- oder Sechseck, das man schräg von der Seite sieht; der Ringsauerstoff steht meist hinten rechts. Substituenten werden ober- oder unterhalb der Ringebene gezeichnet; bei D-Zuckern steht die $CH2OH$-Gruppe oben.",
+   "en": "A way of drawing ring-form sugars as a flat five- or six-membered ring seen obliquely from the side, usually with the ring oxygen at the back right. Substituents are drawn above or below the ring plane; in D-sugars the $CH2OH$ group points up."
+  },
+  "related": [
+   "anomer",
+   "glucose",
+   "deoxyribose"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O09"
+  ],
+  "count": 1
+ },
+ {
+  "id": "heart-valve",
+  "en": "heart valves",
+  "de": "Herzklappen",
+  "def": {
+   "de": "Ventile, die das Blut im Herzen nur in eine Richtung fließen lassen. Zwischen Vorhöfen und Kammern liegen die Segelklappen (rechts Trikuspidal-, links Mitralklappe), am Ausgang der Kammern die Taschenklappen (Pulmonal- und Aortenklappe).",
+   "en": "Valves that let blood flow through the heart in one direction only. Between atria and ventricles lie the atrioventricular valves (tricuspid on the right, mitral on the left); at the ventricular exits lie the semilunar valves (pulmonary and aortic)."
+  },
+  "related": [
+   "atrium",
+   "ventricle",
+   "endocardium"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B06"
+  ],
+  "count": 1
+ },
+ {
+  "id": "hepatocyte",
+  "en": "hepatocyte",
+  "de": "Hepatozyt (Leberzelle)",
+  "def": {
+   "de": "Hauptzelltyp der Leber. Hepatozyten bilden Galle und Plasmaproteine (z. B. Albumin, Fibrinogen), speichern Glykogen, bauen Giftstoffe ab und synthetisieren Harnstoff.",
+   "en": "The main cell type of the liver. Hepatocytes produce bile and plasma proteins (e.g. albumin, fibrinogen), store glycogen, detoxify substances and synthesise urea."
+  },
+  "related": [
+   "liver",
+   "bile",
+   "fibrinogen"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B05"
+  ],
+  "count": 1
+ },
+ {
+  "id": "heterozygous",
+  "en": "heterozygous",
+  "de": "heterozygot (mischerbig)",
+  "def": {
+   "de": "Ein Organismus ist für ein Gen heterozygot, wenn er zwei verschiedene Allele trägt (Aa). Er bildet zwei Sorten von Gameten im Verhältnis 1 : 1.",
+   "en": "An organism is heterozygous for a gene if it carries two different alleles (Aa). It produces two types of gametes in a 1 : 1 ratio."
+  },
+  "related": [
+   "homozygous",
+   "allele",
+   "law-of-segregation"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B21",
+   "B24"
+  ],
+  "count": 3
+ },
+ {
+  "id": "homeostasis",
+  "en": "homeostasis",
+  "de": "Homöostase",
+  "def": {
+   "de": "Fähigkeit des Körpers, sein inneres Milieu (z. B. Temperatur, pH-Wert, Blutzucker, Wasserhaushalt) trotz äußerer Veränderungen konstant zu halten. Sie wird vor allem durch negative Rückkopplung über Nerven- und Hormonsystem gesteuert.",
+   "en": "The body's ability to keep its internal environment (e.g. temperature, pH, blood glucose, water balance) stable despite external changes. It is maintained mainly by negative feedback through the nervous and endocrine systems."
+  },
+  "related": [
+   "dynamic-equilibrium",
+   "hormone"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B01"
+  ],
+  "count": 1
+ },
+ {
+  "id": "homozygous",
+  "en": "homozygous",
+  "de": "homozygot (reinerbig)",
+  "def": {
+   "de": "Ein Organismus ist für ein Gen homozygot, wenn er zwei gleiche Allele trägt (AA oder aa). Homozygote bilden nur eine Sorte von Gameten.",
+   "en": "An organism is homozygous for a gene if it carries two identical alleles (AA or aa). Homozygotes produce only one type of gamete."
+  },
+  "related": [
+   "heterozygous",
+   "allele"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B24"
+  ],
+  "count": 2
+ },
+ {
+  "id": "hormone",
+  "en": "hormone",
+  "de": "Hormon",
+  "def": {
+   "de": "Botenstoff, der von endokrinen Drüsen oder Zellen ins Blut abgegeben wird und an entfernten Zielzellen mit passenden Rezeptoren wirkt. Hormone steuern z. B. Stoffwechsel, Wachstum, Fortpflanzung und Blutzucker.",
+   "en": "A chemical messenger released by endocrine glands or cells into the blood that acts on distant target cells with matching receptors. Hormones control, for example, metabolism, growth, reproduction and blood glucose."
+  },
+  "related": [
+   "endocrine-gland",
+   "endocrine-system",
+   "insulin"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B13"
+  ],
+  "count": 1
+ },
+ {
+  "id": "humerus",
+  "en": "humerus",
+  "de": "Oberarmknochen (Humerus)",
+  "def": {
+   "de": "Langer Röhrenknochen des Oberarms. Oben bildet er mit dem Schulterblatt das Schultergelenk, unten mit Elle und Speiche das Ellenbogengelenk.",
+   "en": "The long bone of the upper arm. Above, it forms the shoulder joint with the scapula; below, it forms the elbow joint with the ulna and radius."
+  },
+  "related": [
+   "scapula",
+   "pectoral-girdle",
+   "femur"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B03"
+  ],
+  "count": 1
+ },
+ {
+  "id": "hybridization",
+  "en": "hybridisation",
+  "de": "Hybridisierung",
+  "def": {
+   "de": "Modellvorstellung, nach der sich Atomorbitale vor der Bindung zu gleichwertigen Hybridorbitalen mischen. Beim Kohlenstoff: $sp^{3}$ (tetraedrisch, 109,5°, z. B. Methan), $sp^{2}$ (trigonal-planar, 120°, Doppelbindung) und $sp$ (linear, 180°, Dreifachbindung).",
+   "en": "A model in which atomic orbitals mix before bonding to form equivalent hybrid orbitals. For carbon: $sp^{3}$ (tetrahedral, 109.5°, e.g. methane), $sp^{2}$ (trigonal planar, 120°, double bond) and $sp$ (linear, 180°, triple bond)."
+  },
+  "related": [
+   "sigma-bond",
+   "triple-bond",
+   "covalent-bond"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C04"
+  ],
+  "count": 1
+ },
+ {
+  "id": "hydrogen-bond",
+  "en": "hydrogen bond",
+  "de": "Wasserstoffbrückenbindung",
+  "def": {
+   "de": "Anziehung zwischen einem H-Atom, das an ein stark elektronegatives Atom (F, O, N) gebunden ist, und einem freien Elektronenpaar eines solchen Atoms. Sie ist viel schwächer als eine kovalente Bindung, erklärt aber den hohen Siedepunkt des Wassers, die Basenpaarung der DNA und die Sekundärstruktur der Proteine.",
+   "en": "The attraction between an H atom bonded to a highly electronegative atom (F, O, N) and a lone pair on another such atom. It is much weaker than a covalent bond but explains water's high boiling point, DNA base pairing and protein secondary structure."
+  },
+  "related": [
+   "electronegativity",
+   "polarity",
+   "nitrogenous-base",
+   "protein-structure"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C05"
+  ],
+  "count": 1
+ },
+ {
+  "id": "hydrolysis",
+  "en": "hydrolysis",
+  "de": "Hydrolyse",
+  "def": {
+   "de": "Spaltung einer chemischen Bindung durch Reaktion mit Wasser. Beispiele: Polysaccharide zu Monosacchariden, Proteine zu Aminosäuren, Ester zu Säure und Alkohol; im Körper wird sie meist von Enzymen katalysiert.",
+   "en": "The cleavage of a chemical bond by reaction with water. Examples: polysaccharides to monosaccharides, proteins to amino acids, esters to acid and alcohol; in the body it is usually catalysed by enzymes."
+  },
+  "related": [
+   "esterification",
+   "salt-hydrolysis",
+   "polysaccharide",
+   "peptide-bond"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O09"
+  ],
+  "count": 1
+ },
+ {
+  "id": "hydroxyapatite",
+  "en": "hydroxyapatite",
+  "de": "Hydroxylapatit",
+  "def": {
+   "de": "Calciumphosphat-Mineral, das als Kristalle in die Knochen- und Zahnsubstanz eingelagert ist und ihnen die Härte gibt. Der Knochen ist damit der wichtigste Calcium- und Phosphatspeicher des Körpers.",
+   "en": "A calcium phosphate mineral deposited as crystals in bone and tooth matrix, giving them their hardness. Bone is therefore the body's main store of calcium and phosphate."
+  },
+  "formula": "$Ca10(PO4)6(OH)2$",
+  "related": [
+   "bone"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B03"
+  ],
+  "count": 1
+ },
+ {
+  "id": "hypertonic",
+  "en": "hypertonic solution",
+  "de": "hypertone Lösung",
+  "def": {
+   "de": "Lösung mit höherer Konzentration gelöster Teilchen (höherem osmotischem Druck) als das Zellinnere. Die Zelle verliert Wasser durch Osmose: Erythrozyten schrumpfen (Stechapfelform), Pflanzenzellen zeigen Plasmolyse.",
+   "en": "A solution with a higher concentration of dissolved particles (higher osmotic pressure) than the cell interior. The cell loses water by osmosis: red blood cells shrink (crenate), plant cells undergo plasmolysis."
+  },
+  "related": [
+   "osmosis",
+   "hypotonic",
+   "isotonic"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B20"
+  ],
+  "count": 3
+ },
+ {
+  "id": "hypothalamus",
+  "en": "hypothalamus",
+  "de": "Hypothalamus",
+  "def": {
+   "de": "Abschnitt des Zwischenhirns und oberstes Steuerzentrum des Hormonsystems. Er steuert über Releasing-Hormone die Hypophyse, bildet ADH und Oxytocin und regelt Körpertemperatur, Hunger, Durst und Schlaf-Wach-Rhythmus.",
+   "en": "A part of the diencephalon and the highest control centre of the endocrine system. It controls the pituitary via releasing hormones, produces ADH and oxytocin and regulates body temperature, hunger, thirst and the sleep–wake cycle."
+  },
+  "related": [
+   "pituitary-gland",
+   "endocrine-system",
+   "homeostasis"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B13"
+  ],
+  "count": 1
+ },
+ {
+  "id": "hypotonic",
+  "en": "hypotonic solution",
+  "de": "hypotone Lösung",
+  "def": {
+   "de": "Lösung mit geringerer Konzentration gelöster Teilchen als das Zellinnere. Wasser strömt durch Osmose in die Zelle: Erythrozyten schwellen an und können platzen (Hämolyse), Pflanzenzellen werden durch die Zellwand prall (Turgor).",
+   "en": "A solution with a lower concentration of dissolved particles than the cell interior. Water flows into the cell by osmosis: red blood cells swell and may burst (haemolysis), while plant cells become turgid against their cell wall."
+  },
+  "related": [
+   "osmosis",
+   "hypertonic",
+   "isotonic"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B20"
+  ],
+  "count": 3
+ },
+ {
+  "id": "independent-assortment",
+  "en": "independent assortment",
+  "de": "Unabhängigkeitsregel (3. Mendelsche Regel)",
+  "def": {
+   "de": "Allele verschiedener Gene werden unabhängig voneinander auf die Gameten verteilt, sodass neue Merkmalskombinationen entstehen. Das gilt nur für Gene auf verschiedenen Chromosomen (bzw. weit voneinander entfernte), nicht für gekoppelte Gene.",
+   "en": "Alleles of different genes are distributed to the gametes independently of each other, producing new combinations of traits. This holds only for genes on different chromosomes (or far apart), not for linked genes."
+  },
+  "related": [
+   "dihybrid-cross",
+   "law-of-segregation",
+   "meiosis"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B24"
+  ],
+  "count": 1
+ },
+ {
+  "id": "insulin",
+  "en": "insulin",
+  "de": "Insulin",
+  "def": {
+   "de": "Peptidhormon der Beta-Zellen der Langerhans-Inseln und einziges blutzuckersenkendes Hormon. Es fördert die Aufnahme von Glucose in Muskel- und Fettzellen sowie den Aufbau von Glykogen in Leber und Muskel.",
+   "en": "A peptide hormone of the beta cells of the islets of Langerhans and the only hormone that lowers blood glucose. It promotes glucose uptake into muscle and fat cells and the synthesis of glycogen in liver and muscle."
+  },
+  "related": [
+   "glucagon",
+   "islets-of-langerhans",
+   "glucose"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B13"
+  ],
+  "count": 2
+ },
+ {
+  "id": "interphase",
+  "en": "interphase",
+  "de": "Interphase",
+  "def": {
+   "de": "Längster Abschnitt des Zellzyklus zwischen zwei Teilungen, bestehend aus G1-Phase (Wachstum), S-Phase (DNA-Replikation) und G2-Phase (Vorbereitung auf die Mitose). Die Chromosomen liegen dabei entspiralisiert als Chromatin vor.",
+   "en": "The longest part of the cell cycle between two divisions, consisting of G1 (growth), S phase (DNA replication) and G2 (preparation for mitosis). The chromosomes are decondensed as chromatin during this time."
+  },
+  "related": [
+   "replication",
+   "mitosis",
+   "prophase"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B23"
+  ],
+  "count": 3
+ },
+ {
+  "id": "ion-product-of-water",
+  "en": "ion product of water (Kw)",
+  "de": "Ionenprodukt des Wassers (Kw)",
+  "def": {
+   "de": "Wasser dissoziiert in geringem Maß in $H3O^+$ und $OH^-$ (Autoprotolyse). Das Produkt ihrer Konzentrationen ist bei 25 °C konstant: $K_{w} = [H3O^+]·[OH^-] = 10^{-14}$ mol²/l²; daraus folgt pH + pOH = 14.",
+   "en": "Water dissociates slightly into $H3O^+$ and $OH^-$ (autoprotolysis). The product of their concentrations is constant at 25 °C: $K_{w} = [H3O^+]·[OH^-] = 10^{-14}$ mol²/l²; hence pH + pOH = 14."
+  },
+  "related": [
+   "ph",
+   "poh"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C13"
+  ],
+  "count": 1
+ },
+ {
+  "id": "islets-of-langerhans",
+  "en": "islets of Langerhans",
+  "de": "Langerhans-Inseln",
+  "def": {
+   "de": "Verstreute Zellgruppen im Pankreas, die den endokrinen Teil der Drüse bilden. Ihre Beta-Zellen bilden Insulin, ihre Alpha-Zellen Glukagon.",
+   "en": "Scattered clusters of cells in the pancreas that form the endocrine part of the gland. Their beta cells produce insulin, their alpha cells glucagon."
+  },
+  "related": [
+   "pancreas",
+   "insulin",
+   "glucagon"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B13"
+  ],
+  "count": 1
+ },
+ {
+  "id": "isomer",
+  "en": "isomers",
+  "de": "Isomere",
+  "def": {
+   "de": "Verbindungen mit gleicher Summenformel, aber unterschiedlicher Struktur und daher unterschiedlichen Eigenschaften. Man unterscheidet Konstitutions- (Struktur-)Isomere und Stereoisomere (z. B. cis-trans-Isomere, Anomere).",
+   "en": "Compounds with the same molecular formula but different structures and therefore different properties. There are constitutional (structural) isomers and stereoisomers (e.g. cis–trans isomers, anomers)."
+  },
+  "related": [
+   "structural-isomer",
+   "cis-trans-isomerism",
+   "anomer"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O02"
+  ],
+  "count": 1
+ },
+ {
+  "id": "isotonic",
+  "en": "isotonic solution",
+  "de": "isotone Lösung",
+  "def": {
+   "de": "Lösung mit derselben Konzentration gelöster Teilchen wie das Zellinnere, sodass netto kein Wasser ein- oder ausströmt. Für menschliche Zellen ist z. B. 0,9 %ige Kochsalzlösung („physiologische Kochsalzlösung“) isoton.",
+   "en": "A solution with the same concentration of dissolved particles as the cell interior, so there is no net flow of water. For human cells, for example, 0.9 % saline ('physiological saline') is isotonic."
+  },
+  "related": [
+   "osmosis",
+   "hypertonic",
+   "hypotonic"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B20"
+  ],
+  "count": 3
+ },
+ {
+  "id": "isotope",
+  "en": "isotope",
+  "de": "Isotop",
+  "def": {
+   "de": "Atome desselben Elements (gleiche Protonenzahl) mit unterschiedlicher Neutronenzahl und damit unterschiedlicher Massenzahl. Isotope verhalten sich chemisch nahezu gleich; Beispiele sind $^{1}H$, $^{2}H$, $^{3}H$ oder $^{35}Cl$ und $^{37}Cl$.",
+   "en": "Atoms of the same element (same number of protons) with different numbers of neutrons and therefore different mass numbers. Isotopes behave almost identically in chemistry; examples are $^{1}H$, $^{2}H$, $^{3}H$ or $^{35}Cl$ and $^{37}Cl$."
+  },
+  "related": [
+   "atomic-number",
+   "mass-number"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C01"
+  ],
+  "count": 1
+ },
+ {
+  "id": "iupac-nomenclature",
+  "en": "IUPAC nomenclature",
+  "de": "IUPAC-Nomenklatur",
+  "def": {
+   "de": "Internationale Regeln zur systematischen Benennung chemischer Verbindungen. Für organische Stoffe: längste Kette mit der wichtigsten funktionellen Gruppe wählen, so nummerieren, dass diese Gruppe die kleinste Nummer erhält, Substituenten alphabetisch mit Positionsnummern voranstellen und die Hauptgruppe als Endung angeben (-ol, -al, -on, -säure).",
+   "en": "International rules for the systematic naming of chemical compounds. For organic compounds: choose the longest chain containing the principal functional group, number it so that this group gets the lowest locant, list substituents alphabetically with locants as prefixes, and give the principal group as the suffix (-ol, -al, -one, -oic acid)."
+  },
+  "related": [
+   "isomer",
+   "primary-alcohol"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O05"
+  ],
+  "count": 1
+ },
+ {
+  "id": "ketone",
+  "en": "ketone",
+  "de": "Keton (Alkanon)",
+  "def": {
+   "de": "Organische Verbindung, deren Carbonylgruppe zwischen zwei C-Atomen liegt ($R–CO–R'$), z. B. Propanon (Aceton). Ketone werden von milden Oxidationsmitteln nicht angegriffen (negative Fehling- und Tollens-Probe) und zu sekundären Alkoholen reduziert.",
+   "en": "An organic compound whose carbonyl group lies between two carbon atoms ($R–CO–R'$), e.g. propanone (acetone). Ketones are not attacked by mild oxidising agents (negative Fehling's and Tollens' tests) and are reduced to secondary alcohols."
+  },
+  "formula": "$R–CO–R'$",
+  "related": [
+   "aldehyde",
+   "secondary-alcohol",
+   "reduction"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O07"
+  ],
+  "count": 1
+ },
+ {
+  "id": "krebs-cycle",
+  "en": "Krebs cycle (citric acid cycle)",
+  "de": "Citratzyklus (Krebs-Zyklus)",
+  "def": {
+   "de": "Kreisförmiger Stoffwechselweg in der Mitochondrienmatrix, in dem Acetyl-CoA mit Oxalacetat zu Citrat verbunden und schrittweise zu $CO2$ oxidiert wird. Pro Acetylrest entstehen 2 $CO2$, 3 NADH, 1 $FADH2$ und 1 GTP (ATP); die Reduktionsäquivalente gehen in die Atmungskette.",
+   "en": "A cyclic pathway in the mitochondrial matrix in which acetyl-CoA joins oxaloacetate to form citrate and is oxidised step by step to $CO2$. Each acetyl group yields 2 $CO2$, 3 NADH, 1 $FADH2$ and 1 GTP (ATP); the reduced coenzymes feed the respiratory chain."
+  },
+  "related": [
+   "acetyl-coa",
+   "respiratory-chain",
+   "mitochondrion"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B21"
+  ],
+  "count": 4
+ },
+ {
+  "id": "larynx",
+  "en": "larynx",
+  "de": "Kehlkopf (Larynx)",
+  "def": {
+   "de": "Knorpeliges Organ zwischen Rachen und Luftröhre. Er verschließt beim Schlucken mit dem Kehldeckel die Atemwege und enthält die Stimmbänder zur Stimmbildung.",
+   "en": "A cartilaginous organ between the pharynx and trachea. During swallowing it closes the airway with the epiglottis, and it contains the vocal cords for voice production."
+  },
+  "related": [
+   "pharynx",
+   "trachea"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B07"
+  ],
+  "count": 1
+ },
+ {
+  "id": "law-of-segregation",
+  "en": "law of segregation",
+  "de": "Spaltungsregel (2. Mendelsche Regel)",
+  "def": {
+   "de": "Die beiden Allele eines Gens trennen sich bei der Bildung der Gameten, sodass jede Gamete nur ein Allel erhält. Kreuzt man F1-Hybriden untereinander, spalten die Merkmale in der F2 daher in festen Zahlenverhältnissen auf (3 : 1 bzw. 1 : 2 : 1).",
+   "en": "The two alleles of a gene separate during gamete formation, so each gamete receives only one allele. When F1 hybrids are crossed with each other, the traits therefore segregate in fixed ratios in the F2 (3 : 1 or 1 : 2 : 1)."
+  },
+  "related": [
+   "independent-assortment",
+   "gamete",
+   "f2-generation"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B24"
+  ],
+  "count": 1
+ },
+ {
+  "id": "le-chatelier-principle",
+  "en": "Le Chatelier's principle",
+  "de": "Prinzip von Le Chatelier (Prinzip vom kleinsten Zwang)",
+  "def": {
+   "de": "Wird ein Gleichgewicht durch Änderung von Konzentration, Druck oder Temperatur gestört, verschiebt es sich so, dass die Störung teilweise ausgeglichen wird. Beispiel: Temperaturerhöhung begünstigt die endotherme Richtung; ein Katalysator verschiebt das Gleichgewicht nicht.",
+   "en": "If an equilibrium is disturbed by a change in concentration, pressure or temperature, it shifts so as to partly counteract the disturbance. Example: raising the temperature favours the endothermic direction; a catalyst does not shift the equilibrium."
+  },
+  "related": [
+   "chemical-equilibrium",
+   "equilibrium-constant",
+   "catalyst"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C08"
+  ],
+  "count": 1
+ },
+ {
+  "id": "leukocyte",
+  "en": "leukocyte (white blood cell)",
+  "de": "Leukozyt (weißes Blutkörperchen)",
+  "def": {
+   "de": "Kernhaltige Blutzelle der Immunabwehr. Zu den Leukozyten gehören Granulozyten, Lymphozyten und Monozyten; viele von ihnen können das Blut verlassen und im Gewebe Erreger bekämpfen.",
+   "en": "A nucleated blood cell of the immune defence. Leukocytes include granulocytes, lymphocytes and monocytes; many of them can leave the blood and fight pathogens in the tissues."
+  },
+  "related": [
+   "monocyte",
+   "phagocytosis",
+   "blood-cells"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B05"
+  ],
+  "count": 1
+ },
+ {
+  "id": "ligament",
+  "en": "ligament",
+  "de": "Band (Ligament)",
+  "def": {
+   "de": "Straffes Bindegewebe, das Knochen mit Knochen verbindet und Gelenke stabilisiert. Im Unterschied dazu verbinden Sehnen Muskeln mit Knochen.",
+   "en": "Dense connective tissue that connects bone to bone and stabilises joints. In contrast, tendons connect muscles to bones."
+  },
+  "related": [
+   "tendon",
+   "collagen"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 2
+ },
+ {
+  "id": "lipase",
+  "en": "lipase",
+  "de": "Lipase",
+  "def": {
+   "de": "Fett spaltendes Enzym, das Triglyceride in Fettsäuren und Glycerin bzw. Monoglyceride hydrolysiert. Die wichtigste Verdauungslipase stammt aus der Bauchspeicheldrüse; sie wirkt im Dünndarm, unterstützt durch die emulgierende Galle.",
+   "en": "A fat-digesting enzyme that hydrolyses triglycerides into fatty acids and glycerol or monoglycerides. The main digestive lipase comes from the pancreas and acts in the small intestine, aided by emulsifying bile."
+  },
+  "related": [
+   "bile",
+   "pancreas",
+   "enzyme",
+   "hydrolysis"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B08"
+  ],
+  "count": 2
+ },
+ {
+  "id": "litmus",
+  "en": "litmus",
+  "de": "Lackmus",
+  "def": {
+   "de": "Natürlicher Säure-Base-Indikator aus Flechten. Er färbt sich in sauren Lösungen rot und in basischen Lösungen blau; im Neutralbereich ist er violett.",
+   "en": "A natural acid–base indicator obtained from lichens. It turns red in acidic solutions and blue in basic solutions; around neutral it is violet."
+  },
+  "related": [
+   "ph",
+   "base"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C14"
+  ],
+  "count": 1
+ },
+ {
+  "id": "liver",
+  "en": "liver",
+  "de": "Leber",
+  "def": {
+   "de": "Größte Drüse und zentrales Stoffwechselorgan des Körpers. Sie bildet Galle und Plasmaproteine, speichert Glykogen, reguliert den Blutzucker, baut Giftstoffe und Medikamente ab und bildet Harnstoff.",
+   "en": "The largest gland and central metabolic organ of the body. It produces bile and plasma proteins, stores glycogen, regulates blood glucose, breaks down toxins and drugs and produces urea."
+  },
+  "related": [
+   "hepatocyte",
+   "bile",
+   "glucagon"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B08"
+  ],
+  "count": 1
+ },
+ {
+  "id": "loose-connective-tissue",
+  "en": "loose connective tissue",
+  "de": "lockeres Bindegewebe",
+  "def": {
+   "de": "Bindegewebe mit locker angeordneten Kollagen- und elastischen Fasern in reichlich Grundsubstanz. Es füllt Räume zwischen Organen, umhüllt Gefäße und Nerven und liegt z. B. unter Epithelien.",
+   "en": "Connective tissue with loosely arranged collagen and elastic fibres in abundant ground substance. It fills spaces between organs, surrounds vessels and nerves and lies, for example, beneath epithelia."
+  },
+  "related": [
+   "connective-tissue",
+   "collagen",
+   "elastic-fiber"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 1
+ },
+ {
+  "id": "lung",
+  "en": "lung",
+  "de": "Lunge",
+  "def": {
+   "de": "Paariges Atmungsorgan im Brustkorb (rechts drei, links zwei Lappen). In ihren rund 300 Millionen Alveolen tauscht das Blut $O2$ und $CO2$ mit der Atemluft aus; dabei werden auch $CO2$ und Wasserdampf ausgeschieden.",
+   "en": "The paired respiratory organ in the thorax (three lobes on the right, two on the left). In its roughly 300 million alveoli the blood exchanges $O2$ and $CO2$ with the air; $CO2$ and water vapour are excreted in the process."
+  },
+  "related": [
+   "gas-exchange",
+   "bronchiole",
+   "pleura",
+   "excretion"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B09"
+  ],
+  "count": 1
+ },
+ {
+  "id": "lymph",
+  "en": "lymph",
+  "de": "Lymphe",
+  "def": {
+   "de": "Klare Flüssigkeit in den Lymphgefäßen, die aus der Gewebsflüssigkeit entsteht und über den Brustmilchgang ins venöse Blut zurückfließt. Sie enthält Lymphozyten, transportiert Nahrungsfette aus dem Darm und wird in Lymphknoten gefiltert.",
+   "en": "A clear fluid in the lymphatic vessels that arises from tissue fluid and returns to the venous blood via the thoracic duct. It contains lymphocytes, carries dietary fats from the intestine and is filtered in the lymph nodes."
+  },
+  "related": [
+   "blood-plasma",
+   "leukocyte"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B05"
+  ],
+  "count": 1
+ },
+ {
+  "id": "lysosome",
+  "en": "lysosome",
+  "de": "Lysosom",
+  "def": {
+   "de": "Vom Golgi-Apparat gebildetes Membranbläschen mit sauren Verdauungsenzymen (Hydrolasen, pH ≈ 5). Lysosomen bauen aufgenommene Partikel, Makromoleküle und verbrauchte Organellen ab – die „Verdauungsorgane“ der Zelle.",
+   "en": "A membrane vesicle formed by the Golgi apparatus that contains acidic digestive enzymes (hydrolases, pH ≈ 5). Lysosomes break down ingested particles, macromolecules and worn-out organelles – the cell's 'digestive system'."
+  },
+  "related": [
+   "golgi-apparatus",
+   "phagocytosis",
+   "vesicle"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B15",
+   "B20"
+  ],
+  "count": 3
+ },
+ {
+  "id": "macromolecule",
+  "en": "macromolecule",
+  "de": "Makromolekül",
+  "def": {
+   "de": "Sehr großes Molekül aus Tausenden von Atomen, meist ein Polymer aus vielen gleichartigen Bausteinen. Die biologischen Makromoleküle sind Proteine, Nukleinsäuren und Polysaccharide (oft auch Lipide mitgezählt).",
+   "en": "A very large molecule of thousands of atoms, usually a polymer of many similar building blocks. The biological macromolecules are proteins, nucleic acids and polysaccharides (lipids are often included as well)."
+  },
+  "related": [
+   "biopolymer",
+   "monomer",
+   "protein"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B20"
+  ],
+  "count": 1
+ },
+ {
+  "id": "markovnikov-rule",
+  "en": "Markovnikov's rule",
+  "de": "Markownikow-Regel",
+  "def": {
+   "de": "Bei der Addition von HX an ein unsymmetrisches Alken lagert sich das H-Atom an das C-Atom der Doppelbindung, das bereits mehr H-Atome trägt; X geht an das höher substituierte C-Atom. Grund ist das stabilere Carbokation; so entsteht aus Propen mit HCl überwiegend 2-Chlorpropan.",
+   "en": "In the addition of HX to an unsymmetrical alkene, the H atom adds to the double-bond carbon that already carries more H atoms, and X goes to the more substituted carbon. The reason is the more stable carbocation; propene and HCl therefore give mainly 2-chloropropane."
+  },
+  "related": [
+   "electrophilic-addition"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O03"
+  ],
+  "count": 1
+ },
+ {
+  "id": "mass-number",
+  "en": "mass number (A)",
+  "de": "Massenzahl (Nukleonenzahl, A)",
+  "def": {
+   "de": "Summe aus Protonen und Neutronen im Atomkern. Die Neutronenzahl ergibt sich als A − Z; geschrieben wird die Massenzahl oben links am Elementsymbol, z. B. $^{37}_{17}Cl$.",
+   "en": "The sum of protons and neutrons in the nucleus. The number of neutrons is A − Z; the mass number is written at the upper left of the element symbol, e.g. $^{37}_{17}Cl$."
+  },
+  "related": [
+   "atomic-number",
+   "isotope"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C01"
+  ],
+  "count": 1
+ },
+ {
+  "id": "meiosis",
+  "en": "meiosis",
+  "de": "Meiose (Reifeteilung)",
+  "def": {
+   "de": "Zwei aufeinanderfolgende Teilungen, bei denen aus einer diploiden Zelle vier haploide, genetisch verschiedene Zellen (Gameten) entstehen. In der Meiose I werden die homologen Chromosomen getrennt (Reduktion), in der Meiose II die Chromatiden; Crossing-over und zufällige Verteilung sorgen für Vielfalt.",
+   "en": "Two successive divisions in which one diploid cell gives rise to four haploid, genetically different cells (gametes). Meiosis I separates the homologous chromosomes (reduction), meiosis II the chromatids; crossing over and random assortment create variation."
+  },
+  "related": [
+   "mitosis",
+   "crossing-over",
+   "haploid",
+   "gamete",
+   "independent-assortment"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B23",
+   "B24"
+  ],
+  "count": 3
+ },
+ {
+  "id": "metabolism",
+  "en": "metabolism",
+  "de": "Stoffwechsel (Metabolismus)",
+  "def": {
+   "de": "Gesamtheit aller chemischen Reaktionen in einem Organismus. Er umfasst den Aufbau körpereigener Stoffe unter Energieverbrauch (Anabolismus, Assimilation) und den Abbau von Stoffen unter Energiegewinn (Katabolismus, Dissimilation).",
+   "en": "All the chemical reactions in an organism. It comprises the synthesis of the body's own substances using energy (anabolism, assimilation) and the breakdown of substances releasing energy (catabolism, dissimilation)."
+  },
+  "related": [
+   "anabolism",
+   "catabolism",
+   "atp"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B21"
+  ],
+  "count": 1
+ },
+ {
+  "id": "metaphase",
+  "en": "metaphase",
+  "de": "Metaphase",
+  "def": {
+   "de": "Phase der Kernteilung, in der die maximal verdichteten Chromosomen in der Äquatorialebene angeordnet sind und die Spindelfasern an ihren Zentromeren ansetzen. In dieser Phase lassen sich Chromosomen am besten zählen und untersuchen.",
+   "en": "The phase of nuclear division in which the fully condensed chromosomes are lined up in the equatorial plane and the spindle fibres are attached at their centromeres. Chromosomes are best counted and examined at this stage."
+  },
+  "related": [
+   "prophase",
+   "anaphase",
+   "centromere"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B23"
+  ],
+  "count": 2
+ },
+ {
+  "id": "microvilli",
+  "en": "microvilli",
+  "de": "Mikrovilli",
+  "def": {
+   "de": "Feine, fingerförmige Ausstülpungen der Zellmembran an der Oberfläche von Epithelzellen (Bürstensaum). Sie vergrößern die Oberfläche stark und erleichtern so die Resorption, z. B. im Dünndarm und in den Nierenkanälchen.",
+   "en": "Fine finger-like projections of the cell membrane on the surface of epithelial cells (brush border). They greatly increase the surface area and thus aid absorption, e.g. in the small intestine and kidney tubules."
+  },
+  "related": [
+   "columnar-epithelium",
+   "plasma-membrane"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 1
+ },
+ {
+  "id": "mitochondrion",
+  "en": "mitochondrion (pl. mitochondria)",
+  "de": "Mitochondrium",
+  "def": {
+   "de": "Organell der Zellatmung mit Doppelmembran: Die innere Membran ist zu Cristae gefaltet und trägt die Atmungskette, in der Matrix läuft der Citratzyklus. Hier wird der größte Teil des ATP gebildet; Mitochondrien besitzen eigene DNA und 70S-Ribosomen.",
+   "en": "The organelle of cellular respiration, with a double membrane: the inner membrane is folded into cristae and carries the respiratory chain, while the Krebs cycle runs in the matrix. Most ATP is made here; mitochondria have their own DNA and 70S ribosomes."
+  },
+  "related": [
+   "cristae",
+   "krebs-cycle",
+   "respiratory-chain",
+   "endosymbiotic-theory",
+   "atp"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B15",
+   "B21"
+  ],
+  "count": 7
+ },
+ {
+  "id": "mitosis",
+  "en": "mitosis",
+  "de": "Mitose",
+  "def": {
+   "de": "Kernteilung, bei der aus einer Zelle zwei erbgleiche Tochterzellen mit gleicher Chromosomenzahl entstehen (diploid bleibt diploid). Phasen: Prophase, Metaphase, Anaphase, Telophase; sie dient Wachstum, Regeneration und ungeschlechtlicher Vermehrung.",
+   "en": "Nuclear division in which one cell gives rise to two genetically identical daughter cells with the same chromosome number (diploid stays diploid). Phases: prophase, metaphase, anaphase, telophase; it serves growth, repair and asexual reproduction."
+  },
+  "related": [
+   "meiosis",
+   "prophase",
+   "metaphase",
+   "anaphase",
+   "telophase"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B23"
+  ],
+  "count": 1
+ },
+ {
+  "id": "mitotic-spindle",
+  "en": "mitotic spindle",
+  "de": "Spindelapparat (Teilungsspindel)",
+  "def": {
+   "de": "Gerüst aus Mikrotubuli, das sich während der Kernteilung zwischen den Zellpolen (Zentrosomen) aufbaut. Seine Fasern heften sich an die Zentromere und verteilen die Chromosomen bzw. Chromatiden auf die Tochterzellen.",
+   "en": "A framework of microtubules that forms between the cell poles (centrosomes) during nuclear division. Its fibres attach to the centromeres and distribute the chromosomes or chromatids to the daughter cells."
+  },
+  "related": [
+   "centromere",
+   "prophase",
+   "anaphase"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B23"
+  ],
+  "count": 2
+ },
+ {
+  "id": "monocyte",
+  "en": "monocyte",
+  "de": "Monozyt",
+  "def": {
+   "de": "Größter Leukozyt mit nierenförmigem Kern. Monozyten wandern aus dem Blut ins Gewebe und werden dort zu Makrophagen, die Erreger und Zelltrümmer durch Phagozytose beseitigen.",
+   "en": "The largest leukocyte, with a kidney-shaped nucleus. Monocytes migrate from the blood into tissues, where they become macrophages that remove pathogens and debris by phagocytosis."
+  },
+  "related": [
+   "leukocyte",
+   "phagocytosis"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B05"
+  ],
+  "count": 1
+ },
+ {
+  "id": "monohybrid-cross",
+  "en": "monohybrid cross",
+  "de": "monohybrider Erbgang",
+  "def": {
+   "de": "Kreuzung, bei der nur ein Merkmal (ein Genpaar) betrachtet wird. Nach der Uniformitätsregel (1. Mendelsche Regel) ist die F1 aus reinerbigen Eltern einheitlich; in der F2 treten die Merkmale bei Dominanz im Verhältnis 3 : 1 auf.",
+   "en": "A cross in which only one trait (one gene pair) is considered. According to the law of uniformity (Mendel's first law), the F1 of homozygous parents is uniform; with dominance the F2 shows the traits in a 3 : 1 ratio."
+  },
+  "related": [
+   "dihybrid-cross",
+   "f1-generation",
+   "law-of-segregation"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B24"
+  ],
+  "count": 1
+ },
+ {
+  "id": "monomer",
+  "en": "monomer",
+  "de": "Monomer",
+  "def": {
+   "de": "Kleiner Baustein, der sich durch chemische Bindungen mit vielen gleichartigen Bausteinen zu einem Polymer verknüpfen kann. Biologische Monomere sind z. B. Aminosäuren, Nukleotide und Monosaccharide.",
+   "en": "A small building block that can join with many similar units by chemical bonds to form a polymer. Biological monomers include amino acids, nucleotides and monosaccharides."
+  },
+  "related": [
+   "biopolymer",
+   "amino-acid",
+   "nucleotide",
+   "monosaccharide"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B17"
+  ],
+  "count": 1
+ },
+ {
+  "id": "monosaccharide",
+  "en": "monosaccharide",
+  "de": "Monosaccharid (Einfachzucker)",
+  "def": {
+   "de": "Einfachster Zucker, der sich durch Hydrolyse nicht weiter spalten lässt. Nach der Carbonylgruppe unterscheidet man Aldosen (z. B. Glucose, Ribose) und Ketosen (z. B. Fructose), nach der Zahl der C-Atome z. B. Pentosen und Hexosen.",
+   "en": "The simplest sugar, which cannot be split further by hydrolysis. By carbonyl group there are aldoses (e.g. glucose, ribose) and ketoses (e.g. fructose); by number of carbons, e.g. pentoses and hexoses."
+  },
+  "related": [
+   "glucose",
+   "fructose",
+   "ribose",
+   "polysaccharide"
+  ],
+  "subjects": [
+   "biology",
+   "chemistry"
+  ],
+  "chapters": [
+   "B17",
+   "O09"
+  ],
+  "count": 2
+ },
+ {
+  "id": "mrna",
+  "en": "mRNA (messenger RNA)",
+  "de": "mRNA (Boten-RNA)",
+  "def": {
+   "de": "RNA-Abschrift eines Gens, die die Erbinformation als Folge von Basentripletts (Codons) vom Zellkern zu den Ribosomen bringt. Dort dient sie als Vorlage für die Aminosäuresequenz eines Proteins.",
+   "en": "The RNA copy of a gene that carries the genetic information as a sequence of base triplets (codons) from the nucleus to the ribosomes. There it serves as the template for the amino-acid sequence of a protein."
+  },
+  "related": [
+   "transcription",
+   "translation",
+   "trna"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B22"
+  ],
+  "count": 1
+ },
+ {
+  "id": "multiple-alleles",
+  "en": "multiple alleles",
+  "de": "multiple Allelie",
+  "def": {
+   "de": "Für ein Gen gibt es in der Bevölkerung mehr als zwei verschiedene Allele; jedes Individuum trägt davon aber höchstens zwei. Bekanntes Beispiel ist das AB0-System mit den Allelen $I^{A}$, $I^{B}$ und i.",
+   "en": "A gene has more than two different alleles in the population, although each individual carries at most two of them. The best-known example is the ABO system with the alleles $I^{A}$, $I^{B}$ and i."
+  },
+  "related": [
+   "abo-blood-group",
+   "allele"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B24"
+  ],
+  "count": 3
+ },
+ {
+  "id": "muscle-tissue",
+  "en": "muscle tissue",
+  "de": "Muskelgewebe",
+  "def": {
+   "de": "Gewebe aus Zellen, die sich aktiv verkürzen (kontrahieren) können. Man unterscheidet Skelettmuskulatur, Herzmuskulatur und glatte Muskulatur.",
+   "en": "Tissue made of cells that can actively shorten (contract). There are three kinds: skeletal, cardiac and smooth muscle."
+  },
+  "related": [
+   "skeletal-muscle",
+   "cardiac-muscle",
+   "smooth-muscle",
+   "contractility"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 2
+ },
+ {
+  "id": "mutation",
+  "en": "mutation",
+  "de": "Mutation",
+  "def": {
+   "de": "Dauerhafte, vererbbare Veränderung der Erbinformation. Man unterscheidet Gen- bzw. Punktmutationen, strukturelle Chromosomenmutationen und Genommutationen (veränderte Chromosomenzahl, z. B. Trisomie 21).",
+   "en": "A permanent, heritable change in the genetic information. There are gene (point) mutations, structural chromosome mutations and genome mutations (changed chromosome number, e.g. trisomy 21)."
+  },
+  "related": [
+   "trisomy",
+   "gene",
+   "dna"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B24"
+  ],
+  "count": 1
+ },
+ {
+  "id": "myocardium",
+  "en": "myocardium",
+  "de": "Myokard (Herzmuskelschicht)",
+  "def": {
+   "de": "Mittlere und dickste Schicht der Herzwand aus Herzmuskelgewebe; sie erzeugt durch ihre Kontraktion den Pumpdruck. Am dicksten ist sie in der linken Kammer, die das Blut in den Körperkreislauf pumpt.",
+   "en": "The middle and thickest layer of the heart wall, made of cardiac muscle; its contraction generates the pumping pressure. It is thickest in the left ventricle, which pumps blood into the systemic circulation."
+  },
+  "related": [
+   "cardiac-muscle",
+   "endocardium",
+   "pericardium",
+   "ventricle"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B06"
+  ],
+  "count": 3
+ },
+ {
+  "id": "myofibril",
+  "en": "myofibril",
+  "de": "Myofibrille",
+  "def": {
+   "de": "Fadenförmiges, kontraktiles Bündel im Inneren einer Muskelfaser, aufgebaut aus hintereinanderliegenden Sarkomeren. Myofibrillen bestehen aus den Proteinfilamenten Aktin und Myosin und verursachen die Querstreifung.",
+   "en": "A thread-like contractile bundle inside a muscle fibre, built of sarcomeres arranged end to end. Myofibrils consist of the protein filaments actin and myosin and produce the striations."
+  },
+  "related": [
+   "sarcomere",
+   "skeletal-muscle",
+   "striated-muscle"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B04"
+  ],
+  "count": 1
+ },
+ {
+  "id": "myoglobin",
+  "en": "myoglobin",
+  "de": "Myoglobin",
+  "def": {
+   "de": "Sauerstoffbindendes Protein der Muskelzellen mit nur einer Polypeptidkette und einer Häm-Gruppe. Es hat eine höhere $O2$-Affinität als Hämoglobin und dient als Sauerstoffspeicher im Muskel.",
+   "en": "An oxygen-binding protein of muscle cells with a single polypeptide chain and one haem group. It has a higher $O2$ affinity than haemoglobin and serves as an oxygen store in muscle."
+  },
+  "related": [
+   "hemoglobin",
+   "skeletal-muscle"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B05"
+  ],
+  "count": 1
+ },
+ {
+  "id": "nasal-cavity",
+  "en": "nasal cavity",
+  "de": "Nasenhöhle",
+  "def": {
+   "de": "Beginn der oberen Atemwege. Ihre Schleimhaut mit Flimmerepithel reinigt, erwärmt und befeuchtet die eingeatmete Luft; im oberen Teil liegt die Riechschleimhaut.",
+   "en": "The beginning of the upper airways. Its mucous membrane with ciliated epithelium cleans, warms and moistens the inhaled air; the olfactory mucosa lies in its upper part."
+  },
+  "related": [
+   "pharynx",
+   "larynx"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B07"
+  ],
+  "count": 1
+ },
+ {
+  "id": "nephron",
+  "en": "nephron",
+  "de": "Nephron",
+  "def": {
+   "de": "Funktionseinheit der Niere, bestehend aus Nierenkörperchen (Glomerulus mit Bowman-Kapsel) und Nierenkanälchen (Tubulus). Hier wird Primärharn abfiltriert und durch Rückresorption und Sekretion zum Endharn umgewandelt.",
+   "en": "The functional unit of the kidney, consisting of a renal corpuscle (glomerulus with Bowman's capsule) and a renal tubule. Here primary urine is filtered and converted into final urine by reabsorption and secretion."
+  },
+  "related": [
+   "excretion",
+   "cuboidal-epithelium"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02",
+   "B09"
+  ],
+  "count": 3
+ },
+ {
+  "id": "neuroglia",
+  "en": "neuroglia (glial cells)",
+  "de": "Neuroglia (Gliazellen)",
+  "def": {
+   "de": "Stütz- und Versorgungszellen des Nervengewebes, die selbst keine Erregung weiterleiten. Sie isolieren Axone (Myelinscheide), versorgen Neuronen, halten das Milieu konstant und dienen der Abwehr.",
+   "en": "Supporting and nourishing cells of nervous tissue that do not conduct impulses themselves. They insulate axons (myelin sheath), supply neurons, maintain the environment and take part in defence."
+  },
+  "related": [
+   "neuron"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 1
+ },
+ {
+  "id": "neuron",
+  "en": "neuron",
+  "de": "Neuron (Nervenzelle)",
+  "def": {
+   "de": "Erregbare Zelle des Nervengewebes, die Signale aufnimmt, verarbeitet und weiterleitet. Sie besteht aus Zellkörper, Dendriten (Eingang) und einem Axon (Ausgang) und kommuniziert über Synapsen.",
+   "en": "An excitable cell of nervous tissue that receives, processes and transmits signals. It consists of a cell body, dendrites (input) and an axon (output) and communicates via synapses."
+  },
+  "related": [
+   "neuroglia",
+   "excitability",
+   "central-nervous-system"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 1
+ },
+ {
+  "id": "nitration",
+  "en": "nitration",
+  "de": "Nitrierung",
+  "def": {
+   "de": "Einführung einer Nitrogruppe ($–NO2$) in ein Molekül. Benzol reagiert mit Nitriersäure (konz. $HNO3$ + konz. $H2SO4$) in elektrophiler Substitution zu Nitrobenzol und Wasser; das angreifende Elektrophil ist das Nitronium-Ion $NO2^+$.",
+   "en": "The introduction of a nitro group ($–NO2$) into a molecule. Benzene reacts with nitrating mixture (conc. $HNO3$ + conc. $H2SO4$) by electrophilic substitution to give nitrobenzene and water; the attacking electrophile is the nitronium ion $NO2^+$."
+  },
+  "formula": "$C6H6 + HNO3 -> C6H5NO2 + H2O$",
+  "related": [
+   "electrophilic-substitution",
+   "toluene"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O04"
+  ],
+  "count": 1
+ },
+ {
+  "id": "nitrogenous-base",
+  "en": "nitrogenous base",
+  "de": "Nukleinbase (stickstoffhaltige Base)",
+  "def": {
+   "de": "Ringförmige, stickstoffhaltige Verbindung in Nukleotiden. Purine: Adenin (A), Guanin (G); Pyrimidine: Cytosin (C), Thymin (T, nur DNA), Uracil (U, nur RNA). In der DNA paaren A–T (zwei) und G–C (drei Wasserstoffbrücken).",
+   "en": "A ring-shaped nitrogen-containing compound in nucleotides. Purines: adenine (A), guanine (G); pyrimidines: cytosine (C), thymine (T, DNA only), uracil (U, RNA only). In DNA, A pairs with T (two) and G with C (three hydrogen bonds)."
+  },
+  "related": [
+   "nucleotide",
+   "dna",
+   "rna",
+   "hydrogen-bond"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B18",
+   "B21"
+  ],
+  "count": 2
+ },
+ {
+  "id": "nucleotide",
+  "en": "nucleotide",
+  "de": "Nukleotid",
+  "def": {
+   "de": "Baustein der Nukleinsäuren aus einer stickstoffhaltigen Base, einer Pentose (Ribose oder Desoxyribose) und einer bis drei Phosphatgruppen. Auch ATP ist ein Nukleotid.",
+   "en": "The building block of nucleic acids, consisting of a nitrogenous base, a pentose (ribose or deoxyribose) and one to three phosphate groups. ATP is also a nucleotide."
+  },
+  "related": [
+   "nitrogenous-base",
+   "dna",
+   "rna",
+   "atp"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B17",
+   "B18"
+  ],
+  "count": 2
+ },
+ {
+  "id": "nucleus",
+  "en": "nucleus (cell nucleus)",
+  "de": "Zellkern (Nukleus)",
+  "def": {
+   "de": "Größtes Organell eukaryotischer Zellen, umgeben von einer Doppelmembran (Kernhülle) mit Kernporen. Er enthält die DNA als Chromatin und das Kernkörperchen (Nukleolus), in dem rRNA gebildet wird; hier finden Replikation und Transkription statt.",
+   "en": "The largest organelle of eukaryotic cells, surrounded by a double membrane (nuclear envelope) with nuclear pores. It contains the DNA as chromatin and the nucleolus, where rRNA is made; replication and transcription take place here."
+  },
+  "related": [
+   "eukaryote",
+   "dna",
+   "transcription",
+   "rrna"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B15",
+   "B20"
+  ],
+  "count": 3
+ },
+ {
+  "id": "octet-rule",
+  "en": "octet rule",
+  "de": "Oktettregel",
+  "def": {
+   "de": "Atome der Hauptgruppenelemente streben in Verbindungen acht Valenzelektronen an – die Edelgaskonfiguration. Sie erreichen sie durch Abgabe, Aufnahme oder gemeinsame Nutzung von Elektronen; Wasserstoff strebt nur zwei Elektronen an (Duett).",
+   "en": "Atoms of main-group elements tend to reach eight valence electrons in compounds – the noble-gas configuration. They achieve it by losing, gaining or sharing electrons; hydrogen aims for only two electrons (duet)."
+  },
+  "related": [
+   "covalent-bond"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C05"
+  ],
+  "count": 1
+ },
+ {
+  "id": "osmosis",
+  "en": "osmosis",
+  "de": "Osmose",
+  "def": {
+   "de": "Diffusion von Wasser durch eine semipermeable Membran von der Seite mit niedrigerer zur Seite mit höherer Konzentration gelöster Teilchen. Sie bestimmt, ob Zellen in einer Lösung Wasser aufnehmen oder abgeben.",
+   "en": "The diffusion of water through a semipermeable membrane from the side with the lower to the side with the higher concentration of dissolved particles. It determines whether cells gain or lose water in a solution."
+  },
+  "related": [
+   "hypertonic",
+   "hypotonic",
+   "isotonic",
+   "concentration-gradient"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B20"
+  ],
+  "count": 3
+ },
+ {
+  "id": "oxidation-state",
+  "en": "oxidation state (oxidation number)",
+  "de": "Oxidationszahl",
+  "def": {
+   "de": "Formale Ladung, die ein Atom hätte, wenn alle Bindungen ionisch wären. Regeln: Elemente 0; O meist −2 (in Peroxiden −1); H meist +1 (in Metallhydriden −1); die Summe ist in neutralen Teilchen 0, in Ionen gleich der Ionenladung.",
+   "en": "The formal charge an atom would have if all its bonds were ionic. Rules: elements 0; O usually −2 (−1 in peroxides); H usually +1 (−1 in metal hydrides); the sum is 0 in neutral species and equals the ion charge in ions."
+  },
+  "related": [
+   "redox-reaction",
+   "reducing-agent"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C06"
+  ],
+  "count": 2
+ },
+ {
+  "id": "oxidative-phosphorylation",
+  "en": "oxidative phosphorylation",
+  "de": "oxidative Phosphorylierung",
+  "def": {
+   "de": "ATP-Bildung in den Mitochondrien, angetrieben vom Protonengradienten, den die Atmungskette aufbaut: Die Protonen strömen durch die ATP-Synthase zurück, die dabei ADP und Phosphat zu ATP verbindet. So entsteht der weitaus größte Teil des ATP aus Glucose.",
+   "en": "ATP synthesis in the mitochondria driven by the proton gradient built up by the respiratory chain: protons flow back through ATP synthase, which joins ADP and phosphate to form ATP. This produces by far the largest share of the ATP from glucose."
+  },
+  "related": [
+   "respiratory-chain",
+   "atp",
+   "cristae"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B21"
+  ],
+  "count": 2
+ },
+ {
+  "id": "pancreas",
+  "en": "pancreas",
+  "de": "Bauchspeicheldrüse (Pankreas)",
+  "def": {
+   "de": "Drüse mit doppelter Funktion: Der exokrine Teil gibt Verdauungssaft mit Amylase, Lipase und Proteasen in den Zwölffingerdarm ab. Der endokrine Teil, die Langerhans-Inseln, bildet die Blutzuckerhormone Insulin und Glukagon.",
+   "en": "A gland with a dual function: the exocrine part releases digestive juice containing amylase, lipase and proteases into the duodenum. The endocrine part, the islets of Langerhans, produces the blood-glucose hormones insulin and glucagon."
+  },
+  "related": [
+   "islets-of-langerhans",
+   "insulin",
+   "glucagon",
+   "lipase"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B13"
+  ],
+  "count": 2
+ },
+ {
+  "id": "pectoral-girdle",
+  "en": "pectoral (shoulder) girdle",
+  "de": "Schultergürtel",
+  "def": {
+   "de": "Knochenring, der die Arme mit dem Rumpf verbindet; er besteht auf jeder Seite aus Schlüsselbein (Clavicula) und Schulterblatt (Scapula). Er ist sehr beweglich und nur über das Schlüsselbein gelenkig mit dem Brustbein verbunden.",
+   "en": "The bony ring that connects the arms to the trunk; on each side it consists of the clavicle and the scapula. It is very mobile and joined to the sternum only through the clavicle."
+  },
+  "related": [
+   "clavicle",
+   "scapula",
+   "humerus"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B03"
+  ],
+  "count": 1
+ },
+ {
+  "id": "pepsin",
+  "en": "pepsin",
+  "de": "Pepsin",
+  "def": {
+   "de": "Protein spaltendes Enzym (Protease) des Magens. Es wird als inaktives Pepsinogen abgegeben, durch die Magensäure aktiviert und arbeitet optimal bei stark saurem pH (ca. 1,5–2).",
+   "en": "A protein-digesting enzyme (protease) of the stomach. It is secreted as inactive pepsinogen, activated by gastric acid, and works best at a strongly acidic pH (about 1.5–2)."
+  },
+  "related": [
+   "protease",
+   "enzyme",
+   "ph"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B08"
+  ],
+  "count": 1
+ },
+ {
+  "id": "peptide-bond",
+  "en": "peptide bond",
+  "de": "Peptidbindung",
+  "def": {
+   "de": "Amidbindung $–CO–NH–$ zwischen der Carboxylgruppe einer Aminosäure und der Aminogruppe der nächsten. Sie entsteht durch Kondensation (Abspaltung von Wasser) und wird bei der Verdauung durch Proteasen hydrolytisch gespalten.",
+   "en": "The amide bond $–CO–NH–$ between the carboxyl group of one amino acid and the amino group of the next. It forms by condensation (loss of water) and is hydrolysed by proteases during digestion."
+  },
+  "formula": "$R–CO–NH–R'$",
+  "related": [
+   "amino-acid",
+   "polypeptide",
+   "protease",
+   "hydrolysis"
+  ],
+  "subjects": [
+   "biology",
+   "chemistry"
+  ],
+  "chapters": [
+   "B08",
+   "O10"
+  ],
+  "count": 3
+ },
+ {
+  "id": "pericardium",
+  "en": "pericardium",
+  "de": "Herzbeutel (Perikard)",
+  "def": {
+   "de": "Bindegewebiger Sack, der das Herz umhüllt. Zwischen seinen beiden Blättern liegt ein flüssigkeitsgefüllter Spalt, der die reibungsarme Bewegung des Herzens ermöglicht.",
+   "en": "A connective-tissue sac that encloses the heart. Between its two layers is a fluid-filled space that lets the heart move with little friction."
+  },
+  "related": [
+   "myocardium",
+   "endocardium"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B06",
+   "B07"
+  ],
+  "count": 3
+ },
+ {
+  "id": "periosteum",
+  "en": "periosteum",
+  "de": "Knochenhaut (Periost)",
+  "def": {
+   "de": "Gefäß- und nervenreiche Bindegewebshaut, die den Knochen außen überzieht (außer an den Gelenkflächen). Sie versorgt den Knochen, ermöglicht sein Dickenwachstum und die Heilung von Brüchen und dient als Ansatz für Sehnen und Bänder.",
+   "en": "A connective-tissue membrane rich in vessels and nerves that covers the outer surface of bone (except at joint surfaces). It nourishes the bone, allows growth in thickness and fracture healing, and anchors tendons and ligaments."
+  },
+  "related": [
+   "bone"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B03",
+   "B06",
+   "B07"
+  ],
+  "count": 4
+ },
+ {
+  "id": "ph",
+  "en": "pH",
+  "de": "pH-Wert",
+  "def": {
+   "de": "Negativer dekadischer Logarithmus der Hydroniumionen-Konzentration: pH = −lg $[H3O^+]$. Bei 25 °C ist eine Lösung mit pH 7 neutral, darunter sauer und darüber basisch; ein pH-Schritt bedeutet den Faktor 10.",
+   "en": "The negative decimal logarithm of the hydronium-ion concentration: pH = −log $[H3O^+]$. At 25 °C a solution with pH 7 is neutral, below 7 acidic and above 7 basic; one pH unit corresponds to a factor of 10."
+  },
+  "related": [
+   "poh",
+   "ion-product-of-water",
+   "litmus"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C13"
+  ],
+  "count": 1
+ },
+ {
+  "id": "phagocytosis",
+  "en": "phagocytosis",
+  "de": "Phagozytose",
+  "def": {
+   "de": "Form der Endozytose, bei der eine Zelle große Partikel wie Bakterien oder Zelltrümmer mit ihrer Membran umschließt und in einem Vesikel aufnimmt. Typische Fresszellen sind Makrophagen (aus Monozyten) und neutrophile Granulozyten.",
+   "en": "A form of endocytosis in which a cell surrounds large particles such as bacteria or cell debris with its membrane and takes them up in a vesicle. Typical phagocytes are macrophages (derived from monocytes) and neutrophils."
+  },
+  "related": [
+   "endocytosis",
+   "monocyte",
+   "leukocyte",
+   "lysosome"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 1
+ },
+ {
+  "id": "pharynx",
+  "en": "pharynx",
+  "de": "Rachen (Pharynx)",
+  "def": {
+   "de": "Muskulöser Schlauch hinter Nasen- und Mundhöhle, in dem sich Luft- und Speiseweg kreuzen. Beim Schlucken verschließt der Kehldeckel den Kehlkopf, damit keine Nahrung in die Luftröhre gelangt.",
+   "en": "A muscular tube behind the nasal and oral cavities where the air and food passages cross. During swallowing the epiglottis closes the larynx so that food does not enter the trachea."
+  },
+  "related": [
+   "larynx",
+   "nasal-cavity",
+   "digestive-tract"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B07"
+  ],
+  "count": 1
+ },
+ {
+  "id": "phenotype",
+  "en": "phenotype",
+  "de": "Phänotyp",
+  "def": {
+   "de": "Erscheinungsbild eines Lebewesens: alle beobachtbaren Merkmale wie Aussehen, Blutgruppe oder Stoffwechseleigenschaften. Er entsteht aus dem Zusammenspiel von Genotyp und Umwelt.",
+   "en": "The observable characteristics of an organism, such as appearance, blood group or metabolic properties. It results from the interaction of genotype and environment."
+  },
+  "related": [
+   "genotype",
+   "dominant"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B24"
+  ],
+  "count": 2
+ },
+ {
+  "id": "photosynthesis",
+  "en": "photosynthesis",
+  "de": "Photosynthese",
+  "def": {
+   "de": "Aufbau von Glucose aus $CO2$ und Wasser mithilfe von Lichtenergie in den Chloroplasten; Sauerstoff wird freigesetzt. In der Lichtreaktion (Thylakoide) entstehen ATP und NADPH, im Calvin-Zyklus (Stroma) wird damit $CO2$ fixiert.",
+   "en": "The synthesis of glucose from $CO2$ and water using light energy in the chloroplasts, releasing oxygen. The light reactions (thylakoids) produce ATP and NADPH, which the Calvin cycle (stroma) uses to fix $CO2$."
+  },
+  "formula": "$6CO2 + 6H2O -> C6H12O6 + 6O2$",
+  "related": [
+   "chloroplast",
+   "autotroph",
+   "glucose"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B21"
+  ],
+  "count": 1
+ },
+ {
+  "id": "pituitary-gland",
+  "en": "pituitary gland (hypophysis)",
+  "de": "Hirnanhangsdrüse (Hypophyse)",
+  "def": {
+   "de": "Erbsengroße Drüse unter dem Hypothalamus. Der Vorderlappen bildet u. a. Wachstumshormon, TSH, ACTH, FSH, LH und Prolaktin und steuert damit andere Hormondrüsen; der Hinterlappen gibt ADH und Oxytocin aus dem Hypothalamus ab.",
+   "en": "A pea-sized gland beneath the hypothalamus. Its anterior lobe produces growth hormone, TSH, ACTH, FSH, LH and prolactin, among others, and thus controls other glands; the posterior lobe releases ADH and oxytocin made by the hypothalamus."
+  },
+  "related": [
+   "hypothalamus",
+   "thyroid-gland",
+   "endocrine-system"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B13"
+  ],
+  "count": 2
+ },
+ {
+  "id": "plasma-membrane",
+  "en": "plasma membrane (cell membrane)",
+  "de": "Plasmamembran (Zellmembran)",
+  "def": {
+   "de": "Hülle jeder Zelle aus einer Phospholipid-Doppelschicht mit eingelagerten und aufgelagerten Proteinen und Cholesterin (Flüssig-Mosaik-Modell). Sie ist selektiv permeabel und regelt den Stoffaustausch; außen trägt sie die Glykokalyx.",
+   "en": "The boundary of every cell: a phospholipid bilayer with embedded and attached proteins and cholesterol (fluid mosaic model). It is selectively permeable and controls exchange of substances; on its outer side it carries the glycocalyx."
+  },
+  "related": [
+   "glycocalyx",
+   "active-transport",
+   "facilitated-diffusion",
+   "osmosis"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B20"
+  ],
+  "count": 1
+ },
+ {
+  "id": "platelet",
+  "en": "platelet (thrombocyte)",
+  "de": "Blutplättchen (Thrombozyt)",
+  "def": {
+   "de": "Kleine, kernlose Zellbruchstücke, die im Knochenmark von Megakaryozyten abgeschnürt werden. Sie verschließen Gefäßverletzungen und leiten die Blutgerinnung ein.",
+   "en": "Small cell fragments without a nucleus, pinched off from megakaryocytes in the bone marrow. They seal injured vessels and initiate blood clotting."
+  },
+  "related": [
+   "fibrinogen",
+   "blood-cells"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B05"
+  ],
+  "count": 2
+ },
+ {
+  "id": "pleura",
+  "en": "pleura",
+  "de": "Brustfell / Lungenfell (Pleura)",
+  "def": {
+   "de": "Doppelte seröse Haut: Das Lungenfell überzieht die Lunge, das Rippenfell kleidet die Brusthöhle aus. Der flüssigkeitsgefüllte Spalt dazwischen lässt die Lunge reibungsarm gleiten und koppelt sie an die Bewegungen des Brustkorbs.",
+   "en": "A double serous membrane: the visceral pleura covers the lung and the parietal pleura lines the thoracic cavity. The fluid-filled space between them lets the lung glide with little friction and couples it to the movements of the chest wall."
+  },
+  "related": [
+   "lung"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B07"
+  ],
+  "count": 1
+ },
+ {
+  "id": "poh",
+  "en": "pOH",
+  "de": "pOH-Wert",
+  "def": {
+   "de": "Negativer dekadischer Logarithmus der Hydroxidionen-Konzentration: pOH = −lg $[OH^-]$. Bei 25 °C gilt pH + pOH = 14, z. B. hat eine Lösung mit $[OH^-] = 10^{-3}$ mol/l pOH 3 und pH 11.",
+   "en": "The negative decimal logarithm of the hydroxide-ion concentration: pOH = −log $[OH^-]$. At 25 °C pH + pOH = 14; for example, a solution with $[OH^-] = 10^{-3}$ mol/l has pOH 3 and pH 11."
+  },
+  "related": [
+   "ph",
+   "ion-product-of-water"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C13"
+  ],
+  "count": 1
+ },
+ {
+  "id": "polarity",
+  "en": "polarity",
+  "de": "Polarität",
+  "def": {
+   "de": "Ungleiche Ladungsverteilung in einer Bindung oder einem Molekül infolge unterschiedlicher Elektronegativität (Teilladungen δ+ und δ−). Ein Molekül ist nur polar, wenn sich die Bindungsdipole nicht aufheben: $H2O$ ist polar, $CO2$ trotz polarer Bindungen unpolar.",
+   "en": "An unequal distribution of charge in a bond or molecule caused by different electronegativities (partial charges δ+ and δ−). A molecule is polar only if the bond dipoles do not cancel: $H2O$ is polar, $CO2$ is non-polar despite its polar bonds."
+  },
+  "related": [
+   "electronegativity",
+   "dipole-moment",
+   "hydrogen-bond"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C05"
+  ],
+  "count": 1
+ },
+ {
+  "id": "polygenic-inheritance",
+  "en": "polygenic inheritance",
+  "de": "polygene Vererbung",
+  "def": {
+   "de": "Ein Merkmal wird von mehreren Genen gemeinsam bestimmt, deren Wirkungen sich meist addieren. Es entsteht eine kontinuierliche Variation mit vielen Zwischenstufen, z. B. bei Körpergröße oder Hautfarbe.",
+   "en": "A trait is determined jointly by several genes whose effects usually add up. This produces continuous variation with many intermediate forms, e.g. in body height or skin colour."
+  },
+  "related": [
+   "gene",
+   "phenotype"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B24"
+  ],
+  "count": 1
+ },
+ {
+  "id": "polypeptide",
+  "en": "polypeptide",
+  "de": "Polypeptid",
+  "def": {
+   "de": "Unverzweigte Kette aus vielen Aminosäuren, die über Peptidbindungen verknüpft sind. Ein Protein besteht aus einer oder mehreren gefalteten Polypeptidketten.",
+   "en": "An unbranched chain of many amino acids linked by peptide bonds. A protein consists of one or more folded polypeptide chains."
+  },
+  "related": [
+   "peptide-bond",
+   "amino-acid",
+   "protein"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B17"
+  ],
+  "count": 1
+ },
+ {
+  "id": "polysaccharide",
+  "en": "polysaccharide",
+  "de": "Polysaccharid (Vielfachzucker)",
+  "def": {
+   "de": "Makromolekül aus vielen Monosaccharid-Einheiten, die über glykosidische Bindungen verknüpft sind. Stärke und Glykogen (aus α-Glucose) dienen als Energiespeicher, Cellulose (aus β-Glucose) als Gerüststoff; durch Hydrolyse entstehen wieder Monosaccharide.",
+   "en": "A macromolecule of many monosaccharide units linked by glycosidic bonds. Starch and glycogen (from α-glucose) serve as energy stores, cellulose (from β-glucose) as structural material; hydrolysis yields monosaccharides again."
+  },
+  "related": [
+   "monosaccharide",
+   "glucose",
+   "hydrolysis",
+   "amylase"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O09"
+  ],
+  "count": 1
+ },
+ {
+  "id": "primary-alcohol",
+  "en": "primary alcohol",
+  "de": "primärer Alkohol",
+  "def": {
+   "de": "Alkohol, dessen OH-Gruppe an einem C-Atom sitzt, das mit höchstens einem weiteren C-Atom verbunden ist ($R–CH2–OH$), z. B. Ethanol oder Propan-1-ol. Er wird zum Aldehyd und weiter zur Carbonsäure oxidiert.",
+   "en": "An alcohol whose OH group is on a carbon bonded to at most one other carbon ($R–CH2–OH$), e.g. ethanol or propan-1-ol. It is oxidised to an aldehyde and further to a carboxylic acid."
+  },
+  "related": [
+   "secondary-alcohol",
+   "aldehyde",
+   "reduction"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O07"
+  ],
+  "count": 2
+ },
+ {
+  "id": "principal-quantum-number",
+  "en": "principal quantum number (n)",
+  "de": "Hauptquantenzahl (n)",
+  "def": {
+   "de": "Quantenzahl n = 1, 2, 3 …, die die Elektronenschale (das Hauptenergieniveau) und die Größe des Orbitals angibt. Eine Schale kann höchstens $2n^{2}$ Elektronen aufnehmen; die Periodennummer entspricht der höchsten besetzten Hauptquantenzahl.",
+   "en": "The quantum number n = 1, 2, 3 … that specifies the electron shell (main energy level) and the size of the orbital. A shell can hold at most $2n^{2}$ electrons; the period number equals the highest occupied principal quantum number."
+  },
+  "related": [
+   "atomic-number",
+   "hybridization"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C01"
+  ],
+  "count": 1
+ },
+ {
+  "id": "prokaryote",
+  "en": "prokaryote",
+  "de": "Prokaryot",
+  "def": {
+   "de": "Einzeller ohne echten Zellkern und ohne membranumhüllte Organellen – Bakterien und Archaeen. Die ringförmige DNA liegt frei im Zytoplasma (Nukleoid); sie haben 70S-Ribosomen und meist eine Zellwand.",
+   "en": "A single-celled organism without a true nucleus or membrane-bound organelles – bacteria and archaea. The circular DNA lies free in the cytoplasm (nucleoid); they have 70S ribosomes and usually a cell wall."
+  },
+  "related": [
+   "eukaryote",
+   "bacterium",
+   "ribosome"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B15"
+  ],
+  "count": 2
+ },
+ {
+  "id": "prophase",
+  "en": "prophase",
+  "de": "Prophase",
+  "def": {
+   "de": "Erste Phase der Kernteilung: Die Chromosomen verdichten sich und werden als Zwei-Chromatid-Chromosomen sichtbar, die Kernhülle zerfällt und der Spindelapparat bildet sich. In der Prophase I der Meiose paaren sich außerdem die homologen Chromosomen, und es kommt zum Crossing-over.",
+   "en": "The first phase of nuclear division: the chromosomes condense and become visible as two-chromatid chromosomes, the nuclear envelope breaks down and the spindle forms. In prophase I of meiosis the homologous chromosomes also pair and crossing over occurs."
+  },
+  "related": [
+   "metaphase",
+   "mitotic-spindle",
+   "crossing-over"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B23"
+  ],
+  "count": 2
+ },
+ {
+  "id": "protease",
+  "en": "protease",
+  "de": "Protease",
+  "def": {
+   "de": "Enzym, das Peptidbindungen von Proteinen hydrolytisch spaltet. Beispiele der Verdauung sind Pepsin (Magen) sowie Trypsin und Chymotrypsin (Bauchspeicheldrüse).",
+   "en": "An enzyme that hydrolyses the peptide bonds of proteins. Digestive examples are pepsin (stomach) and trypsin and chymotrypsin (pancreas)."
+  },
+  "related": [
+   "pepsin",
+   "peptide-bond",
+   "enzyme",
+   "hydrolysis"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B08"
+  ],
+  "count": 1
+ },
+ {
+  "id": "protein",
+  "en": "protein",
+  "de": "Protein (Eiweiß)",
+  "def": {
+   "de": "Makromolekül aus einer oder mehreren Polypeptidketten mit einer bestimmten räumlichen Struktur, die seine Funktion bestimmt. Proteine wirken als Enzyme, Baustoffe (Kollagen), Transporter (Hämoglobin), Hormone (Insulin) und Antikörper.",
+   "en": "A macromolecule of one or more polypeptide chains with a specific three-dimensional structure that determines its function. Proteins act as enzymes, structural materials (collagen), transporters (haemoglobin), hormones (insulin) and antibodies."
+  },
+  "related": [
+   "polypeptide",
+   "protein-structure",
+   "enzyme",
+   "amino-acid"
+  ],
+  "subjects": [
+   "biology",
+   "chemistry"
+  ],
+  "chapters": [
+   "B17",
+   "O10"
+  ],
+  "count": 2
+ },
+ {
+  "id": "protein-structure",
+  "en": "protein structure (primary to quaternary)",
+  "de": "Proteinstruktur (Primär- bis Quartärstruktur)",
+  "def": {
+   "de": "Primärstruktur: Reihenfolge der Aminosäuren. Sekundärstruktur: α-Helix und β-Faltblatt durch Wasserstoffbrücken im Rückgrat. Tertiärstruktur: räumliche Faltung einer Kette durch Wechselwirkungen der Seitenketten (u. a. Disulfidbrücken). Quartärstruktur: Zusammenlagerung mehrerer Untereinheiten, z. B. beim Hämoglobin.",
+   "en": "Primary structure: the sequence of amino acids. Secondary structure: α-helix and β-sheet held by hydrogen bonds in the backbone. Tertiary structure: the 3D folding of one chain through side-chain interactions (including disulfide bridges). Quaternary structure: the assembly of several subunits, e.g. in haemoglobin."
+  },
+  "related": [
+   "protein",
+   "hydrogen-bond",
+   "hemoglobin"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B17"
+  ],
+  "count": 1
+ },
+ {
+  "id": "pulmonary-artery",
+  "en": "pulmonary artery",
+  "de": "Lungenarterie",
+  "def": {
+   "de": "Gefäß, das sauerstoffarmes Blut aus der rechten Herzkammer zu den Lungen leitet. Sie ist damit eine Arterie (vom Herzen weg), führt aber – anders als die Körperarterien – sauerstoffarmes Blut.",
+   "en": "The vessel that carries deoxygenated blood from the right ventricle to the lungs. It is an artery (away from the heart) but, unlike the systemic arteries, carries deoxygenated blood."
+  },
+  "related": [
+   "ventricle",
+   "aorta",
+   "lung"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B06"
+  ],
+  "count": 2
+ },
+ {
+  "id": "rate-constant",
+  "en": "rate constant (k)",
+  "de": "Geschwindigkeitskonstante (k)",
+  "def": {
+   "de": "Proportionalitätsfaktor im Geschwindigkeitsgesetz, z. B. v = k · [A] · [B]. Sie hängt von der Art der Reaktion, der Temperatur und einem Katalysator ab, aber nicht von den Konzentrationen.",
+   "en": "The proportionality factor in the rate law, e.g. v = k · [A] · [B]. It depends on the nature of the reaction, the temperature and any catalyst, but not on the concentrations."
+  },
+  "related": [
+   "catalyst",
+   "chemical-equilibrium"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C07"
+  ],
+  "count": 1
+ },
+ {
+  "id": "recessive",
+  "en": "recessive",
+  "de": "rezessiv",
+  "def": {
+   "de": "Ein Allel ist rezessiv, wenn es sich nur im homozygoten Zustand (aa) im Phänotyp zeigt und im heterozygoten vom dominanten Allel überdeckt wird. Rezessive Allele schreibt man mit Kleinbuchstaben (a).",
+   "en": "An allele is recessive if it shows in the phenotype only when homozygous (aa) and is masked by the dominant allele in heterozygotes. Recessive alleles are written with lower-case letters (a)."
+  },
+  "related": [
+   "dominant",
+   "homozygous",
+   "allele"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B24"
+  ],
+  "count": 5
+ },
+ {
+  "id": "red-bone-marrow",
+  "en": "red bone marrow",
+  "de": "rotes Knochenmark",
+  "def": {
+   "de": "Blutbildendes Gewebe in den Hohlräumen der Knochen, in dem rote und weiße Blutkörperchen sowie Blutplättchen entstehen. Beim Erwachsenen findet es sich v. a. in platten Knochen (Brustbein, Becken, Wirbel) und den Enden langer Knochen.",
+   "en": "Blood-forming tissue in the cavities of bones where red and white blood cells and platelets are produced. In adults it is found mainly in flat bones (sternum, pelvis, vertebrae) and the ends of long bones."
+  },
+  "related": [
+   "yellow-bone-marrow",
+   "erythrocyte",
+   "bone"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B03",
+   "B05"
+  ],
+  "count": 4
+ },
+ {
+  "id": "redox-reaction",
+  "en": "redox reaction",
+  "de": "Redoxreaktion",
+  "def": {
+   "de": "Reaktion mit Elektronenübergang, bei der Oxidation (Elektronenabgabe, Oxidationszahl steigt) und Reduktion (Elektronenaufnahme, Oxidationszahl sinkt) immer gleichzeitig ablaufen. Das Reduktionsmittel gibt Elektronen an das Oxidationsmittel ab.",
+   "en": "A reaction involving electron transfer, in which oxidation (loss of electrons, oxidation number rises) and reduction (gain of electrons, oxidation number falls) always occur together. The reducing agent gives electrons to the oxidising agent."
+  },
+  "related": [
+   "oxidation-state",
+   "reducing-agent",
+   "reduction"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C06"
+  ],
+  "count": 1
+ },
+ {
+  "id": "reducing-agent",
+  "en": "reducing agent",
+  "de": "Reduktionsmittel",
+  "def": {
+   "de": "Stoff, der in einer Redoxreaktion Elektronen abgibt und dabei selbst oxidiert wird – seine Oxidationszahl steigt. Das Oxidationsmittel nimmt diese Elektronen auf und wird reduziert; in $CH4 + Cl2 -> CH3Cl + HCl$ ist z. B. $CH4$ das Reduktionsmittel ($C$: −4 → −2).",
+   "en": "A substance that gives up electrons in a redox reaction and is itself oxidised – its oxidation number increases. The oxidising agent accepts these electrons and is reduced; in $CH4 + Cl2 -> CH3Cl + HCl$, for example, $CH4$ is the reducing agent ($C$: −4 → −2)."
+  },
+  "related": [
+   "redox-reaction",
+   "oxidation-state"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C06"
+  ],
+  "count": 1
+ },
+ {
+  "id": "reduction",
+  "en": "reduction",
+  "de": "Reduktion",
+  "def": {
+   "de": "Aufnahme von Elektronen, erkennbar an der Abnahme der Oxidationszahl; sie ist stets mit einer Oxidation gekoppelt. In der organischen Chemie bedeutet Reduktion meist Aufnahme von Wasserstoff: Aldehyde werden zu primären, Ketone zu sekundären Alkoholen reduziert.",
+   "en": "The gain of electrons, seen as a decrease in oxidation number; it is always coupled with an oxidation. In organic chemistry reduction usually means adding hydrogen: aldehydes are reduced to primary alcohols, ketones to secondary alcohols."
+  },
+  "related": [
+   "redox-reaction",
+   "aldehyde",
+   "ketone",
+   "primary-alcohol"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O07"
+  ],
+  "count": 1
+ },
+ {
+  "id": "respiratory-chain",
+  "en": "respiratory chain (electron transport chain)",
+  "de": "Atmungskette",
+  "def": {
+   "de": "Folge von Proteinkomplexen in der inneren Mitochondrienmembran, die Elektronen von NADH und $FADH2$ schrittweise auf Sauerstoff überträgt; dabei entsteht Wasser. Die frei werdende Energie pumpt Protonen in den Intermembranraum und baut so einen Protonengradienten auf.",
+   "en": "A series of protein complexes in the inner mitochondrial membrane that passes electrons from NADH and $FADH2$ step by step to oxygen, forming water. The energy released pumps protons into the intermembrane space, building up a proton gradient."
+  },
+  "related": [
+   "oxidative-phosphorylation",
+   "krebs-cycle",
+   "cristae"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B21"
+  ],
+  "count": 3
+ },
+ {
+  "id": "ribose",
+  "en": "ribose",
+  "de": "Ribose",
+  "def": {
+   "de": "Pentose (Aldose mit fünf C-Atomen), die als Zuckerbaustein in RNA und ATP vorkommt. Im Unterschied zur Desoxyribose trägt sie am C-2 eine OH-Gruppe.",
+   "en": "A pentose (an aldose with five carbons) that is the sugar component of RNA and ATP. Unlike deoxyribose, it carries an OH group on C-2."
+  },
+  "formula": "$C5H10O5$",
+  "related": [
+   "deoxyribose",
+   "rna",
+   "monosaccharide"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B18"
+  ],
+  "count": 1
+ },
+ {
+  "id": "ribosome",
+  "en": "ribosome",
+  "de": "Ribosom",
+  "def": {
+   "de": "Membranloses Organell aus rRNA und Proteinen mit einer großen und einer kleinen Untereinheit; Ort der Proteinsynthese (Translation). Eukaryoten haben 80S-, Prokaryoten 70S-Ribosomen; sie liegen frei im Zytosol oder am rauen ER.",
+   "en": "A membraneless organelle made of rRNA and proteins, with a large and a small subunit; the site of protein synthesis (translation). Eukaryotes have 80S and prokaryotes 70S ribosomes; they lie free in the cytosol or on the rough ER."
+  },
+  "related": [
+   "translation",
+   "rrna",
+   "rough-er"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B20"
+  ],
+  "count": 4
+ },
+ {
+  "id": "ribozyme",
+  "en": "ribozyme",
+  "de": "Ribozym",
+  "def": {
+   "de": "RNA-Molekül mit katalytischer Aktivität, also ein Enzym, das kein Protein ist. Das wichtigste Beispiel ist die rRNA der großen Ribosomen-Untereinheit, die bei der Translation die Peptidbindung knüpft.",
+   "en": "An RNA molecule with catalytic activity, i.e. an enzyme that is not a protein. The most important example is the rRNA of the large ribosomal subunit, which forms the peptide bond during translation."
+  },
+  "related": [
+   "enzyme",
+   "rrna",
+   "rna"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B17",
+   "B18"
+  ],
+  "count": 3
+ },
+ {
+  "id": "rna",
+  "en": "RNA (ribonucleic acid)",
+  "de": "RNA (Ribonukleinsäure, RNS)",
+  "def": {
+   "de": "Meist einsträngige Nukleinsäure mit Ribose und der Base Uracil statt Thymin. Die wichtigsten Formen sind mRNA (Bauplan), tRNA (Aminosäure-Transport) und rRNA (Ribosomen); sie wirken bei der Proteinsynthese zusammen.",
+   "en": "A usually single-stranded nucleic acid containing ribose and the base uracil instead of thymine. The main forms are mRNA (blueprint), tRNA (amino-acid transport) and rRNA (ribosomes), which work together in protein synthesis."
+  },
+  "related": [
+   "dna",
+   "mrna",
+   "trna",
+   "rrna"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B18",
+   "B22"
+  ],
+  "count": 4
+ },
+ {
+  "id": "rough-er",
+  "en": "rough endoplasmic reticulum",
+  "de": "raues endoplasmatisches Retikulum",
+  "def": {
+   "de": "Mit Ribosomen besetzter Teil des ER. Hier werden Proteine synthetisiert, die sezerniert, in Membranen eingebaut oder in Lysosomen transportiert werden; über Vesikel gelangen sie zum Golgi-Apparat.",
+   "en": "The part of the ER studded with ribosomes. Here proteins are synthesised that will be secreted, inserted into membranes or sent to lysosomes; they reach the Golgi apparatus in vesicles."
+  },
+  "related": [
+   "endoplasmic-reticulum",
+   "ribosome",
+   "golgi-apparatus",
+   "secretion"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B20"
+  ],
+  "count": 4
+ },
+ {
+  "id": "rrna",
+  "en": "rRNA (ribosomal RNA)",
+  "de": "rRNA (ribosomale RNA)",
+  "def": {
+   "de": "RNA, die zusammen mit Proteinen die Ribosomen aufbaut; mengenmäßig die häufigste RNA der Zelle. Sie wird im Nukleolus gebildet und katalysiert als Ribozym die Knüpfung der Peptidbindung.",
+   "en": "The RNA that, together with proteins, builds the ribosomes; by quantity the most abundant RNA in the cell. It is made in the nucleolus and, as a ribozyme, catalyses peptide-bond formation."
+  },
+  "related": [
+   "ribosome",
+   "ribozyme",
+   "rna"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B18",
+   "B22"
+  ],
+  "count": 2
+ },
+ {
+  "id": "saliva",
+  "en": "saliva",
+  "de": "Speichel",
+  "def": {
+   "de": "Sekret der Speicheldrüsen (ca. 1–1,5 l pro Tag) aus Wasser, Schleim (Mucin), Salzen, Amylase und dem antibakteriellen Lysozym. Er macht die Nahrung gleitfähig und beginnt die Stärkeverdauung.",
+   "en": "The secretion of the salivary glands (about 1–1.5 l per day), consisting of water, mucus (mucin), salts, amylase and antibacterial lysozyme. It lubricates food and begins starch digestion."
+  },
+  "related": [
+   "amylase",
+   "gland",
+   "digestive-tract"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B08"
+  ],
+  "count": 1
+ },
+ {
+  "id": "salt-hydrolysis",
+  "en": "salt hydrolysis",
+  "de": "Salzhydrolyse",
+  "def": {
+   "de": "Reaktion der Ionen eines gelösten Salzes mit Wasser, die den pH-Wert verändert. Salze aus starker Säure und schwacher Base reagieren sauer (z. B. $NH4Cl$), aus schwacher Säure und starker Base basisch (z. B. $Na2CO3$, $CH3COONa$); aus starker Säure und starker Base neutral (z. B. $NaCl$).",
+   "en": "The reaction of the ions of a dissolved salt with water, changing the pH. Salts of a strong acid and a weak base are acidic (e.g. $NH4Cl$), of a weak acid and a strong base basic (e.g. $Na2CO3$, $CH3COONa$), and of a strong acid and a strong base neutral (e.g. $NaCl$)."
+  },
+  "related": [
+   "hydrolysis",
+   "ph",
+   "electrolytic-dissociation"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C14"
+  ],
+  "count": 1
+ },
+ {
+  "id": "sarcomere",
+  "en": "sarcomere",
+  "de": "Sarkomer",
+  "def": {
+   "de": "Kleinste kontraktile Einheit der quergestreiften Muskulatur, begrenzt von zwei Z-Scheiben. Bei der Kontraktion gleiten Aktin- und Myosinfilamente unter ATP-Verbrauch aneinander vorbei, und das Sarkomer verkürzt sich.",
+   "en": "The smallest contractile unit of striated muscle, bounded by two Z discs. During contraction actin and myosin filaments slide past each other using ATP, and the sarcomere shortens."
+  },
+  "related": [
+   "myofibril",
+   "striated-muscle",
+   "atp"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B04"
+  ],
+  "count": 1
+ },
+ {
+  "id": "saturated-compound",
+  "en": "saturated compound",
+  "de": "gesättigte Verbindung",
+  "def": {
+   "de": "Organische Verbindung, deren C-Atome nur durch Einfachbindungen verknüpft sind und daher die größtmögliche Zahl an H-Atomen tragen, z. B. Alkane ($C_{n}H_{2n+2}$). Gesättigte Verbindungen gehen keine Additions-, sondern Substitutionsreaktionen ein.",
+   "en": "An organic compound whose carbon atoms are joined only by single bonds and therefore carry the maximum number of hydrogen atoms, e.g. alkanes ($C_{n}H_{2n+2}$). Saturated compounds undergo substitution rather than addition reactions."
+  },
+  "related": [
+   "sigma-bond",
+   "electrophilic-addition"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O01"
+  ],
+  "count": 1
+ },
+ {
+  "id": "scapula",
+  "en": "scapula (shoulder blade)",
+  "de": "Schulterblatt (Scapula)",
+  "def": {
+   "de": "Platter, dreieckiger Knochen auf der Rückseite des Brustkorbs und Teil des Schultergürtels. Seine Gelenkpfanne bildet mit dem Oberarmkopf das Schultergelenk.",
+   "en": "A flat triangular bone on the back of the thorax and part of the pectoral girdle. Its glenoid cavity forms the shoulder joint with the head of the humerus."
+  },
+  "related": [
+   "pectoral-girdle",
+   "clavicle",
+   "humerus"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B03"
+  ],
+  "count": 1
+ },
+ {
+  "id": "secondary-alcohol",
+  "en": "secondary alcohol",
+  "de": "sekundärer Alkohol",
+  "def": {
+   "de": "Alkohol, dessen OH-Gruppe an einem C-Atom sitzt, das mit zwei weiteren C-Atomen verbunden ist ($R2CH–OH$), z. B. Propan-2-ol. Er wird zum Keton oxidiert; ein Keton wird umgekehrt zum sekundären Alkohol reduziert.",
+   "en": "An alcohol whose OH group is on a carbon bonded to two other carbons ($R2CH–OH$), e.g. propan-2-ol. It is oxidised to a ketone; conversely, a ketone is reduced to a secondary alcohol."
+  },
+  "related": [
+   "primary-alcohol",
+   "ketone",
+   "reduction"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O05"
+  ],
+  "count": 1
+ },
+ {
+  "id": "secretion",
+  "en": "secretion",
+  "de": "Sekretion",
+  "def": {
+   "de": "Abgabe von in der Zelle gebildeten Stoffen (z. B. Enzymen, Hormonen, Schleim) nach außen. Sekretproteine entstehen am rauen ER, werden im Golgi-Apparat verpackt und in Sekretvesikeln durch Exozytose freigesetzt.",
+   "en": "The release of substances made by a cell (e.g. enzymes, hormones, mucus) to the outside. Secretory proteins are made on the rough ER, packaged in the Golgi apparatus and released from secretory vesicles by exocytosis."
+  },
+  "related": [
+   "golgi-apparatus",
+   "rough-er",
+   "vesicle",
+   "gland"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B20"
+  ],
+  "count": 2
+ },
+ {
+  "id": "semiconservative-replication",
+  "en": "semiconservative replication",
+  "de": "semikonservative Replikation",
+  "def": {
+   "de": "Art der DNA-Verdopplung, bei der jede neue Doppelhelix aus einem alten (Matrizen-)Strang und einem neu synthetisierten Strang besteht. Das zeigten Meselson und Stahl 1958 experimentell.",
+   "en": "The mode of DNA duplication in which each new double helix consists of one old (template) strand and one newly synthesised strand. Meselson and Stahl demonstrated this experimentally in 1958."
+  },
+  "related": [
+   "replication",
+   "dna"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B22"
+  ],
+  "count": 2
+ },
+ {
+  "id": "serum",
+  "en": "serum (blood serum)",
+  "de": "Serum (Blutserum)",
+  "def": {
+   "de": "Flüssigkeit, die nach der Gerinnung des Blutes übrig bleibt: Blutplasma ohne Fibrinogen und die übrigen verbrauchten Gerinnungsfaktoren. Serum enthält aber noch Antikörper, Salze und andere Proteine.",
+   "en": "The fluid left after blood has clotted: blood plasma without fibrinogen and the other consumed clotting factors. Serum still contains antibodies, salts and other proteins."
+  },
+  "related": [
+   "blood-plasma",
+   "fibrinogen"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B05"
+  ],
+  "count": 1
+ },
+ {
+  "id": "sex-linked",
+  "en": "sex-linked inheritance",
+  "de": "geschlechtsgebundene (X-chromosomale) Vererbung",
+  "def": {
+   "de": "Vererbung von Genen, die auf einem Geschlechtschromosom liegen, meist auf dem X-Chromosom. Männer (XY) besitzen nur ein X, daher zeigt sich bei ihnen ein rezessives X-Allel immer im Phänotyp; Frauen sind oft nur Überträgerinnen (Konduktorinnen).",
+   "en": "The inheritance of genes located on a sex chromosome, usually the X chromosome. Males (XY) have only one X, so a recessive X-linked allele always shows in their phenotype; females are often only carriers."
+  },
+  "related": [
+   "color-blindness",
+   "recessive"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B24"
+  ],
+  "count": 1
+ },
+ {
+  "id": "sigma-bond",
+  "en": "sigma (σ) bond",
+  "de": "σ-Bindung (Sigma-Bindung)",
+  "def": {
+   "de": "Kovalente Bindung, bei der sich die Orbitale entlang der Kernverbindungsachse überlappen. Jede Einfachbindung ist eine σ-Bindung; um sie ist freie Drehbarkeit möglich, während Doppel- und Dreifachbindungen zusätzlich π-Bindungen enthalten.",
+   "en": "A covalent bond in which the orbitals overlap along the axis joining the nuclei. Every single bond is a σ bond and allows free rotation, whereas double and triple bonds additionally contain π bonds."
+  },
+  "related": [
+   "hybridization",
+   "triple-bond",
+   "covalent-bond"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O01"
+  ],
+  "count": 1
+ },
+ {
+  "id": "simple-epithelium",
+  "en": "simple epithelium",
+  "de": "einschichtiges Epithel",
+  "def": {
+   "de": "Epithel aus nur einer Zellschicht, bei dem jede Zelle die Basalmembran berührt. Es ist dünn und eignet sich für Stoffaustausch, Resorption und Sekretion, z. B. in Lungenbläschen oder Darm.",
+   "en": "Epithelium consisting of a single cell layer in which every cell touches the basement membrane. It is thin and suited to exchange, absorption and secretion, e.g. in the alveoli or the intestine."
+  },
+  "related": [
+   "stratified-epithelium",
+   "cuboidal-epithelium",
+   "columnar-epithelium"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 1
+ },
+ {
+  "id": "skeletal-muscle",
+  "en": "skeletal muscle",
+  "de": "Skelettmuskulatur",
+  "def": {
+   "de": "Quergestreifte Muskulatur, die über Sehnen an Knochen ansetzt und willkürlich gesteuert wird. Ihre Zellen sind lange, vielkernige Muskelfasern mit randständigen Kernen.",
+   "en": "Striated muscle that attaches to bones via tendons and is under voluntary control. Its cells are long, multinucleated muscle fibres with peripheral nuclei."
+  },
+  "related": [
+   "striated-muscle",
+   "myofibril",
+   "sarcomere",
+   "tendon"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 5
+ },
+ {
+  "id": "skeleton",
+  "en": "skeleton (skeletal system)",
+  "de": "Skelett (Skelettsystem)",
+  "def": {
+   "de": "Gesamtheit der Knochen, Knorpel und Gelenke des Körpers (beim Erwachsenen 206 Knochen). Es stützt den Körper, schützt Organe, ermöglicht mit den Muskeln Bewegung, speichert Mineralstoffe und enthält das blutbildende rote Knochenmark.",
+   "en": "All the bones, cartilage and joints of the body (206 bones in the adult). It supports the body, protects organs, enables movement together with the muscles, stores minerals and contains the blood-forming red bone marrow."
+  },
+  "related": [
+   "bone",
+   "red-bone-marrow",
+   "vertebral-column",
+   "skull"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B03"
+  ],
+  "count": 2
+ },
+ {
+  "id": "skull",
+  "en": "skull",
+  "de": "Schädel",
+  "def": {
+   "de": "Knöchernes Skelett des Kopfes, gegliedert in Hirnschädel (Cranium), der das Gehirn umschließt, und Gesichtsschädel. Bis auf den Unterkiefer sind die Schädelknochen durch unbewegliche Nähte verbunden.",
+   "en": "The bony skeleton of the head, divided into the cranium, which encloses the brain, and the facial skeleton. Apart from the lower jaw, the skull bones are joined by immovable sutures."
+  },
+  "related": [
+   "cranium",
+   "skeleton"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B03"
+  ],
+  "count": 1
+ },
+ {
+  "id": "smooth-er",
+  "en": "smooth endoplasmic reticulum",
+  "de": "glattes endoplasmatisches Retikulum",
+  "def": {
+   "de": "Ribosomenfreier Teil des ER. Es synthetisiert Lipide und Steroidhormone, entgiftet Stoffe (v. a. in Leberzellen) und speichert $Ca^2+$-Ionen – in Muskelzellen als sarkoplasmatisches Retikulum.",
+   "en": "The ribosome-free part of the ER. It synthesises lipids and steroid hormones, detoxifies substances (especially in liver cells) and stores $Ca^2+$ ions – in muscle cells as the sarcoplasmic reticulum."
+  },
+  "related": [
+   "endoplasmic-reticulum",
+   "rough-er"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B20"
+  ],
+  "count": 1
+ },
+ {
+  "id": "smooth-muscle",
+  "en": "smooth muscle",
+  "de": "glatte Muskulatur",
+  "def": {
+   "de": "Unwillkürliche Muskulatur ohne Querstreifung aus spindelförmigen Zellen mit einem zentralen Kern. Sie findet sich in der Wand von Hohlorganen und Gefäßen, z. B. Darm, Harnblase und Blutgefäßen.",
+   "en": "Involuntary muscle without striations, made of spindle-shaped cells with one central nucleus. It is found in the walls of hollow organs and vessels, e.g. intestine, urinary bladder and blood vessels."
+  },
+  "related": [
+   "muscle-tissue",
+   "striated-muscle"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 4
+ },
+ {
+  "id": "spinal-cord",
+  "en": "spinal cord",
+  "de": "Rückenmark",
+  "def": {
+   "de": "Teil des ZNS im Wirbelkanal. Innen liegt die schmetterlingsförmige graue Substanz (Nervenzellkörper), außen die weiße Substanz (Nervenbahnen). Es leitet Signale zwischen Gehirn und Körper und ist Zentrum vieler Reflexe.",
+   "en": "The part of the CNS within the vertebral canal. Inside is the butterfly-shaped grey matter (nerve cell bodies), outside the white matter (nerve tracts). It conducts signals between brain and body and is the centre of many reflexes."
+  },
+  "related": [
+   "central-nervous-system",
+   "vertebral-column"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B12"
+  ],
+  "count": 2
+ },
+ {
+  "id": "stratified-epithelium",
+  "en": "stratified epithelium",
+  "de": "mehrschichtiges Epithel",
+  "def": {
+   "de": "Epithel aus mehreren Zellschichten, von denen nur die unterste der Basalmembran aufliegt. Es dient vor allem dem Schutz vor mechanischer Belastung, z. B. in der Epidermis oder der Speiseröhre.",
+   "en": "Epithelium made of several cell layers, of which only the deepest rests on the basement membrane. Its main role is protection against mechanical stress, e.g. in the epidermis or the oesophagus."
+  },
+  "related": [
+   "simple-epithelium",
+   "epidermis"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 1
+ },
+ {
+  "id": "striated-muscle",
+  "en": "striated muscle",
+  "de": "quergestreifte Muskulatur",
+  "def": {
+   "de": "Muskulatur, deren Zellen im Mikroskop eine regelmäßige Querstreifung zeigen; sie entsteht durch die geordnete Anordnung von Aktin- und Myosinfilamenten in Sarkomeren. Quergestreift sind Skelett- und Herzmuskulatur.",
+   "en": "Muscle whose cells show regular cross-striations under the microscope, caused by the ordered arrangement of actin and myosin filaments in sarcomeres. Skeletal and cardiac muscle are striated."
+  },
+  "related": [
+   "sarcomere",
+   "skeletal-muscle",
+   "cardiac-muscle",
+   "smooth-muscle"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 2
+ },
+ {
+  "id": "structural-isomer",
+  "en": "structural (constitutional) isomers",
+  "de": "Konstitutionsisomere (Strukturisomere)",
+  "def": {
+   "de": "Isomere, deren Atome unterschiedlich miteinander verknüpft sind. Formen sind Kettenisomerie (Butan / 2-Methylpropan), Stellungsisomerie (Propan-1-ol / Propan-2-ol) und Funktionsisomerie (Ethanol / Dimethylether).",
+   "en": "Isomers whose atoms are connected differently. Types are chain isomerism (butane / 2-methylpropane), position isomerism (propan-1-ol / propan-2-ol) and functional-group isomerism (ethanol / dimethyl ether)."
+  },
+  "related": [
+   "isomer",
+   "cis-trans-isomerism"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O03"
+  ],
+  "count": 1
+ },
+ {
+  "id": "systole",
+  "en": "systole",
+  "de": "Systole",
+  "def": {
+   "de": "Kontraktionsphase des Herzens, in der die Kammern das Blut in Aorta und Lungenarterie auswerfen. Die Segelklappen sind dabei geschlossen, die Taschenklappen geöffnet.",
+   "en": "The contraction phase of the heart, in which the ventricles eject blood into the aorta and pulmonary artery. The atrioventricular valves are closed and the semilunar valves open."
+  },
+  "related": [
+   "diastole",
+   "ventricle",
+   "heart-valve"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B06"
+  ],
+  "count": 1
+ },
+ {
+  "id": "telophase",
+  "en": "telophase",
+  "de": "Telophase",
+  "def": {
+   "de": "Letzte Phase der Kernteilung: Die Chromosomen an den Polen entspiralisieren sich, neue Kernhüllen bilden sich und der Spindelapparat wird abgebaut. Meist folgt die Teilung des Zytoplasmas (Zytokinese).",
+   "en": "The last phase of nuclear division: the chromosomes at the poles decondense, new nuclear envelopes form and the spindle is dismantled. Division of the cytoplasm (cytokinesis) usually follows."
+  },
+  "related": [
+   "anaphase",
+   "interphase"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B23"
+  ],
+  "count": 1
+ },
+ {
+  "id": "tendon",
+  "en": "tendon",
+  "de": "Sehne",
+  "def": {
+   "de": "Straffer Bindegewebsstrang aus parallelen Kollagenfasern, der einen Muskel mit einem Knochen verbindet. Er überträgt die Muskelkraft auf das Skelett.",
+   "en": "A cord of dense connective tissue made of parallel collagen fibres that attaches a muscle to a bone. It transmits muscle force to the skeleton."
+  },
+  "related": [
+   "ligament",
+   "collagen",
+   "skeletal-muscle"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 2
+ },
+ {
+  "id": "thyroid-gland",
+  "en": "thyroid gland",
+  "de": "Schilddrüse",
+  "def": {
+   "de": "Schmetterlingsförmige Hormondrüse im Hals unterhalb des Kehlkopfs. Sie bildet die iodhaltigen Hormone Thyroxin ($T4$) und Triiodthyronin ($T3$), die Grundumsatz und Wachstum steigern, sowie Calcitonin, das den Blutcalciumspiegel senkt.",
+   "en": "A butterfly-shaped endocrine gland in the neck below the larynx. It produces the iodine-containing hormones thyroxine ($T4$) and triiodothyronine ($T3$), which raise metabolic rate and promote growth, and calcitonin, which lowers blood calcium."
+  },
+  "related": [
+   "pituitary-gland",
+   "hormone"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B13"
+  ],
+  "count": 1
+ },
+ {
+  "id": "tissue",
+  "en": "tissue",
+  "de": "Gewebe",
+  "def": {
+   "de": "Verband gleichartig gebauter Zellen mit gemeinsamer Funktion, zusammen mit der von ihnen gebildeten Interzellularsubstanz. Beim Menschen unterscheidet man vier Grundgewebe: Epithel-, Binde- und Stützgewebe, Muskel- und Nervengewebe.",
+   "en": "A group of similar cells with a common function, together with the intercellular material they produce. Humans have four basic tissue types: epithelial, connective, muscle and nervous tissue."
+  },
+  "related": [
+   "epithelial-tissue",
+   "connective-tissue",
+   "muscle-tissue",
+   "neuron"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B01"
+  ],
+  "count": 1
+ },
+ {
+  "id": "tollens-test",
+  "en": "Tollens' test (silver mirror test)",
+  "de": "Tollens-Probe (Silberspiegelprobe)",
+  "def": {
+   "de": "Nachweis von Aldehyden mit ammoniakalischer Silbernitratlösung ($[Ag(NH3)2]^+$). Der Aldehyd reduziert die $Ag^+$-Ionen zu metallischem Silber, das sich als Spiegel an der Glaswand abscheidet; Ketone reagieren nicht.",
+   "en": "A test for aldehydes using ammoniacal silver nitrate solution ($[Ag(NH3)2]^+$). The aldehyde reduces the $Ag^+$ ions to metallic silver, which deposits as a mirror on the glass; ketones do not react."
+  },
+  "related": [
+   "fehling-test",
+   "aldehyde"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O09"
+  ],
+  "count": 1
+ },
+ {
+  "id": "toluene",
+  "en": "toluene (methylbenzene)",
+  "de": "Toluol (Methylbenzol)",
+  "def": {
+   "de": "Einfachster Alkylbenzol-Aromat, $C6H5–CH3$. Die Methylgruppe erleichtert die elektrophile Substitution und lenkt neue Substituenten in ortho- und para-Stellung; durch starke Oxidation der Seitenkette entsteht Benzoesäure.",
+   "en": "The simplest alkylbenzene, $C6H5–CH3$. The methyl group makes electrophilic substitution easier and directs new substituents to the ortho and para positions; strong oxidation of the side chain gives benzoic acid."
+  },
+  "formula": "$C6H5–CH3$",
+  "related": [
+   "aromaticity",
+   "nitration",
+   "electrophilic-substitution"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "O04"
+  ],
+  "count": 1
+ },
+ {
+  "id": "trachea",
+  "en": "trachea",
+  "de": "Luftröhre (Trachea)",
+  "def": {
+   "de": "Etwa 10–12 cm langes Rohr vom Kehlkopf bis zur Aufteilung in die beiden Hauptbronchien. C-förmige Knorpelspangen halten sie offen; innen ist sie mit Flimmerepithel ausgekleidet, das Schleim und Partikel nach oben befördert.",
+   "en": "A tube about 10–12 cm long from the larynx to its division into the two main bronchi. C-shaped cartilage rings keep it open; it is lined with ciliated epithelium that moves mucus and particles upwards."
+  },
+  "related": [
+   "larynx",
+   "bronchiole",
+   "lung"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B07"
+  ],
+  "count": 1
+ },
+ {
+  "id": "transcription",
+  "en": "transcription",
+  "de": "Transkription",
+  "def": {
+   "de": "Erster Schritt der Proteinbiosynthese: Die RNA-Polymerase liest einen Abschnitt des codogenen DNA-Strangs ab und bildet eine komplementäre RNA (z. B. mRNA). Bei Eukaryoten findet sie im Zellkern statt.",
+   "en": "The first step of protein synthesis: RNA polymerase reads a section of the template DNA strand and produces a complementary RNA (e.g. mRNA). In eukaryotes it takes place in the nucleus."
+  },
+  "related": [
+   "translation",
+   "mrna",
+   "dna"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B22"
+  ],
+  "count": 3
+ },
+ {
+  "id": "translation",
+  "en": "translation",
+  "de": "Translation",
+  "def": {
+   "de": "Zweiter Schritt der Proteinbiosynthese an den Ribosomen: Die Basensequenz der mRNA wird in eine Aminosäuresequenz übersetzt. tRNAs liefern die Aminosäuren, die über Peptidbindungen verknüpft werden; Start ist meist das Codon AUG, das Ende ein Stoppcodon.",
+   "en": "The second step of protein synthesis, at the ribosomes: the base sequence of the mRNA is translated into an amino-acid sequence. tRNAs deliver the amino acids, which are linked by peptide bonds; translation usually starts at the codon AUG and ends at a stop codon."
+  },
+  "related": [
+   "transcription",
+   "ribosome",
+   "trna",
+   "peptide-bond"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B22"
+  ],
+  "count": 1
+ },
+ {
+  "id": "transverse-process",
+  "en": "transverse process",
+  "de": "Querfortsatz",
+  "def": {
+   "de": "Seitlich vom Wirbelbogen abgehender Knochenfortsatz eines Wirbels. Er dient als Ansatz für Muskeln und Bänder; an den Brustwirbeln bildet er zusätzlich ein Gelenk mit den Rippen.",
+   "en": "A bony process projecting sideways from the vertebral arch. It serves as an attachment for muscles and ligaments; on the thoracic vertebrae it also forms a joint with the ribs."
+  },
+  "related": [
+   "vertebra"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B03"
+  ],
+  "count": 1
+ },
+ {
+  "id": "triple-bond",
+  "en": "triple bond",
+  "de": "Dreifachbindung",
+  "def": {
+   "de": "Kovalente Bindung aus drei gemeinsamen Elektronenpaaren: einer σ- und zwei π-Bindungen. Sie ist kürzer und stärker als eine Doppelbindung; die beteiligten C-Atome sind sp-hybridisiert und linear angeordnet, z. B. im Ethin $HC≡CH$ oder im $N2$.",
+   "en": "A covalent bond of three shared electron pairs: one σ and two π bonds. It is shorter and stronger than a double bond; the carbon atoms involved are sp-hybridised and linear, e.g. in ethyne $HC≡CH$ or in $N2$."
+  },
+  "related": [
+   "hybridization",
+   "sigma-bond",
+   "covalent-bond"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "chapters": [
+   "C04"
+  ],
+  "count": 1
+ },
+ {
+  "id": "trisomy",
+  "en": "trisomy",
+  "de": "Trisomie",
+  "def": {
+   "de": "Numerische Chromosomenmutation, bei der ein Chromosom dreifach statt zweifach vorliegt (2n + 1, beim Menschen 47 Chromosomen). Ursache ist meist eine Fehlverteilung (Non-Disjunction) in der Meiose; bekanntestes Beispiel ist die Trisomie 21.",
+   "en": "A numerical chromosome mutation in which a chromosome is present three times instead of twice (2n + 1; 47 chromosomes in humans). It usually results from non-disjunction during meiosis; the best-known example is trisomy 21."
+  },
+  "related": [
+   "down-syndrome",
+   "meiosis",
+   "mutation"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B20"
+  ],
+  "count": 1
+ },
+ {
+  "id": "trna",
+  "en": "tRNA (transfer RNA)",
+  "de": "tRNA (Transfer-RNA)",
+  "def": {
+   "de": "Kleine, kleeblattförmig gefaltete RNA, die eine bestimmte Aminosäure zum Ribosom bringt. Mit ihrem Anticodon paart sie sich mit dem passenden Codon der mRNA und sorgt so für die richtige Reihenfolge der Aminosäuren.",
+   "en": "A small RNA folded into a cloverleaf shape that brings a specific amino acid to the ribosome. Its anticodon pairs with the matching codon on the mRNA, ensuring the correct order of amino acids."
+  },
+  "related": [
+   "translation",
+   "mrna",
+   "amino-acid"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B22"
+  ],
+  "count": 2
+ },
+ {
+  "id": "urethra",
+  "en": "urethra",
+  "de": "Harnröhre (Urethra)",
+  "def": {
+   "de": "Gang, durch den der Harn aus der Harnblase nach außen geleitet wird. Nicht zu verwechseln mit dem Harnleiter (Ureter), der den Harn von der Niere zur Blase führt.",
+   "en": "The duct that carries urine from the urinary bladder to the outside. Not to be confused with the ureter, which carries urine from the kidney to the bladder."
+  },
+  "related": [
+   "excretion",
+   "nephron"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B09"
+  ],
+  "count": 1
+ },
+ {
+  "id": "vacuole",
+  "en": "vacuole",
+  "de": "Vakuole",
+  "def": {
+   "de": "Membranumhüllter Hohlraum im Zytoplasma. Pflanzenzellen besitzen meist eine große Zentralvakuole mit Zellsaft, die Stoffe speichert und durch Wasseraufnahme den Zellinnendruck (Turgor) erzeugt; in tierischen Zellen sind Vakuolen klein.",
+   "en": "A membrane-bound cavity in the cytoplasm. Plant cells usually have a large central vacuole filled with cell sap that stores substances and generates turgor pressure by taking up water; in animal cells vacuoles are small."
+  },
+  "related": [
+   "cell-wall",
+   "osmosis"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B15"
+  ],
+  "count": 2
+ },
+ {
+  "id": "vena-cava",
+  "en": "vena cava",
+  "de": "Hohlvene (Vena cava)",
+  "def": {
+   "de": "Die beiden großen Venen, die sauerstoffarmes Blut aus dem Körper in den rechten Vorhof zurückführen. Die obere Hohlvene sammelt das Blut aus Kopf, Hals und Armen, die untere aus Rumpf und Beinen.",
+   "en": "The two large veins that return deoxygenated blood from the body to the right atrium. The superior vena cava drains the head, neck and arms; the inferior vena cava drains the trunk and legs."
+  },
+  "related": [
+   "atrium",
+   "aorta"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B06"
+  ],
+  "count": 1
+ },
+ {
+  "id": "ventricle",
+  "en": "ventricle",
+  "de": "Herzkammer (Ventrikel)",
+  "def": {
+   "de": "Eine der beiden unteren, muskelstarken Herzkammern, die das Blut aus dem Herzen pumpen. Die rechte Kammer pumpt in die Lungenarterie (Lungenkreislauf), die linke in die Aorta (Körperkreislauf).",
+   "en": "One of the two lower, muscular chambers of the heart that pump blood out of the heart. The right ventricle pumps into the pulmonary artery (pulmonary circulation), the left into the aorta (systemic circulation)."
+  },
+  "related": [
+   "atrium",
+   "aorta",
+   "pulmonary-artery",
+   "myocardium"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B06"
+  ],
+  "count": 2
+ },
+ {
+  "id": "vertebra",
+  "en": "vertebra",
+  "de": "Wirbel",
+  "def": {
+   "de": "Einzelner Knochen der Wirbelsäule aus Wirbelkörper, Wirbelbogen und Fortsätzen (Dorn- und Querfortsätze). Wirbelkörper und Bogen umschließen das Wirbelloch, die Wirbellöcher zusammen bilden den Wirbelkanal für das Rückenmark.",
+   "en": "A single bone of the spine consisting of a vertebral body, a vertebral arch and processes (spinous and transverse processes). Body and arch enclose the vertebral foramen; together the foramina form the vertebral canal for the spinal cord."
+  },
+  "related": [
+   "vertebral-column",
+   "transverse-process",
+   "spinal-cord"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B03"
+  ],
+  "count": 2
+ },
+ {
+  "id": "vertebral-column",
+  "en": "vertebral column (spine)",
+  "de": "Wirbelsäule",
+  "def": {
+   "de": "Achsenskelett aus 33–34 Wirbeln (7 Hals-, 12 Brust-, 5 Lenden-, Kreuz- und Steißwirbel), getrennt durch Bandscheiben. Sie trägt Kopf und Rumpf, ist doppelt-S-förmig gekrümmt und schützt im Wirbelkanal das Rückenmark.",
+   "en": "The axial skeleton of 33–34 vertebrae (7 cervical, 12 thoracic, 5 lumbar, sacral and coccygeal), separated by intervertebral discs. It carries the head and trunk, has a double-S curvature and protects the spinal cord in the vertebral canal."
+  },
+  "related": [
+   "vertebra",
+   "spinal-cord",
+   "skeleton"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B03"
+  ],
+  "count": 1
+ },
+ {
+  "id": "vesicle",
+  "en": "vesicle",
+  "de": "Vesikel",
+  "def": {
+   "de": "Kleines, von einer Membran umschlossenes Bläschen, das Stoffe innerhalb der Zelle transportiert oder speichert. Beispiele sind Transportvesikel zwischen ER und Golgi, Sekretvesikel, Endozytosevesikel und Lysosomen.",
+   "en": "A small membrane-bound sac that transports or stores substances inside the cell. Examples are transport vesicles between ER and Golgi, secretory vesicles, endocytic vesicles and lysosomes."
+  },
+  "related": [
+   "golgi-apparatus",
+   "secretion",
+   "endocytosis"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B20"
+  ],
+  "count": 1
+ },
+ {
+  "id": "yellow-bone-marrow",
+  "en": "yellow bone marrow",
+  "de": "gelbes Knochenmark",
+  "def": {
+   "de": "Überwiegend aus Fettzellen bestehendes Knochenmark in den Markhöhlen der langen Röhrenknochen Erwachsener. Es bildet normalerweise kein Blut, kann sich bei großem Bedarf aber wieder in rotes Mark umwandeln.",
+   "en": "Bone marrow consisting mainly of fat cells, found in the medullary cavities of the long bones of adults. It normally does not produce blood but can convert back into red marrow when demand is high."
+  },
+  "related": [
+   "red-bone-marrow",
+   "adipose-tissue"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B03"
+  ],
+  "count": 1
+ }
+]

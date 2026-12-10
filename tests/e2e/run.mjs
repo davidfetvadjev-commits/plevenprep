@@ -91,7 +91,8 @@ const page = await context.newPage();
 const errors = [];
 page.on('pageerror', (e) => errors.push(String(e)));
 page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
-page.on('dialog', (d) => d.accept());
+const dialogs = [];
+page.on('dialog', (d) => (dialogs.push(d.message()), d.accept()));
 const shot = (name, full = false) => page.screenshot({ path: join(SHOTS, `${name}.png`), fullPage: full });
 
 
@@ -195,9 +196,16 @@ try {
     // Tap-Trennung: Begriff in einer Option antippen darf nichts auswählen
     const termInOption = await page.$('.option .term');
     if (termInOption && termChecks < 3) {
+      const termId = await termInOption.getAttribute('data-term');
       await termInOption.tap();
+      await page.waitForSelector('.gl-host.is-open [data-testid="glossary-def"]');
       const checkedCount = await page.$$eval('.option[aria-checked="true"]', (els) => els.length);
       check(checkedCount === 0, `Frage A${i + 1}: Tipp auf Glossarbegriff wählt keine Antwort`);
+      const title = (await page.textContent('#gl-title')).trim().toLowerCase();
+      check(title.length > 0 && termId.replace(/-/g, ' ').startsWith(title.slice(0, 4)), `Frage A${i + 1}: Glossar-Fenster zeigt „${title}“ (${termId})`);
+      if (termChecks === 0) await shot('24-glossar-aus-antwort');
+      await page.tap('[data-testid="glossary-close"]');
+      await page.waitForSelector('.gl-host', { state: 'hidden' });
       termChecks++;
     }
     // Frage 1 absichtlich falsch, Rest nach Lösungsschlüssel
@@ -480,6 +488,161 @@ try {
   const after = await progressNow();
   check(Object.keys(after.stats).length === Object.keys(before.stats).length, `Import stellt den Fortschritt wieder her (${Object.keys(after.stats).length} Fragen)`);
   rmSync(exportPath, { force: true });
+
+  // ---------- Phase c: Glossar ----------
+  console.log('Glossar');
+  const glossary = JSON.parse(readFileSync(join(ROOT, 'public/data/glossary.json'), 'utf8'));
+  const glIds = new Set(glossary.map((g) => g.id));
+  const usedTerms = new Set([...bio.values(), ...chem.values()].flatMap((q) => q.glossary ?? []));
+  const missingTerms = [...usedTerms].filter((t) => !glIds.has(t));
+  check(missingTerms.length === 0, `jeder markierte Begriff hat einen Glossareintrag (${usedTerms.size} Begriffe)${missingTerms.length ? ': ' + missingTerms.join(', ') : ''}`);
+
+  // Tastatur: Begriff in der Frage mit Enter öffnen, Fokus bleibt im Fenster, Esc schließt
+  await page.goto(BASE + '#/s/chemistry');
+  await page.waitForSelector('[data-testid="start-test-1"]');
+  await page.tap('[data-testid="start-test-1"]');
+  await page.waitForSelector('[data-testid="counter"]');
+  let stemTerm = null;
+  for (let i = 0; i < 10 && !stemTerm; i++) {
+    stemTerm = await page.$('.q-stem .term');
+    if (!stemTerm) {
+      await page.tap('[data-testid="next"]');
+      await page.waitForTimeout(50);
+    }
+  }
+  check(!!stemTerm, 'Chemie: Frage mit Glossarbegriff im Fragetext gefunden');
+  const stemTermId = await stemTerm.getAttribute('data-term');
+  await stemTerm.focus();
+  await page.keyboard.press('Enter');
+  await page.waitForSelector('.gl-host.is-open [data-testid="glossary-def"]');
+  const dlg = await page.$eval('.gl-sheet', (el) => ({ role: el.getAttribute('role'), modal: el.getAttribute('aria-modal'), label: document.getElementById(el.getAttribute('aria-labelledby'))?.textContent }));
+  check(dlg.role === 'dialog' && dlg.modal === 'true' && !!dlg.label, `Glossar-Fenster ist ein beschrifteter Dialog („${dlg.label}“)`);
+  check(await page.evaluate(() => document.getElementById('app').inert), 'Hintergrund ist gesperrt, solange das Fenster offen ist');
+  await shot('25-glossar-fenster');
+  await checkTapTargets('Glossar-Fenster');
+  for (let i = 0; i < 12; i++) await page.keyboard.press('Tab');
+  check(await page.evaluate(() => !!document.activeElement?.closest('.gl-sheet')), 'Tab bleibt im Glossar-Fenster (Fokusfalle)');
+  await page.keyboard.press('Escape');
+  await page.waitForSelector('.gl-host', { state: 'hidden' });
+  check((await page.evaluate(() => document.activeElement?.dataset.term)) === stemTermId, 'Esc schließt, Fokus kehrt zum Begriff zurück');
+
+  // Verwandter Begriff, Zurück, Sprache, Hintergrund-Tipp schließt
+  const withRelated = glossary.find((g) => g.related?.length && g.subjects.includes('chemistry') && g.chapters.length);
+  // Testbegriff mit verwandten Einträgen in den Fragetext setzen (die Ansicht rendert beim Antworten neu)
+  const probe = () =>
+    page.evaluate((id) => {
+      const s = document.createElement('span');
+      s.className = 'term';
+      s.dataset.term = id;
+      s.id = 'probe-term';
+      s.textContent = id;
+      document.querySelector('.q-stem').append(s);
+    }, withRelated.id);
+  await probe();
+  await page.tap('#probe-term');
+  await page.waitForSelector('.gl-host.is-open [data-testid="glossary-def"]');
+  const firstTitle = (await page.textContent('#gl-title')).trim();
+  await page.tap('.gl-related [data-term]');
+  await page.waitForFunction((t) => document.getElementById('gl-title')?.textContent.trim() !== t, firstTitle);
+  check((await page.$('[data-gl-back]')) !== null, `verwandter Begriff öffnet sich im Fenster (${firstTitle} → ${(await page.textContent('#gl-title')).trim()})`);
+  await page.tap('[data-gl-back]');
+  await page.waitForFunction((t) => document.getElementById('gl-title')?.textContent.trim() === t, firstTitle);
+  check(true, 'Zurück-Pfeil führt zum vorigen Begriff');
+  const deText = (await page.textContent('[data-testid="glossary-def"]')).trim();
+  await page.tap('[data-testid="glossary-lang"]');
+  await page.waitForFunction(() => document.querySelector('[data-testid="glossary-def"]')?.getAttribute('lang') === 'en');
+  const enText = (await page.textContent('[data-testid="glossary-def"]')).trim();
+  check(enText !== deText && enText.length > 40, 'Erklärung lässt sich auf Englisch umschalten');
+  await page.tap('.gl-backdrop', { position: { x: 30, y: 30 } });
+  await page.waitForSelector('.gl-host', { state: 'hidden' });
+  check(true, 'Tipp neben das Fenster schließt es');
+
+  // „Mehr Fragen“ aus einem angefangenen Durchgang: Kapitelwahl mit Vorauswahl, Rückfrage vor dem Neustart
+  const firstQ = chem.get((await sessionNow()).qid);
+  if (firstQ.part === 'A') await page.tap(`[data-testid="opt-${firstQ.answer}"] .letter`);
+  await probe();
+  await page.tap('#probe-term');
+  await page.waitForSelector('[data-testid="glossary-more"]');
+  const moreHref = await page.getAttribute('[data-testid="glossary-more"]', 'href');
+  await page.tap('[data-testid="glossary-more"]');
+  await page.waitForSelector('[data-testid="start"]');
+  const preChapters = moreHref.split('/').pop().split(',');
+  const checkedChapters = await page.$$eval('[data-chapter]', (els) => els.filter((e) => e.checked).map((e) => e.dataset.chapter));
+  check(
+    preChapters.length > 0 && preChapters.every((c) => checkedChapters.includes(c)) && checkedChapters.length === preChapters.length,
+    `„Mehr Fragen zu diesem Thema“ wählt die Kapitel vor (${checkedChapters.join(', ')})`,
+  );
+  check(
+    await page.waitForSelector('.gl-host', { state: 'hidden', timeout: 1500 }).then(() => true, () => false),
+    'Fenster schließt beim Seitenwechsel',
+  );
+  const dialogsBefore = dialogs.length;
+  await page.tap('[data-testid="start"]');
+  await page.waitForSelector('[data-testid="counter"]');
+  check(dialogs.slice(dialogsBefore).some((m) => m.includes('angefangenen Durchgang')), 'Rückfrage, bevor ein angefangener Durchgang ersetzt wird');
+  sess = await sessionNow();
+  check(sess.items.every((i) => preChapters.includes(chem.get(i.qid).chapter)), 'neuer Durchgang enthält nur Fragen aus diesen Kapiteln');
+
+  // Glossar-Seite über das Menü
+  await page.goto(BASE + '#/');
+  await page.waitForSelector('#menu-btn');
+  await page.tap('#menu-btn');
+  await page.tap('#drawer a[href="#/glossary"]');
+  await page.waitForSelector('[data-testid="glossary-search"]');
+  await page.waitForSelector('#drawer[aria-hidden="true"]', { state: 'attached' });
+  await page.waitForTimeout(400); // Menü fertig ausgeblendet
+  check((await page.textContent('[data-testid="glossary-count"]')).trim() === `${glossary.length} Begriffe`, `Glossar-Seite listet alle ${glossary.length} Begriffe`);
+  await shot('26-glossar-seite');
+  await checkTapTargets('Glossar-Seite');
+  await page.fill('[data-testid="glossary-search"]', 'Osmose');
+  await page.waitForFunction(() => document.querySelector('[data-testid="glossary-count"]')?.textContent.includes('Treffer'));
+  const firstHit = await page.getAttribute('.gl-items .gl-item', 'data-term');
+  check(firstHit === 'osmosis', `Suche nach dem deutschen Wort „Osmose“ findet „osmosis“ zuerst (${firstHit})`);
+  await page.fill('[data-testid="glossary-search"]', 'kovalent');
+  await page.waitForFunction(() => document.querySelector('[data-testid="glossary-count"]')?.textContent.includes('kovalent'));
+  check((await page.$$('.gl-item')).length > 0, 'Suche findet auch Begriffe über die Erklärung');
+  await page.fill('[data-testid="glossary-search"]', 'xyzqq');
+  await page.waitForSelector('.gl-list .empty');
+  check(true, 'keine Treffer → Hinweis');
+  await page.fill('[data-testid="glossary-search"]', '');
+  await page.waitForFunction((n) => document.querySelector('[data-testid="glossary-count"]')?.textContent.trim() === `${n} Begriffe`, glossary.length);
+  await page.tap('[data-testid="chip-glfilter-chemistry"]');
+  const chemCount = glossary.filter((g) => g.subjects.includes('chemistry')).length;
+  check((await page.textContent('[data-testid="glossary-count"]')).trim() === `${chemCount} Begriffe`, `Filter „Chemie“ zeigt ${chemCount} Begriffe`);
+  await page.tap('[data-testid="chip-glfilter-all"]');
+  await page.tap('.az-btn[data-letter="M"]');
+  await page.waitForTimeout(150);
+  const mTop = await page.$eval('#gl-letter-M', (el) => el.getBoundingClientRect().top);
+  check(mTop >= 0 && mTop < 200, `A–Z springt zum Buchstaben M (oben bei ${Math.round(mTop)} px)`);
+  await page.fill('[data-testid="glossary-search"]', 'osmosis');
+  await page.waitForSelector('[data-testid="gl-item-osmosis"]');
+  await page.tap('[data-testid="gl-item-osmosis"]');
+  await page.waitForSelector('.gl-host.is-open [data-testid="glossary-more"]');
+  check((await page.textContent('#gl-title')).trim() === 'osmosis', 'Tipp auf einen Eintrag öffnet das Glossar-Fenster');
+  await shot('27-glossar-osmose');
+  await page.keyboard.press('Escape');
+  await page.waitForSelector('.gl-host', { state: 'hidden' });
+
+  // Desktop: Popover neben dem Begriff statt Bottom Sheet
+  {
+    const desk = await browser.newContext({ viewport: { width: 1280, height: 860 }, deviceScaleFactor: 1 });
+    const dp = await desk.newPage();
+    dp.on('pageerror', (e) => errors.push('Desktop: ' + String(e)));
+    await dp.goto(BASE + '#/s/biology');
+    await dp.click('[data-testid="start-test-1"]');
+    const t = await dp.waitForSelector('.q-stem .term');
+    await t.click();
+    await dp.waitForSelector('.gl-host.is-open.is-popover [data-testid="glossary-def"]');
+    await dp.waitForTimeout(250);
+    const geo = await dp.evaluate(() => {
+      const s = document.querySelector('.gl-sheet').getBoundingClientRect();
+      const o = document.querySelector('.q-stem .term').getBoundingClientRect();
+      return { w: s.width, nearTerm: s.top >= o.bottom || s.bottom <= o.top, inView: s.top >= 0 && s.bottom <= innerHeight };
+    });
+    check(geo.w <= 400 && geo.nearTerm && geo.inView, `Desktop: Popover am Begriff (${Math.round(geo.w)} px breit)`);
+    await dp.screenshot({ path: join(SHOTS, '28-glossar-desktop.png') });
+    await desk.close();
+  }
 
   // ---------- Tap-Flächen & Kontrast ----------
   console.log('Barrierefreiheit');

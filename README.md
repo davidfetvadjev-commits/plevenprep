@@ -11,7 +11,7 @@ bleibt im Browser (localStorage).
 |---|---|---|
 | a | Grundgerüst, Design, Testablauf mit allen Originalfragen (4 × Bio, 1 × Chemie) | ✅ |
 | b | Modi (Simulation mit Timer, nur MC, nur Kurzantworten, nach Kapitel), Filter, Auswertung sofort/am Ende, Fehlerkiste, Fortschritt pro Kapitel, Export/Import | ✅ |
-| c | Glossar (Bottom Sheet / Popover, Glossar-Seite) | offen |
+| c | Glossar: 274 antippbare Fachbegriffe (Bottom Sheet / Popover, DE/EN, verwandte Begriffe, „Mehr Fragen“), durchsuchbare Glossar-Seite | ✅ |
 | d | Moleküle als SVG mit antippbaren funktionellen Gruppen | offen |
 | e | Neue Fragen pro Kapitel (15 MC + 3 Kurzantworten) | offen |
 
@@ -37,11 +37,16 @@ public/data/
   biology/   manifest.json  chapters/B01.json … B24.json  tests/test-1.json … test-4.json
   chemistry/ manifest.json  chapters/C01…C16.json, O01…O10.json  tests/test-1.json
   molecules/ *.svg
+  glossary.json            (erzeugt, nicht von Hand bearbeiten)
 ```
 
 - **Originalfragen** werden aus `data-src/originals/<fach>-test-N.base.json` (Fragen, Optionen,
   Lösung) und `.notes.json` (Erklärungen DE/EN, Glossar-Markierungen, Kurzantwort-Varianten)
   erzeugt: `npm run build:originals`. Neue Fragen in den Kapiteldateien bleiben dabei erhalten.
+- **Glossar:** Quelltexte in `data-src/glossary/*.json`, ein Eintrag je Begriff:
+  `{ "id", "en", "de", "def": { "de", "en" }, "formula"?, "related"?: [ids] }`.
+  `npm run build:glossary` ergänzt Fach, Kapitel und Häufigkeit aus den Fragen und schreibt
+  `public/data/glossary.json`. Jede `[[id]]`-Markierung braucht einen Eintrag (prüft `validate`).
 - **Strukturbilder** im Prüfungsstil: `npm run build:svgs` (`tools/build-handmade-svgs.ts`).
 - **Prüfung aller Daten:** `npm run validate` (Schema, genau eine Lösung pro MC-Frage,
   Erklärung für jeden Distraktor, Markup, Verweise auf Moleküle, Test-Manifeste).
