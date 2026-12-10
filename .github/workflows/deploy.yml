@@ -17,6 +17,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      pages: ${{ steps.pages.outputs.enabled }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -27,12 +29,27 @@ jobs:
       - run: npm run validate
       - run: npm test
       - run: npm run build
+      # Veröffentlichen nur, wenn GitHub Pages im Repo eingeschaltet ist (Settings → Pages → Source: GitHub Actions).
+      # Sonst laufen nur Prüfungen und Build – der Workflow schlägt dann nicht fehl.
+      - id: pages
+        name: GitHub Pages eingeschaltet?
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh api "repos/${{ github.repository }}/pages" --silent 2>/dev/null; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "::notice title=GitHub Pages ist aus::Prüfungen und Build sind gelaufen. Zum Veröffentlichen Settings → Pages → Source: GitHub Actions wählen und diesen Workflow erneut starten."
+          fi
       - uses: actions/upload-pages-artifact@v3
+        if: steps.pages.outputs.enabled == 'true'
         with:
           path: dist
 
   deploy:
     needs: build
+    if: needs.build.outputs.pages == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

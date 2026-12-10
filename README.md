@@ -67,6 +67,8 @@ Die Seite ist rein statisch (`dist/`), alle Pfade sind relativ – sie läuft in
 2. Auf GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 3. Jeder Push auf `main` prüft die Daten, testet, baut und veröffentlicht
    (`.github/workflows/deploy.yml`). Die Adresse steht danach unter Settings → Pages.
+   Solange Pages ausgeschaltet ist, laufen nur Prüfungen und Build; nach dem Einschalten unter
+   **Actions → Deploy to GitHub Pages → Run workflow** einmal von Hand starten.
 
 Hinweis: Mit einem kostenlosen GitHub-Konto funktioniert Pages nur für **öffentliche** Repositories.
 Für ein privates Repository Netlify verwenden.
@@ -75,7 +77,7 @@ Für ein privates Repository Netlify verwenden.
 
 1. Auf netlify.com **Add new site → Import an existing project** und das Repository wählen.
 2. Build-Einstellungen werden aus `netlify.toml` übernommen (Build `npm run build`, Ordner `dist`).
-3. Optional unter **Site configuration → Access control** ein Passwort setzen.
+3. Optional unter **Site configuration → Access control** ein Passwort setzen (je nach Netlify-Tarif).
 
 Alternativ ohne Git: `npm run build` und den Ordner `dist/` per Drag & Drop auf
 app.netlify.com/drop ziehen.
