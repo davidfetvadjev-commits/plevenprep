@@ -1310,5 +1310,673 @@
    "skeletal-muscle",
    "smooth-muscle"
   ]
+ },
+ {
+  "id": "bio-b02-g01",
+  "subject": "biology",
+  "chapter": "B02",
+  "syllabusTopic": "3",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The air sacs (alveoli) of the lungs are lined with __________ epithelium, which allows rapid diffusion of gases.",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Simple columnar"
+   },
+   {
+    "id": "B",
+    "text": "Simple squamous"
+   },
+   {
+    "id": "C",
+    "text": "Stratified squamous"
+   },
+   {
+    "id": "D",
+    "text": "Transitional"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[squamous-epithelium|Einschichtiges Plattenepithel]] (simple squamous epithelium) ist extrem dünn. Dadurch sind die Diffusionswege für $O2$ und $CO2$ in den [[alveolus|Alveolen]] sehr kurz.",
+    "wrong": {
+     "C": "Mehrschichtiges Plattenepithel ist dick und schützt (z. B. Haut, Mundhöhle) – zu dick für den Gasaustausch.",
+     "A": "Einschichtiges Zylinderepithel kleidet z. B. den Darm aus und dient der Resorption und Sekretion.",
+     "D": "[[transitional-epithelium|Übergangsepithel]] kleidet die dehnbare Harnblase aus."
+    }
+   },
+   "en": {
+    "why": "[[squamous-epithelium|Simple squamous epithelium]] is extremely thin, so the diffusion distance for $O2$ and $CO2$ in the [[alveolus|alveoli]] is very short.",
+    "wrong": {
+     "C": "Stratified squamous epithelium is thick and protective (e.g. skin, mouth) – too thick for gas exchange.",
+     "A": "Simple columnar epithelium lines e.g. the intestine and serves absorption and secretion.",
+     "D": "[[transitional-epithelium|Transitional epithelium]] lines the stretchable urinary bladder."
+    }
+   }
+  },
+  "glossary": [
+   "alveolus",
+   "squamous-epithelium",
+   "transitional-epithelium"
+  ]
+ },
+ {
+  "id": "bio-b02-g02",
+  "subject": "biology",
+  "chapter": "B02",
+  "syllabusTopic": "3",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Which type of epithelium lines the urinary bladder and allows it to stretch?",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Simple cuboidal epithelium."
+   },
+   {
+    "id": "B",
+    "text": "Simple columnar epithelium."
+   },
+   {
+    "id": "C",
+    "text": "Transitional epithelium."
+   },
+   {
+    "id": "D",
+    "text": "Simple squamous epithelium."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[transitional-epithelium|Übergangsepithel]] (Urothel) kann seine Zellform von kubisch zu flach ändern, wenn sich die Harnblase füllt und dehnt.",
+    "wrong": {
+     "D": "Einschichtiges Plattenepithel findet man z. B. in den Alveolen und Blutgefäßen; es ist nicht dehnbar angelegt.",
+     "A": "Einschichtiges kubisches Epithel kleidet die Nierenkanälchen aus.",
+     "B": "Einschichtiges Zylinderepithel kleidet Magen und Darm aus."
+    }
+   },
+   "en": {
+    "why": "[[transitional-epithelium|Transitional epithelium]] (urothelium) can change its cell shape from cuboidal to flat as the urinary bladder fills and stretches.",
+    "wrong": {
+     "D": "Simple squamous epithelium is found e.g. in alveoli and blood vessels; it is not built to stretch.",
+     "A": "Simple cuboidal epithelium lines the kidney tubules.",
+     "B": "Simple columnar epithelium lines the stomach and intestine."
+    }
+   }
+  },
+  "glossary": [
+   "transitional-epithelium"
+  ]
+ },
+ {
+  "id": "bio-b02-g03",
+  "subject": "biology",
+  "chapter": "B02",
+  "syllabusTopic": "3",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The epidermis of the skin is made of:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Stratified squamous epithelium."
+   },
+   {
+    "id": "B",
+    "text": "Simple cuboidal epithelium."
+   },
+   {
+    "id": "C",
+    "text": "Smooth muscle tissue."
+   },
+   {
+    "id": "D",
+    "text": "Simple squamous epithelium."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[epidermis|Epidermis]] ist ein verhorntes [[stratified-epithelium|mehrschichtiges]] [[squamous-epithelium|Plattenepithel]]. Viele Zellschichten schützen vor Reibung, Austrocknung und Keimen.",
+    "wrong": {
+     "D": "Eine einzige flache Zellschicht wäre viel zu dünn als Schutzschicht.",
+     "B": "Kubisches Epithel kleidet Drüsengänge und Nierenkanälchen aus, nicht die Hautoberfläche.",
+     "C": "Die Epidermis ist Epithelgewebe; glatte Muskulatur gibt es in der Haut nur an den Haarbälgen."
+    }
+   },
+   "en": {
+    "why": "The [[epidermis]] is a keratinized [[stratified-epithelium|stratified]] [[squamous-epithelium|squamous epithelium]]; its many cell layers protect against friction, drying out and microbes.",
+    "wrong": {
+     "D": "A single flat layer of cells would be far too thin to protect the body.",
+     "B": "Cuboidal epithelium lines gland ducts and kidney tubules, not the body surface.",
+     "C": "The epidermis is epithelial tissue; smooth muscle in the skin is found only at hair follicles."
+    }
+   }
+  },
+  "glossary": [
+   "epidermis",
+   "squamous-epithelium",
+   "stratified-epithelium"
+  ]
+ },
+ {
+  "id": "bio-b02-g04",
+  "subject": "biology",
+  "chapter": "B02",
+  "syllabusTopic": "3",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Which of the following is NOT a connective tissue?",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cartilage."
+   },
+   {
+    "id": "B",
+    "text": "Blood."
+   },
+   {
+    "id": "C",
+    "text": "Neuroglia."
+   },
+   {
+    "id": "D",
+    "text": "Adipose tissue."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[neuroglia|Neuroglia]] (Gliazellen) gehört zum Nervengewebe. Sie stützt und versorgt die Neuronen.",
+    "wrong": {
+     "A": "[[cartilage|Knorpel]] (cartilage) ist ein stützendes [[connective-tissue|Bindegewebe]].",
+     "D": "[[adipose-tissue|Fettgewebe]] ist ein spezialisiertes Bindegewebe.",
+     "B": "[[blood|Blut]] gilt als flüssiges Bindegewebe."
+    }
+   },
+   "en": {
+    "why": "[[neuroglia|Neuroglia]] (glial cells) belongs to nerve tissue, where it supports and nourishes the neurons.",
+    "wrong": {
+     "A": "[[cartilage|Cartilage]] is a supporting [[connective-tissue|connective tissue]].",
+     "D": "[[adipose-tissue|Adipose tissue]] is a specialized connective tissue.",
+     "B": "[[blood|Blood]] is a fluid connective tissue."
+    }
+   }
+  },
+  "glossary": [
+   "adipose-tissue",
+   "blood",
+   "cartilage",
+   "connective-tissue",
+   "neuroglia"
+  ]
+ },
+ {
+  "id": "bio-b02-g05",
+  "subject": "biology",
+  "chapter": "B02",
+  "syllabusTopic": "3",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The cells that produce the fibres of loose and dense connective tissue are called:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Erythrocytes."
+   },
+   {
+    "id": "B",
+    "text": "Neurons."
+   },
+   {
+    "id": "C",
+    "text": "Fibroblasts."
+   },
+   {
+    "id": "D",
+    "text": "Osteoclasts."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[fibroblast|Fibroblasten]] bilden die Fasern (z. B. [[collagen|Kollagen]]) und die Grundsubstanz des Bindegewebes.",
+    "wrong": {
+     "D": "Osteoklasten bauen Knochensubstanz ab; Fasern bilden sie nicht.",
+     "A": "[[erythrocyte|Erythrozyten]] sind rote Blutkörperchen und transportieren Sauerstoff.",
+     "B": "[[neuron|Neuronen]] sind Nervenzellen und leiten Impulse weiter."
+    }
+   },
+   "en": {
+    "why": "[[fibroblast|Fibroblasts]] produce the fibres (e.g. [[collagen]]) and the ground substance of connective tissue.",
+    "wrong": {
+     "D": "Osteoclasts break down bone; they do not make fibres.",
+     "A": "[[erythrocyte|Erythrocytes]] are red blood cells that carry oxygen.",
+     "B": "[[neuron|Neurons]] are nerve cells that conduct impulses."
+    }
+   }
+  },
+  "glossary": [
+   "collagen",
+   "erythrocyte",
+   "fibroblast",
+   "neuron"
+  ]
+ },
+ {
+  "id": "bio-b02-g06",
+  "subject": "biology",
+  "chapter": "B02",
+  "syllabusTopic": "3",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Cartilage differs from bone because cartilage:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Contains no cells."
+   },
+   {
+    "id": "B",
+    "text": "Is a type of epithelial tissue."
+   },
+   {
+    "id": "C",
+    "text": "Has a fluid matrix."
+   },
+   {
+    "id": "D",
+    "text": "Has no blood vessels in its matrix."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[cartilage|Knorpel]] ist gefäßlos (avaskulär). Seine Zellen werden durch Diffusion versorgt; deshalb heilt Knorpel schlecht. Knochen ist dagegen gut durchblutet.",
+    "wrong": {
+     "A": "Knorpel enthält Zellen (Chondrozyten) in kleinen Höhlen der Matrix.",
+     "C": "Die Matrix des Knorpels ist fest-elastisch, nicht flüssig – flüssig ist sie beim Blut.",
+     "B": "Knorpel ist ein Bindegewebe, kein Epithel."
+    }
+   },
+   "en": {
+    "why": "[[cartilage|Cartilage]] is avascular; its cells are supplied by diffusion, which is why it heals poorly. Bone, in contrast, has a rich blood supply.",
+    "wrong": {
+     "A": "Cartilage does contain cells (chondrocytes) sitting in small spaces of the matrix.",
+     "C": "The cartilage matrix is firm and elastic, not fluid – a fluid matrix is found in blood.",
+     "B": "Cartilage is a connective tissue, not an epithelium."
+    }
+   }
+  },
+  "glossary": [
+   "cartilage"
+  ]
+ },
+ {
+  "id": "bio-b02-g07",
+  "subject": "biology",
+  "chapter": "B02",
+  "syllabusTopic": "3",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Fat is stored in __________ tissue.",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cartilaginous"
+   },
+   {
+    "id": "B",
+    "text": "Nerve"
+   },
+   {
+    "id": "C",
+    "text": "Adipose"
+   },
+   {
+    "id": "D",
+    "text": "Epithelial"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[adipose-tissue|Fettgewebe]] (adipose tissue) besteht aus Fettzellen, die Triglyceride speichern. Es dient als Energiespeicher, Wärmeisolation und Polster.",
+    "wrong": {
+     "A": "Knorpelgewebe stützt und federt, speichert aber kein Fett.",
+     "D": "Epithelgewebe bedeckt Oberflächen und bildet Drüsen.",
+     "B": "Nervengewebe empfängt Reize und leitet Impulse."
+    }
+   },
+   "en": {
+    "why": "[[adipose-tissue|Adipose tissue]] consists of fat cells that store triglycerides; it serves as an energy store, heat insulation and padding.",
+    "wrong": {
+     "A": "Cartilage supports and cushions but does not store fat.",
+     "D": "Epithelial tissue covers surfaces and forms glands.",
+     "B": "Nerve tissue receives stimuli and conducts impulses."
+    }
+   }
+  },
+  "glossary": [
+   "adipose-tissue"
+  ]
+ },
+ {
+  "id": "bio-b02-g08",
+  "subject": "biology",
+  "chapter": "B02",
+  "syllabusTopic": "4",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Which type of muscle tissue forms the walls of the stomach, intestines and blood vessels?",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cardiac muscle."
+   },
+   {
+    "id": "B",
+    "text": "Smooth muscle."
+   },
+   {
+    "id": "C",
+    "text": "Skeletal muscle."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[smooth-muscle|Glatte Muskulatur]] (smooth muscle) bildet die Wände der Hohlorgane und Gefäße. Sie arbeitet unwillkürlich, langsam und ausdauernd.",
+    "wrong": {
+     "C": "[[skeletal-muscle|Skelettmuskulatur]] setzt an Knochen an und wird willkürlich bewegt.",
+     "A": "[[cardiac-muscle|Herzmuskulatur]] kommt nur im Herzen vor."
+    }
+   },
+   "en": {
+    "why": "[[smooth-muscle|Smooth muscle]] forms the walls of hollow organs and blood vessels; it works involuntarily, slowly and without tiring.",
+    "wrong": {
+     "C": "[[skeletal-muscle|Skeletal muscle]] is attached to bones and is under voluntary control.",
+     "A": "[[cardiac-muscle|Cardiac muscle]] is found only in the heart."
+    }
+   }
+  },
+  "glossary": [
+   "cardiac-muscle",
+   "skeletal-muscle",
+   "smooth-muscle"
+  ]
+ },
+ {
+  "id": "bio-b02-g09",
+  "subject": "biology",
+  "chapter": "B02",
+  "syllabusTopic": "4",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Cardiac muscle cells are joined to each other by:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ligaments."
+   },
+   {
+    "id": "B",
+    "text": "Synapses."
+   },
+   {
+    "id": "C",
+    "text": "Intercalated discs."
+   },
+   {
+    "id": "D",
+    "text": "Tendons."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[intercalated-disc|Glanzstreifen]] (intercalated discs) verbinden die Herzmuskelzellen mechanisch und elektrisch. So breitet sich die Erregung schnell über das ganze Herz aus.",
+    "wrong": {
+     "D": "[[tendon|Sehnen]] verbinden Skelettmuskeln mit Knochen.",
+     "B": "Synapsen sind Kontaktstellen zwischen Nervenzellen bzw. zwischen Nerv und Muskel.",
+     "A": "[[ligament|Bänder]] verbinden Knochen miteinander."
+    }
+   },
+   "en": {
+    "why": "[[intercalated-disc|Intercalated discs]] link cardiac muscle cells mechanically and electrically, so excitation spreads quickly through the whole heart.",
+    "wrong": {
+     "D": "[[tendon|Tendons]] connect skeletal muscles to bones.",
+     "B": "Synapses are junctions between nerve cells or between a nerve and a muscle.",
+     "A": "[[ligament|Ligaments]] connect bones to each other."
+    }
+   }
+  },
+  "glossary": [
+   "intercalated-disc",
+   "ligament",
+   "tendon"
+  ]
+ },
+ {
+  "id": "bio-b02-g10",
+  "subject": "biology",
+  "chapter": "B02",
+  "syllabusTopic": "4",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The part of a neuron that carries impulses AWAY from the cell body is the:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Axon."
+   },
+   {
+    "id": "B",
+    "text": "Dendrite."
+   },
+   {
+    "id": "C",
+    "text": "Nucleus."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das [[axon|Axon]] leitet Impulse vom Zellkörper weg zur nächsten Zelle. Es ist meist lang und einzeln vorhanden.",
+    "wrong": {
+     "B": "[[dendrite|Dendriten]] leiten Impulse zum Zellkörper hin.",
+     "C": "Der Zellkern steuert die Zelle, leitet aber keine Impulse."
+    }
+   },
+   "en": {
+    "why": "The [[axon]] carries impulses away from the cell body to the next cell; it is usually long and single.",
+    "wrong": {
+     "B": "[[dendrite|Dendrites]] carry impulses towards the cell body.",
+     "C": "The nucleus controls the cell but does not conduct impulses."
+    }
+   }
+  },
+  "glossary": [
+   "axon",
+   "dendrite"
+  ]
+ },
+ {
+  "id": "bio-b02-g11",
+  "subject": "biology",
+  "chapter": "B02",
+  "syllabusTopic": "4",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Smooth muscle tissue is:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Voluntary and striated."
+   },
+   {
+    "id": "B",
+    "text": "Involuntary and striated."
+   },
+   {
+    "id": "C",
+    "text": "Involuntary and non-striated."
+   },
+   {
+    "id": "D",
+    "text": "Voluntary and non-striated."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[smooth-muscle|Glatte Muskulatur]] zeigt keine Querstreifung und wird vom vegetativen Nervensystem gesteuert, also unwillkürlich.",
+    "wrong": {
+     "A": "Willkürlich und quergestreift ist die [[skeletal-muscle|Skelettmuskulatur]].",
+     "B": "Unwillkürlich und quergestreift ist die [[cardiac-muscle|Herzmuskulatur]].",
+     "D": "Diese Kombination gibt es beim Menschen nicht."
+    }
+   },
+   "en": {
+    "why": "[[smooth-muscle|Smooth muscle]] shows no cross-striations and is controlled by the autonomic nervous system, i.e. involuntarily.",
+    "wrong": {
+     "A": "Voluntary and striated describes [[skeletal-muscle|skeletal muscle]].",
+     "B": "Involuntary and striated describes [[cardiac-muscle|cardiac muscle]].",
+     "D": "This combination does not exist in humans."
+    }
+   }
+  },
+  "glossary": [
+   "cardiac-muscle",
+   "skeletal-muscle",
+   "smooth-muscle"
+  ]
+ },
+ {
+  "id": "bio-b02-g12",
+  "subject": "biology",
+  "chapter": "B02",
+  "syllabusTopic": "4",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Name the type of tissue that is specialized to receive stimuli and conduct impulses.",
+  "part": "B",
+  "type": "short",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "nerve tissue",
+      "nervous tissue",
+      "neural tissue",
+      "nerve",
+      "nervous"
+     ]
+    }
+   ],
+   "sample": "Nerve tissue (nervous tissue)."
+  },
+  "explanation": {
+   "de": {
+    "why": "Nervengewebe (nerve tissue) besteht aus [[neuron|Neuronen]], die Reize aufnehmen und Impulse leiten, und aus [[neuroglia|Gliazellen]], die sie stützen."
+   },
+   "en": {
+    "why": "Nerve tissue consists of [[neuron|neurons]], which receive stimuli and conduct impulses, and [[neuroglia|glial cells]], which support them."
+   }
+  },
+  "glossary": [
+   "neuroglia",
+   "neuron"
+  ]
+ },
+ {
+  "id": "bio-b02-g13",
+  "subject": "biology",
+  "chapter": "B02",
+  "syllabusTopic": "3",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Name the four major types of tissue in the human body.",
+  "part": "B",
+  "type": "short",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "keywords": [
+      [
+       "epithelial",
+       "epithelium"
+      ],
+      [
+       "connective"
+      ],
+      [
+       "muscle",
+       "muscular"
+      ],
+      [
+       "nerve",
+       "nervous",
+       "neural"
+      ]
+     ]
+    }
+   ],
+   "sample": "[[epithelial-tissue|Epithelial]], [[connective-tissue|connective]], [[muscle-tissue|muscle]] and nerve tissue."
+  },
+  "explanation": {
+   "de": {
+    "why": "Die vier Grundgewebe sind [[epithelial-tissue|Epithelgewebe]], [[connective-tissue|Bindegewebe]], [[muscle-tissue|Muskelgewebe]] und Nervengewebe. Für volle Punktzahl alle vier nennen."
+   },
+   "en": {
+    "why": "The four basic tissues are [[epithelial-tissue|epithelial]], [[connective-tissue|connective]], [[muscle-tissue|muscle]] and nerve tissue. Name all four for full credit."
+   }
+  },
+  "glossary": [
+   "connective-tissue",
+   "epithelial-tissue",
+   "muscle-tissue"
+  ]
  }
 ]

@@ -1,1 +1,157 @@
-[]
+[
+ {
+  "id": "bio-b16-g01",
+  "subject": "biology",
+  "chapter": "B16",
+  "syllabusTopic": "37",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The most abundant inorganic compound in living cells is:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Water."
+   },
+   {
+    "id": "B",
+    "text": "Calcium phosphate."
+   },
+   {
+    "id": "C",
+    "text": "Carbon dioxide."
+   },
+   {
+    "id": "D",
+    "text": "Sodium chloride."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Wasser macht etwa 60–70 % der Zellmasse aus. Es ist Lösungsmittel, Reaktionspartner und Transportmittel.",
+    "wrong": {
+     "D": "Salze wie NaCl machen nur rund 1 % der Zellmasse aus.",
+     "C": "$CO2$ ist ein Abfallprodukt der Zellatmung und kommt nur in kleinen Mengen vor.",
+     "B": "Calciumphosphat ist im Knochen reichlich vorhanden, in den meisten Zellen aber nicht."
+    }
+   },
+   "en": {
+    "why": "Water makes up about 60–70 % of the cell mass; it is the solvent, a reactant and the transport medium.",
+    "wrong": {
+     "D": "Salts such as NaCl make up only about 1 % of the cell mass.",
+     "C": "$CO2$ is a waste product of respiration and present only in small amounts.",
+     "B": "Calcium phosphate is abundant in bone but not in most cells."
+    }
+   }
+  },
+  "glossary": []
+ },
+ {
+  "id": "bio-b16-g02",
+  "subject": "biology",
+  "chapter": "B16",
+  "syllabusTopic": "38",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Which polysaccharide is the storage carbohydrate of animals, found mainly in the liver and muscles?",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Chitin."
+   },
+   {
+    "id": "B",
+    "text": "Starch."
+   },
+   {
+    "id": "C",
+    "text": "Cellulose."
+   },
+   {
+    "id": "D",
+    "text": "Glycogen."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Glykogen ist ein stark verzweigtes [[polysaccharide|Polysaccharid]] aus [[glucose|Glucose]]. Leber und Muskeln speichern es als schnell verfügbare Energiereserve.",
+    "wrong": {
+     "B": "Stärke ist der Speicherstoff der Pflanzen.",
+     "C": "Cellulose ist der Baustoff pflanzlicher Zellwände.",
+     "A": "Chitin ist ein Stützstoff (Insektenpanzer, Pilzzellwände), kein Speicherstoff."
+    }
+   },
+   "en": {
+    "why": "Glycogen is a highly branched [[polysaccharide]] made of [[glucose]]; the liver and muscles store it as a quickly available energy reserve.",
+    "wrong": {
+     "B": "Starch is the storage carbohydrate of plants.",
+     "C": "Cellulose is the building material of plant cell walls.",
+     "A": "Chitin is a structural material (insect exoskeleton, fungal cell walls), not a store."
+    }
+   }
+  },
+  "glossary": [
+   "glucose",
+   "polysaccharide"
+  ]
+ },
+ {
+  "id": "bio-b16-g03",
+  "subject": "biology",
+  "chapter": "B16",
+  "syllabusTopic": "39",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Fats (triglycerides) are esters of:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Amino acids and phosphoric acid."
+   },
+   {
+    "id": "B",
+    "text": "Glycerol and fatty acids."
+   },
+   {
+    "id": "C",
+    "text": "Glucose and fatty acids."
+   },
+   {
+    "id": "D",
+    "text": "Glycerol and amino acids."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Ein Fettmolekül entsteht durch Veresterung von Glycerin (Propantriol) mit drei Fettsäuren.",
+    "wrong": {
+     "C": "Glucose ist ein Zucker und kein Baustein der Fette.",
+     "D": "Aminosäuren sind Bausteine der Proteine.",
+     "A": "Aminosäuren und Phosphorsäure bilden keine Fette."
+    }
+   },
+   "en": {
+    "why": "A fat molecule forms by [[esterification]] of glycerol (propane-1,2,3-triol) with three fatty acids.",
+    "wrong": {
+     "C": "Glucose is a sugar and not a building block of fats.",
+     "D": "Amino acids are the building blocks of proteins.",
+     "A": "Amino acids and phosphoric acid do not form fats."
+    }
+   }
+  },
+  "glossary": [
+   "esterification"
+  ]
+ }
+]

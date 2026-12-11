@@ -159,5 +159,248 @@
    "nephron",
    "urethra"
   ]
+ },
+ {
+  "id": "bio-b09-g01",
+  "subject": "biology",
+  "chapter": "B09",
+  "syllabusTopic": "17",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Urine is carried from the kidneys to the urinary bladder by the:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ureters."
+   },
+   {
+    "id": "B",
+    "text": "Renal arteries."
+   },
+   {
+    "id": "C",
+    "text": "Urethra."
+   },
+   {
+    "id": "D",
+    "text": "Renal veins."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die beiden Harnleiter ([[ureter|ureters]]) transportieren den Harn durch Muskelbewegungen von den Nieren in die Harnblase.",
+    "wrong": {
+     "C": "Die [[urethra|Harnröhre]] führt den Harn aus der Blase nach außen.",
+     "B": "Nierenarterien bringen Blut zur Niere.",
+     "D": "Nierenvenen führen gefiltertes Blut von der Niere weg."
+    }
+   },
+   "en": {
+    "why": "The two [[ureter|ureters]] carry urine from the kidneys to the urinary bladder by muscular waves.",
+    "wrong": {
+     "C": "The [[urethra]] carries urine from the bladder to the outside.",
+     "B": "Renal arteries bring blood to the kidney.",
+     "D": "Renal veins carry filtered blood away from the kidney."
+    }
+   }
+  },
+  "glossary": [
+   "ureter",
+   "urethra"
+  ]
+ },
+ {
+  "id": "bio-b09-g02",
+  "subject": "biology",
+  "chapter": "B09",
+  "syllabusTopic": "17",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Filtration of the blood in the nephron takes place in the:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Glomerulus."
+   },
+   {
+    "id": "B",
+    "text": "Ureter."
+   },
+   {
+    "id": "C",
+    "text": "Loop of Henle."
+   },
+   {
+    "id": "D",
+    "text": "Collecting duct."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Im [[glomerulus|Glomerulus]] (Gefäßknäuel in der Bowman-Kapsel) wird Primärharn aus dem Blut abgepresst, täglich etwa 180 L.",
+    "wrong": {
+     "C": "In der Henle-Schleife wird vor allem Wasser und Salz zurückgewonnen.",
+     "D": "Im Sammelrohr wird der Harn konzentriert.",
+     "B": "Der Harnleiter gehört nicht zum [[nephron|Nephron]], er transportiert nur."
+    }
+   },
+   "en": {
+    "why": "In the [[glomerulus]] (a tuft of capillaries in Bowman’s capsule) primary urine is filtered from the blood – about 180 L per day.",
+    "wrong": {
+     "C": "The loop of Henle mainly reabsorbs water and salt.",
+     "D": "The collecting duct concentrates the urine.",
+     "B": "The ureter is not part of the [[nephron]]; it only transports urine."
+    }
+   }
+  },
+  "glossary": [
+   "glomerulus",
+   "nephron"
+  ]
+ },
+ {
+  "id": "bio-b09-g03",
+  "subject": "biology",
+  "chapter": "B09",
+  "syllabusTopic": "17",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The main nitrogenous waste product in human urine is:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fat."
+   },
+   {
+    "id": "B",
+    "text": "Carbon dioxide."
+   },
+   {
+    "id": "C",
+    "text": "Urea."
+   },
+   {
+    "id": "D",
+    "text": "Glucose."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[urea|Harnstoff]] entsteht in der Leber aus dem Ammoniak des Aminosäureabbaus und wird über die Niere ausgeschieden.",
+    "wrong": {
+     "D": "Glucose wird normalerweise vollständig zurückgewonnen und ist kein Abfallstoff.",
+     "B": "$CO2$ wird über die Lunge abgegeben und enthält keinen Stickstoff.",
+     "A": "Fett ist ein Nährstoff und enthält keinen Stickstoff."
+    }
+   },
+   "en": {
+    "why": "[[urea|Urea]] is formed in the liver from the ammonia released when amino acids are broken down, and it is excreted by the kidneys.",
+    "wrong": {
+     "D": "Glucose is normally completely reabsorbed and is not a waste product.",
+     "B": "$CO2$ is excreted by the lungs and contains no nitrogen.",
+     "A": "Fat is a nutrient and contains no nitrogen."
+    }
+   }
+  },
+  "glossary": [
+   "urea"
+  ]
+ },
+ {
+  "id": "bio-b09-g04",
+  "subject": "biology",
+  "chapter": "B09",
+  "syllabusTopic": "17",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Which substance is normally NOT found in the urine of a healthy person?",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Urea."
+   },
+   {
+    "id": "B",
+    "text": "Glucose."
+   },
+   {
+    "id": "C",
+    "text": "Sodium chloride."
+   },
+   {
+    "id": "D",
+    "text": "Water."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Glucose wird im Glomerulus zwar filtriert, in den Nierenkanälchen aber vollständig zurückgewonnen. Zucker im Harn ist ein Hinweis auf Diabetes mellitus.",
+    "wrong": {
+     "D": "Wasser ist der Hauptbestandteil des Harns (ca. 95 %).",
+     "A": "Harnstoff ist der wichtigste Abfallstoff im Harn.",
+     "C": "Kochsalz wird mit dem Harn in wechselnden Mengen ausgeschieden."
+    }
+   },
+   "en": {
+    "why": "Glucose is filtered in the glomerulus but completely reabsorbed in the tubules; sugar in the urine suggests diabetes mellitus.",
+    "wrong": {
+     "D": "Water is the main component of urine (about 95 %).",
+     "A": "Urea is the main waste product in urine.",
+     "C": "Sodium chloride is excreted in urine in varying amounts."
+    }
+   }
+  },
+  "glossary": []
+ },
+ {
+  "id": "bio-b09-g05",
+  "subject": "biology",
+  "chapter": "B09",
+  "syllabusTopic": "17",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Name the tube through which urine leaves the urinary bladder and the body.",
+  "part": "B",
+  "type": "short",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "urethra"
+     ]
+    }
+   ],
+   "sample": "The [[urethra]]."
+  },
+  "explanation": {
+   "de": {
+    "why": "Die [[urethra|Harnröhre]] (urethra) führt den Harn aus der Blase nach außen. Nicht verwechseln mit dem Harnleiter ([[ureter|ureter]]) zwischen Niere und Blase."
+   },
+   "en": {
+    "why": "The [[urethra]] carries urine from the bladder to the outside. Do not confuse it with the [[ureter]], which runs from the kidney to the bladder."
+   }
+  },
+  "glossary": [
+   "ureter",
+   "urethra"
+  ]
  }
 ]

@@ -174,7 +174,7 @@ for (const subject of ['biology', 'chemistry'] as Subject[]) {
             const wrong = q.explanation[lang].wrong ?? {};
             if (q.answer && wrong[q.answer]) err(`${where}: Erklärung (${lang}) erklärt die richtige Option als falsch`);
             for (const o of q.options)
-              if (o.id !== q.answer && !wrong[o.id]) (q.source === 'original' ? err : warn)(`${where}: Distraktor ${o.id} ohne Erklärung (${lang})`);
+              if (o.id !== q.answer && !wrong[o.id]) err(`${where}: Distraktor ${o.id} ohne Erklärung (${lang})`);
           }
         }
         if (q.type === 'mc-combination' && !q.statements) err(`${where}: Kombinationsfrage ohne statements`);
@@ -206,9 +206,14 @@ for (const subject of ['biology', 'chemistry'] as Subject[]) {
   }
 
   // Neue Fragen dürfen Originale nicht wortgleich übernehmen
-  for (const q of byId.values())
-    if (q.source === 'generated' && originalsStems.has(norm(q.stem)))
-      err(`${q.id}: Fragestamm wortgleich mit Original ${originalsStems.get(norm(q.stem))}`);
+  const generatedStems = new Map<string, string>();
+  for (const q of byId.values()) {
+    if (q.source !== 'generated') continue;
+    const key = norm(q.stem);
+    if (originalsStems.has(key)) err(`${q.id}: Fragestamm wortgleich mit Original ${originalsStems.get(key)}`);
+    if (generatedStems.has(key)) err(`${q.id}: Fragestamm doppelt (wie ${generatedStems.get(key)})`);
+    generatedStems.set(key, q.id);
+  }
 
   // Test-Manifeste
   for (const t of manifest.tests) {

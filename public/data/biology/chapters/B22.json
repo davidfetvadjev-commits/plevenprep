@@ -312,5 +312,343 @@
    "rna",
    "transcription"
   ]
+ },
+ {
+  "id": "bio-b22-g01",
+  "subject": "biology",
+  "chapter": "B22",
+  "syllabusTopic": "62",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "A codon of the genetic code consists of:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Three nucleotides."
+   },
+   {
+    "id": "B",
+    "text": "Two nucleotides."
+   },
+   {
+    "id": "C",
+    "text": "Four nucleotides."
+   },
+   {
+    "id": "D",
+    "text": "One nucleotide."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Ein Codon ist ein Triplett aus drei aufeinanderfolgenden [[nucleotide|Nucleotiden]] der [[mrna|mRNA]]. Es codiert eine Aminosäure oder ein Stoppsignal.",
+    "wrong": {
+     "B": "Mit 2 Nucleotiden gäbe es nur 4² = 16 Kombinationen, zu wenig für 20 Aminosäuren.",
+     "D": "Mit 1 Nucleotid gäbe es nur 4 Kombinationen.",
+     "C": "Ein Code aus 4 Nucleotiden wäre unnötig lang; der genetische Code ist ein Triplett-Code."
+    }
+   },
+   "en": {
+    "why": "A codon is a triplet of three consecutive [[nucleotide|nucleotides]] in [[mrna|mRNA]]; it codes for one amino acid or a stop signal.",
+    "wrong": {
+     "B": "Two nucleotides would give only 4² = 16 combinations – too few for 20 amino acids.",
+     "D": "One nucleotide would give only 4 combinations.",
+     "C": "A code of four would be unnecessarily long; the genetic code is a triplet code."
+    }
+   }
+  },
+  "glossary": [
+   "mrna",
+   "nucleotide"
+  ]
+ },
+ {
+  "id": "bio-b22-g02",
+  "subject": "biology",
+  "chapter": "B22",
+  "syllabusTopic": "62",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Translation takes place on the:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Chromosomes in the nucleus."
+   },
+   {
+    "id": "B",
+    "text": "Lysosomes."
+   },
+   {
+    "id": "C",
+    "text": "Golgi apparatus."
+   },
+   {
+    "id": "D",
+    "text": "Ribosomes."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "An den [[ribosome|Ribosomen]] wird die Basenfolge der [[mrna|mRNA]] in eine Aminosäurekette übersetzt ([[translation|Translation]]).",
+    "wrong": {
+     "A": "An den Chromosomen im Kern findet die [[transcription|Transkription]] statt, nicht die Translation.",
+     "B": "Lysosomen bauen Stoffe ab.",
+     "C": "Der Golgi-Apparat verarbeitet fertige Proteine."
+    }
+   },
+   "en": {
+    "why": "On the [[ribosome|ribosomes]] the base sequence of [[mrna|mRNA]] is translated into an amino acid chain ([[translation]]).",
+    "wrong": {
+     "A": "[[transcription|Transcription]], not translation, takes place at the chromosomes in the nucleus.",
+     "B": "Lysosomes break substances down.",
+     "C": "The Golgi apparatus processes finished proteins."
+    }
+   }
+  },
+  "glossary": [
+   "mrna",
+   "ribosome",
+   "transcription",
+   "translation"
+  ]
+ },
+ {
+  "id": "bio-b22-g03",
+  "subject": "biology",
+  "chapter": "B22",
+  "syllabusTopic": "61",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "During transcription, RNA is synthesized by the enzyme:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Helicase."
+   },
+   {
+    "id": "B",
+    "text": "DNA ligase."
+   },
+   {
+    "id": "C",
+    "text": "RNA polymerase."
+   },
+   {
+    "id": "D",
+    "text": "DNA polymerase."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die RNA-Polymerase liest den codogenen DNA-Strang und baut komplementär eine RNA aus Ribonucleotiden auf ([[transcription|Transkription]]).",
+    "wrong": {
+     "D": "DNA-Polymerase synthetisiert bei der Replikation DNA.",
+     "B": "Die DNA-Ligase verknüpft DNA-Stücke bei der Replikation.",
+     "A": "Die Helicase entwindet die DNA-Doppelhelix bei der Replikation."
+    }
+   },
+   "en": {
+    "why": "RNA polymerase reads the template DNA strand and builds a complementary RNA from ribonucleotides ([[transcription]]).",
+    "wrong": {
+     "D": "DNA polymerase synthesizes DNA during replication.",
+     "B": "DNA ligase joins DNA fragments during replication.",
+     "A": "Helicase unwinds the double helix during replication."
+    }
+   }
+  },
+  "glossary": [
+   "transcription"
+  ]
+ },
+ {
+  "id": "bio-b22-g04",
+  "subject": "biology",
+  "chapter": "B22",
+  "syllabusTopic": "60",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "At the start of replication, the two strands of DNA are separated by the enzyme:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "RNA polymerase."
+   },
+   {
+    "id": "B",
+    "text": "Helicase."
+   },
+   {
+    "id": "C",
+    "text": "DNA ligase."
+   },
+   {
+    "id": "D",
+    "text": "Amylase."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die Helicase löst die [[hydrogen-bond|Wasserstoffbrücken]] zwischen den Basen und öffnet so die Doppelhelix (Replikationsgabel).",
+    "wrong": {
+     "C": "Die Ligase verbindet am Ende die Okazaki-Fragmente.",
+     "A": "RNA-Polymerase ist das Enzym der Transkription.",
+     "D": "Amylase ist ein Verdauungsenzym für Stärke."
+    }
+   },
+   "en": {
+    "why": "Helicase breaks the [[hydrogen-bond|hydrogen bonds]] between the bases and so opens the double helix (replication fork).",
+    "wrong": {
+     "C": "Ligase joins the Okazaki fragments at the end.",
+     "A": "RNA polymerase is the enzyme of transcription.",
+     "D": "Amylase is a digestive enzyme for starch."
+    }
+   }
+  },
+  "glossary": [
+   "hydrogen-bond"
+  ]
+ },
+ {
+  "id": "bio-b22-g05",
+  "subject": "biology",
+  "chapter": "B22",
+  "syllabusTopic": "62",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "The anticodon is located on the:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "mRNA."
+   },
+   {
+    "id": "B",
+    "text": "DNA."
+   },
+   {
+    "id": "C",
+    "text": "rRNA."
+   },
+   {
+    "id": "D",
+    "text": "tRNA."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Jede [[trna|tRNA]] trägt ein Anticodon, das komplementär an das Codon der [[mrna|mRNA]] bindet. Am anderen Ende hängt die passende Aminosäure.",
+    "wrong": {
+     "A": "Die mRNA trägt die Codons, nicht die Anticodons.",
+     "C": "Die [[rrna|rRNA]] ist Bestandteil der Ribosomen.",
+     "B": "Die DNA enthält die Gene, aber keine Anticodons."
+    }
+   },
+   "en": {
+    "why": "Each [[trna|tRNA]] carries an anticodon that pairs with the matching codon of [[mrna|mRNA]]; the corresponding amino acid is attached at its other end.",
+    "wrong": {
+     "A": "mRNA carries the codons, not the anticodons.",
+     "C": "[[rrna|rRNA]] is a structural part of ribosomes.",
+     "B": "DNA contains the genes but no anticodons."
+    }
+   }
+  },
+  "glossary": [
+   "mrna",
+   "rrna",
+   "trna"
+  ]
+ },
+ {
+  "id": "bio-b22-g06",
+  "subject": "biology",
+  "chapter": "B22",
+  "syllabusTopic": "60",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Name the enzyme that adds new nucleotides to the growing DNA strand during replication.",
+  "part": "B",
+  "type": "short",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "DNA polymerase",
+      "DNA-polymerase"
+     ]
+    }
+   ],
+   "sample": "DNA polymerase."
+  },
+  "explanation": {
+   "de": {
+    "why": "Die DNA-Polymerase hängt komplementäre Desoxyribonucleotide an. So entstehen zwei DNA-Moleküle aus je einem alten und einem neuen Strang ([[semiconservative-replication|semikonservative Replikation]])."
+   },
+   "en": {
+    "why": "DNA polymerase adds complementary deoxyribonucleotides; this produces two DNA molecules, each with one old and one new strand ([[semiconservative-replication|semiconservative replication]])."
+   }
+  },
+  "glossary": [
+   "semiconservative-replication"
+  ]
+ },
+ {
+  "id": "bio-b22-g07",
+  "subject": "biology",
+  "chapter": "B22",
+  "syllabusTopic": "62",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Name the type of RNA that carries the genetic information from the nucleus to the ribosomes.",
+  "part": "B",
+  "type": "short",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "mRNA",
+      "messenger RNA",
+      "m-RNA",
+      "messenger"
+     ]
+    }
+   ],
+   "sample": "[[mrna|mRNA]] (messenger RNA)."
+  },
+  "explanation": {
+   "de": {
+    "why": "Die [[mrna|mRNA]] (Boten-RNA) ist eine Abschrift eines Gens. Sie verlässt den Kern durch die Kernporen und dient am Ribosom als Bauanleitung."
+   },
+   "en": {
+    "why": "[[mrna|mRNA]] (messenger RNA) is a copy of a gene; it leaves the nucleus through the nuclear pores and serves as the template at the ribosome."
+   }
+  },
+  "glossary": [
+   "mrna"
+  ]
  }
 ]

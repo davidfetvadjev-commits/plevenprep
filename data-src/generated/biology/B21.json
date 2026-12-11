@@ -41,7 +41,7 @@
   "en":"[[anabolism|Anabolism]] means building-up metabolism (e.g. protein synthesis, photosynthesis); it consumes energy, usually as ATP.",
   "wde":["Abbau mit Energiefreisetzung ist [[catabolism|Katabolismus]].","Anabolische Prozesse laufen in allen Lebewesen ab, z. B. die Proteinsynthese.","Im Verdauungstrakt wird abgebaut, nicht aufgebaut."],
   "wen":["Breakdown with release of energy is [[catabolism]].","Anabolic processes occur in all organisms, e.g. protein synthesis.","The digestive tract breaks food down; it does not build it up."]},
- {"n":7,"t":"58","d":2,
+ {"n":7,"t":"58","d":1,
   "q":"The respiratory chain (electron transport chain) is located in the:",
   "o":["Inner mitochondrial membrane.","Cytosol.","Outer mitochondrial membrane.","Nucleus."],
   "de":"Die Enzyme der [[respiratory-chain|Atmungskette]] und die ATP-Synthase sitzen in der inneren Mitochondrienmembran. Ihre Falten ([[cristae|Cristae]]) vergrößern die Fläche.",

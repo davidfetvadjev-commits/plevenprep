@@ -717,5 +717,405 @@
    "femur",
    "humerus"
   ]
+ },
+ {
+  "id": "bio-b03-g01",
+  "subject": "biology",
+  "chapter": "B03",
+  "syllabusTopic": "6",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "How many pairs of ribs does the human thorax normally have?",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "7"
+   },
+   {
+    "id": "B",
+    "text": "10"
+   },
+   {
+    "id": "C",
+    "text": "24"
+   },
+   {
+    "id": "D",
+    "text": "12"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Der Brustkorb hat 12 Rippenpaare, also 24 Rippen: 7 echte, 3 falsche und 2 frei endende Paare.",
+    "wrong": {
+     "A": "7 Paare sind nur die „echten“ Rippen, die direkt mit dem Brustbein verbunden sind.",
+     "B": "10 Paare erreichen das Brustbein (direkt oder über Knorpel), die 2 frei endenden fehlen dann.",
+     "C": "24 ist die Zahl der einzelnen Rippen, nicht der Paare."
+    }
+   },
+   "en": {
+    "why": "The thorax has 12 pairs of ribs (24 ribs): 7 true, 3 false and 2 floating pairs.",
+    "wrong": {
+     "A": "7 pairs are only the “true” ribs that attach directly to the sternum.",
+     "B": "10 pairs reach the sternum (directly or via cartilage); this leaves out the 2 floating pairs.",
+     "C": "24 is the number of single ribs, not of pairs."
+    }
+   }
+  },
+  "glossary": []
+ },
+ {
+  "id": "bio-b03-g02",
+  "subject": "biology",
+  "chapter": "B03",
+  "syllabusTopic": "5",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The joints between the bones of the cranium are:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pivot joints."
+   },
+   {
+    "id": "B",
+    "text": "Hinge joints."
+   },
+   {
+    "id": "C",
+    "text": "Ball-and-socket joints."
+   },
+   {
+    "id": "D",
+    "text": "Immovable joints (sutures)."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die Schädelknochen sind durch Nähte (sutures) fest und unbeweglich verbunden. So bildet der [[cranium|Hirnschädel]] eine stabile Kapsel um das Gehirn.",
+    "wrong": {
+     "C": "Kugelgelenke sind z. B. Schulter- und Hüftgelenk.",
+     "B": "Scharniergelenke sind z. B. Ellbogen und Knie.",
+     "A": "Ein Drehgelenk verbindet z. B. den 1. und 2. Halswirbel."
+    }
+   },
+   "en": {
+    "why": "The bones of the [[cranium]] are joined by sutures, which are fixed and immovable, so they form a rigid case around the brain.",
+    "wrong": {
+     "C": "Ball-and-socket joints are e.g. the shoulder and hip.",
+     "B": "Hinge joints are e.g. the elbow and knee.",
+     "A": "A pivot joint links e.g. the 1st and 2nd cervical vertebrae."
+    }
+   }
+  },
+  "glossary": [
+   "cranium"
+  ]
+ },
+ {
+  "id": "bio-b03-g03",
+  "subject": "biology",
+  "chapter": "B03",
+  "syllabusTopic": "6",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The cervical part of the vertebral column consists of __________ vertebrae.",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "4"
+   },
+   {
+    "id": "B",
+    "text": "7"
+   },
+   {
+    "id": "C",
+    "text": "5"
+   },
+   {
+    "id": "D",
+    "text": "12"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[vertebral-column|Wirbelsäule]] hat 7 Hals-, 12 Brust- und 5 Lendenwirbel. Dazu kommen Kreuzbein und Steißbein.",
+    "wrong": {
+     "C": "5 Wirbel hat der Lendenabschnitt (bzw. 5 verschmolzene das Kreuzbein).",
+     "D": "12 Wirbel hat der Brustabschnitt.",
+     "A": "Etwa 4 kleine Wirbel verschmelzen zum Steißbein."
+    }
+   },
+   "en": {
+    "why": "The [[vertebral-column|vertebral column]] has 7 cervical, 12 thoracic and 5 lumbar vertebrae, plus the sacrum and the coccyx.",
+    "wrong": {
+     "C": "5 vertebrae form the lumbar part (and 5 fused ones the sacrum).",
+     "D": "12 vertebrae form the thoracic part.",
+     "A": "About 4 small vertebrae fuse to form the coccyx."
+    }
+   }
+  },
+  "glossary": [
+   "vertebral-column"
+  ]
+ },
+ {
+  "id": "bio-b03-g04",
+  "subject": "biology",
+  "chapter": "B03",
+  "syllabusTopic": "6",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The only bone of the upper arm is the:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ulna."
+   },
+   {
+    "id": "B",
+    "text": "Radius."
+   },
+   {
+    "id": "C",
+    "text": "Humerus."
+   },
+   {
+    "id": "D",
+    "text": "Femur."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Der [[humerus|Oberarmknochen]] (humerus) ist der einzige Knochen des Oberarms.",
+    "wrong": {
+     "B": "Die Speiche (radius) ist ein Unterarmknochen auf der Daumenseite.",
+     "A": "Die Elle (ulna) ist ein Unterarmknochen auf der Kleinfingerseite.",
+     "D": "Der [[femur|Oberschenkelknochen]] (femur) liegt im Bein."
+    }
+   },
+   "en": {
+    "why": "The [[humerus]] is the only bone of the upper arm.",
+    "wrong": {
+     "B": "The radius is a forearm bone on the thumb side.",
+     "A": "The ulna is a forearm bone on the little-finger side.",
+     "D": "The [[femur]] is the thigh bone in the leg."
+    }
+   }
+  },
+  "glossary": [
+   "femur",
+   "humerus"
+  ]
+ },
+ {
+  "id": "bio-b03-g05",
+  "subject": "biology",
+  "chapter": "B03",
+  "syllabusTopic": "5",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "In a movable joint, the ends of the bones are covered with:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Articular (hyaline) cartilage."
+   },
+   {
+    "id": "B",
+    "text": "Red bone marrow."
+   },
+   {
+    "id": "C",
+    "text": "Periosteum."
+   },
+   {
+    "id": "D",
+    "text": "Tendons."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Glatter Gelenkknorpel (hyaliner [[cartilage|Knorpel]]) überzieht die Gelenkflächen und vermindert die Reibung im [[synovial-joint|Gelenk]].",
+    "wrong": {
+     "C": "Die [[periosteum|Knochenhaut]] (periosteum) überzieht den Knochen überall außer an den Gelenkflächen.",
+     "B": "[[red-bone-marrow|Rotes Knochenmark]] liegt im Inneren der Knochen.",
+     "D": "[[tendon|Sehnen]] verbinden Muskeln mit Knochen und überziehen keine Gelenkflächen."
+    }
+   },
+   "en": {
+    "why": "Smooth articular (hyaline) [[cartilage]] covers the joint surfaces and reduces friction in the [[synovial-joint|joint]].",
+    "wrong": {
+     "C": "The [[periosteum]] covers the bone everywhere except at the joint surfaces.",
+     "B": "[[red-bone-marrow|Red bone marrow]] lies inside the bones.",
+     "D": "[[tendon|Tendons]] connect muscles to bones; they do not cover joint surfaces."
+    }
+   }
+  },
+  "glossary": [
+   "cartilage",
+   "periosteum",
+   "red-bone-marrow",
+   "synovial-joint",
+   "tendon"
+  ]
+ },
+ {
+  "id": "bio-b03-g06",
+  "subject": "biology",
+  "chapter": "B03",
+  "syllabusTopic": "5",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Which bone cells break down bone tissue?",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Osteoblasts."
+   },
+   {
+    "id": "B",
+    "text": "Osteocytes."
+   },
+   {
+    "id": "C",
+    "text": "Chondrocytes."
+   },
+   {
+    "id": "D",
+    "text": "Osteoclasts."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Osteoklasten (osteoclasts) bauen Knochensubstanz ab und setzen dabei Calcium frei. Zusammen mit den Osteoblasten bauen sie den Knochen ständig um.",
+    "wrong": {
+     "A": "Osteoblasten bauen neue Knochensubstanz auf.",
+     "B": "Osteozyten sind reife Knochenzellen, die in der Matrix eingemauert sind und sie erhalten.",
+     "C": "Chondrozyten sind Knorpelzellen."
+    }
+   },
+   "en": {
+    "why": "Osteoclasts break down bone matrix and release calcium; together with osteoblasts they constantly remodel the bone.",
+    "wrong": {
+     "A": "Osteoblasts build new bone matrix.",
+     "B": "Osteocytes are mature bone cells walled in the matrix that maintain it.",
+     "C": "Chondrocytes are cartilage cells."
+    }
+   }
+  },
+  "glossary": []
+ },
+ {
+  "id": "bio-b03-g07",
+  "subject": "biology",
+  "chapter": "B03",
+  "syllabusTopic": "6",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The shoulder joint and the hip joint are examples of:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Immovable joints."
+   },
+   {
+    "id": "B",
+    "text": "Hinge joints."
+   },
+   {
+    "id": "C",
+    "text": "Pivot joints."
+   },
+   {
+    "id": "D",
+    "text": "Ball-and-socket joints."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Im Kugelgelenk sitzt ein runder Gelenkkopf in einer Pfanne. Das erlaubt Bewegungen in alle Richtungen.",
+    "wrong": {
+     "B": "Scharniergelenke (Ellbogen, Knie) erlauben nur Beugen und Strecken.",
+     "A": "Unbewegliche Verbindungen sind z. B. die Schädelnähte.",
+     "C": "Drehgelenke erlauben nur eine Drehung um eine Achse."
+    }
+   },
+   "en": {
+    "why": "In a ball-and-socket joint a round head sits in a cup-shaped socket, which allows movement in all directions.",
+    "wrong": {
+     "B": "Hinge joints (elbow, knee) allow only bending and straightening.",
+     "A": "Immovable joints are e.g. the sutures of the skull.",
+     "C": "Pivot joints allow only rotation around one axis."
+    }
+   }
+  },
+  "glossary": []
+ },
+ {
+  "id": "bio-b03-g08",
+  "subject": "biology",
+  "chapter": "B03",
+  "syllabusTopic": "5",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "What type of bone marrow fills the cavity of the long bones in adults?",
+  "part": "B",
+  "type": "short",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "yellow bone marrow",
+      "yellow marrow",
+      "yellow"
+     ]
+    }
+   ],
+   "sample": "[[yellow-bone-marrow|Yellow bone marrow]] (mainly fat)."
+  },
+  "explanation": {
+   "de": {
+    "why": "Beim Erwachsenen ist die Markhöhle der Röhrenknochen mit [[yellow-bone-marrow|gelbem Knochenmark]] (Fettmark) gefüllt. Blutbildendes [[red-bone-marrow|rotes Knochenmark]] bleibt v. a. in platten Knochen und in den Enden der Röhrenknochen."
+   },
+   "en": {
+    "why": "In adults the cavity of long bones is filled with [[yellow-bone-marrow|yellow bone marrow]] (fatty marrow). Blood-forming [[red-bone-marrow|red bone marrow]] remains mainly in flat bones and in the ends of long bones."
+   }
+  },
+  "glossary": [
+   "red-bone-marrow",
+   "yellow-bone-marrow"
+  ]
  }
 ]

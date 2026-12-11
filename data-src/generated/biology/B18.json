@@ -6,7 +6,7 @@
   "en":"Complementary base pairing in [[dna|DNA]]: adenine–thymine (2 hydrogen bonds) and guanine–cytosine (3 hydrogen bonds).",
   "wde":["Guanin ist wie Adenin eine Purinbase; zwei Purine passen nicht zusammen.","Cytosin paart mit Guanin.","Uracil kommt nur in RNA vor; dort paart es mit Adenin."],
   "wen":["Guanine is a purine like adenine; two purines do not pair.","Cytosine pairs with guanine.","Uracil occurs only in RNA, where it pairs with adenine."]},
- {"n":2,"t":"43","d":2,
+ {"n":2,"t":"43","d":1,
   "q":"The two strands of the DNA double helix are held together by:",
   "o":["Hydrogen bonds between complementary bases.","Peptide bonds.","Ionic bonds between phosphate groups.","Glycosidic bonds between sugars."],
   "de":"Die Basenpaare sind über [[hydrogen-bond|Wasserstoffbrücken]] verbunden. Diese sind einzeln schwach und lassen sich bei Replikation und Transkription leicht lösen.",

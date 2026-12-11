@@ -230,5 +230,213 @@
    "pepsin",
    "peptide-bond"
   ]
+ },
+ {
+  "id": "bio-b08-g01",
+  "subject": "biology",
+  "chapter": "B08",
+  "syllabusTopic": "15",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Most of the absorption of nutrients takes place in the:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Stomach."
+   },
+   {
+    "id": "B",
+    "text": "Oesophagus."
+   },
+   {
+    "id": "C",
+    "text": "Large intestine."
+   },
+   {
+    "id": "D",
+    "text": "Small intestine."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Der Dünndarm hat durch Falten, Zotten und [[microvilli|Mikrovilli]] eine riesige Oberfläche. Dort werden fast alle Nährstoffe resorbiert.",
+    "wrong": {
+     "A": "Der Magen resorbiert kaum Nährstoffe (nur z. B. Alkohol, etwas Wasser).",
+     "C": "Der Dickdarm resorbiert vor allem Wasser und Salze.",
+     "B": "Die Speiseröhre transportiert die Nahrung nur."
+    }
+   },
+   "en": {
+    "why": "The small intestine has a huge surface due to folds, villi and [[microvilli]]; almost all nutrients are absorbed there.",
+    "wrong": {
+     "A": "The stomach absorbs hardly any nutrients (only e.g. alcohol, some water).",
+     "C": "The large intestine absorbs mainly water and salts.",
+     "B": "The oesophagus only transports food."
+    }
+   }
+  },
+  "glossary": [
+   "microvilli"
+  ]
+ },
+ {
+  "id": "bio-b08-g02",
+  "subject": "biology",
+  "chapter": "B08",
+  "syllabusTopic": "15",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Bile is produced in the __________ and stored in the __________.",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Liver, pancreas."
+   },
+   {
+    "id": "B",
+    "text": "Liver, gallbladder."
+   },
+   {
+    "id": "C",
+    "text": "Pancreas, gallbladder."
+   },
+   {
+    "id": "D",
+    "text": "Gallbladder, liver."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[liver|Leber]] bildet die [[bile|Galle]] ständig. Die Gallenblase speichert und konzentriert sie und gibt sie bei fettreicher Mahlzeit in den Zwölffingerdarm ab.",
+    "wrong": {
+     "D": "Umgekehrt: Die Gallenblase speichert nur, sie bildet keine Galle.",
+     "C": "Die Bauchspeicheldrüse bildet Verdauungsenzyme und Hormone, keine Galle.",
+     "A": "Die Bauchspeicheldrüse speichert keine Galle."
+    }
+   },
+   "en": {
+    "why": "The [[liver]] produces [[bile]] continuously; the gallbladder stores and concentrates it and releases it into the duodenum after a fatty meal.",
+    "wrong": {
+     "D": "Reversed: the gallbladder only stores bile; it does not make it.",
+     "C": "The pancreas makes digestive enzymes and hormones, not bile.",
+     "A": "The pancreas does not store bile."
+    }
+   }
+  },
+  "glossary": [
+   "bile",
+   "liver"
+  ]
+ },
+ {
+  "id": "bio-b08-g03",
+  "subject": "biology",
+  "chapter": "B08",
+  "syllabusTopic": "14",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The chemical digestion of starch begins in the:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Small intestine."
+   },
+   {
+    "id": "B",
+    "text": "Stomach."
+   },
+   {
+    "id": "C",
+    "text": "Large intestine."
+   },
+   {
+    "id": "D",
+    "text": "Mouth."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Der [[saliva|Speichel]] enthält Speichel-[[amylase|Amylase]] (Ptyalin), die Stärke schon im Mund zu Maltose spaltet.",
+    "wrong": {
+     "B": "Im Magen werden vor allem Proteine angedaut; die Säure stoppt die Speichel-Amylase.",
+     "A": "Im Dünndarm wird die Stärkeverdauung durch Pankreas-Amylase fortgesetzt, nicht begonnen.",
+     "C": "Im Dickdarm findet keine nennenswerte Verdauung durch eigene Enzyme statt."
+    }
+   },
+   "en": {
+    "why": "[[saliva|Saliva]] contains salivary [[amylase]] (ptyalin), which starts breaking starch into maltose in the mouth.",
+    "wrong": {
+     "B": "The stomach digests mainly proteins; its acid stops salivary amylase.",
+     "A": "In the small intestine starch digestion is continued by pancreatic amylase, not started.",
+     "C": "The large intestine produces no significant digestive enzymes of its own."
+    }
+   }
+  },
+  "glossary": [
+   "amylase",
+   "saliva"
+  ]
+ },
+ {
+  "id": "bio-b08-g04",
+  "subject": "biology",
+  "chapter": "B08",
+  "syllabusTopic": "16",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "A lack of vitamin D in children causes:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Beriberi."
+   },
+   {
+    "id": "B",
+    "text": "Rickets."
+   },
+   {
+    "id": "C",
+    "text": "Scurvy."
+   },
+   {
+    "id": "D",
+    "text": "Night blindness."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Vitamin D fördert die Calciumaufnahme aus dem Darm. Fehlt es, verkalken die Knochen schlecht und werden weich und verformt (Rachitis).",
+    "wrong": {
+     "C": "Skorbut entsteht durch Vitamin-C-Mangel.",
+     "D": "Nachtblindheit entsteht durch Vitamin-A-Mangel.",
+     "A": "Beriberi entsteht durch Vitamin-B1-Mangel (Thiamin)."
+    }
+   },
+   "en": {
+    "why": "Vitamin D promotes calcium absorption from the gut; without it bones calcify poorly and become soft and deformed (rickets).",
+    "wrong": {
+     "C": "Scurvy is caused by a lack of vitamin C.",
+     "D": "Night blindness is caused by a lack of vitamin A.",
+     "A": "Beriberi is caused by a lack of vitamin B1 (thiamine)."
+    }
+   }
+  },
+  "glossary": []
  }
 ]

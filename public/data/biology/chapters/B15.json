@@ -968,5 +968,553 @@
   "glossary": [
    "cell"
   ]
+ },
+ {
+  "id": "bio-b15-g01",
+  "subject": "biology",
+  "chapter": "B15",
+  "syllabusTopic": "48",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Which organelle contains digestive enzymes that break down worn-out parts of the cell?",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ribosome."
+   },
+   {
+    "id": "B",
+    "text": "Nucleolus."
+   },
+   {
+    "id": "C",
+    "text": "Lysosome."
+   },
+   {
+    "id": "D",
+    "text": "Centriole."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[lysosome|Lysosomen]] sind Membranbläschen mit sauren Verdauungsenzymen (Hydrolasen). Sie bauen alte Organellen und aufgenommene Partikel ab.",
+    "wrong": {
+     "A": "An [[ribosome|Ribosomen]] werden Proteine synthetisiert.",
+     "D": "Zentriolen organisieren den Spindelapparat bei der Zellteilung.",
+     "B": "Im Nukleolus werden die Untereinheiten der Ribosomen gebildet."
+    }
+   },
+   "en": {
+    "why": "[[lysosome|Lysosomes]] are membrane vesicles filled with acid digestive enzymes (hydrolases); they break down old organelles and engulfed particles.",
+    "wrong": {
+     "A": "[[ribosome|Ribosomes]] synthesize proteins.",
+     "D": "Centrioles organize the spindle during cell division.",
+     "B": "The nucleolus assembles ribosomal subunits."
+    }
+   }
+  },
+  "glossary": [
+   "lysosome",
+   "ribosome"
+  ]
+ },
+ {
+  "id": "bio-b15-g02",
+  "subject": "biology",
+  "chapter": "B15",
+  "syllabusTopic": "48",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Ribosomal RNA is synthesized in the:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Golgi apparatus."
+   },
+   {
+    "id": "B",
+    "text": "Lysosome."
+   },
+   {
+    "id": "C",
+    "text": "Mitochondrion."
+   },
+   {
+    "id": "D",
+    "text": "Nucleolus."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Im Nukleolus (Kernkörperchen) wird [[rrna|rRNA]] gebildet und mit Proteinen zu Ribosomen-Untereinheiten zusammengesetzt.",
+    "wrong": {
+     "C": "Mitochondrien haben zwar eigene kleine Ribosomen, die rRNA der Zellribosomen entsteht aber im Nukleolus.",
+     "B": "Lysosomen bauen Stoffe ab und synthetisieren keine RNA.",
+     "A": "Der [[golgi-apparatus|Golgi-Apparat]] verarbeitet und verpackt Proteine."
+    }
+   },
+   "en": {
+    "why": "In the nucleolus [[rrna|rRNA]] is made and assembled with proteins into ribosomal subunits.",
+    "wrong": {
+     "C": "Mitochondria have small ribosomes of their own, but the rRNA of the cell’s ribosomes is made in the nucleolus.",
+     "B": "Lysosomes break substances down and make no RNA.",
+     "A": "The [[golgi-apparatus|Golgi apparatus]] processes and packages proteins."
+    }
+   }
+  },
+  "glossary": [
+   "golgi-apparatus",
+   "rrna"
+  ]
+ },
+ {
+  "id": "bio-b15-g03",
+  "subject": "biology",
+  "chapter": "B15",
+  "syllabusTopic": "47",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "In a bacterial cell, the genetic material is found:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "As a circular DNA molecule in the cytoplasm (nucleoid)."
+   },
+   {
+    "id": "B",
+    "text": "In the mitochondria."
+   },
+   {
+    "id": "C",
+    "text": "In the cell wall."
+   },
+   {
+    "id": "D",
+    "text": "In a nucleus surrounded by a double membrane."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[prokaryote|Prokaryoten]] haben keinen Zellkern. Ihr ringförmiges DNA-Molekül liegt frei im [[cytoplasm|Cytoplasma]], im Kernäquivalent (Nukleoid).",
+    "wrong": {
+     "D": "Ein echter Zellkern mit Doppelmembran ist typisch für [[eukaryote|Eukaryoten]].",
+     "B": "Bakterien haben keine Mitochondrien.",
+     "C": "Die Zellwand schützt und stützt die Zelle, enthält aber keine DNA."
+    }
+   },
+   "en": {
+    "why": "[[prokaryote|Prokaryotes]] have no nucleus; their circular DNA lies free in the [[cytoplasm]] in a region called the nucleoid.",
+    "wrong": {
+     "D": "A true nucleus with a double membrane is typical of [[eukaryote|eukaryotes]].",
+     "B": "Bacteria have no mitochondria.",
+     "C": "The cell wall protects and supports the cell but contains no DNA."
+    }
+   }
+  },
+  "glossary": [
+   "cytoplasm",
+   "eukaryote",
+   "prokaryote"
+  ]
+ },
+ {
+  "id": "bio-b15-g04",
+  "subject": "biology",
+  "chapter": "B15",
+  "syllabusTopic": "48",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Which of the following organelles is surrounded by a double membrane?",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Golgi apparatus."
+   },
+   {
+    "id": "B",
+    "text": "Ribosome."
+   },
+   {
+    "id": "C",
+    "text": "Mitochondrion."
+   },
+   {
+    "id": "D",
+    "text": "Lysosome."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[mitochondrion|Mitochondrien]] haben eine glatte äußere und eine gefaltete innere Membran ([[cristae|Cristae]]). Doppelmembranen haben außerdem Zellkern und Chloroplasten.",
+    "wrong": {
+     "B": "Ribosomen haben überhaupt keine Membran.",
+     "D": "Lysosomen sind von einer einfachen Membran umgeben.",
+     "A": "Der Golgi-Apparat besteht aus Stapeln einfacher Membransäckchen."
+    }
+   },
+   "en": {
+    "why": "[[mitochondrion|Mitochondria]] have a smooth outer and a folded inner membrane ([[cristae]]); the nucleus and chloroplasts also have double membranes.",
+    "wrong": {
+     "B": "Ribosomes have no membrane at all.",
+     "D": "Lysosomes are surrounded by a single membrane.",
+     "A": "The Golgi apparatus consists of stacks of single-membrane sacs."
+    }
+   }
+  },
+  "glossary": [
+   "cristae",
+   "mitochondrion"
+  ]
+ },
+ {
+  "id": "bio-b15-g05",
+  "subject": "biology",
+  "chapter": "B15",
+  "syllabusTopic": "47",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Compared with the ribosomes of eukaryotic cells, prokaryotic ribosomes are:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Larger (90S instead of 80S)."
+   },
+   {
+    "id": "B",
+    "text": "Found only in the nucleus."
+   },
+   {
+    "id": "C",
+    "text": "Smaller (70S instead of 80S)."
+   },
+   {
+    "id": "D",
+    "text": "Surrounded by a membrane."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Bakterien haben kleinere 70S-[[ribosome|Ribosomen]], Eukaryoten im Cytoplasma 80S-Ribosomen. Manche Antibiotika hemmen gezielt die 70S-Ribosomen.",
+    "wrong": {
+     "A": "90S-Ribosomen gibt es nicht; die prokaryotischen sind die kleineren.",
+     "D": "Ribosomen haben in keiner Zelle eine Membran.",
+     "B": "Prokaryoten haben keinen Zellkern; ihre Ribosomen liegen im Cytoplasma."
+    }
+   },
+   "en": {
+    "why": "Bacteria have smaller 70S [[ribosome|ribosomes]]; eukaryotes have 80S ribosomes in the cytoplasm. Some antibiotics specifically block 70S ribosomes.",
+    "wrong": {
+     "A": "There are no 90S ribosomes; prokaryotic ribosomes are the smaller ones.",
+     "D": "Ribosomes have no membrane in any cell.",
+     "B": "Prokaryotes have no nucleus; their ribosomes lie in the cytoplasm."
+    }
+   }
+  },
+  "glossary": [
+   "ribosome"
+  ]
+ },
+ {
+  "id": "bio-b15-g06",
+  "subject": "biology",
+  "chapter": "B15",
+  "syllabusTopic": "48",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "In animal cells, centrioles take part in:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Formation of the spindle during cell division."
+   },
+   {
+    "id": "B",
+    "text": "Storage of lipids."
+   },
+   {
+    "id": "C",
+    "text": "Photosynthesis."
+   },
+   {
+    "id": "D",
+    "text": "Protein synthesis."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die beiden Zentriolen des Zentrosoms organisieren die Mikrotubuli des [[mitotic-spindle|Spindelapparats]], der die Chromosomen trennt.",
+    "wrong": {
+     "D": "Proteine werden an Ribosomen gebildet.",
+     "C": "Fotosynthese findet in Chloroplasten statt, die Tierzellen nicht haben.",
+     "B": "Fett wird als Tröpfchen ([[cell-inclusion|Einschlüsse]]) im Cytoplasma gespeichert."
+    }
+   },
+   "en": {
+    "why": "The two centrioles of the centrosome organize the microtubules of the [[mitotic-spindle|spindle]], which separates the chromosomes.",
+    "wrong": {
+     "D": "Proteins are made on ribosomes.",
+     "C": "Photosynthesis takes place in chloroplasts, which animal cells lack.",
+     "B": "Fat is stored as droplets ([[cell-inclusion|inclusions]]) in the cytoplasm."
+    }
+   }
+  },
+  "glossary": [
+   "cell-inclusion",
+   "mitotic-spindle"
+  ]
+ },
+ {
+  "id": "bio-b15-g07",
+  "subject": "biology",
+  "chapter": "B15",
+  "syllabusTopic": "35",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "According to the cell theory:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Viruses are the simplest cells."
+   },
+   {
+    "id": "B",
+    "text": "Cells arise from non-living matter."
+   },
+   {
+    "id": "C",
+    "text": "Only animals are made of cells."
+   },
+   {
+    "id": "D",
+    "text": "All living organisms are made of one or more cells."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die Zelltheorie besagt: Alle Lebewesen bestehen aus [[cell|Zellen]], die Zelle ist die kleinste Lebenseinheit, und jede Zelle entsteht aus einer Zelle.",
+    "wrong": {
+     "C": "Auch Pflanzen, Pilze und Bakterien bestehen aus Zellen.",
+     "B": "Zellen entstehen nur aus Zellen (omnis cellula e cellula).",
+     "A": "Viren sind keine Zellen: Sie haben weder Cytoplasma noch eigenen Stoffwechsel."
+    }
+   },
+   "en": {
+    "why": "The cell theory states that all living things are made of [[cell|cells]], the cell is the smallest unit of life, and every cell comes from a pre-existing cell.",
+    "wrong": {
+     "C": "Plants, fungi and bacteria are made of cells too.",
+     "B": "Cells arise only from pre-existing cells (omnis cellula e cellula).",
+     "A": "Viruses are not cells: they have no cytoplasm and no metabolism of their own."
+    }
+   }
+  },
+  "glossary": [
+   "cell"
+  ]
+ },
+ {
+  "id": "bio-b15-g08",
+  "subject": "biology",
+  "chapter": "B15",
+  "syllabusTopic": "48",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Which structure is found in plant cells but NOT in animal cells?",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ribosomes."
+   },
+   {
+    "id": "B",
+    "text": "Cell wall."
+   },
+   {
+    "id": "C",
+    "text": "Mitochondria."
+   },
+   {
+    "id": "D",
+    "text": "Plasma membrane."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Pflanzenzellen haben eine [[cell-wall|Zellwand]] aus Cellulose außerhalb der Zellmembran. Tierzellen haben keine Zellwand.",
+    "wrong": {
+     "C": "Mitochondrien haben Pflanzen- und Tierzellen.",
+     "A": "Ribosomen kommen in allen Zellen vor.",
+     "D": "Die [[plasma-membrane|Zellmembran]] umgibt jede Zelle."
+    }
+   },
+   "en": {
+    "why": "Plant cells have a cellulose [[cell-wall|cell wall]] outside the plasma membrane; animal cells have no cell wall.",
+    "wrong": {
+     "C": "Both plant and animal cells have mitochondria.",
+     "A": "Ribosomes occur in all cells.",
+     "D": "The [[plasma-membrane|plasma membrane]] surrounds every cell."
+    }
+   }
+  },
+  "glossary": [
+   "cell-wall",
+   "plasma-membrane"
+  ]
+ },
+ {
+  "id": "bio-b15-g09",
+  "subject": "biology",
+  "chapter": "B15",
+  "syllabusTopic": "47",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Which of the following is NOT found in a typical bacterial cell?",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cell wall."
+   },
+   {
+    "id": "B",
+    "text": "Mitochondria."
+   },
+   {
+    "id": "C",
+    "text": "Ribosomes."
+   },
+   {
+    "id": "D",
+    "text": "Plasma membrane."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[bacterium|Bakterien]] haben keine membranumhüllten Organellen, also auch keine Mitochondrien. Die Zellatmung läuft an ihrer Zellmembran ab.",
+    "wrong": {
+     "C": "Bakterien haben (70S-)Ribosomen.",
+     "A": "Fast alle Bakterien haben eine Zellwand (aus Murein).",
+     "D": "Jede Bakterienzelle ist von einer Zellmembran umgeben."
+    }
+   },
+   "en": {
+    "why": "[[bacterium|Bacteria]] have no membrane-bound organelles, so they have no mitochondria; cellular respiration takes place at their plasma membrane.",
+    "wrong": {
+     "C": "Bacteria do have (70S) ribosomes.",
+     "A": "Almost all bacteria have a cell wall (made of peptidoglycan).",
+     "D": "Every bacterial cell is surrounded by a plasma membrane."
+    }
+   }
+  },
+  "glossary": [
+   "bacterium"
+  ]
+ },
+ {
+  "id": "bio-b15-g10",
+  "subject": "biology",
+  "chapter": "B15",
+  "syllabusTopic": "48",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Name the organelles of plant cells that contain chlorophyll and carry out photosynthesis.",
+  "part": "B",
+  "type": "short",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "chloroplasts",
+      "chloroplast"
+     ]
+    }
+   ],
+   "sample": "[[chloroplast|Chloroplasts]]."
+  },
+  "explanation": {
+   "de": {
+    "why": "In den [[chloroplast|Chloroplasten]] wird mit Lichtenergie aus $CO2$ und $H2O$ Glucose gebildet ([[photosynthesis|Fotosynthese]])."
+   },
+   "en": {
+    "why": "In [[chloroplast|chloroplasts]] light energy is used to make glucose from $CO2$ and $H2O$ ([[photosynthesis]])."
+   }
+  },
+  "glossary": [
+   "chloroplast",
+   "photosynthesis"
+  ]
+ },
+ {
+  "id": "bio-b15-g11",
+  "subject": "biology",
+  "chapter": "B15",
+  "syllabusTopic": "48",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Name the small organelles, present in both prokaryotic and eukaryotic cells, on which proteins are synthesized.",
+  "part": "B",
+  "type": "short",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "ribosomes",
+      "ribosome"
+     ]
+    }
+   ],
+   "sample": "[[ribosome|Ribosomes]]."
+  },
+  "explanation": {
+   "de": {
+    "why": "[[ribosome|Ribosomen]] kommen in allen Zellen vor. Sie haben keine Membran und übersetzen die [[mrna|mRNA]] in Proteine ([[translation|Translation]])."
+   },
+   "en": {
+    "why": "[[ribosome|Ribosomes]] occur in all cells; they have no membrane and translate [[mrna|mRNA]] into proteins ([[translation]])."
+   }
+  },
+  "glossary": [
+   "mrna",
+   "ribosome",
+   "translation"
+  ]
  }
 ]

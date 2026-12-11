@@ -111,5 +111,110 @@
    "dynamic-equilibrium",
    "homeostasis"
   ]
+ },
+ {
+  "id": "bio-b01-g01",
+  "subject": "biology",
+  "chapter": "B01",
+  "syllabusTopic": "2",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The correct order of the levels of organization in the human body, from the simplest to the most complex, is:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cells, organs, tissues, organ systems."
+   },
+   {
+    "id": "B",
+    "text": "Cells, tissues, organs, organ systems."
+   },
+   {
+    "id": "C",
+    "text": "Organs, tissues, cells, organ systems."
+   },
+   {
+    "id": "D",
+    "text": "Tissues, cells, organs, organ systems."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Gleichartige [[cell|Zellen]] bilden ein [[tissue|Gewebe]], mehrere Gewebe ein Organ, zusammenarbeitende Organe ein Organsystem und alle Systeme den Organismus.",
+    "wrong": {
+     "D": "Zellen kommen vor den Geweben – ein Gewebe besteht aus Zellen.",
+     "A": "Organe bestehen aus Geweben, also stehen Gewebe vor den Organen.",
+     "C": "Das ist die umgekehrte Reihenfolge (vom Komplexen zum Einfachen)."
+    }
+   },
+   "en": {
+    "why": "Similar [[cell|cells]] form a [[tissue]], several tissues form an organ, organs that work together form an organ system, and all systems form the organism.",
+    "wrong": {
+     "D": "Cells come before tissues – a tissue is made of cells.",
+     "A": "Organs are made of tissues, so tissues come before organs.",
+     "C": "This is the reverse order (from complex to simple)."
+    }
+   }
+  },
+  "glossary": [
+   "cell",
+   "tissue"
+  ]
+ },
+ {
+  "id": "bio-b01-g02",
+  "subject": "biology",
+  "chapter": "B01",
+  "syllabusTopic": "1",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Which of the following is NOT a characteristic of ALL living organisms?",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Response to stimuli."
+   },
+   {
+    "id": "B",
+    "text": "Metabolism."
+   },
+   {
+    "id": "C",
+    "text": "Movement from place to place."
+   },
+   {
+    "id": "D",
+    "text": "Reproduction."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Ortsbewegung ist kein allgemeines Lebensmerkmal: Pflanzen, Pilze und viele festsitzende Tiere bewegen sich nicht von der Stelle und sind trotzdem lebendig.",
+    "wrong": {
+     "B": "Jedes Lebewesen hat einen [[metabolism|Stoffwechsel]] (metabolism).",
+     "D": "Fortpflanzung (reproduction) ist ein Grundmerkmal des Lebens.",
+     "A": "Reizbarkeit – auf Reize reagieren (response to stimuli) – zeigen alle Lebewesen."
+    }
+   },
+   "en": {
+    "why": "Locomotion is not a universal feature of life: plants, fungi and many sessile animals do not move from place to place, yet they are alive.",
+    "wrong": {
+     "B": "Every living organism has a [[metabolism]].",
+     "D": "Reproduction is a basic characteristic of life.",
+     "A": "All living things respond to stimuli (irritability)."
+    }
+   }
+  },
+  "glossary": [
+   "metabolism"
+  ]
  }
 ]

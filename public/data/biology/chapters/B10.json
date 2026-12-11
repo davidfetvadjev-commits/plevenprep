@@ -49,5 +49,109 @@
    "dermis",
    "epidermis"
   ]
+ },
+ {
+  "id": "bio-b10-g01",
+  "subject": "biology",
+  "chapter": "B10",
+  "syllabusTopic": "18",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "When the body temperature rises, the blood vessels in the skin:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Constrict, so less heat is lost."
+   },
+   {
+    "id": "B",
+    "text": "Constrict, so more heat is lost."
+   },
+   {
+    "id": "C",
+    "text": "Dilate, so less heat is lost."
+   },
+   {
+    "id": "D",
+    "text": "Dilate, so more heat is lost."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Bei Überwärmung erweitern sich die Hautgefäße. Mehr warmes Blut fließt an die Oberfläche und gibt Wärme ab. Dazu kommt Schwitzen.",
+    "wrong": {
+     "A": "Verengung spart Wärme – das geschieht bei Kälte, nicht bei Überwärmung.",
+     "C": "Weitere Gefäße bringen mehr Blut an die Oberfläche, dadurch geht mehr Wärme verloren, nicht weniger.",
+     "B": "Verengte Gefäße verringern den Wärmeverlust."
+    }
+   },
+   "en": {
+    "why": "When the body overheats, skin vessels dilate; more warm blood flows to the surface and gives off heat. Sweating adds to this.",
+    "wrong": {
+     "A": "Constriction saves heat – this happens in the cold, not when overheated.",
+     "C": "Wider vessels bring more blood to the surface, so more heat is lost, not less.",
+     "B": "Constricted vessels reduce heat loss."
+    }
+   }
+  },
+  "glossary": []
+ },
+ {
+  "id": "bio-b10-g02",
+  "subject": "biology",
+  "chapter": "B10",
+  "syllabusTopic": "18",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The pigment that gives the skin its colour and protects it from UV radiation is:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Melanin."
+   },
+   {
+    "id": "B",
+    "text": "Collagen."
+   },
+   {
+    "id": "C",
+    "text": "Keratin."
+   },
+   {
+    "id": "D",
+    "text": "Hemoglobin."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[melanin|Melanin]] wird von Melanozyten in der [[epidermis|Epidermis]] gebildet und absorbiert UV-Strahlung.",
+    "wrong": {
+     "D": "Hämoglobin ist der rote Blutfarbstoff und schützt nicht vor UV-Strahlung.",
+     "C": "Keratin ist das Hornprotein der Haut und Haare, kein Farbstoff.",
+     "B": "[[collagen|Kollagen]] ist ein Faserprotein der Lederhaut."
+    }
+   },
+   "en": {
+    "why": "[[melanin|Melanin]] is produced by melanocytes in the [[epidermis]] and absorbs UV radiation.",
+    "wrong": {
+     "D": "Hemoglobin is the red blood pigment and does not protect against UV.",
+     "C": "Keratin is the horny protein of skin and hair, not a pigment.",
+     "B": "[[collagen|Collagen]] is a fibre protein of the dermis."
+    }
+   }
+  },
+  "glossary": [
+   "collagen",
+   "epidermis",
+   "melanin"
+  ]
  }
 ]

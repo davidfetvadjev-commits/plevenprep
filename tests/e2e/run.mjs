@@ -405,8 +405,33 @@ try {
   // ---------- Phase b: Quellfilter ----------
   console.log('Quellfilter');
   await page.tap('[data-testid="chip-source-generated"]');
+  await page.waitForTimeout(150);
+  check(
+    !(await page.$('.notice-inline')) && !(await page.$eval('[data-testid="mode-exam"]', (el) => el.classList.contains('is-disabled'))),
+    'Bio-Filter „Neu“: Modi verfügbar, kein Hinweis',
+  );
+  await page.tap('[data-testid="mode-exam"]');
+  await page.waitForSelector('[data-testid="start"]');
+  await page.tap('[data-testid="start"]');
+  await page.waitForSelector('.q-card');
+  {
+    const s = await sessionNow();
+    const ids = s.items.map((i) => i.qid ?? i.id);
+    const gen = ids.filter((id) => /-g\d\d$/.test(String(id))).length;
+    const pa = s.items.filter((i) => i.part === 'A').length;
+    const pb = s.items.filter((i) => i.part === 'B').length;
+    check(pa === 40 && pb === 5 && gen === ids.length, `Bio-Simulation nur neue Fragen: 40 + 5, alle neu (${pa} + ${pb}, neu ${gen}/${ids.length})`);
+  }
+  await shot('34-neue-frage', true);
+  await page.evaluate(() => localStorage.removeItem('helixa:v1:session'));
+  await page.goto(BASE + '#/s/chemistry');
+  await page.waitForSelector('[data-testid="chip-source-generated"]');
+  await page.tap('[data-testid="chip-source-generated"]');
   await page.waitForSelector('.notice-inline');
-  check(await page.$eval('[data-testid="mode-exam"]', (el) => el.classList.contains('is-disabled')), 'Filter „Neu“ (noch leer): Modi gesperrt + Hinweis');
+  check(await page.$eval('[data-testid="mode-exam"]', (el) => el.classList.contains('is-disabled')), 'Chemie-Filter „Neu“ (noch leer): Modi gesperrt + Hinweis');
+  await page.tap('[data-testid="chip-source-both"]');
+  await page.goto(BASE + '#/s/biology');
+  await page.waitForSelector('[data-testid="chip-source-both"]');
   await page.tap('[data-testid="chip-source-both"]');
   await page.waitForTimeout(150);
   check(!(await page.$eval('[data-testid="mode-exam"]', (el) => el.classList.contains('is-disabled'))), 'Filter „Beide“: Modi wieder verfügbar');

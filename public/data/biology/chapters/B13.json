@@ -355,5 +355,339 @@
   "glossary": [
    "adrenaline"
   ]
+ },
+ {
+  "id": "bio-b13-g01",
+  "subject": "biology",
+  "chapter": "B13",
+  "syllabusTopic": "29",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Which hormone lowers the blood glucose level?",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Thyroxine."
+   },
+   {
+    "id": "B",
+    "text": "Glucagon."
+   },
+   {
+    "id": "C",
+    "text": "Insulin."
+   },
+   {
+    "id": "D",
+    "text": "Adrenaline."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[insulin|Insulin]] aus den B-Zellen der [[islets-of-langerhans|Langerhans-Inseln]] fördert die Glucoseaufnahme in die Zellen und die Glykogenbildung. Dadurch sinkt der Blutzucker.",
+    "wrong": {
+     "B": "[[glucagon|Glucagon]] erhöht den Blutzucker (Glykogenabbau in der Leber).",
+     "D": "[[adrenaline|Adrenalin]] erhöht den Blutzucker in Stresssituationen.",
+     "A": "Thyroxin steigert den Grundumsatz, senkt den Blutzucker aber nicht."
+    }
+   },
+   "en": {
+    "why": "[[insulin|Insulin]] from the beta cells of the [[islets-of-langerhans|islets of Langerhans]] promotes glucose uptake into cells and glycogen formation, so blood glucose falls.",
+    "wrong": {
+     "B": "[[glucagon|Glucagon]] raises blood glucose (glycogen breakdown in the liver).",
+     "D": "[[adrenaline|Adrenaline]] raises blood glucose in stress.",
+     "A": "Thyroxine raises the metabolic rate but does not lower blood glucose."
+    }
+   }
+  },
+  "glossary": [
+   "adrenaline",
+   "glucagon",
+   "insulin",
+   "islets-of-langerhans"
+  ]
+ },
+ {
+  "id": "bio-b13-g02",
+  "subject": "biology",
+  "chapter": "B13",
+  "syllabusTopic": "28",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The thyroid gland needs __________ to produce its hormones.",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Calcium"
+   },
+   {
+    "id": "B",
+    "text": "Sodium"
+   },
+   {
+    "id": "C",
+    "text": "Iron"
+   },
+   {
+    "id": "D",
+    "text": "Iodine"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Thyroxin und Triiodthyronin enthalten Iod. Bei Iodmangel vergrößert sich die [[thyroid-gland|Schilddrüse]] (Kropf).",
+    "wrong": {
+     "C": "Eisen braucht der Körper v. a. für Hämoglobin.",
+     "A": "Calcium braucht er für Knochen, Muskeln und Gerinnung; Schilddrüsenhormone enthalten es nicht.",
+     "B": "Natrium ist wichtig für Nerven und Wasserhaushalt, nicht für Schilddrüsenhormone."
+    }
+   },
+   "en": {
+    "why": "Thyroxine and triiodothyronine contain iodine; iodine deficiency makes the [[thyroid-gland|thyroid gland]] enlarge (goitre).",
+    "wrong": {
+     "C": "Iron is needed mainly for hemoglobin.",
+     "A": "Calcium is needed for bones, muscles and clotting; thyroid hormones do not contain it.",
+     "B": "Sodium is important for nerves and water balance, not for thyroid hormones."
+    }
+   }
+  },
+  "glossary": [
+   "thyroid-gland"
+  ]
+ },
+ {
+  "id": "bio-b13-g03",
+  "subject": "biology",
+  "chapter": "B13",
+  "syllabusTopic": "28",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Growth hormone is secreted by the:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Anterior lobe of the pituitary gland."
+   },
+   {
+    "id": "B",
+    "text": "Pancreas."
+   },
+   {
+    "id": "C",
+    "text": "Adrenal medulla."
+   },
+   {
+    "id": "D",
+    "text": "Thyroid gland."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das Wachstumshormon (Somatotropin) stammt aus dem Vorderlappen der [[pituitary-gland|Hypophyse]].",
+    "wrong": {
+     "D": "Die Schilddrüse bildet Thyroxin und Calcitonin.",
+     "C": "Das Nebennierenmark bildet Adrenalin und Noradrenalin.",
+     "B": "Die Bauchspeicheldrüse bildet Insulin und Glucagon."
+    }
+   },
+   "en": {
+    "why": "Growth hormone (somatotropin) comes from the anterior lobe of the [[pituitary-gland|pituitary gland]].",
+    "wrong": {
+     "D": "The thyroid gland makes thyroxine and calcitonin.",
+     "C": "The adrenal medulla makes adrenaline and noradrenaline.",
+     "B": "The pancreas makes insulin and glucagon."
+    }
+   }
+  },
+  "glossary": [
+   "pituitary-gland"
+  ]
+ },
+ {
+  "id": "bio-b13-g04",
+  "subject": "biology",
+  "chapter": "B13",
+  "syllabusTopic": "29",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Adrenaline is produced by the:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Thyroid gland."
+   },
+   {
+    "id": "B",
+    "text": "Posterior lobe of the pituitary gland."
+   },
+   {
+    "id": "C",
+    "text": "Adrenal cortex."
+   },
+   {
+    "id": "D",
+    "text": "Adrenal medulla."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[adrenaline|Adrenalin]] wird im Nebennierenmark gebildet, dem inneren Teil der [[adrenal-gland|Nebenniere]].",
+    "wrong": {
+     "C": "Die Nebennierenrinde bildet Steroidhormone wie Cortisol und Aldosteron.",
+     "A": "Die Schilddrüse bildet Thyroxin.",
+     "B": "Der Hypophysenhinterlappen gibt ADH und Oxytocin ab."
+    }
+   },
+   "en": {
+    "why": "[[adrenaline|Adrenaline]] is made in the adrenal medulla, the inner part of the [[adrenal-gland|adrenal gland]].",
+    "wrong": {
+     "C": "The adrenal cortex makes steroid hormones such as cortisol and aldosterone.",
+     "A": "The thyroid gland makes thyroxine.",
+     "B": "The posterior pituitary releases ADH and oxytocin."
+    }
+   }
+  },
+  "glossary": [
+   "adrenal-gland",
+   "adrenaline"
+  ]
+ },
+ {
+  "id": "bio-b13-g05",
+  "subject": "biology",
+  "chapter": "B13",
+  "syllabusTopic": "28",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Parathyroid hormone regulates the level of __________ in the blood.",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Glucose"
+   },
+   {
+    "id": "B",
+    "text": "Sodium"
+   },
+   {
+    "id": "C",
+    "text": "Iodine"
+   },
+   {
+    "id": "D",
+    "text": "Calcium"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Parathormon aus den Nebenschilddrüsen erhöht den Calciumspiegel im Blut. Dazu löst es Calcium aus den Knochen und vermindert die Ausscheidung über die Niere.",
+    "wrong": {
+     "A": "Den Blutzucker regeln Insulin und Glucagon.",
+     "B": "Natrium wird vor allem durch Aldosteron reguliert.",
+     "C": "Iod wird von der Schilddrüse aufgenommen, nicht durch Parathormon reguliert."
+    }
+   },
+   "en": {
+    "why": "Parathyroid hormone from the parathyroid glands raises blood calcium by releasing calcium from bone and reducing its loss in the urine.",
+    "wrong": {
+     "A": "Blood glucose is regulated by insulin and glucagon.",
+     "B": "Sodium is regulated mainly by aldosterone.",
+     "C": "Iodine is taken up by the thyroid; it is not regulated by parathyroid hormone."
+    }
+   }
+  },
+  "glossary": []
+ },
+ {
+  "id": "bio-b13-g06",
+  "subject": "biology",
+  "chapter": "B13",
+  "syllabusTopic": "29",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Name the hormone of the alpha cells of the islets of Langerhans that raises the blood glucose level.",
+  "part": "B",
+  "type": "short",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "glucagon"
+     ]
+    }
+   ],
+   "sample": "[[glucagon|Glucagon]]."
+  },
+  "explanation": {
+   "de": {
+    "why": "[[glucagon|Glucagon]] ist der Gegenspieler des [[insulin|Insulins]]: Es regt den Glykogenabbau in der Leber an, dadurch steigt der Blutzucker."
+   },
+   "en": {
+    "why": "[[glucagon|Glucagon]] is the antagonist of [[insulin]]: it stimulates glycogen breakdown in the liver, so blood glucose rises."
+   }
+  },
+  "glossary": [
+   "glucagon",
+   "insulin"
+  ]
+ },
+ {
+  "id": "bio-b13-g07",
+  "subject": "biology",
+  "chapter": "B13",
+  "syllabusTopic": "28",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Name the main iodine-containing hormone secreted by the thyroid gland.",
+  "part": "B",
+  "type": "short",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "thyroxine",
+      "thyroxin",
+      "t4",
+      "tetraiodothyronine"
+     ]
+    }
+   ],
+   "sample": "Thyroxine (T4)."
+  },
+  "explanation": {
+   "de": {
+    "why": "Die [[thyroid-gland|Schilddrüse]] bildet vor allem Thyroxin (T4), daneben das wirksamere Triiodthyronin (T3). Beide steigern den Stoffwechsel."
+   },
+   "en": {
+    "why": "The [[thyroid-gland|thyroid gland]] secretes mainly thyroxine (T4) and some of the more active triiodothyronine (T3); both increase the metabolic rate."
+   }
+  },
+  "glossary": [
+   "thyroid-gland"
+  ]
  }
 ]

@@ -77,11 +77,19 @@ describe('drawExam mit den Originalfragen', () => {
     expect(d.A).toHaveLength(40);
   });
 
-  it('leerer Pool (nur neue Fragen, noch keine vorhanden) meldet fehlende Plätze', () => {
-    const data = load('biology');
-    const d = drawExam(blueprintFor('biology', 'sample'), filterSource(data.questions.values(), 'generated'), data.manifest.chapters, mulberry32(1));
+  it('leerer Pool (Chemie: noch keine neuen Fragen) meldet fehlende Plätze', () => {
+    const data = load('chemistry');
+    const d = drawExam(blueprintFor('chemistry', 'sample'), filterSource(data.questions.values(), 'generated'), data.manifest.chapters, mulberry32(1));
     expect(d.A).toHaveLength(0);
-    expect(d.missing).toEqual({ A: 40, B: 5 });
+    expect(d.missing).toEqual({ A: 40, B: 4 });
+  });
+
+  it('Biologie nur neue Fragen: vollständige Simulation 40 + 5', () => {
+    const data = load('biology');
+    const d = drawExam(blueprintFor('biology', 'sample'), filterSource(data.questions.values(), 'generated'), data.manifest.chapters, mulberry32(3));
+    expect(d.A).toHaveLength(40);
+    expect(d.B).toHaveLength(5);
+    expect([...d.A, ...d.B].every((q) => q.source === 'generated')).toBe(true);
   });
 });
 

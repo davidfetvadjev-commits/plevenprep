@@ -1161,5 +1161,611 @@
   "glossary": [
    "osmosis"
   ]
+ },
+ {
+  "id": "bio-b20-g01",
+  "subject": "biology",
+  "chapter": "B20",
+  "syllabusTopic": "49",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Diffusion is the movement of particles:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only through protein pumps using ATP."
+   },
+   {
+    "id": "B",
+    "text": "Only of water molecules through a membrane."
+   },
+   {
+    "id": "C",
+    "text": "From a region of higher to a region of lower concentration."
+   },
+   {
+    "id": "D",
+    "text": "From a region of lower to a region of higher concentration."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Bei der Diffusion bewegen sich Teilchen durch ihre Eigenbewegung entlang des [[concentration-gradient|Konzentrationsgefälles]], von hoch nach niedrig. Energie wird dafür nicht gebraucht.",
+    "wrong": {
+     "D": "Bewegung gegen das Gefälle ist [[active-transport|aktiver Transport]].",
+     "A": "Pumpen mit ATP-Verbrauch gehören zum aktiven Transport, nicht zur Diffusion.",
+     "B": "Die Diffusion von Wasser durch eine Membran ist ein Sonderfall: die [[osmosis|Osmose]]."
+    }
+   },
+   "en": {
+    "why": "In diffusion, particles move by their own random motion down the [[concentration-gradient|concentration gradient]], from high to low; no energy is needed.",
+    "wrong": {
+     "D": "Movement against the gradient is [[active-transport|active transport]].",
+     "A": "ATP-driven pumps belong to active transport, not diffusion.",
+     "B": "Diffusion of water through a membrane is a special case: [[osmosis]]."
+    }
+   }
+  },
+  "glossary": [
+   "active-transport",
+   "concentration-gradient",
+   "osmosis"
+  ]
+ },
+ {
+  "id": "bio-b20-g02",
+  "subject": "biology",
+  "chapter": "B20",
+  "syllabusTopic": "49",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "A red blood cell placed in a hypotonic solution will:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Swell and may burst."
+   },
+   {
+    "id": "B",
+    "text": "Stay unchanged."
+   },
+   {
+    "id": "C",
+    "text": "Divide."
+   },
+   {
+    "id": "D",
+    "text": "Shrink."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "In einer [[hypotonic|hypotonen]] Lösung ist außen weniger gelöst als in der Zelle. Wasser strömt durch [[osmosis|Osmose]] ein, und die Zelle schwillt an, bis sie platzt (Hämolyse).",
+    "wrong": {
+     "D": "Schrumpfen geschieht in einer [[hypertonic|hypertonen]] Lösung.",
+     "B": "Unverändert bleibt die Zelle in einer [[isotonic|isotonen]] Lösung.",
+     "C": "Reife Erythrozyten können sich nicht teilen; sie haben keinen Kern."
+    }
+   },
+   "en": {
+    "why": "In a [[hypotonic]] solution there is less solute outside than inside the cell; water enters by [[osmosis]] and the cell swells until it bursts (hemolysis).",
+    "wrong": {
+     "D": "Shrinking happens in a [[hypertonic]] solution.",
+     "B": "The cell stays unchanged in an [[isotonic]] solution.",
+     "C": "Mature erythrocytes cannot divide; they have no nucleus."
+    }
+   }
+  },
+  "glossary": [
+   "hypertonic",
+   "hypotonic",
+   "isotonic",
+   "osmosis"
+  ]
+ },
+ {
+  "id": "bio-b20-g03",
+  "subject": "biology",
+  "chapter": "B20",
+  "syllabusTopic": "51",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Taking substances into the cell by infolding of the plasma membrane is called:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Exocytosis."
+   },
+   {
+    "id": "B",
+    "text": "Endocytosis."
+   },
+   {
+    "id": "C",
+    "text": "Diffusion."
+   },
+   {
+    "id": "D",
+    "text": "Osmosis."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Bei der [[endocytosis|Endozytose]] stülpt sich die Zellmembran ein und schnürt ein Bläschen nach innen ab. Formen sind [[phagocytosis|Phagozytose]] (feste Partikel) und Pinozytose (Flüssigkeit).",
+    "wrong": {
+     "A": "[[exocytosis|Exozytose]] ist der umgekehrte Weg: Ausschleusen aus der Zelle.",
+     "D": "Osmose ist die Diffusion von Wasser durch eine Membran, ohne Bläschenbildung.",
+     "C": "Diffusion braucht keine Membraneinstülpung."
+    }
+   },
+   "en": {
+    "why": "In [[endocytosis]] the plasma membrane folds inwards and pinches off a vesicle into the cell; forms are [[phagocytosis]] (solid particles) and pinocytosis (fluid).",
+    "wrong": {
+     "A": "[[exocytosis|Exocytosis]] is the opposite: export out of the cell.",
+     "D": "Osmosis is the diffusion of water through a membrane, without vesicles.",
+     "C": "Diffusion does not involve infolding of the membrane."
+    }
+   }
+  },
+  "glossary": [
+   "endocytosis",
+   "exocytosis",
+   "phagocytosis"
+  ]
+ },
+ {
+  "id": "bio-b20-g04",
+  "subject": "biology",
+  "chapter": "B20",
+  "syllabusTopic": "51",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "The uptake of fluid droplets into a cell in small vesicles is called:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pinocytosis."
+   },
+   {
+    "id": "B",
+    "text": "Phagocytosis."
+   },
+   {
+    "id": "C",
+    "text": "Osmosis."
+   },
+   {
+    "id": "D",
+    "text": "Exocytosis."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Pinozytose („Zelltrinken“) ist die [[endocytosis|Endozytose]] von Flüssigkeit mit gelösten Stoffen in kleinen Bläschen.",
+    "wrong": {
+     "B": "[[phagocytosis|Phagozytose]] („Zellfressen“) nimmt feste Partikel wie Bakterien auf.",
+     "D": "[[exocytosis|Exozytose]] gibt Stoffe nach außen ab.",
+     "C": "Osmose ist Wasserdiffusion durch die Membran, ohne Bläschen."
+    }
+   },
+   "en": {
+    "why": "Pinocytosis (“cell drinking”) is the [[endocytosis]] of fluid with dissolved substances in small vesicles.",
+    "wrong": {
+     "B": "[[phagocytosis|Phagocytosis]] (“cell eating”) takes in solid particles such as bacteria.",
+     "D": "[[exocytosis|Exocytosis]] releases substances to the outside.",
+     "C": "Osmosis is the diffusion of water through the membrane, without vesicles."
+    }
+   }
+  },
+  "glossary": [
+   "endocytosis",
+   "exocytosis",
+   "phagocytosis"
+  ]
+ },
+ {
+  "id": "bio-b20-g05",
+  "subject": "biology",
+  "chapter": "B20",
+  "syllabusTopic": "53",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Homologous chromosomes are:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "A pair of chromosomes, one from each parent, that carry genes for the same traits."
+   },
+   {
+    "id": "B",
+    "text": "Chromosomes that carry completely different genes."
+   },
+   {
+    "id": "C",
+    "text": "The two identical sister chromatids of one chromosome."
+   },
+   {
+    "id": "D",
+    "text": "Only the X and Y chromosomes."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Homologe Chromosomen sind gleich groß und tragen dieselben [[gene|Gene]] an denselben Orten, eines stammt von der Mutter, eines vom Vater. Die [[allele|Allele]] darauf können sich unterscheiden.",
+    "wrong": {
+     "C": "Schwesterchromatiden sind die zwei identischen Kopien nach der Replikation, kein homologes Paar.",
+     "D": "X und Y sind zwar ein Paar, aber nur teilweise homolog; außerdem gibt es 22 weitere homologe Paare.",
+     "B": "Homologe tragen gerade dieselben Gene."
+    }
+   },
+   "en": {
+    "why": "Homologous chromosomes have the same size and carry the same [[gene|genes]] at the same positions, one from the mother and one from the father; their [[allele|alleles]] may differ.",
+    "wrong": {
+     "C": "Sister chromatids are the two identical copies made by replication, not a homologous pair.",
+     "D": "X and Y form a pair but are only partly homologous, and there are 22 other homologous pairs.",
+     "B": "Homologues carry the same genes."
+    }
+   }
+  },
+  "glossary": [
+   "allele",
+   "gene"
+  ]
+ },
+ {
+  "id": "bio-b20-g06",
+  "subject": "biology",
+  "chapter": "B20",
+  "syllabusTopic": "53",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The sex chromosomes of a human male are:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "XX"
+   },
+   {
+    "id": "B",
+    "text": "YY"
+   },
+   {
+    "id": "C",
+    "text": "XXY"
+   },
+   {
+    "id": "D",
+    "text": "XY"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Männer haben ein X- und ein Y-Chromosom, Frauen zwei X-Chromosomen.",
+    "wrong": {
+     "A": "XX ist die Kombination der Frau.",
+     "B": "YY ist nicht lebensfähig, weil das X-Chromosom lebenswichtige Gene trägt.",
+     "C": "XXY ist eine Chromosomenstörung (Klinefelter-Syndrom)."
+    }
+   },
+   "en": {
+    "why": "Males have one X and one Y chromosome; females have two X chromosomes.",
+    "wrong": {
+     "A": "XX is the female combination.",
+     "B": "YY is not viable, because the X chromosome carries essential genes.",
+     "C": "XXY is a chromosomal disorder (Klinefelter syndrome)."
+    }
+   }
+  },
+  "glossary": []
+ },
+ {
+  "id": "bio-b20-g07",
+  "subject": "biology",
+  "chapter": "B20",
+  "syllabusTopic": "54",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The plasma membrane is composed mainly of:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Peptidoglycan."
+   },
+   {
+    "id": "B",
+    "text": "Two layers of proteins only."
+   },
+   {
+    "id": "C",
+    "text": "A phospholipid bilayer with embedded proteins."
+   },
+   {
+    "id": "D",
+    "text": "Cellulose fibres."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[plasma-membrane|Zellmembran]] ist eine Doppelschicht aus Phospholipiden mit eingelagerten Proteinen (Flüssig-Mosaik-Modell).",
+    "wrong": {
+     "D": "Cellulose bildet die Zellwand der Pflanzen, nicht die Membran.",
+     "B": "Membranen enthalten Lipide als Grundgerüst, nicht nur Proteine.",
+     "A": "Peptidoglycan (Murein) bildet die Zellwand von Bakterien."
+    }
+   },
+   "en": {
+    "why": "The [[plasma-membrane|plasma membrane]] is a phospholipid bilayer with embedded proteins (fluid mosaic model).",
+    "wrong": {
+     "D": "Cellulose forms the plant cell wall, not the membrane.",
+     "B": "Membranes have a lipid framework, not proteins only.",
+     "A": "Peptidoglycan forms the bacterial cell wall."
+    }
+   }
+  },
+  "glossary": [
+   "plasma-membrane"
+  ]
+ },
+ {
+  "id": "bio-b20-g08",
+  "subject": "biology",
+  "chapter": "B20",
+  "syllabusTopic": "52",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "The pores of the nuclear envelope:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Produce ATP for the nucleus."
+   },
+   {
+    "id": "B",
+    "text": "Allow exchange of molecules such as mRNA between the nucleus and the cytoplasm."
+   },
+   {
+    "id": "C",
+    "text": "Digest worn-out chromosomes."
+   },
+   {
+    "id": "D",
+    "text": "Synthesize the nuclear proteins."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Durch die Kernporen gelangen [[mrna|mRNA]] und Ribosomen-Untereinheiten ins Cytoplasma und Proteine (z. B. Enzyme der Replikation) in den [[nucleus|Zellkern]].",
+    "wrong": {
+     "A": "ATP wird vor allem in den Mitochondrien gebildet.",
+     "D": "Proteine werden an Ribosomen im Cytoplasma synthetisiert, nicht in den Poren.",
+     "C": "Abbau ist Aufgabe der Lysosomen; Chromosomen werden nicht verdaut."
+    }
+   },
+   "en": {
+    "why": "Through the nuclear pores, [[mrna|mRNA]] and ribosomal subunits move into the cytoplasm, and proteins (e.g. replication enzymes) move into the [[nucleus]].",
+    "wrong": {
+     "A": "ATP is made mainly in mitochondria.",
+     "D": "Proteins are made on ribosomes in the cytoplasm, not in the pores.",
+     "C": "Breakdown is the job of lysosomes; chromosomes are not digested."
+    }
+   }
+  },
+  "glossary": [
+   "mrna",
+   "nucleus"
+  ]
+ },
+ {
+  "id": "bio-b20-g09",
+  "subject": "biology",
+  "chapter": "B20",
+  "syllabusTopic": "50",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Proteins that will be secreted from the cell are synthesized on ribosomes attached to the:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Golgi apparatus."
+   },
+   {
+    "id": "B",
+    "text": "Smooth endoplasmic reticulum."
+   },
+   {
+    "id": "C",
+    "text": "Nuclear pores."
+   },
+   {
+    "id": "D",
+    "text": "Rough endoplasmic reticulum."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Sekretproteine entstehen am [[rough-er|rauen ER]], gelangen in sein Inneres, dann zum [[golgi-apparatus|Golgi-Apparat]] und werden schließlich in Vesikeln ausgeschleust.",
+    "wrong": {
+     "B": "Das [[smooth-er|glatte ER]] trägt keine Ribosomen; es bildet Lipide und entgiftet.",
+     "A": "Am Golgi-Apparat sitzen keine Ribosomen; er verarbeitet und verpackt fertige Proteine.",
+     "C": "An den Kernporen sitzen keine Ribosomen."
+    }
+   },
+   "en": {
+    "why": "Secretory proteins are made on the [[rough-er|rough ER]], enter its lumen, pass to the [[golgi-apparatus|Golgi apparatus]] and are finally released in vesicles.",
+    "wrong": {
+     "B": "The [[smooth-er|smooth ER]] has no ribosomes; it makes lipids and detoxifies.",
+     "A": "The Golgi apparatus has no ribosomes; it processes and packages finished proteins.",
+     "C": "No ribosomes sit on the nuclear pores."
+    }
+   }
+  },
+  "glossary": [
+   "golgi-apparatus",
+   "rough-er",
+   "smooth-er"
+  ]
+ },
+ {
+  "id": "bio-b20-g10",
+  "subject": "biology",
+  "chapter": "B20",
+  "syllabusTopic": "54",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "The glycocalyx on the outer surface of animal cells is built of:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Carbohydrate chains bound to membrane proteins and lipids."
+   },
+   {
+    "id": "B",
+    "text": "DNA molecules."
+   },
+   {
+    "id": "C",
+    "text": "Cellulose fibres."
+   },
+   {
+    "id": "D",
+    "text": "Phospholipids only."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[glycocalyx|Glykokalyx]] ist eine Zuckerschicht aus Kohlenhydratketten an Glykoproteinen und Glykolipiden. Sie dient der Zellerkennung, z. B. bei Blutgruppen und Immunabwehr.",
+    "wrong": {
+     "D": "Phospholipide bilden die Membran selbst, nicht die äußere Zuckerschicht.",
+     "B": "DNA liegt im Zellkern, nicht auf der Zelloberfläche.",
+     "C": "Cellulose kommt nur in Pflanzenzellwänden vor."
+    }
+   },
+   "en": {
+    "why": "The [[glycocalyx]] is a sugar coat of carbohydrate chains on glycoproteins and glycolipids; it serves cell recognition, e.g. blood groups and immune defence.",
+    "wrong": {
+     "D": "Phospholipids form the membrane itself, not the outer sugar coat.",
+     "B": "DNA is in the nucleus, not on the cell surface.",
+     "C": "Cellulose occurs only in plant cell walls."
+    }
+   }
+  },
+  "glossary": [
+   "glycocalyx"
+  ]
+ },
+ {
+  "id": "bio-b20-g11",
+  "subject": "biology",
+  "chapter": "B20",
+  "syllabusTopic": "51",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Name the process in which secretory vesicles fuse with the plasma membrane and release their contents outside the cell.",
+  "part": "B",
+  "type": "short",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "exocytosis",
+      "exocytose"
+     ]
+    }
+   ],
+   "sample": "[[exocytosis|Exocytosis]]."
+  },
+  "explanation": {
+   "de": {
+    "why": "Bei der [[exocytosis|Exozytose]] verschmilzt ein Vesikel aus dem [[golgi-apparatus|Golgi-Apparat]] mit der Zellmembran, und sein Inhalt (z. B. Hormone, Enzyme) wird ausgeschüttet."
+   },
+   "en": {
+    "why": "In [[exocytosis]] a vesicle from the [[golgi-apparatus|Golgi apparatus]] fuses with the plasma membrane and its contents (e.g. hormones, enzymes) are released."
+   }
+  },
+  "glossary": [
+   "exocytosis",
+   "golgi-apparatus"
+  ]
+ },
+ {
+  "id": "bio-b20-g12",
+  "subject": "biology",
+  "chapter": "B20",
+  "syllabusTopic": "53",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "How many chromosomes does a normal human gamete contain?",
+  "part": "B",
+  "type": "short",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "23",
+      "twenty-three",
+      "twenty three",
+      "23 chromosomes"
+     ]
+    }
+   ],
+   "sample": "23 chromosomes (a [[haploid]] set)."
+  },
+  "explanation": {
+   "de": {
+    "why": "[[gamete|Keimzellen]] sind [[haploid|haploid]]: Sie enthalten 23 Chromosomen, je eines von jedem Paar. Körperzellen sind [[diploid|diploid]] mit 46."
+   },
+   "en": {
+    "why": "[[gamete|Gametes]] are [[haploid]]: they contain 23 chromosomes, one of each pair. Body cells are [[diploid]] with 46."
+   }
+  },
+  "glossary": [
+   "diploid",
+   "gamete",
+   "haploid"
+  ]
  }
 ]

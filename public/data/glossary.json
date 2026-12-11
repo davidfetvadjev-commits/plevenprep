@@ -18,7 +18,7 @@
   "chapters": [
    "B24"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "acetyl-coa",
@@ -40,7 +40,7 @@
   "chapters": [
    "B21"
   ],
-  "count": 2
+  "count": 5
  },
  {
   "id": "active-transport",
@@ -61,7 +61,7 @@
   "chapters": [
    "B20"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "adipose-tissue",
@@ -80,7 +80,7 @@
   "chapters": [
    "B02"
   ],
-  "count": 1
+  "count": 3
  },
  {
   "id": "adrenal-gland",
@@ -100,7 +100,7 @@
   "chapters": [
    "B13"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "adrenaline",
@@ -121,7 +121,7 @@
   "chapters": [
    "B13"
   ],
-  "count": 1
+  "count": 3
  },
  {
   "id": "aldehyde",
@@ -187,9 +187,33 @@
    "biology"
   ],
   "chapters": [
+   "B20",
    "B24"
   ],
-  "count": 4
+  "count": 7
+ },
+ {
+  "id": "alveolus",
+  "en": "alveolus (pl. alveoli)",
+  "de": "Lungenbläschen (Alveole)",
+  "def": {
+   "de": "Winzige Luftsäckchen am Ende der Bronchiolen, in denen der Gasaustausch stattfindet. Ihre Wand aus einschichtigem Plattenepithel ist von Kapillaren umgeben; die Lunge hat rund 300 Millionen davon.",
+   "en": "Tiny air sacs at the end of the bronchioles where gas exchange takes place. Their wall of simple squamous epithelium is surrounded by capillaries; the lungs contain about 300 million of them."
+  },
+  "related": [
+   "lung",
+   "gas-exchange",
+   "bronchiole",
+   "capillary"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02",
+   "B07"
+  ],
+  "count": 2
  },
  {
   "id": "amide-group",
@@ -258,7 +282,7 @@
    "B17",
    "O10"
   ],
-  "count": 4
+  "count": 5
  },
  {
   "id": "amino-group",
@@ -304,7 +328,7 @@
   "chapters": [
    "B08"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "anabolism",
@@ -325,7 +349,7 @@
   "chapters": [
    "B21"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "anaphase",
@@ -346,7 +370,7 @@
   "chapters": [
    "B23"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "anomer",
@@ -371,6 +395,26 @@
   "count": 1
  },
  {
+  "id": "antibody",
+  "en": "antibody",
+  "de": "Antikörper (Immunglobulin)",
+  "def": {
+   "de": "Y-förmiges Protein, das von Plasmazellen (aktivierten B-Lymphozyten) gebildet wird. Es bindet spezifisch an ein bestimmtes Antigen und markiert Erreger für die Abwehr.",
+   "en": "A Y-shaped protein produced by plasma cells (activated B lymphocytes). It binds specifically to one antigen and marks pathogens for destruction."
+  },
+  "related": [
+   "lymphocyte",
+   "protein"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B05"
+  ],
+  "count": 2
+ },
+ {
   "id": "aorta",
   "en": "aorta",
   "de": "Aorta (Hauptschlagader)",
@@ -389,7 +433,7 @@
   "chapters": [
    "B06"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "aromaticity",
@@ -409,6 +453,28 @@
   ],
   "chapters": [
    "O03"
+  ],
+  "count": 1
+ },
+ {
+  "id": "artery",
+  "en": "artery",
+  "de": "Arterie (Schlagader)",
+  "def": {
+   "de": "Blutgefäß, das Blut vom Herzen wegführt. Arterien haben dicke, elastische und muskuläre Wände, die dem hohen Druck standhalten. Die Lungenarterie führt als Ausnahme sauerstoffarmes Blut.",
+   "en": "A blood vessel that carries blood away from the heart. Arteries have thick, elastic and muscular walls that withstand high pressure; the pulmonary artery is the exception that carries oxygen-poor blood."
+  },
+  "related": [
+   "vein",
+   "capillary",
+   "aorta",
+   "pulmonary-artery"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B06"
   ],
   "count": 1
  },
@@ -472,10 +538,11 @@
    "biology"
   ],
   "chapters": [
+   "B04",
    "B15",
    "B21"
   ],
-  "count": 8
+  "count": 10
  },
  {
   "id": "atrium",
@@ -516,7 +583,29 @@
   "chapters": [
    "B21"
   ],
-  "count": 3
+  "count": 4
+ },
+ {
+  "id": "axon",
+  "en": "axon",
+  "de": "Axon (Neurit)",
+  "def": {
+   "de": "Meist langer, einzelner Fortsatz einer Nervenzelle, der Impulse vom Zellkörper weg zu anderen Zellen leitet. Viele Axone sind von einer isolierenden Myelinscheide umgeben.",
+   "en": "Usually a long, single extension of a nerve cell that carries impulses away from the cell body to other cells. Many axons are wrapped in an insulating myelin sheath."
+  },
+  "related": [
+   "neuron",
+   "dendrite",
+   "synapse"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02",
+   "B12"
+  ],
+  "count": 2
  },
  {
   "id": "bacterium",
@@ -536,7 +625,7 @@
   "chapters": [
    "B15"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "base",
@@ -622,7 +711,7 @@
   "chapters": [
    "B08"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "biogenic-elements",
@@ -686,7 +775,7 @@
   "chapters": [
    "B02"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "blood-cells",
@@ -730,7 +819,7 @@
    "B02",
    "B05"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "bone",
@@ -796,6 +885,27 @@
    "C12"
   ],
   "count": 1
+ },
+ {
+  "id": "capillary",
+  "en": "capillary",
+  "de": "Kapillare (Haargefäß)",
+  "def": {
+   "de": "Feinstes Blutgefäß zwischen Arterien und Venen. Die Wand besteht nur aus einer Schicht Endothelzellen; hier findet der Stoffaustausch zwischen Blut und Gewebe statt.",
+   "en": "The finest blood vessel, between arteries and veins. Its wall is a single layer of endothelial cells; this is where substances are exchanged between blood and tissues."
+  },
+  "related": [
+   "artery",
+   "vein",
+   "alveolus"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B06"
+  ],
+  "count": 2
  },
  {
   "id": "carbohydrate",
@@ -884,7 +994,7 @@
   "chapters": [
    "B02"
   ],
-  "count": 4
+  "count": 6
  },
  {
   "id": "cardiac-output",
@@ -904,7 +1014,29 @@
   "chapters": [
    "B06"
   ],
-  "count": 1
+  "count": 2
+ },
+ {
+  "id": "cartilage",
+  "en": "cartilage",
+  "de": "Knorpel",
+  "def": {
+   "de": "Druckfestes, elastisches Stützgewebe (Bindegewebe) aus Knorpelzellen (Chondrozyten) in einer festen Matrix. Knorpel hat keine Blutgefäße und überzieht z. B. Gelenkflächen, bildet Ohrmuschel und Bandscheiben.",
+   "en": "Firm, elastic supporting connective tissue made of cartilage cells (chondrocytes) in a solid matrix. It has no blood vessels; it covers joint surfaces and forms e.g. the ear and the intervertebral discs."
+  },
+  "related": [
+   "connective-tissue",
+   "bone",
+   "synovial-joint"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02",
+   "B03"
+  ],
+  "count": 3
  },
  {
   "id": "catabolism",
@@ -925,7 +1057,7 @@
   "chapters": [
    "B21"
   ],
-  "count": 4
+  "count": 5
  },
  {
   "id": "catalyst",
@@ -967,9 +1099,10 @@
    "biology"
   ],
   "chapters": [
+   "B01",
    "B15"
   ],
-  "count": 3
+  "count": 5
  },
  {
   "id": "cell-inclusion",
@@ -988,7 +1121,7 @@
   "chapters": [
    "B15"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "cell-wall",
@@ -1010,7 +1143,7 @@
    "B15",
    "B20"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "central-nervous-system",
@@ -1070,9 +1203,10 @@
    "biology"
   ],
   "chapters": [
-   "B03"
+   "B03",
+   "B12"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "cerebrum",
@@ -1090,9 +1224,10 @@
    "biology"
   ],
   "chapters": [
-   "B03"
+   "B03",
+   "B12"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "chemical-equilibrium",
@@ -1159,7 +1294,7 @@
   "chapters": [
    "B15"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "cis-trans-isomerism",
@@ -1203,6 +1338,25 @@
   "count": 1
  },
  {
+  "id": "cochlea",
+  "en": "cochlea",
+  "de": "Hörschnecke (Cochlea)",
+  "def": {
+   "de": "Schneckenförmiger Teil des Innenohrs mit dem Corti-Organ. Dessen Haarzellen wandeln Schallschwingungen in Nervenimpulse um.",
+   "en": "The snail-shaped part of the inner ear containing the organ of Corti, whose hair cells convert sound vibrations into nerve impulses."
+  },
+  "related": [
+   "neuron"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B14"
+  ],
+  "count": 1
+ },
+ {
   "id": "coenzyme-a",
   "en": "coenzyme A (CoA)",
   "de": "Coenzym A (CoA)",
@@ -1219,7 +1373,7 @@
   "chapters": [
    "B21"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "collagen",
@@ -1238,9 +1392,10 @@
    "biology"
   ],
   "chapters": [
-   "B02"
+   "B02",
+   "B10"
   ],
-  "count": 1
+  "count": 3
  },
  {
   "id": "color-blindness",
@@ -1260,7 +1415,7 @@
   "chapters": [
    "B24"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "columnar-epithelium",
@@ -1302,7 +1457,7 @@
   "chapters": [
    "B20"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "conductivity",
@@ -1366,7 +1521,7 @@
   "chapters": [
    "B02"
   ],
-  "count": 3
+  "count": 5
  },
  {
   "id": "contractility",
@@ -1427,7 +1582,7 @@
   "chapters": [
    "B03"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "cristae",
@@ -1446,9 +1601,10 @@
    "biology"
   ],
   "chapters": [
-   "B15"
+   "B15",
+   "B21"
   ],
-  "count": 1
+  "count": 3
  },
  {
   "id": "crossing-over",
@@ -1468,7 +1624,7 @@
   "chapters": [
    "B23"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "cuboidal-epithelium",
@@ -1533,7 +1689,7 @@
    "B15",
    "B20"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "cytosol",
@@ -1555,6 +1711,27 @@
    "B21"
   ],
   "count": 1
+ },
+ {
+  "id": "dendrite",
+  "en": "dendrite",
+  "de": "Dendrit",
+  "def": {
+   "de": "Kurzer, verzweigter Fortsatz einer Nervenzelle. Dendriten nehmen Signale von anderen Zellen auf und leiten sie zum Zellkörper hin.",
+   "en": "A short, branched extension of a nerve cell. Dendrites receive signals from other cells and carry them towards the cell body."
+  },
+  "related": [
+   "neuron",
+   "axon"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02",
+   "B12"
+  ],
+  "count": 2
  },
  {
   "id": "deoxyribose",
@@ -1602,6 +1779,26 @@
   "count": 1
  },
  {
+  "id": "diaphragm",
+  "en": "diaphragm",
+  "de": "Zwerchfell",
+  "def": {
+   "de": "Kuppelförmiger Muskel zwischen Brust- und Bauchhöhle und wichtigster Atemmuskel. Beim Einatmen kontrahiert er und flacht ab, beim Ausatmen erschlafft er und wölbt sich nach oben.",
+   "en": "A dome-shaped muscle between the chest and abdominal cavities and the main muscle of breathing. It contracts and flattens during inspiration and relaxes and bulges upward during expiration."
+  },
+  "related": [
+   "lung",
+   "pleura"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B07"
+  ],
+  "count": 1
+ },
+ {
   "id": "diastole",
   "en": "diastole",
   "de": "Diastole",
@@ -1620,7 +1817,7 @@
   "chapters": [
    "B06"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "digestive-tract",
@@ -1663,7 +1860,7 @@
   "chapters": [
    "B24"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "diploid",
@@ -1682,9 +1879,11 @@
    "biology"
   ],
   "chapters": [
+   "B11",
+   "B20",
    "B23"
   ],
-  "count": 1
+  "count": 3
  },
  {
   "id": "dipole-moment",
@@ -1748,7 +1947,7 @@
    "B18",
    "B20"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "replication",
@@ -1767,9 +1966,10 @@
    "biology"
   ],
   "chapters": [
-   "B22"
+   "B22",
+   "B23"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "dominant",
@@ -1790,7 +1990,7 @@
   "chapters": [
    "B24"
   ],
-  "count": 10
+  "count": 11
  },
  {
   "id": "down-syndrome",
@@ -2021,7 +2221,7 @@
   "chapters": [
    "B20"
   ],
-  "count": 1
+  "count": 3
  },
  {
   "id": "endoplasmic-reticulum",
@@ -2086,7 +2286,7 @@
   "chapters": [
    "B17"
   ],
-  "count": 2
+  "count": 4
  },
  {
   "id": "enzyme-specificity",
@@ -2105,7 +2305,7 @@
   "chapters": [
    "B17"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "epidermis",
@@ -2123,9 +2323,10 @@
    "biology"
   ],
   "chapters": [
+   "B02",
    "B10"
   ],
-  "count": 1
+  "count": 3
  },
  {
   "id": "epithelial-tissue",
@@ -2147,7 +2348,7 @@
   "chapters": [
    "B02"
   ],
-  "count": 5
+  "count": 6
  },
  {
   "id": "equilibrium-constant",
@@ -2187,9 +2388,10 @@
    "biology"
   ],
   "chapters": [
+   "B02",
    "B05"
   ],
-  "count": 3
+  "count": 6
  },
  {
   "id": "ester-group",
@@ -2229,12 +2431,14 @@
   ],
   "molecule": "ethyl-ethanoate",
   "subjects": [
+   "biology",
    "chemistry"
   ],
   "chapters": [
+   "B16",
    "O08"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "ether-group",
@@ -2278,7 +2482,7 @@
   "chapters": [
    "B15"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "excitability",
@@ -2323,6 +2527,28 @@
   "count": 1
  },
  {
+  "id": "exocytosis",
+  "en": "exocytosis",
+  "de": "Exozytose",
+  "def": {
+   "de": "Ausschleusen von Stoffen aus der Zelle: Ein Vesikel (meist aus dem Golgi-Apparat) verschmilzt mit der Zellmembran und gibt seinen Inhalt nach außen ab, z. B. Hormone, Enzyme oder Neurotransmitter.",
+   "en": "Export of substances from the cell: a vesicle (usually from the Golgi apparatus) fuses with the plasma membrane and releases its contents outside, e.g. hormones, enzymes or neurotransmitters."
+  },
+  "related": [
+   "endocytosis",
+   "secretion",
+   "golgi-apparatus",
+   "vesicle"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B20"
+  ],
+  "count": 3
+ },
+ {
   "id": "extracellular-matrix",
   "en": "extracellular matrix",
   "de": "extrazelluläre Matrix",
@@ -2361,7 +2587,7 @@
   "chapters": [
    "B24"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "f2-generation",
@@ -2382,7 +2608,7 @@
   "chapters": [
    "B24"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "facilitated-diffusion",
@@ -2445,6 +2671,28 @@
   "chapters": [
    "B03"
   ],
+  "count": 2
+ },
+ {
+  "id": "fertilization",
+  "en": "fertilization",
+  "de": "Befruchtung",
+  "def": {
+   "de": "Verschmelzung einer Samenzelle mit einer Eizelle. Dabei vereinigen sich zwei haploide Chromosomensätze zur diploiden Zygote; beim Menschen meist im Eileiter.",
+   "en": "The fusion of a sperm cell with an egg cell, in which two haploid chromosome sets combine to form the diploid zygote; in humans it usually happens in the Fallopian tube."
+  },
+  "related": [
+   "gamete",
+   "zygote",
+   "haploid",
+   "diploid"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B11"
+  ],
   "count": 1
  },
  {
@@ -2466,6 +2714,27 @@
   ],
   "chapters": [
    "B05"
+  ],
+  "count": 2
+ },
+ {
+  "id": "fibroblast",
+  "en": "fibroblast",
+  "de": "Fibroblast",
+  "def": {
+   "de": "Häufigste Zelle des Bindegewebes. Fibroblasten bilden die Fasern (Kollagen, elastische Fasern) und die Grundsubstanz der extrazellulären Matrix.",
+   "en": "The most common cell of connective tissue. Fibroblasts produce the fibres (collagen, elastic fibres) and the ground substance of the extracellular matrix."
+  },
+  "related": [
+   "connective-tissue",
+   "collagen",
+   "extracellular-matrix"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
   ],
   "count": 1
  },
@@ -2509,9 +2778,11 @@
    "biology"
   ],
   "chapters": [
+   "B11",
+   "B20",
    "B24"
   ],
-  "count": 1
+  "count": 4
  },
  {
   "id": "gas-exchange",
@@ -2551,9 +2822,10 @@
    "biology"
   ],
   "chapters": [
+   "B20",
    "B24"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "genotype",
@@ -2573,7 +2845,7 @@
   "chapters": [
    "B24"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "gland",
@@ -2597,6 +2869,26 @@
   "count": 2
  },
  {
+  "id": "glomerulus",
+  "en": "glomerulus",
+  "de": "Glomerulus (Nierenkörperchen-Gefäßknäuel)",
+  "def": {
+   "de": "Knäuel aus Kapillaren in der Bowman-Kapsel am Anfang jedes Nephrons. Hier wird unter Druck der Primärharn aus dem Blut filtriert; Blutzellen und große Proteine bleiben zurück.",
+   "en": "A tuft of capillaries inside Bowman’s capsule at the start of each nephron. Here primary urine is filtered from the blood under pressure; blood cells and large proteins stay behind."
+  },
+  "related": [
+   "nephron",
+   "capillary"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B09"
+  ],
+  "count": 1
+ },
+ {
   "id": "glucagon",
   "en": "glucagon",
   "de": "Glukagon",
@@ -2615,7 +2907,7 @@
   "chapters": [
    "B13"
   ],
-  "count": 1
+  "count": 3
  },
  {
   "id": "glucose",
@@ -2634,12 +2926,14 @@
   ],
   "molecule": "d-glucose",
   "subjects": [
+   "biology",
    "chemistry"
   ],
   "chapters": [
+   "B16",
    "O09"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "glycocalyx",
@@ -2657,9 +2951,10 @@
    "biology"
   ],
   "chapters": [
-   "B15"
+   "B15",
+   "B20"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "glycolysis",
@@ -2681,7 +2976,7 @@
   "chapters": [
    "B21"
   ],
-  "count": 3
+  "count": 5
  },
  {
   "id": "glycosidic-bond",
@@ -2698,13 +2993,15 @@
    "cyclic-hemiacetal"
   ],
   "chapters": [
+   "B17",
    "O09"
   ],
   "molecule": "alpha-maltose",
   "subjects": [
+   "biology",
    "chemistry"
   ],
-  "count": 0
+  "count": 1
  },
  {
   "id": "golgi-apparatus",
@@ -2727,7 +3024,7 @@
    "B15",
    "B20"
   ],
-  "count": 6
+  "count": 9
  },
  {
   "id": "hemoglobin",
@@ -2746,9 +3043,10 @@
    "biology"
   ],
   "chapters": [
-   "B05"
+   "B05",
+   "B07"
   ],
-  "count": 2
+  "count": 4
  },
  {
   "id": "halogen-derivative",
@@ -2792,9 +3090,11 @@
    "biology"
   ],
   "chapters": [
+   "B11",
+   "B20",
    "B23"
   ],
-  "count": 1
+  "count": 4
  },
  {
   "id": "haworth-projection",
@@ -2837,7 +3137,7 @@
   "chapters": [
    "B06"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "hepatocyte",
@@ -2880,7 +3180,7 @@
    "B21",
    "B24"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "homeostasis",
@@ -2920,7 +3220,7 @@
   "chapters": [
    "B24"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "hormone",
@@ -2962,7 +3262,7 @@
   "chapters": [
    "B03"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "hybridization",
@@ -3000,12 +3300,16 @@
    "protein-structure"
   ],
   "subjects": [
+   "biology",
    "chemistry"
   ],
   "chapters": [
+   "B17",
+   "B18",
+   "B22",
    "C05"
   ],
-  "count": 1
+  "count": 4
  },
  {
   "id": "hydrolysis",
@@ -3022,12 +3326,15 @@
    "peptide-bond"
   ],
   "subjects": [
+   "biology",
    "chemistry"
   ],
   "chapters": [
+   "B17",
+   "B21",
    "O09"
   ],
-  "count": 1
+  "count": 3
  },
  {
   "id": "hydroxyapatite",
@@ -3092,7 +3399,7 @@
   "chapters": [
    "B20"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "hypothalamus",
@@ -3111,9 +3418,10 @@
    "biology"
   ],
   "chapters": [
+   "B12",
    "B13"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "hypotonic",
@@ -3134,7 +3442,7 @@
   "chapters": [
    "B20"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "independent-assortment",
@@ -3155,7 +3463,7 @@
   "chapters": [
    "B24"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "insulin",
@@ -3176,7 +3484,27 @@
   "chapters": [
    "B13"
   ],
-  "count": 2
+  "count": 4
+ },
+ {
+  "id": "intercalated-disc",
+  "en": "intercalated disc",
+  "de": "Glanzstreifen",
+  "def": {
+   "de": "Verbindungszone zwischen benachbarten Herzmuskelzellen. Haftverbindungen halten die Zellen mechanisch zusammen, Gap Junctions leiten die Erregung direkt weiter, sodass sich das Herz als Einheit zusammenzieht.",
+   "en": "The junction between neighbouring cardiac muscle cells. Anchoring junctions hold the cells together, and gap junctions pass the excitation directly on, so the heart contracts as a unit."
+  },
+  "related": [
+   "cardiac-muscle",
+   "myocardium"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 1
  },
  {
   "id": "interphase",
@@ -3197,7 +3525,7 @@
   "chapters": [
    "B23"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "ion-product-of-water",
@@ -3238,7 +3566,7 @@
   "chapters": [
    "B13"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "isomer",
@@ -3280,7 +3608,7 @@
   "chapters": [
    "B20"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "isotope",
@@ -3364,7 +3692,7 @@
   "chapters": [
    "B21"
   ],
-  "count": 4
+  "count": 7
  },
  {
   "id": "larynx",
@@ -3384,7 +3712,7 @@
   "chapters": [
    "B07"
   ],
-  "count": 1
+  "count": 3
  },
  {
   "id": "law-of-segregation",
@@ -3405,7 +3733,7 @@
   "chapters": [
    "B24"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "le-chatelier-principle",
@@ -3465,9 +3793,10 @@
    "biology"
   ],
   "chapters": [
-   "B02"
+   "B02",
+   "B04"
   ],
-  "count": 2
+  "count": 4
  },
  {
   "id": "lipase",
@@ -3530,7 +3859,7 @@
   "chapters": [
    "B08"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "loose-connective-tissue",
@@ -3596,6 +3925,26 @@
   "count": 1
  },
  {
+  "id": "lymphocyte",
+  "en": "lymphocyte",
+  "de": "Lymphozyt",
+  "def": {
+   "de": "Weißes Blutkörperchen der spezifischen Abwehr. B-Lymphozyten bilden als Plasmazellen Antikörper, T-Lymphozyten töten infizierte Zellen oder steuern die Immunantwort.",
+   "en": "A white blood cell of specific immunity. B lymphocytes become plasma cells that produce antibodies; T lymphocytes kill infected cells or control the immune response."
+  },
+  "related": [
+   "leukocyte",
+   "antibody"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B05"
+  ],
+  "count": 2
+ },
+ {
   "id": "lysosome",
   "en": "lysosome",
   "de": "Lysosom",
@@ -3612,10 +3961,11 @@
    "biology"
   ],
   "chapters": [
+   "B05",
    "B15",
    "B20"
   ],
-  "count": 3
+  "count": 5
  },
  {
   "id": "macromolecule",
@@ -3679,6 +4029,27 @@
   "count": 1
  },
  {
+  "id": "medulla-oblongata",
+  "en": "medulla oblongata",
+  "de": "verlängertes Mark",
+  "def": {
+   "de": "Unterster Teil des Hirnstamms, der in das Rückenmark übergeht. Er enthält lebenswichtige Zentren für Atmung, Herzschlag und Blutdruck sowie Reflexzentren (Schlucken, Husten, Erbrechen).",
+   "en": "The lowest part of the brain stem, continuous with the spinal cord. It contains vital centres for breathing, heartbeat and blood pressure, and reflex centres (swallowing, coughing, vomiting)."
+  },
+  "related": [
+   "central-nervous-system",
+   "spinal-cord",
+   "cerebellum"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B12"
+  ],
+  "count": 2
+ },
+ {
   "id": "meiosis",
   "en": "meiosis",
   "de": "Meiose (Reifeteilung)",
@@ -3697,10 +4068,30 @@
    "biology"
   ],
   "chapters": [
+   "B11",
    "B23",
    "B24"
   ],
-  "count": 3
+  "count": 8
+ },
+ {
+  "id": "melanin",
+  "en": "melanin",
+  "de": "Melanin",
+  "def": {
+   "de": "Dunkles Pigment, das von Melanozyten in der Epidermis gebildet wird. Es bestimmt die Farbe von Haut, Haaren und Iris und schützt das Erbgut der Hautzellen vor UV-Strahlung.",
+   "en": "A dark pigment made by melanocytes in the epidermis. It gives skin, hair and iris their colour and protects the DNA of skin cells from UV radiation."
+  },
+  "related": [
+   "epidermis"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B10"
+  ],
+  "count": 1
  },
  {
   "id": "metabolism",
@@ -3719,9 +4110,10 @@
    "biology"
   ],
   "chapters": [
+   "B01",
    "B21"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "metaphase",
@@ -3742,7 +4134,7 @@
   "chapters": [
    "B23"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "microvilli",
@@ -3760,9 +4152,10 @@
    "biology"
   ],
   "chapters": [
-   "B02"
+   "B02",
+   "B08"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "mitochondrion",
@@ -3786,7 +4179,7 @@
    "B15",
    "B21"
   ],
-  "count": 7
+  "count": 8
  },
  {
   "id": "mitosis",
@@ -3809,7 +4202,7 @@
   "chapters": [
    "B23"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "mitotic-spindle",
@@ -3828,9 +4221,10 @@
    "biology"
   ],
   "chapters": [
+   "B15",
    "B23"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "monocyte",
@@ -3871,7 +4265,7 @@
   "chapters": [
    "B24"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "monomer",
@@ -3936,9 +4330,11 @@
    "biology"
   ],
   "chapters": [
+   "B15",
+   "B20",
    "B22"
   ],
-  "count": 1
+  "count": 7
  },
  {
   "id": "multiple-alleles",
@@ -3958,7 +4354,7 @@
   "chapters": [
    "B24"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "muscle-tissue",
@@ -3980,7 +4376,7 @@
   "chapters": [
    "B02"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "mutation",
@@ -4062,9 +4458,10 @@
    "biology"
   ],
   "chapters": [
+   "B04",
    "B05"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "nasal-cavity",
@@ -4082,9 +4479,10 @@
    "biology"
   ],
   "chapters": [
-   "B07"
+   "B07",
+   "B14"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "nephron",
@@ -4105,7 +4503,7 @@
    "B02",
    "B09"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "neuroglia",
@@ -4124,7 +4522,7 @@
   "chapters": [
    "B02"
   ],
-  "count": 1
+  "count": 3
  },
  {
   "id": "neuron",
@@ -4145,7 +4543,7 @@
   "chapters": [
    "B02"
   ],
-  "count": 1
+  "count": 3
  },
  {
   "id": "nitration",
@@ -4233,9 +4631,10 @@
   ],
   "chapters": [
    "B17",
-   "B18"
+   "B18",
+   "B22"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "nucleus",
@@ -4258,7 +4657,7 @@
    "B15",
    "B20"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "octet-rule",
@@ -4299,7 +4698,7 @@
   "chapters": [
    "B20"
   ],
-  "count": 3
+  "count": 5
  },
  {
   "id": "oxidation-state",
@@ -4340,7 +4739,7 @@
   "chapters": [
    "B21"
   ],
-  "count": 2
+  "count": 4
  },
  {
   "id": "pancreas",
@@ -4427,9 +4826,10 @@
   ],
   "chapters": [
    "B08",
+   "B17",
    "O10"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "pericardium",
@@ -4450,7 +4850,7 @@
    "B06",
    "B07"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "periosteum",
@@ -4471,7 +4871,7 @@
    "B06",
    "B07"
   ],
-  "count": 4
+  "count": 5
  },
  {
   "id": "ph",
@@ -4512,9 +4912,11 @@
    "biology"
   ],
   "chapters": [
-   "B02"
+   "B02",
+   "B05",
+   "B20"
   ],
-  "count": 1
+  "count": 4
  },
  {
   "id": "pharynx",
@@ -4535,7 +4937,7 @@
   "chapters": [
    "B07"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "phenotype",
@@ -4555,7 +4957,7 @@
   "chapters": [
    "B24"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "photosynthesis",
@@ -4575,9 +4977,10 @@
    "biology"
   ],
   "chapters": [
+   "B15",
    "B21"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "pituitary-gland",
@@ -4598,7 +5001,7 @@
   "chapters": [
    "B13"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "plasma-membrane",
@@ -4618,9 +5021,10 @@
    "biology"
   ],
   "chapters": [
+   "B15",
    "B20"
   ],
-  "count": 1
+  "count": 3
  },
  {
   "id": "platelet",
@@ -4640,7 +5044,7 @@
   "chapters": [
    "B05"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "pleura",
@@ -4758,12 +5162,14 @@
    "amylase"
   ],
   "subjects": [
+   "biology",
    "chemistry"
   ],
   "chapters": [
+   "B16",
    "O09"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "primary-alcohol",
@@ -4826,7 +5232,7 @@
   "chapters": [
    "B15"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "prophase",
@@ -4847,7 +5253,7 @@
   "chapters": [
    "B23"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "protease",
@@ -4914,7 +5320,7 @@
   "chapters": [
    "B17"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "pulmonary-artery",
@@ -4935,7 +5341,7 @@
   "chapters": [
    "B06"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "rate-constant",
@@ -4998,7 +5404,7 @@
    "B03",
    "B05"
   ],
-  "count": 4
+  "count": 6
  },
  {
   "id": "redox-reaction",
@@ -5082,7 +5488,26 @@
   "chapters": [
    "B21"
   ],
-  "count": 3
+  "count": 6
+ },
+ {
+  "id": "retina",
+  "en": "retina",
+  "de": "Netzhaut",
+  "def": {
+   "de": "Innere Schicht des Augapfels mit den Lichtsinneszellen: Stäbchen für das Hell-Dunkel-Sehen bei wenig Licht, Zapfen für das Farbsehen. Ihre Signale gelangen über den Sehnerv zum Gehirn.",
+   "en": "The inner layer of the eyeball containing the photoreceptors: rods for vision in dim light and cones for colour vision. Its signals travel through the optic nerve to the brain."
+  },
+  "related": [
+   "neuron"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B14"
+  ],
+  "count": 1
  },
  {
   "id": "ribose",
@@ -5123,9 +5548,11 @@
    "biology"
   ],
   "chapters": [
-   "B20"
+   "B15",
+   "B20",
+   "B22"
   ],
-  "count": 4
+  "count": 8
  },
  {
   "id": "ribozyme",
@@ -5147,7 +5574,7 @@
    "B17",
    "B18"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "rna",
@@ -5170,7 +5597,7 @@
    "B18",
    "B22"
   ],
-  "count": 4
+  "count": 5
  },
  {
   "id": "rough-er",
@@ -5192,7 +5619,7 @@
   "chapters": [
    "B20"
   ],
-  "count": 4
+  "count": 5
  },
  {
   "id": "rrna",
@@ -5211,10 +5638,11 @@
    "biology"
   ],
   "chapters": [
+   "B15",
    "B18",
    "B22"
   ],
-  "count": 2
+  "count": 4
  },
  {
   "id": "saliva",
@@ -5235,7 +5663,7 @@
   "chapters": [
    "B08"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "salt-hydrolysis",
@@ -5277,7 +5705,7 @@
   "chapters": [
    "B04"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "saturated-compound",
@@ -5382,7 +5810,7 @@
   "chapters": [
    "B22"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "serum",
@@ -5422,7 +5850,7 @@
   "chapters": [
    "B24"
   ],
-  "count": 1
+  "count": 3
  },
  {
   "id": "sigma-bond",
@@ -5467,6 +5895,27 @@
   "count": 1
  },
  {
+  "id": "sinoatrial-node",
+  "en": "sinoatrial node (SA node)",
+  "de": "Sinusknoten",
+  "def": {
+   "de": "Gruppe spezialisierter Herzmuskelzellen in der Wand des rechten Vorhofs. Er bildet selbstständig elektrische Impulse und bestimmt als natürlicher Schrittmacher den Herzrhythmus (ca. 60–80/min).",
+   "en": "A group of specialized cardiac muscle cells in the wall of the right atrium. It generates electrical impulses on its own and, as the natural pacemaker, sets the heart rate (about 60–80/min)."
+  },
+  "related": [
+   "atrium",
+   "myocardium",
+   "systole"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B06"
+  ],
+  "count": 1
+ },
+ {
   "id": "skeletal-muscle",
   "en": "skeletal muscle",
   "de": "Skelettmuskulatur",
@@ -5486,7 +5935,7 @@
   "chapters": [
    "B02"
   ],
-  "count": 5
+  "count": 7
  },
  {
   "id": "skeleton",
@@ -5548,7 +5997,7 @@
   "chapters": [
    "B20"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "smooth-muscle",
@@ -5568,7 +6017,7 @@
   "chapters": [
    "B02"
   ],
-  "count": 4
+  "count": 6
  },
  {
   "id": "spinal-cord",
@@ -5587,6 +6036,27 @@
   ],
   "chapters": [
    "B12"
+  ],
+  "count": 3
+ },
+ {
+  "id": "squamous-epithelium",
+  "en": "squamous epithelium",
+  "de": "Plattenepithel",
+  "def": {
+   "de": "Epithel aus flachen, plattenförmigen Zellen. Einschichtig ist es sehr dünn und erlaubt schnelle Diffusion (Alveolen, Blutgefäße); mehrschichtig schützt es vor mechanischer Belastung (Haut, Mundhöhle).",
+   "en": "Epithelium made of flat, plate-like cells. As a single layer it is very thin and allows fast diffusion (alveoli, blood vessels); as a stratified layer it protects against wear (skin, mouth)."
+  },
+  "related": [
+   "simple-epithelium",
+   "stratified-epithelium",
+   "epithelial-tissue"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
   ],
   "count": 2
  },
@@ -5608,7 +6078,7 @@
   "chapters": [
    "B02"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "striated-muscle",
@@ -5654,6 +6124,67 @@
   "count": 1
  },
  {
+  "id": "sympathetic-nervous-system",
+  "en": "sympathetic nervous system",
+  "de": "Sympathikus",
+  "def": {
+   "de": "Teil des vegetativen Nervensystems, der den Körper auf Leistung und Stress einstellt („fight or flight“): Herzschlag und Atmung steigen, Pupillen weiten sich, die Verdauung wird gehemmt. Gegenspieler ist der Parasympathikus.",
+   "en": "The part of the autonomic nervous system that prepares the body for action and stress (“fight or flight”): heart rate and breathing rise, pupils dilate and digestion is inhibited. Its antagonist is the parasympathetic system."
+  },
+  "related": [
+   "adrenaline",
+   "central-nervous-system"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B12"
+  ],
+  "count": 1
+ },
+ {
+  "id": "synapse",
+  "en": "synapse",
+  "de": "Synapse",
+  "def": {
+   "de": "Kontaktstelle, an der die Erregung von einer Nervenzelle auf eine andere Zelle (Nerv, Muskel, Drüse) übertragen wird. Meist geschieht das chemisch: Neurotransmitter überqueren den synaptischen Spalt.",
+   "en": "The junction where excitation passes from a nerve cell to another cell (nerve, muscle, gland). Usually this is chemical: neurotransmitters cross the synaptic cleft."
+  },
+  "related": [
+   "neuron",
+   "axon"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B12"
+  ],
+  "count": 1
+ },
+ {
+  "id": "synovial-joint",
+  "en": "synovial joint",
+  "de": "echtes Gelenk (Diarthrose)",
+  "def": {
+   "de": "Bewegliche Verbindung zweier Knochen mit Gelenkspalt, Gelenkkapsel und Gelenkflüssigkeit. Die Gelenkflächen sind mit Knorpel überzogen. Beispiele: Kugel-, Scharnier- und Drehgelenk.",
+   "en": "A movable connection of two bones with a joint cavity, joint capsule and synovial fluid; the joint surfaces are covered with cartilage. Examples: ball-and-socket, hinge and pivot joints."
+  },
+  "related": [
+   "cartilage",
+   "ligament",
+   "skeleton"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B03"
+  ],
+  "count": 1
+ },
+ {
   "id": "systole",
   "en": "systole",
   "de": "Systole",
@@ -5672,7 +6203,7 @@
   "chapters": [
    "B06"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "telophase",
@@ -5692,7 +6223,7 @@
   "chapters": [
    "B23"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "tendon",
@@ -5711,9 +6242,11 @@
    "biology"
   ],
   "chapters": [
-   "B02"
+   "B02",
+   "B03",
+   "B04"
   ],
-  "count": 2
+  "count": 6
  },
  {
   "id": "thyroid-gland",
@@ -5733,7 +6266,7 @@
   "chapters": [
    "B13"
   ],
-  "count": 1
+  "count": 3
  },
  {
   "id": "tissue",
@@ -5755,7 +6288,7 @@
   "chapters": [
    "B01"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "tollens-test",
@@ -5819,7 +6352,7 @@
   "chapters": [
    "B07"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "transcription",
@@ -5840,7 +6373,27 @@
   "chapters": [
    "B22"
   ],
-  "count": 3
+  "count": 5
+ },
+ {
+  "id": "transitional-epithelium",
+  "en": "transitional epithelium",
+  "de": "Übergangsepithel (Urothel)",
+  "def": {
+   "de": "Mehrschichtiges Epithel der ableitenden Harnwege, besonders der Harnblase. Seine Deckzellen werden beim Dehnen flach und bei leerer Blase wieder rundlich.",
+   "en": "Stratified epithelium of the urinary tract, especially the bladder. Its surface cells flatten when the organ is stretched and become rounded again when it is empty."
+  },
+  "related": [
+   "epithelial-tissue",
+   "stratified-epithelium"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02"
+  ],
+  "count": 2
  },
  {
   "id": "translation",
@@ -5860,9 +6413,11 @@
    "biology"
   ],
   "chapters": [
+   "B15",
+   "B17",
    "B22"
   ],
-  "count": 1
+  "count": 4
  },
  {
   "id": "transverse-process",
@@ -5945,6 +6500,49 @@
   "chapters": [
    "B22"
   ],
+  "count": 3
+ },
+ {
+  "id": "urea",
+  "en": "urea",
+  "de": "Harnstoff",
+  "def": {
+   "de": "Wichtigstes stickstoffhaltiges Endprodukt des Proteinstoffwechsels beim Menschen. Die Leber bildet ihn aus giftigem Ammoniak; die Nieren scheiden ihn mit dem Harn aus.",
+   "en": "The main nitrogen-containing end product of protein metabolism in humans. The liver makes it from toxic ammonia, and the kidneys excrete it in the urine."
+  },
+  "formula": "$CO(NH2)2$",
+  "related": [
+   "excretion",
+   "liver",
+   "amino-acid"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B09"
+  ],
+  "count": 1
+ },
+ {
+  "id": "ureter",
+  "en": "ureter",
+  "de": "Harnleiter",
+  "def": {
+   "de": "Muskulöser Schlauch, der den Harn von jeder Niere zur Harnblase transportiert. Nicht verwechseln mit der Harnröhre (urethra), die den Harn aus der Blase nach außen leitet.",
+   "en": "A muscular tube that carries urine from each kidney to the urinary bladder. Do not confuse it with the urethra, which carries urine from the bladder to the outside."
+  },
+  "related": [
+   "urethra",
+   "nephron",
+   "excretion"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B09"
+  ],
   "count": 2
  },
  {
@@ -5965,7 +6563,7 @@
   "chapters": [
    "B09"
   ],
-  "count": 1
+  "count": 3
  },
  {
   "id": "vacuole",
@@ -5984,6 +6582,27 @@
   ],
   "chapters": [
    "B15"
+  ],
+  "count": 2
+ },
+ {
+  "id": "vein",
+  "en": "vein",
+  "de": "Vene",
+  "def": {
+   "de": "Blutgefäß, das Blut zum Herzen hinführt. Venen haben dünnere Wände als Arterien und oft Venenklappen gegen den Rückfluss. Die Lungenvenen führen als Ausnahme sauerstoffreiches Blut.",
+   "en": "A blood vessel that carries blood towards the heart. Veins have thinner walls than arteries and often valves that prevent backflow; the pulmonary veins are the exception that carry oxygen-rich blood."
+  },
+  "related": [
+   "artery",
+   "capillary",
+   "vena-cava"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B06"
   ],
   "count": 2
  },
@@ -6027,7 +6646,7 @@
   "chapters": [
    "B06"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "vertebra",
@@ -6069,7 +6688,7 @@
   "chapters": [
    "B03"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "vesicle",
@@ -6093,6 +6712,27 @@
   "count": 1
  },
  {
+  "id": "virus",
+  "en": "virus",
+  "de": "Virus",
+  "def": {
+   "de": "Nichtzelluläres Partikel aus Erbmaterial (DNA oder RNA) in einer Proteinhülle, oft mit Lipidhülle. Viren haben keinen eigenen Stoffwechsel und vermehren sich nur in lebenden Wirtszellen; sie stehen an der Grenze zwischen Belebtem und Unbelebtem.",
+   "en": "A non-cellular particle of genetic material (DNA or RNA) inside a protein coat, often with a lipid envelope. Viruses have no metabolism of their own and multiply only inside living host cells; they lie on the boundary between living and non-living."
+  },
+  "related": [
+   "dna",
+   "rna",
+   "prokaryote"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B19"
+  ],
+  "count": 1
+ },
+ {
   "id": "yellow-bone-marrow",
   "en": "yellow bone marrow",
   "de": "gelbes Knochenmark",
@@ -6110,6 +6750,27 @@
   "chapters": [
    "B03"
   ],
-  "count": 1
+  "count": 2
+ },
+ {
+  "id": "zygote",
+  "en": "zygote",
+  "de": "Zygote",
+  "def": {
+   "de": "Die befruchtete Eizelle, also die erste diploide Zelle eines neuen Organismus. Durch Mitosen entsteht aus ihr der Embryo.",
+   "en": "The fertilized egg cell, i.e. the first diploid cell of a new organism. The embryo develops from it by mitosis."
+  },
+  "related": [
+   "fertilization",
+   "gamete",
+   "diploid"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B11"
+  ],
+  "count": 2
  }
 ]

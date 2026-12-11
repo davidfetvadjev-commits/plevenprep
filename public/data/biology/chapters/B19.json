@@ -1,1 +1,104 @@
-[]
+[
+ {
+  "id": "bio-b19-g01",
+  "subject": "biology",
+  "chapter": "B19",
+  "syllabusTopic": "45",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "A virus particle consists of:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nucleic acid (DNA or RNA) surrounded by a protein coat."
+   },
+   {
+    "id": "B",
+    "text": "A cell wall and a plasma membrane."
+   },
+   {
+    "id": "C",
+    "text": "DNA and RNA enclosed in a nucleus."
+   },
+   {
+    "id": "D",
+    "text": "Cytoplasm with ribosomes."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Ein [[virus|Virus]] besteht nur aus Erbmaterial (entweder DNA oder RNA) in einer Proteinhülle (Kapsid), manchmal zusätzlich mit einer Lipidhülle. Eigenen Stoffwechsel hat es nicht.",
+    "wrong": {
+     "D": "Viren haben weder Cytoplasma noch Ribosomen; sie nutzen die der Wirtszelle.",
+     "C": "Viren haben keinen Zellkern und enthalten nur eine Art Nucleinsäure.",
+     "B": "Viren haben weder Zellwand noch Zellmembran."
+    }
+   },
+   "en": {
+    "why": "A [[virus]] consists only of genetic material (either DNA or RNA) inside a protein coat (capsid), sometimes with an extra lipid envelope; it has no metabolism of its own.",
+    "wrong": {
+     "D": "Viruses have no cytoplasm or ribosomes; they use those of the host cell.",
+     "C": "Viruses have no nucleus and contain only one type of nucleic acid.",
+     "B": "Viruses have neither a cell wall nor a plasma membrane."
+    }
+   }
+  },
+  "glossary": [
+   "virus"
+  ]
+ },
+ {
+  "id": "bio-b19-g02",
+  "subject": "biology",
+  "chapter": "B19",
+  "syllabusTopic": "46",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Which of the following diseases is caused by a virus?",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cholera."
+   },
+   {
+    "id": "B",
+    "text": "Tetanus."
+   },
+   {
+    "id": "C",
+    "text": "Influenza."
+   },
+   {
+    "id": "D",
+    "text": "Tuberculosis."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die Grippe (Influenza) wird durch das Influenzavirus verursacht. Antibiotika helfen gegen Viren nicht.",
+    "wrong": {
+     "D": "Tuberkulose wird durch ein Bakterium verursacht (Mycobacterium tuberculosis).",
+     "A": "Cholera wird durch ein Bakterium verursacht (Vibrio cholerae).",
+     "B": "Tetanus wird durch ein Bakterium verursacht (Clostridium tetani)."
+    }
+   },
+   "en": {
+    "why": "Influenza is caused by the influenza virus; antibiotics do not work against viruses.",
+    "wrong": {
+     "D": "Tuberculosis is caused by a bacterium (Mycobacterium tuberculosis).",
+     "A": "Cholera is caused by a bacterium (Vibrio cholerae).",
+     "B": "Tetanus is caused by a bacterium (Clostridium tetani)."
+    }
+   }
+  },
+  "glossary": []
+ }
+]

@@ -34,7 +34,7 @@
   "en":"Almost all [[enzyme|enzymes]] are proteins; the few exceptions are catalytic RNA molecules ([[ribozyme|ribozymes]]).",
   "wde":["Lipide dienen als Energiespeicher und Membranbausteine, nicht als Enzyme.","Kohlenhydrate sind Energielieferanten und Baustoffe.","Vitamine sind oft Vorstufen von Coenzymen, aber selbst keine Enzyme."],
   "wen":["Lipids serve as energy stores and membrane components, not as enzymes.","Carbohydrates are energy sources and structural materials.","Vitamins are often precursors of coenzymes but are not enzymes themselves."]},
- {"n":6,"t":"42","d":2,
+ {"n":6,"t":"42","d":1,
   "q":"The region of an enzyme to which the substrate binds is called the:",
   "o":["Active site.","Peptide bond.","Disulfide bridge.","Amino terminus."],
   "de":"Das aktive Zentrum ist eine Tasche mit passender Form und Ladung (Schlüssel-Schloss-Prinzip). Darauf beruht die [[enzyme-specificity|Substratspezifität]].",

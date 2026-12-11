@@ -1,5 +1,5 @@
 [
- {"n":1,"t":"66","d":2,
+ {"n":1,"t":"66","d":3,
   "q":"In pea plants, tall (T) is dominant to dwarf (t). What proportion of the offspring of the cross Tt x tt will be dwarf?",
   "o":["50%","25%","75%","0%"],
   "de":"Tt bildet die [[gamete|Gameten]] T und t, tt nur t. Die Nachkommen sind ½ Tt (groß) und ½ tt (zwergig), also 50 % zwergig.",
@@ -82,7 +82,7 @@
   "sample":"All F1 plants have yellow seeds (genotype Yy).",
   "de":"YY x yy ergibt nur Yy. Das [[dominant|dominante]] Gelb setzt sich durch, alle Nachkommen haben gelbe Samen ([[f1-generation|F1-Generation]], Uniformitätsregel).",
   "en":"YY x yy gives only Yy; the [[dominant]] yellow is expressed, so all offspring have yellow seeds ([[f1-generation|F1 generation]], law of uniformity)."},
- {"n":13,"t":"67","d":2,
+ {"n":13,"t":"67","d":1,
   "q":"What are traits called whose genes are located on the X chromosome?",
   "accept":["sex-linked","sex linked","x-linked","x linked","sex-linked traits","x-linked traits"],
   "sample":"[[sex-linked|Sex-linked]] (X-linked) traits.",

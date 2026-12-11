@@ -11,9 +11,9 @@ bleibt im Browser (localStorage).
 |---|---|---|
 | a | Grundgerüst, Design, Testablauf mit allen Originalfragen (4 × Bio, 1 × Chemie) | ✅ |
 | b | Modi (Simulation mit Timer, nur MC, nur Kurzantworten, nach Kapitel), Filter, Auswertung sofort/am Ende, Fehlerkiste, Fortschritt pro Kapitel, Export/Import | ✅ |
-| c | Glossar: 274 antippbare Fachbegriffe (Bottom Sheet / Popover, DE/EN, verwandte Begriffe, „Mehr Fragen“), durchsuchbare Glossar-Seite | ✅ |
+| c | Glossar: 317 antippbare Fachbegriffe (Bottom Sheet / Popover, DE/EN, verwandte Begriffe, „Mehr Fragen“), durchsuchbare Glossar-Seite | ✅ |
 | d | Strukturformeln als SVG (Halbstrukturformel, Fischer, Haworth, Reaktionsschema) mit antippbaren funktionellen Gruppen, Molekül-Fenster (Name, Stoffklasse, Summenformel), Seite „Strukturformeln“ mit 94 Molekülen | ✅ |
-| e | Neue Fragen pro Kapitel (15 MC + 3 Kurzantworten) | offen |
+| e | Neue Fragen: Biologie 150 (130 MC + 20 Kurzantworten, alle 24 Kapitel, gewichtet nach Prüfungsrelevanz); Chemie noch keine | Bio ✅ · Chemie offen |
 
 Die Prüfungsanalyse, die als Maßstab für alle Fragen dient, steht in
 [`docs/exam-analysis.md`](docs/exam-analysis.md).
@@ -43,6 +43,12 @@ public/data/
 - **Originalfragen** werden aus `data-src/originals/<fach>-test-N.base.json` (Fragen, Optionen,
   Lösung) und `.notes.json` (Erklärungen DE/EN, Glossar-Markierungen, Kurzantwort-Varianten)
   erzeugt: `npm run build:originals`. Neue Fragen in den Kapiteldateien bleiben dabei erhalten.
+- **Neue Fragen** stehen kompakt in `data-src/generated/<fach>/<Kapitel>.json`;
+  `npm run build:generated` schreibt sie (Markierung `source: "generated"`, IDs `bio-b02-g01` …)
+  in die Kapiteldateien. Format MC: `{ "n", "t" (Syllabus-Thema), "d" (1–3), "q", "o": [richtig, falsch…],
+  "de", "en", "wde": [...], "wen": [...] }` – die Optionen werden deterministisch gemischt, die
+  Erklärungen wandern mit (mit `"a": "B"` bleibt die Reihenfolge fest). Kurzantwort:
+  `{ "n", "t", "d", "q", "accept"? | "keywords"?, "sample", "de", "en" }`. Danach `npm run build:glossary`.
 - **Glossar:** Quelltexte in `data-src/glossary/*.json`, ein Eintrag je Begriff:
   `{ "id", "en", "de", "def": { "de", "en" }, "formula"?, "molecule"?: id, "related"?: [ids] }`
   (`molecule` = Beispielmolekül, in dem die Gruppe hervorgehoben wird).

@@ -518,5 +518,375 @@
    "crossing-over",
    "meiosis"
   ]
+ },
+ {
+  "id": "bio-b23-g01",
+  "subject": "biology",
+  "chapter": "B23",
+  "syllabusTopic": "63",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The longest phase of the cell cycle is:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Interphase."
+   },
+   {
+    "id": "B",
+    "text": "Metaphase."
+   },
+   {
+    "id": "C",
+    "text": "Prophase."
+   },
+   {
+    "id": "D",
+    "text": "Anaphase."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[interphase|Interphase]] (G1-, S- und G2-Phase) nimmt rund 90 % des Zellzyklus ein. Die Zelle wächst und verdoppelt ihre DNA.",
+    "wrong": {
+     "C": "Die [[prophase|Prophase]] ist die erste, aber kurze Phase der Mitose.",
+     "B": "Die [[metaphase|Metaphase]] dauert nur Minuten.",
+     "D": "Die [[anaphase|Anaphase]] ist meist die kürzeste Phase."
+    }
+   },
+   "en": {
+    "why": "[[interphase|Interphase]] (G1, S and G2) takes about 90 % of the cell cycle; the cell grows and doubles its DNA.",
+    "wrong": {
+     "C": "[[prophase|Prophase]] is the first but short phase of mitosis.",
+     "B": "[[metaphase|Metaphase]] lasts only minutes.",
+     "D": "[[anaphase|Anaphase]] is usually the shortest phase."
+    }
+   }
+  },
+  "glossary": [
+   "anaphase",
+   "interphase",
+   "metaphase",
+   "prophase"
+  ]
+ },
+ {
+  "id": "bio-b23-g02",
+  "subject": "biology",
+  "chapter": "B23",
+  "syllabusTopic": "64",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "In __________, the nuclear envelope re-forms and the chromosomes uncoil.",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Prophase"
+   },
+   {
+    "id": "B",
+    "text": "Telophase"
+   },
+   {
+    "id": "C",
+    "text": "Metaphase"
+   },
+   {
+    "id": "D",
+    "text": "Anaphase"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "In der [[telophase|Telophase]] sind die Chromosomen an den Polen angekommen. Sie entspiralisieren sich, Kernhülle und Nukleolus bilden sich neu.",
+    "wrong": {
+     "A": "In der Prophase löst sich die Kernhülle gerade auf, die Chromosomen kondensieren.",
+     "C": "In der Metaphase liegen die Chromosomen in der Äquatorialebene.",
+     "D": "In der Anaphase werden die Chromatiden zu den Polen gezogen."
+    }
+   },
+   "en": {
+    "why": "In [[telophase]] the chromosomes have reached the poles; they uncoil, and the nuclear envelope and nucleolus re-form.",
+    "wrong": {
+     "A": "In prophase the nuclear envelope breaks down and the chromosomes condense.",
+     "C": "In metaphase the chromosomes line up at the equator.",
+     "D": "In anaphase the chromatids are pulled to the poles."
+    }
+   }
+  },
+  "glossary": [
+   "telophase"
+  ]
+ },
+ {
+  "id": "bio-b23-g03",
+  "subject": "biology",
+  "chapter": "B23",
+  "syllabusTopic": "64",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Mitosis results in:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Two genetically identical diploid daughter cells."
+   },
+   {
+    "id": "B",
+    "text": "Two haploid daughter cells."
+   },
+   {
+    "id": "C",
+    "text": "Four haploid daughter cells."
+   },
+   {
+    "id": "D",
+    "text": "Four genetically different diploid cells."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[mitosis|Mitose]] verteilt die verdoppelten Chromosomen gleichmäßig. Es entstehen zwei erbgleiche Tochterzellen mit derselben Chromosomenzahl wie die Mutterzelle.",
+    "wrong": {
+     "C": "Vier haploide Zellen entstehen bei der [[meiosis|Meiose]].",
+     "B": "Haploide Zellen entstehen bei der Mitose einer diploiden Zelle nicht.",
+     "D": "Vier Zellen und genetische Verschiedenheit sind Merkmale der Meiose, die aber haploide Zellen liefert."
+    }
+   },
+   "en": {
+    "why": "[[mitosis|Mitosis]] distributes the duplicated chromosomes equally, producing two genetically identical daughter cells with the same chromosome number as the parent cell.",
+    "wrong": {
+     "C": "Four haploid cells are the result of [[meiosis]].",
+     "B": "Mitosis of a diploid cell does not produce haploid cells.",
+     "D": "Four cells and genetic variety are features of meiosis, which, however, gives haploid cells."
+    }
+   }
+  },
+  "glossary": [
+   "meiosis",
+   "mitosis"
+  ]
+ },
+ {
+  "id": "bio-b23-g04",
+  "subject": "biology",
+  "chapter": "B23",
+  "syllabusTopic": "65",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Homologous chromosomes are separated from each other during:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Interphase."
+   },
+   {
+    "id": "B",
+    "text": "Anaphase of mitosis."
+   },
+   {
+    "id": "C",
+    "text": "Anaphase I of meiosis."
+   },
+   {
+    "id": "D",
+    "text": "Anaphase II of meiosis."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "In der Anaphase I der [[meiosis|Meiose]] wandern die homologen Chromosomen zu entgegengesetzten Polen. Dadurch halbiert sich die Chromosomenzahl.",
+    "wrong": {
+     "B": "In der Mitose werden Schwesterchromatiden getrennt, keine homologen Chromosomen.",
+     "D": "In der Anaphase II werden wie in der Mitose die Schwesterchromatiden getrennt.",
+     "A": "In der Interphase wird die DNA repliziert; getrennt wird nichts."
+    }
+   },
+   "en": {
+    "why": "In anaphase I of [[meiosis]] the homologous chromosomes move to opposite poles; this halves the chromosome number.",
+    "wrong": {
+     "B": "In mitosis sister chromatids are separated, not homologous chromosomes.",
+     "D": "In anaphase II sister chromatids are separated, as in mitosis.",
+     "A": "In interphase DNA is replicated; nothing is separated."
+    }
+   }
+  },
+  "glossary": [
+   "meiosis"
+  ]
+ },
+ {
+  "id": "bio-b23-g05",
+  "subject": "biology",
+  "chapter": "B23",
+  "syllabusTopic": "65",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "The main biological significance of meiosis is that it:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Repairs damaged tissues."
+   },
+   {
+    "id": "B",
+    "text": "Halves the chromosome number and increases genetic variation."
+   },
+   {
+    "id": "C",
+    "text": "Doubles the chromosome number of the cell."
+   },
+   {
+    "id": "D",
+    "text": "Produces identical body cells for growth."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[meiosis|Meiose]] bildet [[haploid|haploide]] Keimzellen, damit die Chromosomenzahl bei der Befruchtung konstant bleibt. [[crossing-over|Crossing-over]] und Neuverteilung der Chromosomen sorgen für genetische Vielfalt.",
+    "wrong": {
+     "D": "Erbgleiche Körperzellen für Wachstum liefert die Mitose.",
+     "C": "Die Chromosomenzahl wird halbiert, nicht verdoppelt.",
+     "A": "Gewebereparatur erfolgt durch Mitose."
+    }
+   },
+   "en": {
+    "why": "[[meiosis|Meiosis]] produces [[haploid]] gametes, so the chromosome number stays constant at fertilization; [[crossing-over]] and random assortment create genetic variety.",
+    "wrong": {
+     "D": "Identical body cells for growth are produced by mitosis.",
+     "C": "The chromosome number is halved, not doubled.",
+     "A": "Tissue repair happens by mitosis."
+    }
+   }
+  },
+  "glossary": [
+   "crossing-over",
+   "haploid",
+   "meiosis"
+  ]
+ },
+ {
+  "id": "bio-b23-g06",
+  "subject": "biology",
+  "chapter": "B23",
+  "syllabusTopic": "63",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "During the S phase of interphase:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Chromosomes line up at the equator."
+   },
+   {
+    "id": "B",
+    "text": "DNA is replicated."
+   },
+   {
+    "id": "C",
+    "text": "The cell divides into two."
+   },
+   {
+    "id": "D",
+    "text": "The nuclear envelope breaks down."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "In der S-Phase (Synthese) wird die DNA verdoppelt ([[replication|Replikation]]). Jedes Chromosom besteht danach aus zwei Schwesterchromatiden.",
+    "wrong": {
+     "C": "Die Zellteilung (Cytokinese) folgt erst nach der Mitose.",
+     "A": "In die Äquatorialebene ordnen sich die Chromosomen in der Metaphase ein.",
+     "D": "Die Kernhülle zerfällt in der Prophase."
+    }
+   },
+   "en": {
+    "why": "In the S (synthesis) phase the DNA is duplicated ([[replication]]); each chromosome then consists of two sister chromatids.",
+    "wrong": {
+     "C": "Cell division (cytokinesis) follows only after mitosis.",
+     "A": "Chromosomes line up at the equator in metaphase.",
+     "D": "The nuclear envelope breaks down in prophase."
+    }
+   }
+  },
+  "glossary": [
+   "replication"
+  ]
+ },
+ {
+  "id": "bio-b23-g07",
+  "subject": "biology",
+  "chapter": "B23",
+  "syllabusTopic": "65",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "A cell with 8 chromosomes (2n = 8) undergoes meiosis. How many chromosomes does each daughter cell contain?",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "2"
+   },
+   {
+    "id": "B",
+    "text": "4"
+   },
+   {
+    "id": "C",
+    "text": "8"
+   },
+   {
+    "id": "D",
+    "text": "16"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[meiosis|Meiose]] halbiert die Chromosomenzahl: Aus 2n = 8 werden vier Zellen mit n = 4.",
+    "wrong": {
+     "A": "2 wäre eine Viertelung; die Meiose halbiert nur.",
+     "C": "8 Chromosomen hätten die Tochterzellen nach einer Mitose.",
+     "D": "16 wäre eine Verdopplung."
+    }
+   },
+   "en": {
+    "why": "[[meiosis|Meiosis]] halves the chromosome number: from 2n = 8 come four cells with n = 4.",
+    "wrong": {
+     "A": "2 would be a quarter; meiosis only halves the number.",
+     "C": "Daughter cells would have 8 after mitosis.",
+     "D": "16 would be a doubling."
+    }
+   }
+  },
+  "glossary": [
+   "meiosis"
+  ]
  }
 ]

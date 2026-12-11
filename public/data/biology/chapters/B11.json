@@ -1,1 +1,162 @@
-[]
+[
+ {
+  "id": "bio-b11-g01",
+  "subject": "biology",
+  "chapter": "B11",
+  "syllabusTopic": "22",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Fertilization normally takes place in the:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ovary."
+   },
+   {
+    "id": "B",
+    "text": "Vagina."
+   },
+   {
+    "id": "C",
+    "text": "Uterus."
+   },
+   {
+    "id": "D",
+    "text": "Fallopian tube (oviduct)."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die [[fertilization|Befruchtung]] findet meist im oberen Drittel des Eileiters statt. Die [[zygote|Zygote]] wandert dann in einigen Tagen zur Gebärmutter und nistet sich dort ein.",
+    "wrong": {
+     "C": "In der Gebärmutter nistet sich der Keim ein; befruchtet wird er dort normalerweise nicht.",
+     "A": "Im Eierstock reift die Eizelle und wird beim Eisprung freigesetzt.",
+     "B": "Die Scheide nimmt die Spermien auf; befruchtet wird dort nicht."
+    }
+   },
+   "en": {
+    "why": "[[fertilization|Fertilization]] usually takes place in the upper third of the Fallopian tube; the [[zygote]] then travels to the uterus over a few days and implants there.",
+    "wrong": {
+     "C": "The embryo implants in the uterus; fertilization does not normally happen there.",
+     "A": "The egg matures in the ovary and is released at ovulation.",
+     "B": "The vagina receives the sperm; fertilization does not happen there."
+    }
+   }
+  },
+  "glossary": [
+   "fertilization",
+   "zygote"
+  ]
+ },
+ {
+  "id": "bio-b11-g02",
+  "subject": "biology",
+  "chapter": "B11",
+  "syllabusTopic": "20",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Sperm cells are produced in the:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Prostate gland."
+   },
+   {
+    "id": "B",
+    "text": "Urethra."
+   },
+   {
+    "id": "C",
+    "text": "Seminal vesicles."
+   },
+   {
+    "id": "D",
+    "text": "Testes."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Spermien entstehen in den Samenkanälchen der Hoden (testes) durch [[meiosis|Meiose]].",
+    "wrong": {
+     "A": "Die Prostata bildet einen Teil der Samenflüssigkeit, aber keine Spermien.",
+     "C": "Die Bläschendrüsen liefern fructosereiche Samenflüssigkeit.",
+     "B": "Die Harnröhre leitet Samen und Harn nur nach außen."
+    }
+   },
+   "en": {
+    "why": "Sperm cells are formed in the seminiferous tubules of the testes by [[meiosis]].",
+    "wrong": {
+     "A": "The prostate adds part of the seminal fluid but makes no sperm.",
+     "C": "The seminal vesicles add fructose-rich seminal fluid.",
+     "B": "The urethra only carries semen and urine to the outside."
+    }
+   }
+  },
+  "glossary": [
+   "meiosis"
+  ]
+ },
+ {
+  "id": "bio-b11-g03",
+  "subject": "biology",
+  "chapter": "B11",
+  "syllabusTopic": "22",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The diploid cell formed by the fusion of an egg cell and a sperm cell is called a:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Zygote."
+   },
+   {
+    "id": "B",
+    "text": "Follicle."
+   },
+   {
+    "id": "C",
+    "text": "Placenta."
+   },
+   {
+    "id": "D",
+    "text": "Gamete."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Bei der Befruchtung verschmelzen zwei [[haploid|haploide]] [[gamete|Keimzellen]] zur [[diploid|diploiden]] [[zygote|Zygote]], der ersten Zelle des neuen Organismus.",
+    "wrong": {
+     "D": "Gameten sind die haploiden Keimzellen selbst (Ei- und Samenzelle).",
+     "B": "Ein Follikel ist das Eibläschen im Eierstock, in dem die Eizelle reift.",
+     "C": "Die Plazenta ist das Organ, das den Embryo mit der Mutter verbindet."
+    }
+   },
+   "en": {
+    "why": "At fertilization two [[haploid]] [[gamete|gametes]] fuse to form the [[diploid]] [[zygote]], the first cell of the new organism.",
+    "wrong": {
+     "D": "Gametes are the haploid sex cells themselves (egg and sperm).",
+     "B": "A follicle is the sac in the ovary in which the egg matures.",
+     "C": "The placenta is the organ that links the embryo to the mother."
+    }
+   }
+  },
+  "glossary": [
+   "diploid",
+   "gamete",
+   "haploid",
+   "zygote"
+  ]
+ }
+]

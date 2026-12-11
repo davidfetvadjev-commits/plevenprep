@@ -491,5 +491,360 @@
   "glossary": [
    "vena-cava"
   ]
+ },
+ {
+  "id": "bio-b06-g01",
+  "subject": "biology",
+  "chapter": "B06",
+  "syllabusTopic": "11",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Blood vessels that carry blood away from the heart are called:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Capillaries."
+   },
+   {
+    "id": "B",
+    "text": "Lymph vessels."
+   },
+   {
+    "id": "C",
+    "text": "Arteries."
+   },
+   {
+    "id": "D",
+    "text": "Veins."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[artery|Arterien]] führen das Blut vom Herzen weg, unabhängig davon, ob es sauerstoffreich ist (Aorta) oder sauerstoffarm (Lungenarterie).",
+    "wrong": {
+     "D": "[[vein|Venen]] führen das Blut zum Herzen hin.",
+     "A": "[[capillary|Kapillaren]] verbinden Arterien und Venen im Gewebe.",
+     "B": "Lymphgefäße leiten Lymphe zurück ins Venenblut."
+    }
+   },
+   "en": {
+    "why": "[[artery|Arteries]] carry blood away from the heart, whether it is oxygen-rich (aorta) or oxygen-poor (pulmonary artery).",
+    "wrong": {
+     "D": "[[vein|Veins]] carry blood towards the heart.",
+     "A": "[[capillary|Capillaries]] connect arteries and veins in the tissues.",
+     "B": "Lymph vessels return lymph to the venous blood."
+    }
+   }
+  },
+  "glossary": [
+   "artery",
+   "capillary",
+   "vein"
+  ]
+ },
+ {
+  "id": "bio-b06-g02",
+  "subject": "biology",
+  "chapter": "B06",
+  "syllabusTopic": "11",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The exchange of substances between the blood and the tissues takes place in the:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Veins."
+   },
+   {
+    "id": "B",
+    "text": "Arteries."
+   },
+   {
+    "id": "C",
+    "text": "Capillaries."
+   },
+   {
+    "id": "D",
+    "text": "Aorta."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die Wand der [[capillary|Kapillaren]] besteht nur aus einer Schicht Endothel. Durch sie diffundieren Sauerstoff, Nährstoffe und Abfallstoffe.",
+    "wrong": {
+     "B": "Arterien haben dicke, muskuläre Wände; durch sie findet kein Stoffaustausch statt.",
+     "A": "Venen sammeln das Blut und führen es zum Herzen zurück.",
+     "D": "Die [[aorta|Aorta]] ist die Hauptschlagader mit sehr dicker Wand."
+    }
+   },
+   "en": {
+    "why": "The wall of [[capillary|capillaries]] is only one layer of endothelium thick, so oxygen, nutrients and wastes can diffuse through it.",
+    "wrong": {
+     "B": "Arteries have thick, muscular walls; no exchange takes place through them.",
+     "A": "Veins collect the blood and return it to the heart.",
+     "D": "The [[aorta]] is the main artery with a very thick wall."
+    }
+   }
+  },
+  "glossary": [
+   "aorta",
+   "capillary"
+  ]
+ },
+ {
+  "id": "bio-b06-g03",
+  "subject": "biology",
+  "chapter": "B06",
+  "syllabusTopic": "12",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "The pulmonary (lesser) circulation begins in the:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Left atrium."
+   },
+   {
+    "id": "B",
+    "text": "Right ventricle."
+   },
+   {
+    "id": "C",
+    "text": "Left ventricle."
+   },
+   {
+    "id": "D",
+    "text": "Right atrium."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die rechte Herzkammer pumpt sauerstoffarmes Blut in die [[pulmonary-artery|Lungenarterie]]. Damit beginnt der Lungenkreislauf. Er endet im linken Vorhof.",
+    "wrong": {
+     "C": "In der linken Kammer beginnt der Körperkreislauf (Aorta).",
+     "D": "Der rechte Vorhof ist das Ende des Körperkreislaufs.",
+     "A": "Der linke Vorhof ist das Ende des Lungenkreislaufs."
+    }
+   },
+   "en": {
+    "why": "The right [[ventricle]] pumps oxygen-poor blood into the [[pulmonary-artery|pulmonary artery]]; this starts the pulmonary circulation, which ends in the left atrium.",
+    "wrong": {
+     "C": "The systemic circulation begins in the left ventricle (aorta).",
+     "D": "The right atrium is the end of the systemic circulation.",
+     "A": "The left atrium is the end of the pulmonary circulation."
+    }
+   }
+  },
+  "glossary": [
+   "pulmonary-artery",
+   "ventricle"
+  ]
+ },
+ {
+  "id": "bio-b06-g04",
+  "subject": "biology",
+  "chapter": "B06",
+  "syllabusTopic": "11",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "The valve between the left atrium and the left ventricle is the:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Tricuspid valve."
+   },
+   {
+    "id": "B",
+    "text": "Aortic valve."
+   },
+   {
+    "id": "C",
+    "text": "Bicuspid (mitral) valve."
+   },
+   {
+    "id": "D",
+    "text": "Pulmonary valve."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die zweizipflige Mitralklappe (Bikuspidalklappe) ist eine Segel-[[heart-valve|Herzklappe]] zwischen linkem Vorhof und linker Kammer.",
+    "wrong": {
+     "A": "Die dreizipflige Trikuspidalklappe liegt auf der rechten Seite.",
+     "B": "Die Aortenklappe liegt zwischen linker Kammer und Aorta.",
+     "D": "Die Pulmonalklappe liegt zwischen rechter Kammer und Lungenarterie."
+    }
+   },
+   "en": {
+    "why": "The bicuspid (mitral) valve is the atrioventricular [[heart-valve|heart valve]] between the left atrium and the left ventricle.",
+    "wrong": {
+     "A": "The tricuspid valve lies on the right side.",
+     "B": "The aortic valve lies between the left ventricle and the aorta.",
+     "D": "The pulmonary valve lies between the right ventricle and the pulmonary artery."
+    }
+   }
+  },
+  "glossary": [
+   "heart-valve"
+  ]
+ },
+ {
+  "id": "bio-b06-g05",
+  "subject": "biology",
+  "chapter": "B06",
+  "syllabusTopic": "12",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "The natural pacemaker of the heart is the:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Sinoatrial (SA) node."
+   },
+   {
+    "id": "B",
+    "text": "Pericardium."
+   },
+   {
+    "id": "C",
+    "text": "Atrioventricular (AV) node."
+   },
+   {
+    "id": "D",
+    "text": "Bundle of His."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Der [[sinoatrial-node|Sinusknoten]] in der Wand des rechten Vorhofs bildet von selbst rhythmische Impulse (ca. 70/min) und gibt so den Herzschlag vor.",
+    "wrong": {
+     "C": "Der AV-Knoten leitet die Erregung verzögert weiter; er ist nur ein Ersatzschrittmacher.",
+     "D": "Das His-Bündel leitet die Erregung zu den Kammern.",
+     "B": "Der [[pericardium|Herzbeutel]] umhüllt das Herz und bildet keine Impulse."
+    }
+   },
+   "en": {
+    "why": "The [[sinoatrial-node|sinoatrial node]] in the wall of the right atrium produces rhythmic impulses on its own (about 70/min) and so sets the heartbeat.",
+    "wrong": {
+     "C": "The AV node passes the excitation on with a delay; it is only a back-up pacemaker.",
+     "D": "The bundle of His conducts excitation to the ventricles.",
+     "B": "The [[pericardium]] encloses the heart and makes no impulses."
+    }
+   }
+  },
+  "glossary": [
+   "pericardium",
+   "sinoatrial-node"
+  ]
+ },
+ {
+  "id": "bio-b06-g06",
+  "subject": "biology",
+  "chapter": "B06",
+  "syllabusTopic": "12",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The phase of the cardiac cycle in which the heart muscle relaxes and the chambers fill with blood is called:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pulse."
+   },
+   {
+    "id": "B",
+    "text": "Diastole."
+   },
+   {
+    "id": "C",
+    "text": "Cardiac output."
+   },
+   {
+    "id": "D",
+    "text": "Systole."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[diastole|Diastole]] ist die Erschlaffungs- und Füllungsphase. Die Kontraktion heißt [[systole|Systole]].",
+    "wrong": {
+     "D": "Systole ist die Kontraktionsphase.",
+     "A": "Der Puls ist die tastbare Druckwelle in den Arterien.",
+     "C": "Das [[cardiac-output|Herzzeitvolumen]] ist die Blutmenge, die pro Minute ausgeworfen wird."
+    }
+   },
+   "en": {
+    "why": "[[diastole|Diastole]] is the phase of relaxation and filling; the contraction is called [[systole]].",
+    "wrong": {
+     "D": "Systole is the phase of contraction.",
+     "A": "The pulse is the pressure wave felt in the arteries.",
+     "C": "[[cardiac-output|Cardiac output]] is the volume of blood pumped per minute."
+    }
+   }
+  },
+  "glossary": [
+   "cardiac-output",
+   "diastole",
+   "systole"
+  ]
+ },
+ {
+  "id": "bio-b06-g07",
+  "subject": "biology",
+  "chapter": "B06",
+  "syllabusTopic": "11",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Which blood vessels carry oxygenated blood from the lungs to the heart?",
+  "part": "B",
+  "type": "short",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "pulmonary veins",
+      "pulmonary vein",
+      "lung veins"
+     ]
+    }
+   ],
+   "sample": "The pulmonary [[vein|veins]] (into the left atrium)."
+  },
+  "explanation": {
+   "de": {
+    "why": "Die Lungenvenen (pulmonary veins) sind die einzigen [[vein|Venen]] mit sauerstoffreichem Blut. Sie münden in den linken Vorhof."
+   },
+   "en": {
+    "why": "The pulmonary veins are the only [[vein|veins]] that carry oxygen-rich blood; they open into the left atrium."
+   }
+  },
+  "glossary": [
+   "vein"
+  ]
  }
 ]

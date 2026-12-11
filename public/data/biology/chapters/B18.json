@@ -275,5 +275,211 @@
   "glossary": [
    "rrna"
   ]
+ },
+ {
+  "id": "bio-b18-g01",
+  "subject": "biology",
+  "chapter": "B18",
+  "syllabusTopic": "43",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "In DNA, adenine always pairs with:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Thymine."
+   },
+   {
+    "id": "B",
+    "text": "Uracil."
+   },
+   {
+    "id": "C",
+    "text": "Cytosine."
+   },
+   {
+    "id": "D",
+    "text": "Guanine."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Komplementäre Basenpaarung in der [[dna|DNA]]: Adenin–Thymin (2 Wasserstoffbrücken), Guanin–Cytosin (3 Wasserstoffbrücken).",
+    "wrong": {
+     "D": "Guanin ist wie Adenin eine Purinbase; zwei Purine passen nicht zusammen.",
+     "C": "Cytosin paart mit Guanin.",
+     "B": "Uracil kommt nur in RNA vor; dort paart es mit Adenin."
+    }
+   },
+   "en": {
+    "why": "Complementary base pairing in [[dna|DNA]]: adenine–thymine (2 hydrogen bonds) and guanine–cytosine (3 hydrogen bonds).",
+    "wrong": {
+     "D": "Guanine is a purine like adenine; two purines do not pair.",
+     "C": "Cytosine pairs with guanine.",
+     "B": "Uracil occurs only in RNA, where it pairs with adenine."
+    }
+   }
+  },
+  "glossary": [
+   "dna"
+  ]
+ },
+ {
+  "id": "bio-b18-g02",
+  "subject": "biology",
+  "chapter": "B18",
+  "syllabusTopic": "43",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The two strands of the DNA double helix are held together by:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Peptide bonds."
+   },
+   {
+    "id": "B",
+    "text": "Ionic bonds between phosphate groups."
+   },
+   {
+    "id": "C",
+    "text": "Glycosidic bonds between sugars."
+   },
+   {
+    "id": "D",
+    "text": "Hydrogen bonds between complementary bases."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die Basenpaare sind über [[hydrogen-bond|Wasserstoffbrücken]] verbunden. Diese sind einzeln schwach und lassen sich bei Replikation und Transkription leicht lösen.",
+    "wrong": {
+     "A": "Peptidbindungen gibt es nur in Proteinen.",
+     "B": "Die Phosphatgruppen sind negativ geladen und stoßen sich ab; sie bilden das Rückgrat jedes Strangs.",
+     "C": "Glykosidische Bindungen verknüpfen Zucker und Base innerhalb eines Nucleotids, nicht die beiden Stränge."
+    }
+   },
+   "en": {
+    "why": "The base pairs are joined by [[hydrogen-bond|hydrogen bonds]], which are individually weak and can easily be separated for replication and transcription.",
+    "wrong": {
+     "A": "Peptide bonds occur only in proteins.",
+     "B": "The phosphate groups are negatively charged and repel each other; they form the backbone of each strand.",
+     "C": "Glycosidic bonds join sugar and base within a nucleotide, not the two strands."
+    }
+   }
+  },
+  "glossary": [
+   "hydrogen-bond"
+  ]
+ },
+ {
+  "id": "bio-b18-g03",
+  "subject": "biology",
+  "chapter": "B18",
+  "syllabusTopic": "44",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Which nitrogenous base is found in RNA but NOT in DNA?",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Guanine."
+   },
+   {
+    "id": "B",
+    "text": "Uracil."
+   },
+   {
+    "id": "C",
+    "text": "Thymine."
+   },
+   {
+    "id": "D",
+    "text": "Adenine."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[rna|RNA]] enthält Uracil statt Thymin. Adenin, Guanin und Cytosin kommen in beiden Nucleinsäuren vor.",
+    "wrong": {
+     "C": "Thymin kommt nur in DNA vor.",
+     "D": "Adenin kommt in DNA und RNA vor.",
+     "A": "Guanin kommt in DNA und RNA vor."
+    }
+   },
+   "en": {
+    "why": "[[rna|RNA]] contains uracil instead of thymine; adenine, guanine and cytosine occur in both nucleic acids.",
+    "wrong": {
+     "C": "Thymine occurs only in DNA.",
+     "D": "Adenine occurs in both DNA and RNA.",
+     "A": "Guanine occurs in both DNA and RNA."
+    }
+   }
+  },
+  "glossary": [
+   "rna"
+  ]
+ },
+ {
+  "id": "bio-b18-g04",
+  "subject": "biology",
+  "chapter": "B18",
+  "syllabusTopic": "43",
+  "difficulty": 3,
+  "source": "generated",
+  "stem": "A double-stranded DNA molecule contains 30% adenine. What percentage of its bases is guanine?",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "20%"
+   },
+   {
+    "id": "B",
+    "text": "30%"
+   },
+   {
+    "id": "C",
+    "text": "40%"
+   },
+   {
+    "id": "D",
+    "text": "70%"
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Nach der Chargaff-Regel gilt A = T und G = C. A + T = 30 % + 30 % = 60 %. Für G + C bleiben 40 %, also 20 % Guanin.",
+    "wrong": {
+     "B": "30 % ist der Anteil von Adenin bzw. Thymin, nicht von Guanin.",
+     "C": "40 % ist der Anteil von Guanin und Cytosin zusammen.",
+     "D": "70 % wäre 100 % − 30 %; dabei wurde Thymin vergessen."
+    }
+   },
+   "en": {
+    "why": "By Chargaff’s rule A = T and G = C. A + T = 30 % + 30 % = 60 %, leaving 40 % for G + C, i.e. 20 % guanine.",
+    "wrong": {
+     "B": "30 % is the share of adenine (and thymine), not guanine.",
+     "C": "40 % is guanine and cytosine together.",
+     "D": "70 % is 100 % − 30 %, which forgets thymine."
+    }
+   }
+  },
+  "glossary": []
  }
 ]

@@ -172,5 +172,216 @@
    "periosteum",
    "pleura"
   ]
+ },
+ {
+  "id": "bio-b07-g01",
+  "subject": "biology",
+  "chapter": "B07",
+  "syllabusTopic": "13",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Gas exchange in the lungs takes place in the:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Alveoli."
+   },
+   {
+    "id": "B",
+    "text": "Larynx."
+   },
+   {
+    "id": "C",
+    "text": "Trachea."
+   },
+   {
+    "id": "D",
+    "text": "Bronchi."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "In den [[alveolus|Lungenbläschen]] (Alveolen) diffundiert $O2$ ins Blut und $CO2$ aus dem Blut. Ihre Wand ist hauchdünn und von Kapillaren umgeben.",
+    "wrong": {
+     "D": "Die Bronchien leiten die Luft nur weiter.",
+     "C": "Die [[trachea|Luftröhre]] ist ein reiner Luftweg.",
+     "B": "Der [[larynx|Kehlkopf]] dient der Stimmbildung und dem Verschluss der Atemwege."
+    }
+   },
+   "en": {
+    "why": "In the [[alveolus|alveoli]] $O2$ diffuses into the blood and $CO2$ out of it; their wall is very thin and surrounded by capillaries.",
+    "wrong": {
+     "D": "The bronchi only conduct air.",
+     "C": "The [[trachea]] is purely an airway.",
+     "B": "The [[larynx]] produces voice and closes off the airway."
+    }
+   }
+  },
+  "glossary": [
+   "alveolus",
+   "larynx",
+   "trachea"
+  ]
+ },
+ {
+  "id": "bio-b07-g02",
+  "subject": "biology",
+  "chapter": "B07",
+  "syllabusTopic": "13",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The vocal cords are located in the:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Larynx."
+   },
+   {
+    "id": "B",
+    "text": "Trachea."
+   },
+   {
+    "id": "C",
+    "text": "Pharynx."
+   },
+   {
+    "id": "D",
+    "text": "Bronchi."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die Stimmbänder liegen im [[larynx|Kehlkopf]] (larynx). Ausgeatmete Luft versetzt sie in Schwingung.",
+    "wrong": {
+     "C": "Der [[pharynx|Rachen]] ist die gemeinsame Kreuzung von Atem- und Speiseweg.",
+     "B": "Die Luftröhre schließt sich unten an den Kehlkopf an.",
+     "D": "Die Bronchien verzweigen sich in der Lunge."
+    }
+   },
+   "en": {
+    "why": "The vocal cords lie in the [[larynx]]; exhaled air makes them vibrate.",
+    "wrong": {
+     "C": "The [[pharynx]] is the shared crossing of air and food passages.",
+     "B": "The trachea follows below the larynx.",
+     "D": "The bronchi branch inside the lungs."
+    }
+   }
+  },
+  "glossary": [
+   "larynx",
+   "pharynx"
+  ]
+ },
+ {
+  "id": "bio-b07-g03",
+  "subject": "biology",
+  "chapter": "B07",
+  "syllabusTopic": "13",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "During inspiration, the diaphragm:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Contracts and moves upward."
+   },
+   {
+    "id": "B",
+    "text": "Relaxes and moves downward."
+   },
+   {
+    "id": "C",
+    "text": "Relaxes and moves upward."
+   },
+   {
+    "id": "D",
+    "text": "Contracts and moves downward."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Beim Einatmen kontrahiert das [[diaphragm|Zwerchfell]] und flacht nach unten ab. Der Brustraum wird größer, der Druck sinkt, und Luft strömt ein.",
+    "wrong": {
+     "C": "Erschlaffen und Hochsteigen geschieht beim Ausatmen.",
+     "A": "Ein kontrahierender Zwerchfellmuskel flacht ab, er wölbt sich nicht nach oben.",
+     "B": "Erschlafft wölbt sich das Zwerchfell nach oben, nicht nach unten."
+    }
+   },
+   "en": {
+    "why": "During inspiration the [[diaphragm]] contracts and flattens downward; the chest cavity enlarges, pressure falls and air flows in.",
+    "wrong": {
+     "C": "Relaxing and rising happens during expiration.",
+     "A": "A contracting diaphragm flattens; it does not bulge upward.",
+     "B": "When relaxed, the diaphragm bulges upward, not downward."
+    }
+   }
+  },
+  "glossary": [
+   "diaphragm"
+  ]
+ },
+ {
+  "id": "bio-b07-g04",
+  "subject": "biology",
+  "chapter": "B07",
+  "syllabusTopic": "13",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Most of the oxygen in the blood is transported:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bound to platelets."
+   },
+   {
+    "id": "B",
+    "text": "Dissolved in plasma."
+   },
+   {
+    "id": "C",
+    "text": "Bound to hemoglobin in red blood cells."
+   },
+   {
+    "id": "D",
+    "text": "As bicarbonate ions."
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Etwa 98 % des Sauerstoffs sind an das Eisen im [[hemoglobin|Hämoglobin]] der Erythrozyten gebunden. Nur ein kleiner Rest ist im Plasma gelöst.",
+    "wrong": {
+     "B": "Physikalisch gelöst ist nur ein sehr kleiner Teil (ca. 2 %).",
+     "A": "Blutplättchen transportieren keinen Sauerstoff.",
+     "D": "Als Hydrogencarbonat wird $CO2$ transportiert, nicht $O2$."
+    }
+   },
+   "en": {
+    "why": "About 98 % of the oxygen is bound to the iron of [[hemoglobin]] in erythrocytes; only a small rest is dissolved in plasma.",
+    "wrong": {
+     "B": "Only a very small part (about 2 %) is physically dissolved.",
+     "A": "Platelets carry no oxygen.",
+     "D": "Bicarbonate is the transport form of $CO2$, not of $O2$."
+    }
+   }
+  },
+  "glossary": [
+   "hemoglobin"
+  ]
  }
 ]

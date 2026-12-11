@@ -69,7 +69,7 @@ export async function renderSubject(main: HTMLElement, subject: Subject): Promis
             ${chips('source', 'Fragenquelle', SOURCE_OPTIONS(counts), settings.sourceFilter)}
           </div>
           ${settings.sourceFilter === 'generated' && counts.generated === 0
-            ? html`<p class="small notice-inline">Neue Fragen kommen in der nächsten Ausbaustufe – bis dahin „Original“ oder „Beide“ wählen.</p>`
+            ? html`<p class="small notice-inline">Für dieses Fach gibt es noch keine neuen Fragen – bitte „Original“ oder „Beide“ wählen.</p>`
             : ''}
           <div class="mode-list">
             ${mode('exam', 'exam', 'Prüfungssimulation', `Wie ein echter Test: ${meta.total}, Themenverteilung der Mustertests`, `#/s/${subject}/exam`, pool.length === 0)}

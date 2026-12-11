@@ -55,5 +55,164 @@
    "myofibril",
    "sarcomere"
   ]
+ },
+ {
+  "id": "bio-b04-g01",
+  "subject": "biology",
+  "chapter": "B04",
+  "syllabusTopic": "7",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Skeletal muscles are attached to bones by:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Synovial fluid."
+   },
+   {
+    "id": "B",
+    "text": "Tendons."
+   },
+   {
+    "id": "C",
+    "text": "Cartilage."
+   },
+   {
+    "id": "D",
+    "text": "Ligaments."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[tendon|Sehnen]] (tendons) aus straffem Bindegewebe übertragen die Muskelkraft auf den Knochen.",
+    "wrong": {
+     "D": "[[ligament|Bänder]] verbinden Knochen mit Knochen.",
+     "C": "Knorpel überzieht Gelenkflächen und bildet z. B. die Bandscheiben.",
+     "A": "Gelenkflüssigkeit schmiert das Gelenk, verbindet aber nichts."
+    }
+   },
+   "en": {
+    "why": "[[tendon|Tendons]], made of dense connective tissue, transmit the force of the muscle to the bone.",
+    "wrong": {
+     "D": "[[ligament|Ligaments]] connect bone to bone.",
+     "C": "Cartilage covers joint surfaces and forms e.g. the intervertebral discs.",
+     "A": "Synovial fluid lubricates the joint but connects nothing."
+    }
+   }
+  },
+  "glossary": [
+   "ligament",
+   "tendon"
+  ]
+ },
+ {
+  "id": "bio-b04-g02",
+  "subject": "biology",
+  "chapter": "B04",
+  "syllabusTopic": "7",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "The energy for the sliding of actin and myosin filaments during muscle contraction is supplied directly by:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Myoglobin."
+   },
+   {
+    "id": "B",
+    "text": "ATP."
+   },
+   {
+    "id": "C",
+    "text": "Calcium ions."
+   },
+   {
+    "id": "D",
+    "text": "Acetylcholine."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Die Myosinköpfe spalten [[atp|ATP]]. Die freiwerdende Energie zieht die Aktinfilamente zur Mitte des [[sarcomere|Sarkomers]].",
+    "wrong": {
+     "C": "Calcium-Ionen lösen die Kontraktion aus, liefern aber keine Energie.",
+     "A": "[[myoglobin|Myoglobin]] speichert Sauerstoff im Muskel.",
+     "D": "Acetylcholin ist der Überträgerstoff vom Nerv auf den Muskel."
+    }
+   },
+   "en": {
+    "why": "The myosin heads split [[atp|ATP]]; the released energy pulls the actin filaments towards the centre of the [[sarcomere]].",
+    "wrong": {
+     "C": "Calcium ions trigger contraction but do not supply energy.",
+     "A": "[[myoglobin|Myoglobin]] stores oxygen in the muscle.",
+     "D": "Acetylcholine is the transmitter from nerve to muscle."
+    }
+   }
+  },
+  "glossary": [
+   "atp",
+   "myoglobin",
+   "sarcomere"
+  ]
+ },
+ {
+  "id": "bio-b04-g03",
+  "subject": "biology",
+  "chapter": "B04",
+  "syllabusTopic": "7",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Muscles that act in opposition to each other, like the biceps and the triceps, are called:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Antagonists."
+   },
+   {
+    "id": "B",
+    "text": "Tendons."
+   },
+   {
+    "id": "C",
+    "text": "Sphincters."
+   },
+   {
+    "id": "D",
+    "text": "Synergists."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Gegenspieler (antagonists) bewirken entgegengesetzte Bewegungen: Der Bizeps beugt den Ellbogen, der Trizeps streckt ihn.",
+    "wrong": {
+     "D": "Synergisten arbeiten zusammen in dieselbe Richtung.",
+     "C": "Schließmuskeln (sphincters) verschließen ringförmig eine Öffnung.",
+     "B": "[[tendon|Sehnen]] sind keine Muskeln, sondern verbinden Muskel und Knochen."
+    }
+   },
+   "en": {
+    "why": "Antagonists produce opposite movements: the biceps bends the elbow, the triceps straightens it.",
+    "wrong": {
+     "D": "Synergists work together in the same direction.",
+     "C": "Sphincters are ring-shaped muscles that close an opening.",
+     "B": "[[tendon|Tendons]] are not muscles; they connect muscle to bone."
+    }
+   }
+  },
+  "glossary": [
+   "tendon"
+  ]
  }
 ]

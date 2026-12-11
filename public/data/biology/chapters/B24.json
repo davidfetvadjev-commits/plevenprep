@@ -1384,5 +1384,692 @@
   "glossary": [
    "multiple-alleles"
   ]
+ },
+ {
+  "id": "bio-b24-g01",
+  "subject": "biology",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 3,
+  "source": "generated",
+  "stem": "In pea plants, tall (T) is dominant to dwarf (t). What proportion of the offspring of the cross Tt x tt will be dwarf?",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "25%"
+   },
+   {
+    "id": "B",
+    "text": "0%"
+   },
+   {
+    "id": "C",
+    "text": "50%"
+   },
+   {
+    "id": "D",
+    "text": "75%"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Tt bildet die [[gamete|Gameten]] T und t, tt nur t. Die Nachkommen sind ½ Tt (groß) und ½ tt (zwergig), also 50 % zwergig.",
+    "wrong": {
+     "A": "25 % zwergig ergibt die Kreuzung Tt x Tt.",
+     "D": "75 % ist bei Tt x Tt der Anteil der großen Pflanzen.",
+     "B": "0 % zwergig gäbe es nur, wenn ein Elternteil TT wäre."
+    }
+   },
+   "en": {
+    "why": "Tt produces T and t [[gamete|gametes]], tt only t. The offspring are ½ Tt (tall) and ½ tt (dwarf), so 50 % are dwarf.",
+    "wrong": {
+     "A": "25 % dwarf is the result of Tt x Tt.",
+     "D": "75 % is the share of tall plants in Tt x Tt.",
+     "B": "0 % dwarf would occur only if one parent were TT."
+    }
+   }
+  },
+  "glossary": [
+   "gamete"
+  ]
+ },
+ {
+  "id": "bio-b24-g02",
+  "subject": "biology",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "A cross between an individual with the dominant phenotype and a homozygous recessive individual, used to find out the unknown genotype, is called a:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Dihybrid cross."
+   },
+   {
+    "id": "B",
+    "text": "Self-pollination."
+   },
+   {
+    "id": "C",
+    "text": "Reciprocal cross."
+   },
+   {
+    "id": "D",
+    "text": "Test cross."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Bei der Testkreuzung (Rückkreuzung) zeigt das Aussehen der Nachkommen den Genotyp: Alle dominant → AA; die Hälfte rezessiv → Aa.",
+    "wrong": {
+     "A": "Ein [[dihybrid-cross|dihybrider Erbgang]] betrachtet zwei Merkmale gleichzeitig.",
+     "C": "Bei der reziproken Kreuzung werden die Geschlechter der Eltern vertauscht.",
+     "B": "Selbstbestäubung kreuzt eine Pflanze mit sich selbst, nicht mit einem rezessiven Partner."
+    }
+   },
+   "en": {
+    "why": "In a test cross the offspring reveal the genotype: all dominant → AA; half recessive → Aa.",
+    "wrong": {
+     "A": "A [[dihybrid-cross|dihybrid cross]] follows two traits at the same time.",
+     "C": "In a reciprocal cross the sexes of the parents are swapped.",
+     "B": "Self-pollination crosses a plant with itself, not with a recessive partner."
+    }
+   }
+  },
+  "glossary": [
+   "dihybrid-cross"
+  ]
+ },
+ {
+  "id": "bio-b24-g03",
+  "subject": "biology",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The genetic makeup of an organism for a trait, e.g. Aa, is called its:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Allele."
+   },
+   {
+    "id": "B",
+    "text": "Karyotype."
+   },
+   {
+    "id": "C",
+    "text": "Phenotype."
+   },
+   {
+    "id": "D",
+    "text": "Genotype."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Der [[genotype|Genotyp]] ist die Kombination der [[allele|Allele]] (z. B. Aa). Der [[phenotype|Phänotyp]] ist das sichtbare Merkmal.",
+    "wrong": {
+     "C": "Der Phänotyp ist das äußere Erscheinungsbild, nicht die Allelkombination.",
+     "B": "Der Karyotyp ist der gesamte Chromosomensatz einer Zelle.",
+     "A": "Ein Allel ist nur eine Variante des Gens, z. B. A oder a."
+    }
+   },
+   "en": {
+    "why": "The [[genotype]] is the combination of [[allele|alleles]] (e.g. Aa); the [[phenotype]] is the visible trait.",
+    "wrong": {
+     "C": "The phenotype is the outward appearance, not the allele combination.",
+     "B": "The karyotype is the complete chromosome set of a cell.",
+     "A": "An allele is only one form of the gene, e.g. A or a."
+    }
+   }
+  },
+  "glossary": [
+   "allele",
+   "genotype",
+   "phenotype"
+  ]
+ },
+ {
+  "id": "bio-b24-g04",
+  "subject": "biology",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Mendel’s law of segregation states that:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "The traits of the parents blend in the offspring."
+   },
+   {
+    "id": "B",
+    "text": "All F1 offspring of two pure-breeding parents look alike."
+   },
+   {
+    "id": "C",
+    "text": "Alleles of different genes are inherited independently of each other."
+   },
+   {
+    "id": "D",
+    "text": "The two alleles of a gene separate during gamete formation, so each gamete receives only one."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[law-of-segregation|Spaltungsregel]]: Bei der Keimzellbildung trennen sich die beiden Allele eines Gens. Jede Keimzelle erhält nur eines.",
+    "wrong": {
+     "C": "Das ist die Regel der [[independent-assortment|unabhängigen Neukombination]].",
+     "B": "Das ist die Uniformitätsregel (1. Mendel’sche Regel).",
+     "A": "Mendel widerlegte gerade die Vorstellung der Vermischung von Merkmalen."
+    }
+   },
+   "en": {
+    "why": "[[law-of-segregation|Law of segregation]]: during gamete formation the two alleles of a gene separate, so each gamete receives only one.",
+    "wrong": {
+     "C": "That is the law of [[independent-assortment|independent assortment]].",
+     "B": "That is the law of uniformity (Mendel’s first law).",
+     "A": "Mendel actually disproved the idea of blending inheritance."
+    }
+   }
+  },
+  "glossary": [
+   "independent-assortment",
+   "law-of-segregation"
+  ]
+ },
+ {
+  "id": "bio-b24-g05",
+  "subject": "biology",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 3,
+  "source": "generated",
+  "stem": "What fraction of the offspring of the cross AaBb x AaBb will be homozygous recessive for both genes (aabb)?",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "1/4"
+   },
+   {
+    "id": "B",
+    "text": "1/16"
+   },
+   {
+    "id": "C",
+    "text": "9/16"
+   },
+   {
+    "id": "D",
+    "text": "3/16"
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "aa tritt mit ¼ auf, bb ebenfalls mit ¼. Unabhängig vererbt: ¼ · ¼ = 1/16.",
+    "wrong": {
+     "A": "¼ ist die Wahrscheinlichkeit für nur ein rezessives Merkmal (aa oder bb).",
+     "D": "3/16 sind die Phänotypen mit einem dominanten und einem rezessiven Merkmal.",
+     "C": "9/16 sind die Nachkommen mit beiden dominanten Merkmalen."
+    }
+   },
+   "en": {
+    "why": "aa occurs with ¼, bb also with ¼; inherited independently: ¼ · ¼ = 1/16.",
+    "wrong": {
+     "A": "¼ is the probability for only one recessive trait (aa or bb).",
+     "D": "3/16 are the phenotypes with one dominant and one recessive trait.",
+     "C": "9/16 are the offspring showing both dominant traits."
+    }
+   }
+  },
+  "glossary": []
+ },
+ {
+  "id": "bio-b24-g06",
+  "subject": "biology",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "The cross Aa x Aa (complete dominance) gives a genotypic ratio of:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "3 : 1"
+   },
+   {
+    "id": "B",
+    "text": "1 : 1"
+   },
+   {
+    "id": "C",
+    "text": "9 : 3 : 3 : 1"
+   },
+   {
+    "id": "D",
+    "text": "1 : 2 : 1"
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das Kreuzungsquadrat ergibt AA : Aa : aa = 1 : 2 : 1. Im Phänotyp sieht man 3 : 1, weil AA und Aa gleich aussehen.",
+    "wrong": {
+     "A": "3 : 1 ist das Verhältnis der Phänotypen, nicht der Genotypen.",
+     "C": "9 : 3 : 3 : 1 ist das Phänotyp-Verhältnis eines dihybriden Erbgangs.",
+     "B": "1 : 1 ergibt die Testkreuzung Aa x aa."
+    }
+   },
+   "en": {
+    "why": "The Punnett square gives AA : Aa : aa = 1 : 2 : 1; the phenotypic ratio is 3 : 1 because AA and Aa look the same.",
+    "wrong": {
+     "A": "3 : 1 is the phenotypic, not the genotypic ratio.",
+     "C": "9 : 3 : 3 : 1 is the phenotypic ratio of a dihybrid cross.",
+     "B": "1 : 1 results from the test cross Aa x aa."
+    }
+   }
+  },
+  "glossary": []
+ },
+ {
+  "id": "bio-b24-g07",
+  "subject": "biology",
+  "chapter": "B24",
+  "syllabusTopic": "67",
+  "difficulty": 3,
+  "source": "generated",
+  "stem": "A woman who is a carrier of colour blindness and a man with normal vision have a son. What is the probability that the son is colour-blind?",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "25%"
+   },
+   {
+    "id": "B",
+    "text": "100%"
+   },
+   {
+    "id": "C",
+    "text": "50%"
+   },
+   {
+    "id": "D",
+    "text": "0%"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Der Sohn erhält sein X-Chromosom immer von der Mutter. Sie trägt ein normales und ein betroffenes X, also ist jeder Sohn mit 50 % [[color-blindness|farbenblind]].",
+    "wrong": {
+     "A": "25 % ist die Wahrscheinlichkeit bezogen auf alle Kinder, nicht auf einen Sohn.",
+     "D": "Der Vater gibt dem Sohn nur das Y weiter; das betroffene X der Mutter kann der Sohn trotzdem erben.",
+     "B": "100 % wären es nur, wenn die Mutter selbst farbenblind wäre."
+    }
+   },
+   "en": {
+    "why": "A son always gets his X chromosome from his mother; she has one normal and one affected X, so each son has a 50 % chance of [[color-blindness|colour blindness]].",
+    "wrong": {
+     "A": "25 % is the probability for all children, not for a son.",
+     "D": "The father gives the son only a Y, but the son can still inherit the mother’s affected X.",
+     "B": "100 % would apply only if the mother herself were colour-blind."
+    }
+   }
+  },
+  "glossary": [
+   "color-blindness"
+  ]
+ },
+ {
+  "id": "bio-b24-g08",
+  "subject": "biology",
+  "chapter": "B24",
+  "syllabusTopic": "67",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "In humans, the sex of the child is determined by:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "The number of autosomes."
+   },
+   {
+    "id": "B",
+    "text": "The sex chromosome in the sperm cell."
+   },
+   {
+    "id": "C",
+    "text": "The age of the mother."
+   },
+   {
+    "id": "D",
+    "text": "The sex chromosome in the egg cell."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Jede Eizelle enthält ein X. Die Samenzelle bringt entweder X (Mädchen, XX) oder Y (Junge, XY) mit und entscheidet so über das Geschlecht.",
+    "wrong": {
+     "D": "Die Eizelle enthält immer ein X-Chromosom und entscheidet daher nicht.",
+     "A": "Die Zahl der Autosomen (22 Paare) ist bei beiden Geschlechtern gleich.",
+     "C": "Das Alter der Mutter beeinflusst nicht das Geschlecht des Kindes."
+    }
+   },
+   "en": {
+    "why": "Every egg cell carries an X; the sperm brings either an X (girl, XX) or a Y (boy, XY) and so decides the sex.",
+    "wrong": {
+     "D": "The egg always carries an X chromosome, so it does not decide.",
+     "A": "The number of autosomes (22 pairs) is the same in both sexes.",
+     "C": "The mother’s age does not influence the child’s sex."
+    }
+   }
+  },
+  "glossary": []
+ },
+ {
+  "id": "bio-b24-g09",
+  "subject": "biology",
+  "chapter": "B24",
+  "syllabusTopic": "67",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Haemophilia is a recessive X-linked disorder. It is more common in males because:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Males have only one X chromosome."
+   },
+   {
+    "id": "B",
+    "text": "Females have no X chromosome."
+   },
+   {
+    "id": "C",
+    "text": "The allele is located on the Y chromosome."
+   },
+   {
+    "id": "D",
+    "text": "Males have two X chromosomes."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Männer (XY) haben nur ein X. Ein einziges rezessives Allel reicht deshalb für die Krankheit. Frauen (XX) sind meist durch ein zweites, gesundes X geschützt ([[sex-linked|geschlechtsgebunden]]).",
+    "wrong": {
+     "D": "Zwei X-Chromosomen haben Frauen, nicht Männer.",
+     "C": "Das Allel liegt auf dem X-Chromosom, nicht auf dem Y.",
+     "B": "Frauen haben zwei X-Chromosomen."
+    }
+   },
+   "en": {
+    "why": "Males (XY) have only one X, so a single recessive allele is enough to cause the disease; females (XX) are usually protected by a second, normal X ([[sex-linked]] inheritance).",
+    "wrong": {
+     "D": "Females, not males, have two X chromosomes.",
+     "C": "The allele lies on the X chromosome, not on the Y.",
+     "B": "Females have two X chromosomes."
+    }
+   }
+  },
+  "glossary": [
+   "sex-linked"
+  ]
+ },
+ {
+  "id": "bio-b24-g10",
+  "subject": "biology",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "A person with blood group O has the genotype:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "IᴬIᴮ"
+   },
+   {
+    "id": "B",
+    "text": "Iᴬi"
+   },
+   {
+    "id": "C",
+    "text": "ii"
+   },
+   {
+    "id": "D",
+    "text": "IᴮIᴮ"
+   }
+  ],
+  "answer": "C",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Blutgruppe 0 entsteht nur, wenn beide [[allele|Allele]] rezessiv sind: ii. Iᴬ und Iᴮ sind dominant über i ([[multiple-alleles|multiple Allelie]], [[abo-blood-group|AB0-System]]).",
+    "wrong": {
+     "A": "IᴬIᴮ ergibt Blutgruppe AB (Kodominanz).",
+     "B": "Iᴬi ergibt Blutgruppe A.",
+     "D": "IᴮIᴮ ergibt Blutgruppe B."
+    }
+   },
+   "en": {
+    "why": "Blood group O appears only if both [[allele|alleles]] are recessive: ii. Iᴬ and Iᴮ are dominant over i ([[multiple-alleles|multiple alleles]], [[abo-blood-group|ABO system]]).",
+    "wrong": {
+     "A": "IᴬIᴮ gives blood group AB (codominance).",
+     "B": "Iᴬi gives blood group A.",
+     "D": "IᴮIᴮ gives blood group B."
+    }
+   }
+  },
+  "glossary": [
+   "abo-blood-group",
+   "allele",
+   "multiple-alleles"
+  ]
+ },
+ {
+  "id": "bio-b24-g11",
+  "subject": "biology",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "An individual with the genotype Aa is:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Haploid."
+   },
+   {
+    "id": "B",
+    "text": "Heterozygous."
+   },
+   {
+    "id": "C",
+    "text": "Homozygous recessive."
+   },
+   {
+    "id": "D",
+    "text": "Homozygous dominant."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[heterozygous|Heterozygot]] (mischerbig) bedeutet: zwei verschiedene Allele eines Gens, hier A und a.",
+    "wrong": {
+     "D": "[[homozygous|Homozygot]] dominant wäre AA.",
+     "C": "Homozygot rezessiv wäre aa.",
+     "A": "Haploide Zellen haben nur ein Allel pro Gen."
+    }
+   },
+   "en": {
+    "why": "[[heterozygous|Heterozygous]] means having two different alleles of a gene, here A and a.",
+    "wrong": {
+     "D": "[[homozygous|Homozygous]] dominant would be AA.",
+     "C": "Homozygous recessive would be aa.",
+     "A": "Haploid cells have only one allele per gene."
+    }
+   }
+  },
+  "glossary": [
+   "heterozygous",
+   "homozygous"
+  ]
+ },
+ {
+  "id": "bio-b24-g12",
+  "subject": "biology",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "In pea plants, yellow seeds are dominant to green seeds. What is the phenotype of the F1 offspring of a cross between a homozygous yellow plant and a green plant?",
+  "part": "B",
+  "type": "short",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "yellow",
+      "yellow seeds",
+      "all yellow",
+      "yellow seed"
+     ]
+    }
+   ],
+   "sample": "All F1 plants have yellow seeds (genotype Yy)."
+  },
+  "explanation": {
+   "de": {
+    "why": "YY x yy ergibt nur Yy. Das [[dominant|dominante]] Gelb setzt sich durch, alle Nachkommen haben gelbe Samen ([[f1-generation|F1-Generation]], Uniformitätsregel)."
+   },
+   "en": {
+    "why": "YY x yy gives only Yy; the [[dominant]] yellow is expressed, so all offspring have yellow seeds ([[f1-generation|F1 generation]], law of uniformity)."
+   }
+  },
+  "glossary": [
+   "dominant",
+   "f1-generation"
+  ]
+ },
+ {
+  "id": "bio-b24-g13",
+  "subject": "biology",
+  "chapter": "B24",
+  "syllabusTopic": "67",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "What are traits called whose genes are located on the X chromosome?",
+  "part": "B",
+  "type": "short",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "sex-linked",
+      "sex linked",
+      "x-linked",
+      "x linked",
+      "sex-linked traits",
+      "x-linked traits"
+     ]
+    }
+   ],
+   "sample": "[[sex-linked|Sex-linked]] (X-linked) traits."
+  },
+  "explanation": {
+   "de": {
+    "why": "Gene auf dem X-Chromosom werden [[sex-linked|geschlechtsgebunden]] (X-chromosomal) vererbt, z. B. Farbenblindheit und Hämophilie."
+   },
+   "en": {
+    "why": "Genes on the X chromosome show [[sex-linked]] (X-linked) inheritance, e.g. colour blindness and haemophilia."
+   }
+  },
+  "glossary": [
+   "sex-linked"
+  ]
+ },
+ {
+  "id": "bio-b24-g14",
+  "subject": "biology",
+  "chapter": "B24",
+  "syllabusTopic": "66",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "What is the phenotypic ratio in the F2 generation of a monohybrid cross with complete dominance?",
+  "part": "B",
+  "type": "short",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "3:1",
+      "3 : 1",
+      "3 to 1",
+      "3 dominant : 1 recessive"
+     ]
+    }
+   ],
+   "sample": "3 : 1 (three dominant to one recessive)."
+  },
+  "explanation": {
+   "de": {
+    "why": "F1 Aa x Aa ergibt in der [[f2-generation|F2]] AA : Aa : aa = 1 : 2 : 1. Weil AA und Aa gleich aussehen, ist das Phänotyp-Verhältnis 3 : 1 ([[monohybrid-cross|monohybrider Erbgang]])."
+   },
+   "en": {
+    "why": "F1 Aa x Aa gives AA : Aa : aa = 1 : 2 : 1 in the [[f2-generation|F2]]; since AA and Aa look alike, the phenotypic ratio is 3 : 1 ([[monohybrid-cross|monohybrid cross]])."
+   }
+  },
+  "glossary": [
+   "f2-generation",
+   "monohybrid-cross"
+  ]
  }
 ]

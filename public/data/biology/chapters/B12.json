@@ -114,5 +114,254 @@
    "central-nervous-system",
    "spinal-cord"
   ]
+ },
+ {
+  "id": "bio-b12-g01",
+  "subject": "biology",
+  "chapter": "B12",
+  "syllabusTopic": "26",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The part of the brain that coordinates movement and balance is the:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cerebellum."
+   },
+   {
+    "id": "B",
+    "text": "Cerebrum."
+   },
+   {
+    "id": "C",
+    "text": "Hypothalamus."
+   },
+   {
+    "id": "D",
+    "text": "Medulla oblongata."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das [[cerebellum|Kleinhirn]] stimmt Bewegungen fein ab und hält das Gleichgewicht.",
+    "wrong": {
+     "B": "Das [[cerebrum|Großhirn]] ist Sitz von Bewusstsein, Denken und willkürlicher Bewegungsplanung.",
+     "D": "Das [[medulla-oblongata|verlängerte Mark]] steuert Atmung und Kreislauf.",
+     "C": "Der [[hypothalamus|Hypothalamus]] regelt Hormonsystem, Temperatur, Hunger und Durst."
+    }
+   },
+   "en": {
+    "why": "The [[cerebellum]] fine-tunes movements and maintains balance.",
+    "wrong": {
+     "B": "The [[cerebrum]] is the seat of consciousness, thinking and planning of voluntary movement.",
+     "D": "The [[medulla-oblongata|medulla oblongata]] controls breathing and circulation.",
+     "C": "The [[hypothalamus]] regulates the endocrine system, temperature, hunger and thirst."
+    }
+   }
+  },
+  "glossary": [
+   "cerebellum",
+   "cerebrum",
+   "hypothalamus",
+   "medulla-oblongata"
+  ]
+ },
+ {
+  "id": "bio-b12-g02",
+  "subject": "biology",
+  "chapter": "B12",
+  "syllabusTopic": "25",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "In the spinal cord, the grey matter is located:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Outside the vertebral column."
+   },
+   {
+    "id": "B",
+    "text": "On the outer surface."
+   },
+   {
+    "id": "C",
+    "text": "Only in the spinal nerves."
+   },
+   {
+    "id": "D",
+    "text": "In the centre, in a butterfly (H) shape."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Im [[spinal-cord|Rückenmark]] liegt die graue Substanz (Nervenzellkörper) innen in Schmetterlingsform. Die weiße Substanz (Nervenfasern) umgibt sie außen – im Großhirn ist es umgekehrt.",
+    "wrong": {
+     "B": "Außen liegt beim Rückenmark die weiße Substanz.",
+     "C": "Spinalnerven bestehen aus Nervenfasern; die graue Substanz liegt im Rückenmark selbst.",
+     "A": "Das Rückenmark liegt im Wirbelkanal, also innerhalb der Wirbelsäule."
+    }
+   },
+   "en": {
+    "why": "In the [[spinal-cord|spinal cord]] the grey matter (nerve cell bodies) lies inside in a butterfly shape and the white matter (nerve fibres) surrounds it – the reverse of the cerebrum.",
+    "wrong": {
+     "B": "The outer part of the spinal cord is white matter.",
+     "C": "Spinal nerves consist of nerve fibres; the grey matter lies in the cord itself.",
+     "A": "The spinal cord lies in the vertebral canal, inside the vertebral column."
+    }
+   }
+  },
+  "glossary": [
+   "spinal-cord"
+  ]
+ },
+ {
+  "id": "bio-b12-g03",
+  "subject": "biology",
+  "chapter": "B12",
+  "syllabusTopic": "27",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Stimulation of the sympathetic nervous system:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Increases the heart rate."
+   },
+   {
+    "id": "B",
+    "text": "Constricts the pupils."
+   },
+   {
+    "id": "C",
+    "text": "Slows down breathing."
+   },
+   {
+    "id": "D",
+    "text": "Stimulates digestion."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Der [[sympathetic-nervous-system|Sympathikus]] bereitet auf „Kampf oder Flucht“ vor: Herzschlag und Atmung werden schneller, die Pupillen weiter, die Verdauung wird gehemmt.",
+    "wrong": {
+     "D": "Die Verdauung fördert der Parasympathikus; der Sympathikus hemmt sie.",
+     "B": "Pupillenverengung bewirkt der Parasympathikus.",
+     "C": "Der Sympathikus beschleunigt die Atmung."
+    }
+   },
+   "en": {
+    "why": "The [[sympathetic-nervous-system|sympathetic nervous system]] prepares the body for “fight or flight”: heart rate and breathing increase, pupils dilate and digestion is inhibited.",
+    "wrong": {
+     "D": "Digestion is promoted by the parasympathetic system; the sympathetic system inhibits it.",
+     "B": "Constriction of the pupils is a parasympathetic effect.",
+     "C": "The sympathetic system speeds breathing up."
+    }
+   }
+  },
+  "glossary": [
+   "sympathetic-nervous-system"
+  ]
+ },
+ {
+  "id": "bio-b12-g04",
+  "subject": "biology",
+  "chapter": "B12",
+  "syllabusTopic": "24",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "The junction where an impulse passes from one neuron to the next is called a:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Myelin sheath."
+   },
+   {
+    "id": "B",
+    "text": "Axon."
+   },
+   {
+    "id": "C",
+    "text": "Dendrite."
+   },
+   {
+    "id": "D",
+    "text": "Synapse."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "An der [[synapse|Synapse]] wird die Erregung meist chemisch übertragen: Überträgerstoffe (Neurotransmitter) überqueren den synaptischen Spalt.",
+    "wrong": {
+     "B": "Das [[axon|Axon]] leitet den Impuls zur Synapse hin, ist aber nicht die Kontaktstelle selbst.",
+     "C": "[[dendrite|Dendriten]] empfangen Signale, sie sind aber keine Verbindungsstelle.",
+     "A": "Die Myelinscheide isoliert das Axon und beschleunigt die Leitung."
+    }
+   },
+   "en": {
+    "why": "At a [[synapse]] the impulse is usually transmitted chemically: neurotransmitters cross the synaptic cleft.",
+    "wrong": {
+     "B": "The [[axon]] carries the impulse to the synapse but is not the junction itself.",
+     "C": "[[dendrite|Dendrites]] receive signals but are not the junction.",
+     "A": "The myelin sheath insulates the axon and speeds up conduction."
+    }
+   }
+  },
+  "glossary": [
+   "axon",
+   "dendrite",
+   "synapse"
+  ]
+ },
+ {
+  "id": "bio-b12-g05",
+  "subject": "biology",
+  "chapter": "B12",
+  "syllabusTopic": "26",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Name the part of the brain stem that contains the vital centres for breathing and heart activity.",
+  "part": "B",
+  "type": "short",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "medulla oblongata",
+      "medulla",
+      "oblongata"
+     ]
+    }
+   ],
+   "sample": "The [[medulla-oblongata|medulla oblongata]]."
+  },
+  "explanation": {
+   "de": {
+    "why": "Das [[medulla-oblongata|verlängerte Mark]] (medulla oblongata) enthält Atem- und Kreislaufzentrum. Deshalb ist eine Schädigung dort lebensgefährlich."
+   },
+   "en": {
+    "why": "The [[medulla-oblongata|medulla oblongata]] contains the respiratory and cardiovascular centres, which is why damage there is life-threatening."
+   }
+  },
+  "glossary": [
+   "medulla-oblongata"
+  ]
  }
 ]

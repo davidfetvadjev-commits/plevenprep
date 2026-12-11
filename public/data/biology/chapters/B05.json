@@ -331,5 +331,358 @@
    "monocyte",
    "platelet"
   ]
+ },
+ {
+  "id": "bio-b05-g01",
+  "subject": "biology",
+  "chapter": "B05",
+  "syllabusTopic": "9",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Which blood cells take part in blood clotting?",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Platelets (thrombocytes)."
+   },
+   {
+    "id": "B",
+    "text": "Monocytes."
+   },
+   {
+    "id": "C",
+    "text": "Erythrocytes."
+   },
+   {
+    "id": "D",
+    "text": "Lymphocytes."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[platelet|Blutplättchen]] (Thrombozyten) verschließen kleine Gefäßverletzungen und setzen Gerinnungsfaktoren frei.",
+    "wrong": {
+     "C": "[[erythrocyte|Erythrozyten]] transportieren Sauerstoff.",
+     "D": "[[lymphocyte|Lymphozyten]] sind Abwehrzellen der spezifischen Immunität.",
+     "B": "Monozyten sind Fresszellen (Vorläufer der Makrophagen)."
+    }
+   },
+   "en": {
+    "why": "[[platelet|Platelets]] (thrombocytes) plug small vessel injuries and release clotting factors.",
+    "wrong": {
+     "C": "[[erythrocyte|Erythrocytes]] carry oxygen.",
+     "D": "[[lymphocyte|Lymphocytes]] are cells of specific immunity.",
+     "B": "Monocytes are phagocytes (precursors of macrophages)."
+    }
+   }
+  },
+  "glossary": [
+   "erythrocyte",
+   "lymphocyte",
+   "platelet"
+  ]
+ },
+ {
+  "id": "bio-b05-g02",
+  "subject": "biology",
+  "chapter": "B05",
+  "syllabusTopic": "8",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "Blood plasma consists mainly of:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Mineral salts."
+   },
+   {
+    "id": "B",
+    "text": "Glucose."
+   },
+   {
+    "id": "C",
+    "text": "Proteins."
+   },
+   {
+    "id": "D",
+    "text": "Water."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "[[blood-plasma|Blutplasma]] besteht zu etwa 90 % aus Wasser. Darin gelöst sind Proteine (ca. 7–8 %), Salze, Glucose, Hormone und Abfallstoffe.",
+    "wrong": {
+     "C": "Plasmaproteine machen nur etwa 7–8 % aus.",
+     "B": "Glucose ist nur in geringer Konzentration gelöst (ca. 0,1 %).",
+     "A": "Salze machen weniger als 1 % aus."
+    }
+   },
+   "en": {
+    "why": "[[blood-plasma|Blood plasma]] is about 90 % water; dissolved in it are proteins (about 7–8 %), salts, glucose, hormones and wastes.",
+    "wrong": {
+     "C": "Plasma proteins make up only about 7–8 %.",
+     "B": "Glucose is dissolved only at a low concentration (about 0.1 %).",
+     "A": "Salts make up less than 1 %."
+    }
+   }
+  },
+  "glossary": [
+   "blood-plasma"
+  ]
+ },
+ {
+  "id": "bio-b05-g03",
+  "subject": "biology",
+  "chapter": "B05",
+  "syllabusTopic": "10",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Antibodies are produced by:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "B lymphocytes (plasma cells)."
+   },
+   {
+    "id": "B",
+    "text": "Neutrophils."
+   },
+   {
+    "id": "C",
+    "text": "Platelets."
+   },
+   {
+    "id": "D",
+    "text": "Erythrocytes."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Aktivierte B-[[lymphocyte|Lymphozyten]] werden zu Plasmazellen und bilden [[antibody|Antikörper]] (Immunglobuline) gegen ein bestimmtes Antigen.",
+    "wrong": {
+     "D": "Erythrozyten transportieren Gase und bilden keine Antikörper.",
+     "C": "Blutplättchen dienen der Blutgerinnung.",
+     "B": "Neutrophile Granulozyten fressen Bakterien (Phagozytose), bilden aber keine Antikörper."
+    }
+   },
+   "en": {
+    "why": "Activated B [[lymphocyte|lymphocytes]] become plasma cells and produce [[antibody|antibodies]] (immunoglobulins) against a specific antigen.",
+    "wrong": {
+     "D": "Erythrocytes carry gases and make no antibodies.",
+     "C": "Platelets serve blood clotting.",
+     "B": "Neutrophils engulf bacteria (phagocytosis) but do not produce antibodies."
+    }
+   }
+  },
+  "glossary": [
+   "antibody",
+   "lymphocyte"
+  ]
+ },
+ {
+  "id": "bio-b05-g04",
+  "subject": "biology",
+  "chapter": "B05",
+  "syllabusTopic": "9",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Mature human red blood cells:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Have a large lobed nucleus."
+   },
+   {
+    "id": "B",
+    "text": "Produce antibodies."
+   },
+   {
+    "id": "C",
+    "text": "Are the largest blood cells."
+   },
+   {
+    "id": "D",
+    "text": "Have no nucleus."
+   }
+  ],
+  "answer": "D",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Reife [[erythrocyte|Erythrozyten]] des Menschen verlieren Zellkern und Organellen. So haben sie mehr Platz für [[hemoglobin|Hämoglobin]] und ihre bikonkave Form.",
+    "wrong": {
+     "A": "Einen gelappten Kern haben neutrophile Granulozyten, also weiße Blutkörperchen.",
+     "B": "Antikörper bilden B-Lymphozyten bzw. Plasmazellen.",
+     "C": "Die größten Blutzellen sind Monozyten; Erythrozyten sind klein (ca. 7,5 µm)."
+    }
+   },
+   "en": {
+    "why": "Mature human [[erythrocyte|erythrocytes]] lose their nucleus and organelles, which leaves more room for [[hemoglobin]] and gives them their biconcave shape.",
+    "wrong": {
+     "A": "A lobed nucleus is typical of neutrophils (white blood cells).",
+     "B": "Antibodies are produced by B lymphocytes / plasma cells.",
+     "C": "The largest blood cells are monocytes; erythrocytes are small (about 7.5 µm)."
+    }
+   }
+  },
+  "glossary": [
+   "erythrocyte",
+   "hemoglobin"
+  ]
+ },
+ {
+  "id": "bio-b05-g05",
+  "subject": "biology",
+  "chapter": "B05",
+  "syllabusTopic": "10",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "The immunity that develops after a vaccination is:",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Artificial active immunity."
+   },
+   {
+    "id": "B",
+    "text": "Innate (inborn) immunity."
+   },
+   {
+    "id": "C",
+    "text": "Artificial passive immunity."
+   },
+   {
+    "id": "D",
+    "text": "Natural passive immunity."
+   }
+  ],
+  "answer": "A",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Ein Impfstoff enthält abgeschwächte oder tote Erreger bzw. deren Antigene. Der Körper bildet selbst [[antibody|Antikörper]] und Gedächtniszellen: aktiv, aber künstlich ausgelöst.",
+    "wrong": {
+     "D": "Natürlich passiv ist z. B. die Übertragung mütterlicher Antikörper über Plazenta oder Muttermilch.",
+     "C": "Künstlich passiv ist die Gabe fertiger Antikörper (Heilserum).",
+     "B": "Angeborene Immunität besteht schon ohne vorherigen Kontakt mit dem Erreger."
+    }
+   },
+   "en": {
+    "why": "A vaccine contains weakened or killed pathogens or their antigens; the body makes its own [[antibody|antibodies]] and memory cells – active, but artificially induced.",
+    "wrong": {
+     "D": "Natural passive immunity is e.g. the transfer of maternal antibodies via placenta or breast milk.",
+     "C": "Artificial passive immunity is the injection of ready-made antibodies (antiserum).",
+     "B": "Innate immunity exists without any previous contact with the pathogen."
+    }
+   }
+  },
+  "glossary": [
+   "antibody"
+  ]
+ },
+ {
+  "id": "bio-b05-g06",
+  "subject": "biology",
+  "chapter": "B05",
+  "syllabusTopic": "8",
+  "difficulty": 2,
+  "source": "generated",
+  "stem": "Which plasma protein is converted into fibrin during blood clotting?",
+  "part": "A",
+  "type": "mc",
+  "options": [
+   {
+    "id": "A",
+    "text": "Albumin."
+   },
+   {
+    "id": "B",
+    "text": "Fibrinogen."
+   },
+   {
+    "id": "C",
+    "text": "Hemoglobin."
+   },
+   {
+    "id": "D",
+    "text": "Insulin."
+   }
+  ],
+  "answer": "B",
+  "shuffle": false,
+  "explanation": {
+   "de": {
+    "why": "Das Enzym Thrombin wandelt lösliches [[fibrinogen|Fibrinogen]] in unlösliche Fibrinfäden um. Diese bilden das Netz des Blutgerinnsels.",
+    "wrong": {
+     "A": "Albumin hält den osmotischen Druck des Plasmas aufrecht und transportiert Stoffe.",
+     "C": "Hämoglobin ist kein Plasmaprotein, sondern sitzt in den Erythrozyten.",
+     "D": "Insulin ist ein Hormon der Bauchspeicheldrüse."
+    }
+   },
+   "en": {
+    "why": "The enzyme thrombin converts soluble [[fibrinogen]] into insoluble fibrin threads, which form the mesh of the blood clot.",
+    "wrong": {
+     "A": "Albumin maintains the osmotic pressure of plasma and transports substances.",
+     "C": "Hemoglobin is not a plasma protein; it is inside erythrocytes.",
+     "D": "Insulin is a hormone of the pancreas."
+    }
+   }
+  },
+  "glossary": [
+   "fibrinogen"
+  ]
+ },
+ {
+  "id": "bio-b05-g07",
+  "subject": "biology",
+  "chapter": "B05",
+  "syllabusTopic": "10",
+  "difficulty": 1,
+  "source": "generated",
+  "stem": "What is the process called by which some white blood cells engulf and digest bacteria?",
+  "part": "B",
+  "type": "short",
+  "shuffle": false,
+  "short": {
+   "mode": "auto",
+   "fields": [
+    {
+     "accept": [
+      "phagocytosis",
+      "phagocytose",
+      "phagocytic"
+     ]
+    }
+   ],
+   "sample": "[[phagocytosis|Phagocytosis]]."
+  },
+  "explanation": {
+   "de": {
+    "why": "Bei der [[phagocytosis|Phagozytose]] umfließen Fresszellen (z. B. neutrophile Granulozyten, Makrophagen) ein Bakterium, schließen es in ein Bläschen ein und verdauen es mit Enzymen der [[lysosome|Lysosomen]]."
+   },
+   "en": {
+    "why": "In [[phagocytosis]], phagocytes (e.g. neutrophils, macrophages) surround a bacterium, enclose it in a vesicle and digest it with enzymes from [[lysosome|lysosomes]]."
+   }
+  },
+  "glossary": [
+   "lysosome",
+   "phagocytosis"
+  ]
  }
 ]

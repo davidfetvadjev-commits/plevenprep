@@ -81,7 +81,10 @@ export function matchesAccepted(answer: string, accepted: string[]): boolean {
     if (!t) continue;
     if (a === t || as === singular(t) || ac === compact(acc)) return true;
     if (levenshtein(as, singular(t)) <= tolerance(t)) return true;
-    // Antwort als ganzer Satz, der die Lösung enthält ("It is called the Golgi complex")
+    // Antwort als ganzer Satz, der die Lösung enthält ("It is called the Golgi complex").
+    // Bei Zahlen/Verhältnissen nur, wenn die Antwort keine weiteren Zahlen enthält (9:3:3:1 ≠ 3:1).
+    const digits = (x: string) => (x.match(/\d+/g) ?? []).join(' ');
+    if (/\d/.test(t) && digits(a) !== digits(t)) continue;
     if (a.length <= t.length + 40 && (phraseIn(a, t) || phraseIn(as, singular(t)))) return true;
   }
   return false;
