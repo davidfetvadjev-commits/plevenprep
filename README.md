@@ -1,4 +1,4 @@
-# Helixa – Training für die Aufnahmeprüfung Medizin (Biologie & Chemie)
+# Dictis Medicus – Training für die Aufnahmeprüfung Medizin (Biologie & Chemie)
 
 Inoffizielle, private Lernseite zur Vorbereitung auf die englischsprachige Aufnahmeprüfung
 in Biologie und Chemie. Die Übungsläufe folgen dem Aufbau der veröffentlichten Mustertests.

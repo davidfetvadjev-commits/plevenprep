@@ -82,4 +82,3 @@ export const ICONS = {
   cog: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg>',
 };
 
-export const LOGO = `<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 7 54 19.5v25L32 57 10 44.5v-25Z" fill="none" stroke="#F2E4EA" stroke-width="3.5" stroke-linejoin="round"/><path d="M24 17c16 6 0 24 16 30" fill="none" stroke="#F2E4EA" stroke-width="3.5" stroke-linecap="round"/><path d="M40 17c-16 6 0 24-16 30" fill="none" stroke="#E79A8C" stroke-width="3.5" stroke-linecap="round"/><path d="M27 23.5h10M27 40.5h10" stroke="#E79A8C" stroke-width="2.5" stroke-linecap="round"/></svg>`;

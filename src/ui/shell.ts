@@ -1,4 +1,4 @@
-import { html, ICONS, LOGO, mount, raw } from '../core/dom';
+import { html, ICONS, mount, raw } from '../core/dom';
 
 const NAV: { href: string; label: string; icon: keyof typeof ICONS }[] = [
   { href: '#/', label: 'Start', icon: 'home' },
@@ -14,9 +14,9 @@ export function renderShell(root: HTMLElement): HTMLElement {
     root,
     html`<div class="app-shell">
       <header class="site-header">
-        <a class="brand" href="#/" aria-label="Helixa – zur Startseite">
-          ${raw(LOGO)}
-          <span>Helixa<small>Med-Aufnahme-Training</small></span>
+        <a class="brand" href="#/" aria-label="Dictis Medicus – zur Startseite">
+          <img class="brand-logo" src="./icons/logo-96.png" srcset="./icons/logo-96.png 1x, ./icons/logo-192.png 2x" width="40" height="40" alt="" />
+          <span>Dictis Medicus<small>Med-Aufnahme-Training</small></span>
         </a>
         <button class="icon-btn" id="menu-btn" aria-label="Menü öffnen" aria-expanded="false" aria-controls="drawer">
           ${raw(ICONS.menu)}
@@ -24,7 +24,7 @@ export function renderShell(root: HTMLElement): HTMLElement {
       </header>
       <main id="main" tabindex="-1"></main>
       <footer class="site-footer">
-        <p>Helixa ist eine inoffizielle, private Lernseite – keine Verbindung zu einer Universität.</p>
+        <p>Dictis Medicus ist eine inoffizielle, private Lernseite – keine Verbindung zu einer Universität.</p>
         <p>Originalfragen stammen aus öffentlich zugänglichen Mustertests.</p>
       </footer>
       <div class="drawer-backdrop" data-close-drawer></div>

@@ -105,7 +105,7 @@ export function renderSettings(main: HTMLElement): () => void {
     if (input.type !== 'file' || !input.files?.[0]) return;
     try {
       const raw = JSON.parse(await input.files[0].text()) as Partial<ExportFile>;
-      if (raw.app !== 'helixa') throw new Error('Das ist keine Helixa-Exportdatei.');
+      if (raw.app !== 'helixa') throw new Error('Das ist keine Exportdatei dieser Lernseite.');
       const progress = normalizeProgress(raw.progress);
       if (!confirm('Den aktuellen Fortschritt durch die Datei ersetzen?')) return;
       replaceProgress(progress);
@@ -145,7 +145,7 @@ export function renderSettings(main: HTMLElement): () => void {
       const blob = new Blob([JSON.stringify(file, null, 1)], { type: 'application/json' });
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
-      a.download = `helixa-fortschritt-${new Date().toISOString().slice(0, 10)}.json`;
+      a.download = `dictis-medicus-fortschritt-${new Date().toISOString().slice(0, 10)}.json`;
       document.body.append(a);
       a.click();
       a.remove();
