@@ -2,6 +2,7 @@ import { html, ICONS, mount, raw } from '../core/dom';
 import { loadSubject, SUBJECTS } from '../core/data';
 import { errorBoxIds, subjectProgress } from '../core/progress';
 import { loadSession } from '../core/session';
+import { getSettings, updateSettings } from '../core/settings';
 import type { Subject } from '../core/types';
 import { progressBars } from '../ui/controls';
 
@@ -12,7 +13,7 @@ export async function renderHome(main: HTMLElement): Promise<void> {
   mount(
     main,
     html`
-      <h1 class="page-title">Bereit für die Aufnahmeprüfung?</h1>
+      <h1 class="page-title" tabindex="-1">Bereit für die Aufnahmeprüfung?</h1>
       <p class="page-lead">Trainiere Biologie und Chemie im Format der Mustertests – auf Englisch, mit Erklärungen auf Deutsch.</p>
       ${running && !running.finishedAt
         ? html`<div class="notice" role="status">
@@ -36,12 +37,21 @@ export async function renderHome(main: HTMLElement): Promise<void> {
           </a>`;
         })}
       </div>
-      <div class="card card-tight">
+      ${getSettings().hideIntro
+        ? ''
+        : html`<div class="card card-tight intro-card" data-testid="intro">
+        <button type="button" class="icon-btn card-close" data-testid="intro-close" aria-label="Hinweis „So funktioniert’s“ schließen">${raw(ICONS.close)}</button>
         <span class="label">So funktioniert’s</span>
         <p class="small">Wähle ein Fach: Prüfungssimulation, nur Multiple Choice, nur Kurzantworten, einzelne Kapitel oder einen
         Original-Mustertest. Nach jeder Frage siehst du, warum die Antwort stimmt – und warum die anderen nicht. Falsch
         beantwortete Fragen landen in der Fehlerkiste, bis du sie zweimal in Folge richtig hast.</p>
-      </div>
+        <p class="small muted" style="margin-bottom:0">Wieder einblenden: Einstellungen → Anzeige.</p>
+      </div>`}
     `,
   );
+  main.querySelector('[data-testid="intro-close"]')?.addEventListener('click', () => {
+    updateSettings({ hideIntro: true });
+    main.querySelector('[data-testid="intro"]')?.remove();
+    main.querySelector<HTMLElement>('.page-title')?.focus({ preventScroll: true });
+  });
 }

@@ -75,6 +75,17 @@ export function renderSettings(main: HTMLElement): () => void {
         </section>
 
         <section class="card">
+          <span class="label">Anzeige</span>
+          <div class="setting">
+            <span class="setting-label">Hinweis „So funktioniert’s“ auf der Startseite</span>
+            ${chips('intro', 'Hinweis So funktioniert’s', [
+              { value: 'show', label: 'Anzeigen' },
+              { value: 'hide', label: 'Ausblenden' },
+            ], st.hideIntro ? 'hide' : 'show')}
+          </div>
+        </section>
+
+        <section class="card">
           <span class="label">Fortschritt</span>
           <p class="small" style="margin-top:0">${answered} Fragen beantwortet · ${errors} in der Fehlerkiste · ${p.runs.length} Durchgänge.
           Alles wird nur in diesem Browser gespeichert.</p>
@@ -128,6 +139,7 @@ export function renderSettings(main: HTMLElement): () => void {
       else if (name === 'feedback') updateSettings({ mcFeedback: v as Settings['mcFeedback'] });
       else if (name === 'source') updateSettings({ sourceFilter: v as SourceFilter });
       else if (name === 'distribution') updateSettings({ distribution: v as Distribution });
+      else if (name === 'intro') updateSettings({ hideIntro: v === 'hide' });
       else if (name.startsWith('timer-')) {
         const s = name.slice(6) as Subject;
         updateSettings({ timerMinutes: { ...st.timerMinutes, [s]: Number(v) || null } });

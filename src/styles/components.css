@@ -167,6 +167,20 @@ main {
 .card-tight {
   padding: var(--sp-4);
 }
+.intro-card {
+  position: relative;
+  padding-right: calc(var(--sp-4) + 40px);
+}
+.card-close {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  color: var(--c-text-muted);
+}
+.card-close:hover {
+  background: var(--c-rose);
+  color: var(--c-text);
+}
 .label {
   display: inline-block;
   font-size: var(--fs-xs);

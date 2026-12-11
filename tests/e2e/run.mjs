@@ -177,6 +177,24 @@ try {
   await page.waitForTimeout(250);
   check((await page.getAttribute('#drawer', 'aria-hidden')) === 'true', 'Esc schließt das Menü');
 
+  // Hinweis „So funktioniert’s“ schließen und in den Einstellungen wieder einblenden
+  {
+    const box = await page.$eval('[data-testid="intro-close"]', (el) => { const r = el.getBoundingClientRect(); const c = el.closest('.card').getBoundingClientRect(); return { w: r.width, h: r.height, right: c.right - r.right, top: r.top - c.top }; });
+    check(box.w >= 44 && box.h >= 44 && box.right < 12 && box.top < 12, `Kreuz oben rechts im Hinweis (${Math.round(box.w)}×${Math.round(box.h)} px)`);
+    await page.$eval('[data-testid="intro"]', (el) => el.scrollIntoView({ block: 'center' }));
+    await shot('01b-hinweis-mit-kreuz');
+    await page.tap('[data-testid="intro-close"]');
+    check((await page.$('[data-testid="intro"]')) === null, 'Kreuz schließt den Hinweis');
+    await page.reload();
+    await page.waitForSelector('[data-testid="subject-biology"]');
+    check((await page.$('[data-testid="intro"]')) === null, 'Hinweis bleibt nach dem Neuladen geschlossen');
+    await page.goto(BASE + '#/settings');
+    await page.tap('[data-testid="chip-intro-show"]');
+    await page.goto(BASE);
+    await page.waitForSelector('[data-testid="intro"]');
+    check(true, 'Einstellungen → Anzeige blendet den Hinweis wieder ein');
+  }
+
   // ---------- Biologie Mustertest 1 komplett ----------
   console.log('Biologie Mustertest 1');
   const bio = loadQuestions('biology');

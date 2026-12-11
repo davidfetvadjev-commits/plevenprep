@@ -6,6 +6,8 @@ export interface Settings {
   sourceFilter: 'original' | 'generated' | 'both';
   distribution: 'sample' | 'syllabus';
   timerMinutes: { biology: number | null; chemistry: number | null };
+  /** Hinweis „So funktioniert’s“ auf der Startseite ausgeblendet */
+  hideIntro: boolean;
 }
 
 const KEY = 'helixa:v1:settings';
@@ -16,6 +18,7 @@ export const DEFAULT_SETTINGS: Settings = {
   sourceFilter: 'both',
   distribution: 'sample',
   timerMinutes: { biology: null, chemistry: null },
+  hideIntro: false,
 };
 
 let current: Settings | null = null;
