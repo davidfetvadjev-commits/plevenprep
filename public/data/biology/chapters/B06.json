@@ -505,19 +505,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Capillaries."
+    "text": "[[capillary|Capillaries]]."
    },
    {
     "id": "B",
-    "text": "Lymph vessels."
+    "text": "[[lymph|Lymph vessels]]."
    },
    {
     "id": "C",
-    "text": "Arteries."
+    "text": "[[artery|Arteries]]."
    },
    {
     "id": "D",
-    "text": "Veins."
+    "text": "[[vein|Veins]]."
    }
   ],
   "answer": "C",
@@ -543,6 +543,7 @@
   "glossary": [
    "artery",
    "capillary",
+   "lymph",
    "vein"
   ]
  },
@@ -559,19 +560,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Veins."
+    "text": "[[vein|Veins]]."
    },
    {
     "id": "B",
-    "text": "Arteries."
+    "text": "[[artery|Arteries]]."
    },
    {
     "id": "C",
-    "text": "Capillaries."
+    "text": "[[capillary|Capillaries]]."
    },
    {
     "id": "D",
-    "text": "Aorta."
+    "text": "[[aorta|Aorta]]."
    }
   ],
   "answer": "C",
@@ -596,7 +597,9 @@
   },
   "glossary": [
    "aorta",
-   "capillary"
+   "artery",
+   "capillary",
+   "vein"
   ]
  },
  {
@@ -612,26 +615,26 @@
   "options": [
    {
     "id": "A",
-    "text": "Left atrium."
+    "text": "Left [[atrium]]."
    },
    {
     "id": "B",
-    "text": "Right ventricle."
+    "text": "Right [[ventricle]]."
    },
    {
     "id": "C",
-    "text": "Left ventricle."
+    "text": "Left [[ventricle]]."
    },
    {
     "id": "D",
-    "text": "Right atrium."
+    "text": "Right [[atrium]]."
    }
   ],
   "answer": "B",
   "shuffle": false,
   "explanation": {
    "de": {
-    "why": "Die rechte Herzkammer pumpt sauerstoffarmes Blut in die [[pulmonary-artery|Lungenarterie]]. Damit beginnt der Lungenkreislauf. Er endet im linken Vorhof.",
+    "why": "Die rechte Herzkammer pumpt sauerstoffarmes Blut in die [[pulmonary-artery|Lungenarterie]]. Damit beginnt der [[pulmonary-circulation|Lungenkreislauf]]. Er endet im linken Vorhof.",
     "wrong": {
      "C": "In der linken Kammer beginnt der Körperkreislauf (Aorta).",
      "D": "Der rechte Vorhof ist das Ende des Körperkreislaufs.",
@@ -639,7 +642,7 @@
     }
    },
    "en": {
-    "why": "The right [[ventricle]] pumps oxygen-poor blood into the [[pulmonary-artery|pulmonary artery]]; this starts the pulmonary circulation, which ends in the left atrium.",
+    "why": "The right [[ventricle]] pumps oxygen-poor blood into the [[pulmonary-artery|pulmonary artery]]; this starts the [[pulmonary-circulation|pulmonary circulation]], which ends in the left atrium.",
     "wrong": {
      "C": "The systemic circulation begins in the left ventricle (aorta).",
      "D": "The right atrium is the end of the systemic circulation.",
@@ -648,7 +651,9 @@
    }
   },
   "glossary": [
+   "atrium",
    "pulmonary-artery",
+   "pulmonary-circulation",
    "ventricle"
   ]
  },
@@ -659,25 +664,25 @@
   "syllabusTopic": "11",
   "difficulty": 2,
   "source": "generated",
-  "stem": "The valve between the left atrium and the left ventricle is the:",
+  "stem": "The valve between the left [[atrium]] and the left [[ventricle]] is the:",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Tricuspid valve."
+    "text": "[[heart-valve|Tricuspid valve]]."
    },
    {
     "id": "B",
-    "text": "Aortic valve."
+    "text": "[[heart-valve|Aortic valve]]."
    },
    {
     "id": "C",
-    "text": "Bicuspid (mitral) valve."
+    "text": "[[heart-valve|Bicuspid (mitral) valve]]."
    },
    {
     "id": "D",
-    "text": "Pulmonary valve."
+    "text": "[[heart-valve|Pulmonary valve]]."
    }
   ],
   "answer": "C",
@@ -701,7 +706,9 @@
    }
   },
   "glossary": [
-   "heart-valve"
+   "atrium",
+   "heart-valve",
+   "ventricle"
   ]
  },
  {
@@ -717,11 +724,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Sinoatrial (SA) node."
+    "text": "[[sinoatrial-node|Sinoatrial (SA) node]]."
    },
    {
     "id": "B",
-    "text": "Pericardium."
+    "text": "[[pericardium|Pericardium]]."
    },
    {
     "id": "C",
@@ -774,15 +781,15 @@
    },
    {
     "id": "B",
-    "text": "Diastole."
+    "text": "[[diastole|Diastole]]."
    },
    {
     "id": "C",
-    "text": "Cardiac output."
+    "text": "[[cardiac-output|Cardiac output]]."
    },
    {
     "id": "D",
-    "text": "Systole."
+    "text": "[[systole|Systole]]."
    }
   ],
   "answer": "B",
@@ -818,7 +825,7 @@
   "syllabusTopic": "11",
   "difficulty": 2,
   "source": "generated",
-  "stem": "Which blood vessels carry oxygenated blood from the lungs to the heart?",
+  "stem": "Which blood vessels carry oxygenated blood from the [[lung|lungs]] to the heart?",
   "part": "B",
   "type": "short",
   "shuffle": false,
@@ -844,6 +851,7 @@
    }
   },
   "glossary": [
+   "lung",
    "vein"
   ]
  }

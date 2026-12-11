@@ -11,7 +11,7 @@ bleibt im Browser (localStorage).
 |---|---|---|
 | a | Grundgerüst, Design, Testablauf mit allen Originalfragen (4 × Bio, 1 × Chemie) | ✅ |
 | b | Modi (Simulation mit Timer, nur MC, nur Kurzantworten, nach Kapitel), Filter, Auswertung sofort/am Ende, Fehlerkiste, Fortschritt pro Kapitel, Export/Import | ✅ |
-| c | Glossar: 317 antippbare Fachbegriffe (Bottom Sheet / Popover, DE/EN, verwandte Begriffe, „Mehr Fragen“), durchsuchbare Glossar-Seite | ✅ |
+| c | Glossar: 363 antippbare Fachbegriffe (Bottom Sheet / Popover, DE/EN, verwandte Begriffe, „Mehr Fragen“), durchsuchbare Glossar-Seite | ✅ |
 | d | Strukturformeln als SVG (Halbstrukturformel, Fischer, Haworth, Reaktionsschema) mit antippbaren funktionellen Gruppen, Molekül-Fenster (Name, Stoffklasse, Summenformel), Seite „Strukturformeln“ mit 94 Molekülen | ✅ |
 | e | Neue Fragen: Biologie 150 (130 MC + 20 Kurzantworten, alle 24 Kapitel, gewichtet nach Prüfungsrelevanz); Chemie noch keine | Bio ✅ · Chemie offen |
 

@@ -976,25 +976,25 @@
   "syllabusTopic": "48",
   "difficulty": 1,
   "source": "generated",
-  "stem": "Which organelle contains digestive enzymes that break down worn-out parts of the cell?",
+  "stem": "Which organelle contains digestive [[enzyme|enzymes]] that break down worn-out parts of the cell?",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Ribosome."
+    "text": "[[ribosome|Ribosome]]."
    },
    {
     "id": "B",
-    "text": "Nucleolus."
+    "text": "[[nucleolus|Nucleolus]]."
    },
    {
     "id": "C",
-    "text": "Lysosome."
+    "text": "[[lysosome|Lysosome]]."
    },
    {
     "id": "D",
-    "text": "Centriole."
+    "text": "[[centriole|Centriole]]."
    }
   ],
   "answer": "C",
@@ -1018,7 +1018,10 @@
    }
   },
   "glossary": [
+   "centriole",
+   "enzyme",
    "lysosome",
+   "nucleolus",
    "ribosome"
   ]
  },
@@ -1029,25 +1032,25 @@
   "syllabusTopic": "48",
   "difficulty": 2,
   "source": "generated",
-  "stem": "Ribosomal RNA is synthesized in the:",
+  "stem": "Ribosomal [[rna|RNA]] is synthesized in the:",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Golgi apparatus."
+    "text": "[[golgi-apparatus|Golgi apparatus]]."
    },
    {
     "id": "B",
-    "text": "Lysosome."
+    "text": "[[lysosome|Lysosome]]."
    },
    {
     "id": "C",
-    "text": "Mitochondrion."
+    "text": "[[mitochondrion|Mitochondrion]]."
    },
    {
     "id": "D",
-    "text": "Nucleolus."
+    "text": "[[nucleolus|Nucleolus]]."
    }
   ],
   "answer": "D",
@@ -1072,6 +1075,10 @@
   },
   "glossary": [
    "golgi-apparatus",
+   "lysosome",
+   "mitochondrion",
+   "nucleolus",
+   "rna",
    "rrna"
   ]
  },
@@ -1088,19 +1095,19 @@
   "options": [
    {
     "id": "A",
-    "text": "As a circular DNA molecule in the cytoplasm (nucleoid)."
+    "text": "As a circular [[dna|DNA]] molecule in the [[cytoplasm]] ([[prokaryote|nucleoid]])."
    },
    {
     "id": "B",
-    "text": "In the mitochondria."
+    "text": "In the [[mitochondrion|mitochondria]]."
    },
    {
     "id": "C",
-    "text": "In the cell wall."
+    "text": "In the [[cell-wall|cell wall]]."
    },
    {
     "id": "D",
-    "text": "In a nucleus surrounded by a double membrane."
+    "text": "In a [[nucleus]] surrounded by a double membrane."
    }
   ],
   "answer": "A",
@@ -1124,8 +1131,12 @@
    }
   },
   "glossary": [
+   "cell-wall",
    "cytoplasm",
+   "dna",
    "eukaryote",
+   "mitochondrion",
+   "nucleus",
    "prokaryote"
   ]
  },
@@ -1142,19 +1153,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Golgi apparatus."
+    "text": "[[golgi-apparatus|Golgi apparatus]]."
    },
    {
     "id": "B",
-    "text": "Ribosome."
+    "text": "[[ribosome|Ribosome]]."
    },
    {
     "id": "C",
-    "text": "Mitochondrion."
+    "text": "[[mitochondrion|Mitochondrion]]."
    },
    {
     "id": "D",
-    "text": "Lysosome."
+    "text": "[[lysosome|Lysosome]]."
    }
   ],
   "answer": "C",
@@ -1179,7 +1190,10 @@
   },
   "glossary": [
    "cristae",
-   "mitochondrion"
+   "golgi-apparatus",
+   "lysosome",
+   "mitochondrion",
+   "ribosome"
   ]
  },
  {
@@ -1199,7 +1213,7 @@
    },
    {
     "id": "B",
-    "text": "Found only in the nucleus."
+    "text": "Found only in the [[nucleus]]."
    },
    {
     "id": "C",
@@ -1231,6 +1245,7 @@
    }
   },
   "glossary": [
+   "nucleus",
    "ribosome"
   ]
  },
@@ -1251,15 +1266,15 @@
    },
    {
     "id": "B",
-    "text": "Storage of lipids."
+    "text": "Storage of [[lipid|lipids]]."
    },
    {
     "id": "C",
-    "text": "Photosynthesis."
+    "text": "[[photosynthesis|Photosynthesis]]."
    },
    {
     "id": "D",
-    "text": "Protein synthesis."
+    "text": "[[protein|Protein]] synthesis."
    }
   ],
   "answer": "A",
@@ -1284,7 +1299,10 @@
   },
   "glossary": [
    "cell-inclusion",
-   "mitotic-spindle"
+   "lipid",
+   "mitotic-spindle",
+   "photosynthesis",
+   "protein"
   ]
  },
  {
@@ -1319,7 +1337,7 @@
   "shuffle": false,
   "explanation": {
    "de": {
-    "why": "Die Zelltheorie besagt: Alle Lebewesen bestehen aus [[cell|Zellen]], die Zelle ist die kleinste Lebenseinheit, und jede Zelle entsteht aus einer Zelle.",
+    "why": "Die [[cell-theory|Zelltheorie]] besagt: Alle Lebewesen bestehen aus [[cell|Zellen]], die Zelle ist die kleinste Lebenseinheit, und jede Zelle entsteht aus einer Zelle.",
     "wrong": {
      "C": "Auch Pflanzen, Pilze und Bakterien bestehen aus Zellen.",
      "B": "Zellen entstehen nur aus Zellen (omnis cellula e cellula).",
@@ -1327,7 +1345,7 @@
     }
    },
    "en": {
-    "why": "The cell theory states that all living things are made of [[cell|cells]], the cell is the smallest unit of life, and every cell comes from a pre-existing cell.",
+    "why": "The [[cell-theory|cell theory]] states that all living things are made of [[cell|cells]], the cell is the smallest unit of life, and every cell comes from a pre-existing cell.",
     "wrong": {
      "C": "Plants, fungi and bacteria are made of cells too.",
      "B": "Cells arise only from pre-existing cells (omnis cellula e cellula).",
@@ -1336,7 +1354,8 @@
    }
   },
   "glossary": [
-   "cell"
+   "cell",
+   "cell-theory"
   ]
  },
  {
@@ -1352,19 +1371,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Ribosomes."
+    "text": "[[ribosome|Ribosomes]]."
    },
    {
     "id": "B",
-    "text": "Cell wall."
+    "text": "[[cell-wall|Cell wall]]."
    },
    {
     "id": "C",
-    "text": "Mitochondria."
+    "text": "[[mitochondrion|Mitochondria]]."
    },
    {
     "id": "D",
-    "text": "Plasma membrane."
+    "text": "[[plasma-membrane|Plasma membrane]]."
    }
   ],
   "answer": "B",
@@ -1389,7 +1408,9 @@
   },
   "glossary": [
    "cell-wall",
-   "plasma-membrane"
+   "mitochondrion",
+   "plasma-membrane",
+   "ribosome"
   ]
  },
  {
@@ -1399,25 +1420,25 @@
   "syllabusTopic": "47",
   "difficulty": 1,
   "source": "generated",
-  "stem": "Which of the following is NOT found in a typical bacterial cell?",
+  "stem": "Which of the following is NOT found in a typical [[bacterium|bacterial cell]]?",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Cell wall."
+    "text": "[[cell-wall|Cell wall]]."
    },
    {
     "id": "B",
-    "text": "Mitochondria."
+    "text": "[[mitochondrion|Mitochondria]]."
    },
    {
     "id": "C",
-    "text": "Ribosomes."
+    "text": "[[ribosome|Ribosomes]]."
    },
    {
     "id": "D",
-    "text": "Plasma membrane."
+    "text": "[[plasma-membrane|Plasma membrane]]."
    }
   ],
   "answer": "B",
@@ -1441,7 +1462,11 @@
    }
   },
   "glossary": [
-   "bacterium"
+   "bacterium",
+   "cell-wall",
+   "mitochondrion",
+   "plasma-membrane",
+   "ribosome"
   ]
  },
  {
@@ -1451,7 +1476,7 @@
   "syllabusTopic": "48",
   "difficulty": 1,
   "source": "generated",
-  "stem": "Name the organelles of plant cells that contain chlorophyll and carry out photosynthesis.",
+  "stem": "Name the [[organelle|organelles]] of plant cells that contain chlorophyll and carry out photosynthesis.",
   "part": "B",
   "type": "short",
   "shuffle": false,
@@ -1477,6 +1502,7 @@
   },
   "glossary": [
    "chloroplast",
+   "organelle",
    "photosynthesis"
   ]
  },
@@ -1487,7 +1513,7 @@
   "syllabusTopic": "48",
   "difficulty": 1,
   "source": "generated",
-  "stem": "Name the small organelles, present in both prokaryotic and eukaryotic cells, on which proteins are synthesized.",
+  "stem": "Name the small organelles, present in both prokaryotic and eukaryotic cells, on which [[protein|proteins]] are synthesized.",
   "part": "B",
   "type": "short",
   "shuffle": false,
@@ -1513,6 +1539,7 @@
   },
   "glossary": [
    "mrna",
+   "protein",
    "ribosome",
    "translation"
   ]

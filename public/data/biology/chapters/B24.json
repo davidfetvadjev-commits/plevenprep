@@ -1392,7 +1392,7 @@
   "syllabusTopic": "66",
   "difficulty": 3,
   "source": "generated",
-  "stem": "In pea plants, tall (T) is dominant to dwarf (t). What proportion of the offspring of the cross Tt x tt will be dwarf?",
+  "stem": "In pea plants, tall (T) is [[dominant]] to dwarf (t). What proportion of the offspring of the cross Tt x tt will be dwarf?",
   "part": "A",
   "type": "mc",
   "options": [
@@ -1434,6 +1434,7 @@
    }
   },
   "glossary": [
+   "dominant",
    "gamete"
   ]
  },
@@ -1444,13 +1445,13 @@
   "syllabusTopic": "66",
   "difficulty": 2,
   "source": "generated",
-  "stem": "A cross between an individual with the dominant phenotype and a homozygous recessive individual, used to find out the unknown genotype, is called a:",
+  "stem": "A cross between an individual with the [[dominant]] [[phenotype]] and a [[homozygous]] [[recessive]] individual, used to find out the unknown [[genotype]], is called a:",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Dihybrid cross."
+    "text": "[[dihybrid-cross|Dihybrid cross]]."
    },
    {
     "id": "B",
@@ -1462,7 +1463,7 @@
    },
    {
     "id": "D",
-    "text": "Test cross."
+    "text": "[[test-cross|Test cross]]."
    }
   ],
   "answer": "D",
@@ -1486,7 +1487,13 @@
    }
   },
   "glossary": [
-   "dihybrid-cross"
+   "dihybrid-cross",
+   "dominant",
+   "genotype",
+   "homozygous",
+   "phenotype",
+   "recessive",
+   "test-cross"
   ]
  },
  {
@@ -1502,19 +1509,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Allele."
+    "text": "[[allele|Allele]]."
    },
    {
     "id": "B",
-    "text": "Karyotype."
+    "text": "[[karyotype|Karyotype]]."
    },
    {
     "id": "C",
-    "text": "Phenotype."
+    "text": "[[phenotype|Phenotype]]."
    },
    {
     "id": "D",
-    "text": "Genotype."
+    "text": "[[genotype|Genotype]]."
    }
   ],
   "answer": "D",
@@ -1540,6 +1547,7 @@
   "glossary": [
    "allele",
    "genotype",
+   "karyotype",
    "phenotype"
   ]
  },
@@ -1564,11 +1572,11 @@
    },
    {
     "id": "C",
-    "text": "Alleles of different genes are inherited independently of each other."
+    "text": "[[allele|Alleles]] of different [[gene|genes]] are inherited independently of each other."
    },
    {
     "id": "D",
-    "text": "The two alleles of a gene separate during gamete formation, so each gamete receives only one."
+    "text": "The two [[allele|alleles]] of a [[gene]] separate during [[meiosis|gamete formation]], so each [[gamete]] receives only one."
    }
   ],
   "answer": "D",
@@ -1592,8 +1600,12 @@
    }
   },
   "glossary": [
+   "allele",
+   "gamete",
+   "gene",
    "independent-assortment",
-   "law-of-segregation"
+   "law-of-segregation",
+   "meiosis"
   ]
  },
  {
@@ -1603,7 +1615,7 @@
   "syllabusTopic": "66",
   "difficulty": 3,
   "source": "generated",
-  "stem": "What fraction of the offspring of the cross AaBb x AaBb will be homozygous recessive for both genes (aabb)?",
+  "stem": "What fraction of the offspring of the cross AaBb x AaBb will be [[homozygous]] [[recessive]] for both [[gene|genes]] (aabb)?",
   "part": "A",
   "type": "mc",
   "options": [
@@ -1644,7 +1656,11 @@
     }
    }
   },
-  "glossary": []
+  "glossary": [
+   "gene",
+   "homozygous",
+   "recessive"
+  ]
  },
  {
   "id": "bio-b24-g06",
@@ -1653,7 +1669,7 @@
   "syllabusTopic": "66",
   "difficulty": 2,
   "source": "generated",
-  "stem": "The cross Aa x Aa (complete dominance) gives a genotypic ratio of:",
+  "stem": "The cross Aa x Aa (complete dominance) gives a [[genotype|genotypic ratio]] of:",
   "part": "A",
   "type": "mc",
   "options": [
@@ -1694,7 +1710,9 @@
     }
    }
   },
-  "glossary": []
+  "glossary": [
+   "genotype"
+  ]
  },
  {
   "id": "bio-b24-g07",
@@ -1703,7 +1721,7 @@
   "syllabusTopic": "67",
   "difficulty": 3,
   "source": "generated",
-  "stem": "A woman who is a carrier of colour blindness and a man with normal vision have a son. What is the probability that the son is colour-blind?",
+  "stem": "A woman who is a carrier of [[color-blindness|colour blindness]] and a man with normal vision have a son. What is the probability that the son is colour-blind?",
   "part": "A",
   "type": "mc",
   "options": [
@@ -1761,11 +1779,11 @@
   "options": [
    {
     "id": "A",
-    "text": "The number of autosomes."
+    "text": "The number of [[sex-chromosomes|autosomes]]."
    },
    {
     "id": "B",
-    "text": "The sex chromosome in the sperm cell."
+    "text": "The sex [[chromosome]] in the sperm cell."
    },
    {
     "id": "C",
@@ -1773,7 +1791,7 @@
    },
    {
     "id": "D",
-    "text": "The sex chromosome in the egg cell."
+    "text": "The sex [[chromosome]] in the [[gamete|egg cell]]."
    }
   ],
   "answer": "B",
@@ -1796,7 +1814,11 @@
     }
    }
   },
-  "glossary": []
+  "glossary": [
+   "chromosome",
+   "gamete",
+   "sex-chromosomes"
+  ]
  },
  {
   "id": "bio-b24-g09",
@@ -1805,25 +1827,25 @@
   "syllabusTopic": "67",
   "difficulty": 2,
   "source": "generated",
-  "stem": "Haemophilia is a recessive X-linked disorder. It is more common in males because:",
+  "stem": "Haemophilia is a [[recessive]] X-linked disorder. It is more common in males because:",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Males have only one X chromosome."
+    "text": "Males have only one [[sex-chromosomes|X chromosome]]."
    },
    {
     "id": "B",
-    "text": "Females have no X chromosome."
+    "text": "Females have no [[sex-chromosomes|X chromosome]]."
    },
    {
     "id": "C",
-    "text": "The allele is located on the Y chromosome."
+    "text": "The [[allele]] is located on the Y [[chromosome]]."
    },
    {
     "id": "D",
-    "text": "Males have two X chromosomes."
+    "text": "Males have two [[sex-chromosomes|X chromosomes]]."
    }
   ],
   "answer": "A",
@@ -1847,6 +1869,10 @@
    }
   },
   "glossary": [
+   "allele",
+   "chromosome",
+   "recessive",
+   "sex-chromosomes",
    "sex-linked"
   ]
  },
@@ -1857,7 +1883,7 @@
   "syllabusTopic": "66",
   "difficulty": 2,
   "source": "generated",
-  "stem": "A person with blood group O has the genotype:",
+  "stem": "A person with blood group O has the [[genotype]]:",
   "part": "A",
   "type": "mc",
   "options": [
@@ -1901,6 +1927,7 @@
   "glossary": [
    "abo-blood-group",
    "allele",
+   "genotype",
    "multiple-alleles"
   ]
  },
@@ -1911,25 +1938,25 @@
   "syllabusTopic": "66",
   "difficulty": 1,
   "source": "generated",
-  "stem": "An individual with the genotype Aa is:",
+  "stem": "An individual with the [[genotype]] Aa is:",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Haploid."
+    "text": "[[haploid|Haploid]]."
    },
    {
     "id": "B",
-    "text": "Heterozygous."
+    "text": "[[heterozygous|Heterozygous]]."
    },
    {
     "id": "C",
-    "text": "Homozygous recessive."
+    "text": "[[homozygous|Homozygous]] [[recessive]]."
    },
    {
     "id": "D",
-    "text": "Homozygous dominant."
+    "text": "[[homozygous|Homozygous]] [[dominant]]."
    }
   ],
   "answer": "B",
@@ -1953,8 +1980,12 @@
    }
   },
   "glossary": [
+   "dominant",
+   "genotype",
+   "haploid",
    "heterozygous",
-   "homozygous"
+   "homozygous",
+   "recessive"
   ]
  },
  {
@@ -1964,7 +1995,7 @@
   "syllabusTopic": "66",
   "difficulty": 1,
   "source": "generated",
-  "stem": "In pea plants, yellow seeds are dominant to green seeds. What is the phenotype of the F1 offspring of a cross between a homozygous yellow plant and a green plant?",
+  "stem": "In pea plants, yellow seeds are [[dominant]] to green seeds. What is the [[phenotype]] of the F1 offspring of a cross between a [[homozygous]] yellow plant and a green plant?",
   "part": "B",
   "type": "short",
   "shuffle": false,
@@ -1992,7 +2023,9 @@
   },
   "glossary": [
    "dominant",
-   "f1-generation"
+   "f1-generation",
+   "homozygous",
+   "phenotype"
   ]
  },
  {
@@ -2002,7 +2035,7 @@
   "syllabusTopic": "67",
   "difficulty": 1,
   "source": "generated",
-  "stem": "What are traits called whose genes are located on the X chromosome?",
+  "stem": "What are traits called whose [[gene|genes]] are located on the [[sex-chromosomes|X chromosome]]?",
   "part": "B",
   "type": "short",
   "shuffle": false,
@@ -2031,6 +2064,8 @@
    }
   },
   "glossary": [
+   "gene",
+   "sex-chromosomes",
    "sex-linked"
   ]
  },
@@ -2041,7 +2076,7 @@
   "syllabusTopic": "66",
   "difficulty": 2,
   "source": "generated",
-  "stem": "What is the phenotypic ratio in the F2 generation of a monohybrid cross with complete dominance?",
+  "stem": "What is the [[phenotype|phenotypic ratio]] in the F2 generation of a monohybrid cross with complete dominance?",
   "part": "B",
   "type": "short",
   "shuffle": false,
@@ -2069,7 +2104,8 @@
   },
   "glossary": [
    "f2-generation",
-   "monohybrid-cross"
+   "monohybrid-cross",
+   "phenotype"
   ]
  }
 ]

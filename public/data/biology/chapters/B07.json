@@ -186,19 +186,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Alveoli."
+    "text": "[[alveolus|Alveoli]]."
    },
    {
     "id": "B",
-    "text": "Larynx."
+    "text": "[[larynx|Larynx]]."
    },
    {
     "id": "C",
-    "text": "Trachea."
+    "text": "[[trachea|Trachea]]."
    },
    {
     "id": "D",
-    "text": "Bronchi."
+    "text": "[[bronchiole|Bronchi]]."
    }
   ],
   "answer": "A",
@@ -223,6 +223,7 @@
   },
   "glossary": [
    "alveolus",
+   "bronchiole",
    "larynx",
    "trachea"
   ]
@@ -240,19 +241,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Larynx."
+    "text": "[[larynx|Larynx]]."
    },
    {
     "id": "B",
-    "text": "Trachea."
+    "text": "[[trachea|Trachea]]."
    },
    {
     "id": "C",
-    "text": "Pharynx."
+    "text": "[[pharynx|Pharynx]]."
    },
    {
     "id": "D",
-    "text": "Bronchi."
+    "text": "[[bronchiole|Bronchi]]."
    }
   ],
   "answer": "A",
@@ -276,8 +277,10 @@
    }
   },
   "glossary": [
+   "bronchiole",
    "larynx",
-   "pharynx"
+   "pharynx",
+   "trachea"
   ]
  },
  {
@@ -345,7 +348,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Bound to platelets."
+    "text": "Bound to [[platelet|platelets]]."
    },
    {
     "id": "B",
@@ -353,7 +356,7 @@
    },
    {
     "id": "C",
-    "text": "Bound to hemoglobin in red blood cells."
+    "text": "Bound to [[hemoglobin]] in [[erythrocyte|red blood cells]]."
    },
    {
     "id": "D",
@@ -381,7 +384,9 @@
    }
   },
   "glossary": [
-   "hemoglobin"
+   "erythrocyte",
+   "hemoglobin",
+   "platelet"
   ]
  }
 ]

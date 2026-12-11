@@ -12,7 +12,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Ovary."
+    "text": "[[ovary|Ovary]]."
    },
    {
     "id": "B",
@@ -20,11 +20,11 @@
    },
    {
     "id": "C",
-    "text": "Uterus."
+    "text": "[[uterus|Uterus]]."
    },
    {
     "id": "D",
-    "text": "Fallopian tube (oviduct)."
+    "text": "[[fallopian-tube|Fallopian tube (oviduct)]]."
    }
   ],
   "answer": "D",
@@ -48,7 +48,10 @@
    }
   },
   "glossary": [
+   "fallopian-tube",
    "fertilization",
+   "ovary",
+   "uterus",
    "zygote"
   ]
  },
@@ -59,25 +62,25 @@
   "syllabusTopic": "20",
   "difficulty": 1,
   "source": "generated",
-  "stem": "Sperm cells are produced in the:",
+  "stem": "[[gamete|Sperm cells]] are produced in the:",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Prostate gland."
+    "text": "Prostate [[gland]]."
    },
    {
     "id": "B",
-    "text": "Urethra."
+    "text": "[[urethra|Urethra]]."
    },
    {
     "id": "C",
-    "text": "Seminal vesicles."
+    "text": "Seminal [[vesicle|vesicles]]."
    },
    {
     "id": "D",
-    "text": "Testes."
+    "text": "[[testis|Testes]]."
    }
   ],
   "answer": "D",
@@ -101,7 +104,12 @@
    }
   },
   "glossary": [
-   "meiosis"
+   "gamete",
+   "gland",
+   "meiosis",
+   "testis",
+   "urethra",
+   "vesicle"
   ]
  },
  {
@@ -111,13 +119,13 @@
   "syllabusTopic": "22",
   "difficulty": 1,
   "source": "generated",
-  "stem": "The diploid cell formed by the fusion of an egg cell and a sperm cell is called a:",
+  "stem": "The [[diploid]] cell formed by the fusion of an egg cell and a sperm cell is called a:",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Zygote."
+    "text": "[[zygote|Zygote]]."
    },
    {
     "id": "B",
@@ -129,7 +137,7 @@
    },
    {
     "id": "D",
-    "text": "Gamete."
+    "text": "[[gamete|Gamete]]."
    }
   ],
   "answer": "A",

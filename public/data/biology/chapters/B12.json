@@ -128,19 +128,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Cerebellum."
+    "text": "[[cerebellum|Cerebellum]]."
    },
    {
     "id": "B",
-    "text": "Cerebrum."
+    "text": "[[cerebrum|Cerebrum]]."
    },
    {
     "id": "C",
-    "text": "Hypothalamus."
+    "text": "[[hypothalamus|Hypothalamus]]."
    },
    {
     "id": "D",
-    "text": "Medulla oblongata."
+    "text": "[[medulla-oblongata|Medulla oblongata]]."
    }
   ],
   "answer": "A",
@@ -183,7 +183,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Outside the vertebral column."
+    "text": "Outside the [[vertebral-column|vertebral column]]."
    },
    {
     "id": "B",
@@ -202,7 +202,7 @@
   "shuffle": false,
   "explanation": {
    "de": {
-    "why": "Im [[spinal-cord|Rückenmark]] liegt die graue Substanz (Nervenzellkörper) innen in Schmetterlingsform. Die weiße Substanz (Nervenfasern) umgibt sie außen – im Großhirn ist es umgekehrt.",
+    "why": "Im [[spinal-cord|Rückenmark]] liegt die [[grey-matter|graue Substanz]] (Nervenzellkörper) innen in Schmetterlingsform. Die weiße Substanz (Nervenfasern) umgibt sie außen – im Großhirn ist es umgekehrt.",
     "wrong": {
      "B": "Außen liegt beim Rückenmark die weiße Substanz.",
      "C": "Spinalnerven bestehen aus Nervenfasern; die graue Substanz liegt im Rückenmark selbst.",
@@ -210,7 +210,7 @@
     }
    },
    "en": {
-    "why": "In the [[spinal-cord|spinal cord]] the grey matter (nerve cell bodies) lies inside in a butterfly shape and the white matter (nerve fibres) surrounds it – the reverse of the cerebrum.",
+    "why": "In the [[spinal-cord|spinal cord]] the [[grey-matter|grey matter]] (nerve cell bodies) lies inside in a butterfly shape and the white matter (nerve fibres) surrounds it – the reverse of the cerebrum.",
     "wrong": {
      "B": "The outer part of the spinal cord is white matter.",
      "C": "Spinal nerves consist of nerve fibres; the grey matter lies in the cord itself.",
@@ -219,7 +219,9 @@
    }
   },
   "glossary": [
-   "spinal-cord"
+   "grey-matter",
+   "spinal-cord",
+   "vertebral-column"
   ]
  },
  {
@@ -287,19 +289,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Myelin sheath."
+    "text": "[[myelin-sheath|Myelin sheath]]."
    },
    {
     "id": "B",
-    "text": "Axon."
+    "text": "[[axon|Axon]]."
    },
    {
     "id": "C",
-    "text": "Dendrite."
+    "text": "[[dendrite|Dendrite]]."
    },
    {
     "id": "D",
-    "text": "Synapse."
+    "text": "[[synapse|Synapse]]."
    }
   ],
   "answer": "D",
@@ -325,6 +327,7 @@
   "glossary": [
    "axon",
    "dendrite",
+   "myelin-sheath",
    "synapse"
   ]
  },

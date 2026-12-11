@@ -43,6 +43,48 @@
   "count": 5
  },
  {
+  "id": "myofilament",
+  "en": "actin and myosin (myofilaments)",
+  "de": "Aktin und Myosin (Myofilamente)",
+  "def": {
+   "de": "Dünne Aktin- und dicke Myosinfilamente bilden die Sarkomere der Muskelfasern. Bei der Kontraktion ziehen die Myosinköpfe unter ATP-Verbrauch die Aktinfilamente zur Mitte (Gleitfilamentmechanismus).",
+   "en": "Thin actin and thick myosin filaments make up the sarcomeres of muscle fibres. During contraction the myosin heads use ATP to pull the actin filaments towards the centre (sliding filament mechanism)."
+  },
+  "related": [
+   "sarcomere",
+   "myofibril",
+   "atp"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B04"
+  ],
+  "count": 1
+ },
+ {
+  "id": "active-site",
+  "en": "active site (substrate)",
+  "de": "aktives Zentrum (Substrat)",
+  "def": {
+   "de": "Bereich eines Enzyms, an den das Substrat (der umzusetzende Stoff) passgenau bindet und umgesetzt wird. Form und Ladung passen wie Schlüssel und Schloss zusammen.",
+   "en": "The region of an enzyme to which the substrate (the substance acted on) binds precisely and is converted. Shape and charge fit like a lock and key."
+  },
+  "related": [
+   "enzyme",
+   "enzyme-specificity",
+   "catalyst"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B17"
+  ],
+  "count": 1
+ },
+ {
   "id": "active-transport",
   "en": "active transport",
   "de": "aktiver Transport",
@@ -100,7 +142,7 @@
   "chapters": [
    "B13"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "adrenaline",
@@ -190,7 +232,7 @@
    "B20",
    "B24"
   ],
-  "count": 7
+  "count": 9
  },
  {
   "id": "alveolus",
@@ -279,10 +321,11 @@
    "chemistry"
   ],
   "chapters": [
+   "B16",
    "B17",
    "O10"
   ],
-  "count": 5
+  "count": 8
  },
  {
   "id": "amino-group",
@@ -326,9 +369,10 @@
    "biology"
   ],
   "chapters": [
-   "B08"
+   "B08",
+   "B22"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "anabolism",
@@ -370,7 +414,7 @@
   "chapters": [
    "B23"
   ],
-  "count": 4
+  "count": 6
  },
  {
   "id": "anomer",
@@ -395,6 +439,26 @@
   "count": 1
  },
  {
+  "id": "antagonist-muscle",
+  "en": "antagonists (muscles)",
+  "de": "Gegenspieler (Antagonisten)",
+  "def": {
+   "de": "Muskeln mit entgegengesetzter Wirkung am selben Gelenk, z. B. Bizeps (Beuger) und Trizeps (Strecker). Muskeln können nur ziehen, deshalb braucht jede Bewegung einen Gegenspieler für die Rückbewegung.",
+   "en": "Muscles with opposite actions at the same joint, e.g. the biceps (flexor) and triceps (extensor). Muscles can only pull, so every movement needs an antagonist to move back."
+  },
+  "related": [
+   "skeletal-muscle",
+   "tendon"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B04"
+  ],
+  "count": 1
+ },
+ {
   "id": "antibody",
   "en": "antibody",
   "de": "Antikörper (Immunglobulin)",
@@ -412,7 +476,7 @@
   "chapters": [
    "B05"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "aorta",
@@ -474,9 +538,10 @@
    "biology"
   ],
   "chapters": [
-   "B06"
+   "B06",
+   "B09"
   ],
-  "count": 1
+  "count": 3
  },
  {
   "id": "assimilation",
@@ -540,9 +605,10 @@
   "chapters": [
    "B04",
    "B15",
+   "B20",
    "B21"
   ],
-  "count": 10
+  "count": 15
  },
  {
   "id": "atrium",
@@ -563,7 +629,7 @@
   "chapters": [
    "B06"
   ],
-  "count": 2
+  "count": 4
  },
  {
   "id": "autotroph",
@@ -623,9 +689,10 @@
    "biology"
   ],
   "chapters": [
+   "B05",
    "B15"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "base",
@@ -642,12 +709,14 @@
    "litmus"
   ],
   "subjects": [
+   "biology",
    "chemistry"
   ],
   "chapters": [
+   "B18",
    "O06"
   ],
-  "count": 1
+  "count": 4
  },
  {
   "id": "basement-membrane",
@@ -797,6 +866,27 @@
   "chapters": [
    "B05"
   ],
+  "count": 2
+ },
+ {
+  "id": "blood-clotting",
+  "en": "blood clotting (coagulation)",
+  "de": "Blutgerinnung",
+  "def": {
+   "de": "Verschluss einer Gefäßverletzung: Blutplättchen bilden einen Pfropf, dann wandelt Thrombin das gelöste Fibrinogen in unlösliche Fibrinfäden um, die ein festes Gerinnsel bilden. Calcium-Ionen sind dafür nötig.",
+   "en": "Sealing of a vessel injury: platelets form a plug, then thrombin converts soluble fibrinogen into insoluble fibrin threads that form a solid clot. Calcium ions are required."
+  },
+  "related": [
+   "platelet",
+   "fibrinogen",
+   "serum"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B05"
+  ],
   "count": 1
  },
  {
@@ -819,7 +909,7 @@
    "B02",
    "B05"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "bone",
@@ -862,7 +952,7 @@
   "chapters": [
    "B07"
   ],
-  "count": 1
+  "count": 3
  },
  {
   "id": "bronsted-lowry-theory",
@@ -924,9 +1014,11 @@
    "biology"
   ],
   "chapters": [
-   "B17"
+   "B17",
+   "B20",
+   "B21"
   ],
-  "count": 1
+  "count": 4
  },
  {
   "id": "carbon-double-bond",
@@ -1034,9 +1126,10 @@
   ],
   "chapters": [
    "B02",
-   "B03"
+   "B03",
+   "B04"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "catabolism",
@@ -1105,6 +1198,27 @@
   "count": 5
  },
  {
+  "id": "cell-cycle",
+  "en": "cell cycle",
+  "de": "Zellzyklus",
+  "def": {
+   "de": "Folge von Interphase (G1-, S- und G2-Phase) und Zellteilung (Mitose und Cytokinese). In der S-Phase wird die DNA verdoppelt, in der Mitose gleichmäßig verteilt.",
+   "en": "The sequence of interphase (G1, S and G2) and cell division (mitosis and cytokinesis). DNA is duplicated in the S phase and distributed equally in mitosis."
+  },
+  "related": [
+   "interphase",
+   "mitosis",
+   "replication"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B23"
+  ],
+  "count": 1
+ },
+ {
   "id": "cell-inclusion",
   "en": "cell inclusion",
   "de": "Zelleinschluss",
@@ -1124,6 +1238,26 @@
   "count": 2
  },
  {
+  "id": "cell-theory",
+  "en": "cell theory",
+  "de": "Zelltheorie",
+  "def": {
+   "de": "Grundsatz der Biologie: Alle Lebewesen bestehen aus einer oder mehreren Zellen, die Zelle ist die kleinste lebende Einheit, und jede Zelle entsteht aus einer anderen Zelle.",
+   "en": "A basic principle of biology: all living things consist of one or more cells, the cell is the smallest living unit, and every cell arises from another cell."
+  },
+  "related": [
+   "cell",
+   "virus"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B15"
+  ],
+  "count": 1
+ },
+ {
   "id": "cell-wall",
   "en": "cell wall",
   "de": "Zellwand",
@@ -1141,6 +1275,29 @@
   ],
   "chapters": [
    "B15",
+   "B19",
+   "B20"
+  ],
+  "count": 7
+ },
+ {
+  "id": "cellulose",
+  "en": "cellulose",
+  "de": "Cellulose",
+  "def": {
+   "de": "Unverzweigtes Polysaccharid aus β-Glucose und Hauptbestandteil der pflanzlichen Zellwand. Der Mensch kann es nicht verdauen; es dient als Ballaststoff.",
+   "en": "An unbranched polysaccharide of β-glucose and the main component of plant cell walls. Humans cannot digest it; it acts as dietary fibre."
+  },
+  "related": [
+   "polysaccharide",
+   "cell-wall",
+   "glucose"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B16",
    "B20"
   ],
   "count": 3
@@ -1166,6 +1323,26 @@
    "B12"
   ],
   "count": 2
+ },
+ {
+  "id": "centriole",
+  "en": "centriole",
+  "de": "Zentriol",
+  "def": {
+   "de": "Zylinderförmiges Gebilde aus Mikrotubuli; zwei Zentriolen bilden das Zentrosom tierischer Zellen. Es organisiert bei der Zellteilung den Spindelapparat.",
+   "en": "A cylinder-shaped structure made of microtubules; two centrioles form the centrosome of animal cells, which organizes the spindle during cell division."
+  },
+  "related": [
+   "mitotic-spindle",
+   "mitosis"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B15"
+  ],
+  "count": 1
  },
  {
   "id": "centromere",
@@ -1297,6 +1474,31 @@
   "count": 4
  },
  {
+  "id": "chromosome",
+  "en": "chromosome",
+  "de": "Chromosom",
+  "def": {
+   "de": "Träger der Erbinformation im Zellkern: ein langes DNA-Molekül, aufgewickelt um Proteine. Vor der Teilung besteht es aus zwei identischen Schwesterchromatiden, die am Centromer verbunden sind. Der Mensch hat 46 Chromosomen.",
+   "en": "Carrier of genetic information in the nucleus: one long DNA molecule wound around proteins. Before division it consists of two identical sister chromatids joined at the centromere. Humans have 46 chromosomes."
+  },
+  "related": [
+   "dna",
+   "centromere",
+   "homologous-chromosomes",
+   "karyotype"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B20",
+   "B22",
+   "B23",
+   "B24"
+  ],
+  "count": 10
+ },
+ {
   "id": "cis-trans-isomerism",
   "en": "cis–trans isomerism",
   "de": "cis-trans-Isomerie",
@@ -1353,6 +1555,27 @@
   ],
   "chapters": [
    "B14"
+  ],
+  "count": 1
+ },
+ {
+  "id": "codon",
+  "en": "codon / anticodon",
+  "de": "Codon / Anticodon",
+  "def": {
+   "de": "Ein Codon ist ein Basentriplett der mRNA, das eine Aminosäure oder ein Stoppsignal codiert. Das Anticodon ist das komplementäre Triplett der tRNA, das am Ribosom an das Codon bindet.",
+   "en": "A codon is a triplet of bases in mRNA that codes for one amino acid or a stop signal. The anticodon is the complementary triplet of tRNA that binds to the codon at the ribosome."
+  },
+  "related": [
+   "mrna",
+   "trna",
+   "translation"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B22"
   ],
   "count": 1
  },
@@ -1436,7 +1659,7 @@
   "chapters": [
    "B02"
   ],
-  "count": 1
+  "count": 3
  },
  {
   "id": "concentration-gradient",
@@ -1521,7 +1744,7 @@
   "chapters": [
    "B02"
   ],
-  "count": 5
+  "count": 6
  },
  {
   "id": "contractility",
@@ -1645,7 +1868,7 @@
   "chapters": [
    "B02"
   ],
-  "count": 2
+  "count": 4
  },
  {
   "id": "cyclic-hemiacetal",
@@ -1687,9 +1910,10 @@
   ],
   "chapters": [
    "B15",
+   "B19",
    "B20"
   ],
-  "count": 3
+  "count": 5
  },
  {
   "id": "cytosol",
@@ -1709,6 +1933,27 @@
   ],
   "chapters": [
    "B21"
+  ],
+  "count": 2
+ },
+ {
+  "id": "denaturation",
+  "en": "denaturation",
+  "de": "Denaturierung",
+  "def": {
+   "de": "Verlust der natürlichen räumlichen Struktur eines Proteins, z. B. durch Hitze, Säuren oder Schwermetalle. Die Peptidbindungen bleiben erhalten, aber das Protein verliert seine Funktion.",
+   "en": "Loss of the natural 3-D structure of a protein, e.g. by heat, acids or heavy metals. The peptide bonds remain, but the protein loses its function."
+  },
+  "related": [
+   "protein-structure",
+   "protein",
+   "enzyme"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B17"
   ],
   "count": 1
  },
@@ -1820,6 +2065,29 @@
   "count": 2
  },
  {
+  "id": "diffusion",
+  "en": "diffusion",
+  "de": "Diffusion",
+  "def": {
+   "de": "Passive Bewegung von Teilchen vom Ort höherer zum Ort niedrigerer Konzentration durch ihre Eigenbewegung, bis die Konzentration ausgeglichen ist. Sie braucht keine Energie der Zelle.",
+   "en": "Passive movement of particles from a region of higher to one of lower concentration by their own random motion until the concentration is even. It needs no energy from the cell."
+  },
+  "related": [
+   "concentration-gradient",
+   "osmosis",
+   "facilitated-diffusion",
+   "active-transport"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02",
+   "B20"
+  ],
+  "count": 2
+ },
+ {
   "id": "digestive-tract",
   "en": "digestive tract (alimentary canal)",
   "de": "Verdauungskanal",
@@ -1837,9 +2105,10 @@
    "biology"
   ],
   "chapters": [
-   "B08"
+   "B08",
+   "B21"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "dihybrid-cross",
@@ -1883,7 +2152,7 @@
    "B20",
    "B23"
   ],
-  "count": 3
+  "count": 5
  },
  {
   "id": "dipole-moment",
@@ -1944,10 +2213,35 @@
    "biology"
   ],
   "chapters": [
+   "B15",
    "B18",
-   "B20"
+   "B19",
+   "B20",
+   "B22",
+   "B23"
   ],
-  "count": 4
+  "count": 13
+ },
+ {
+  "id": "dna-polymerase",
+  "en": "DNA polymerase",
+  "de": "DNA-Polymerase",
+  "def": {
+   "de": "Enzym der Replikation, das an den freigelegten Einzelstrang komplementäre Desoxyribonucleotide anhängt und so den neuen DNA-Strang aufbaut.",
+   "en": "The replication enzyme that adds complementary deoxyribonucleotides to the exposed single strand and so builds the new DNA strand."
+  },
+  "related": [
+   "replication",
+   "helicase",
+   "dna"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B22"
+  ],
+  "count": 1
  },
  {
   "id": "replication",
@@ -1969,7 +2263,7 @@
    "B22",
    "B23"
   ],
-  "count": 4
+  "count": 6
  },
  {
   "id": "dominant",
@@ -1990,7 +2284,7 @@
   "chapters": [
    "B24"
   ],
-  "count": 11
+  "count": 14
  },
  {
   "id": "down-syndrome",
@@ -2284,9 +2578,11 @@
    "biology"
   ],
   "chapters": [
-   "B17"
+   "B15",
+   "B17",
+   "B22"
   ],
-  "count": 4
+  "count": 8
  },
  {
   "id": "enzyme-specificity",
@@ -2348,7 +2644,7 @@
   "chapters": [
    "B02"
   ],
-  "count": 6
+  "count": 7
  },
  {
   "id": "equilibrium-constant",
@@ -2389,9 +2685,11 @@
   ],
   "chapters": [
    "B02",
-   "B05"
+   "B05",
+   "B07",
+   "B20"
   ],
-  "count": 6
+  "count": 9
  },
  {
   "id": "ester-group",
@@ -2632,6 +2930,27 @@
   "count": 1
  },
  {
+  "id": "fallopian-tube",
+  "en": "Fallopian tube (oviduct)",
+  "de": "Eileiter",
+  "def": {
+   "de": "Schlauch, der die Eizelle vom Eierstock zur Gebärmutter leitet. Im oberen Abschnitt findet normalerweise die Befruchtung statt.",
+   "en": "The tube that carries the egg cell from the ovary to the uterus. Fertilization normally takes place in its upper part."
+  },
+  "related": [
+   "ovary",
+   "uterus",
+   "fertilization"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B11"
+  ],
+  "count": 1
+ },
+ {
   "id": "fehling-test",
   "en": "Fehling's (Benedict's) test",
   "de": "Fehling-Probe (Benedict-Probe)",
@@ -2782,7 +3101,7 @@
    "B20",
    "B24"
   ],
-  "count": 4
+  "count": 7
  },
  {
   "id": "gas-exchange",
@@ -2825,7 +3144,7 @@
    "B20",
    "B24"
   ],
-  "count": 3
+  "count": 6
  },
  {
   "id": "genotype",
@@ -2845,7 +3164,7 @@
   "chapters": [
    "B24"
   ],
-  "count": 2
+  "count": 6
  },
  {
   "id": "gland",
@@ -2864,9 +3183,11 @@
    "biology"
   ],
   "chapters": [
-   "B02"
+   "B02",
+   "B11",
+   "B13"
   ],
-  "count": 2
+  "count": 5
  },
  {
   "id": "glomerulus",
@@ -2930,10 +3251,14 @@
    "chemistry"
   ],
   "chapters": [
+   "B05",
+   "B09",
+   "B13",
    "B16",
+   "B21",
    "O09"
   ],
-  "count": 2
+  "count": 12
  },
  {
   "id": "glycocalyx",
@@ -2953,6 +3278,29 @@
   "chapters": [
    "B15",
    "B20"
+  ],
+  "count": 2
+ },
+ {
+  "id": "glycogen",
+  "en": "glycogen",
+  "de": "Glykogen",
+  "def": {
+   "de": "Stark verzweigtes Speicherpolysaccharid der Tiere und des Menschen aus Glucose. Es wird vor allem in Leber und Muskeln gespeichert und bei Bedarf schnell zu Glucose abgebaut.",
+   "en": "A highly branched storage polysaccharide of animals and humans made of glucose. It is stored mainly in the liver and muscles and quickly broken down to glucose when needed."
+  },
+  "related": [
+   "polysaccharide",
+   "glucose",
+   "glucagon",
+   "insulin"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B16",
+   "B21"
   ],
   "count": 2
  },
@@ -2994,6 +3342,7 @@
   ],
   "chapters": [
    "B17",
+   "B18",
    "O09"
   ],
   "molecule": "alpha-maltose",
@@ -3001,7 +3350,7 @@
    "biology",
    "chemistry"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "golgi-apparatus",
@@ -3022,9 +3371,31 @@
   ],
   "chapters": [
    "B15",
-   "B20"
+   "B20",
+   "B22"
   ],
-  "count": 9
+  "count": 11
+ },
+ {
+  "id": "grey-matter",
+  "en": "grey matter / white matter",
+  "de": "graue / weiße Substanz",
+  "def": {
+   "de": "Graue Substanz besteht aus Nervenzellkörpern, weiße Substanz aus myelinisierten Nervenfasern. Im Rückenmark liegt die graue Substanz innen (Schmetterlingsform), im Großhirn außen als Rinde.",
+   "en": "Grey matter consists of nerve cell bodies, white matter of myelinated nerve fibres. In the spinal cord the grey matter lies inside (butterfly shape); in the cerebrum it lies outside as the cortex."
+  },
+  "related": [
+   "spinal-cord",
+   "cerebrum",
+   "myelin-sheath"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B12"
+  ],
+  "count": 1
  },
  {
   "id": "hemoglobin",
@@ -3044,9 +3415,10 @@
   ],
   "chapters": [
    "B05",
-   "B07"
+   "B07",
+   "B10"
   ],
-  "count": 4
+  "count": 6
  },
  {
   "id": "halogen-derivative",
@@ -3092,9 +3464,10 @@
   "chapters": [
    "B11",
    "B20",
-   "B23"
+   "B23",
+   "B24"
   ],
-  "count": 4
+  "count": 6
  },
  {
   "id": "haworth-projection",
@@ -3140,6 +3513,27 @@
   "count": 2
  },
  {
+  "id": "helicase",
+  "en": "helicase",
+  "de": "Helicase",
+  "def": {
+   "de": "Enzym, das zu Beginn der Replikation die DNA-Doppelhelix entwindet, indem es die Wasserstoffbrücken zwischen den Basen löst. So entsteht die Replikationsgabel.",
+   "en": "An enzyme that unwinds the DNA double helix at the start of replication by breaking the hydrogen bonds between the bases, creating the replication fork."
+  },
+  "related": [
+   "replication",
+   "dna-polymerase",
+   "hydrogen-bond"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B22"
+  ],
+  "count": 2
+ },
+ {
   "id": "hepatocyte",
   "en": "hepatocyte",
   "de": "Hepatozyt (Leberzelle)",
@@ -3157,6 +3551,26 @@
   ],
   "chapters": [
    "B05"
+  ],
+  "count": 1
+ },
+ {
+  "id": "heterotroph",
+  "en": "heterotroph",
+  "de": "heterotropher Organismus",
+  "def": {
+   "de": "Lebewesen, das organische Stoffe nicht selbst aus anorganischen aufbauen kann und sie mit der Nahrung aufnehmen muss, z. B. Tiere, Pilze und die meisten Bakterien.",
+   "en": "An organism that cannot make organic substances from inorganic ones and must take them in with food, e.g. animals, fungi and most bacteria."
+  },
+  "related": [
+   "autotroph",
+   "metabolism"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B21"
   ],
   "count": 1
  },
@@ -3203,6 +3617,28 @@
   "count": 1
  },
  {
+  "id": "homologous-chromosomes",
+  "en": "homologous chromosomes",
+  "de": "homologe Chromosomen",
+  "def": {
+   "de": "Chromosomenpaar gleicher Größe und Form mit denselben Genen an denselben Orten. Eines stammt von der Mutter, eines vom Vater; ihre Allele können verschieden sein. In der Meiose I werden sie getrennt.",
+   "en": "A pair of chromosomes of the same size and shape with the same genes at the same positions, one from the mother and one from the father; their alleles may differ. They are separated in meiosis I."
+  },
+  "related": [
+   "chromosome",
+   "allele",
+   "meiosis",
+   "diploid"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B20"
+  ],
+  "count": 1
+ },
+ {
   "id": "homozygous",
   "en": "homozygous",
   "de": "homozygot (reinerbig)",
@@ -3220,7 +3656,7 @@
   "chapters": [
    "B24"
   ],
-  "count": 3
+  "count": 6
  },
  {
   "id": "hormone",
@@ -3241,7 +3677,7 @@
   "chapters": [
    "B13"
   ],
-  "count": 1
+  "count": 7
  },
  {
   "id": "humerus",
@@ -3445,6 +3881,27 @@
   "count": 4
  },
  {
+  "id": "immunity",
+  "en": "immunity",
+  "de": "Immunität",
+  "def": {
+   "de": "Fähigkeit des Körpers, Krankheitserreger abzuwehren. Angeboren ist die unspezifische Abwehr; erworben wird die spezifische Immunität – aktiv (eigene Antikörper nach Infektion oder Impfung) oder passiv (übertragene fertige Antikörper).",
+   "en": "The body’s ability to fight off pathogens. Innate immunity is non-specific; specific immunity is acquired – actively (own antibodies after infection or vaccination) or passively (ready-made antibodies received)."
+  },
+  "related": [
+   "antibody",
+   "lymphocyte",
+   "leukocyte"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B05"
+  ],
+  "count": 1
+ },
+ {
   "id": "independent-assortment",
   "en": "independent assortment",
   "de": "Unabhängigkeitsregel (3. Mendelsche Regel)",
@@ -3466,6 +3923,25 @@
   "count": 2
  },
  {
+  "id": "inner-ear",
+  "en": "inner ear",
+  "de": "Innenohr",
+  "def": {
+   "de": "Flüssigkeitsgefülltes Labyrinth im Felsenbein. Es enthält die Hörschnecke (Hören) und das Gleichgewichtsorgan aus Vorhof und drei Bogengängen (Lage und Drehbewegung).",
+   "en": "A fluid-filled labyrinth in the temporal bone. It contains the cochlea (hearing) and the organ of balance made of the vestibule and three semicircular canals (position and rotation)."
+  },
+  "related": [
+   "cochlea"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B14"
+  ],
+  "count": 2
+ },
+ {
   "id": "insulin",
   "en": "insulin",
   "de": "Insulin",
@@ -3482,9 +3958,10 @@
    "biology"
   ],
   "chapters": [
+   "B05",
    "B13"
   ],
-  "count": 4
+  "count": 5
  },
  {
   "id": "intercalated-disc",
@@ -3525,7 +4002,7 @@
   "chapters": [
    "B23"
   ],
-  "count": 4
+  "count": 5
  },
  {
   "id": "ion-product-of-water",
@@ -3651,6 +4128,27 @@
   "count": 1
  },
  {
+  "id": "karyotype",
+  "en": "karyotype",
+  "de": "Karyotyp",
+  "def": {
+   "de": "Der vollständige, nach Größe und Form geordnete Chromosomensatz einer Zelle. Beim Menschen normal 46,XX oder 46,XY; Abweichungen wie Trisomie 21 sind daran erkennbar.",
+   "en": "The complete chromosome set of a cell, arranged by size and shape. In humans normally 46,XX or 46,XY; abnormalities such as trisomy 21 can be seen in it."
+  },
+  "related": [
+   "chromosome",
+   "trisomy",
+   "sex-chromosomes"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B24"
+  ],
+  "count": 1
+ },
+ {
   "id": "ketone",
   "en": "ketone",
   "de": "Keton (Alkanon)",
@@ -3674,6 +4172,28 @@
   "count": 1
  },
  {
+  "id": "kidney",
+  "en": "kidney",
+  "de": "Niere",
+  "def": {
+   "de": "Paariges Ausscheidungsorgan. Etwa eine Million Nephrone filtern das Blut, gewinnen Wasser, Glucose und Salze zurück und scheiden Harnstoff und andere Abfallstoffe mit dem Harn aus.",
+   "en": "A paired excretory organ. About a million nephrons filter the blood, reclaim water, glucose and salts, and excrete urea and other wastes in the urine."
+  },
+  "related": [
+   "nephron",
+   "glomerulus",
+   "ureter",
+   "excretion"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B09"
+  ],
+  "count": 1
+ },
+ {
   "id": "krebs-cycle",
   "en": "Krebs cycle (citric acid cycle)",
   "de": "Citratzyklus (Krebs-Zyklus)",
@@ -3693,6 +4213,27 @@
    "B21"
   ],
   "count": 7
+ },
+ {
+  "id": "lactic-acid-fermentation",
+  "en": "lactic acid fermentation",
+  "de": "Milchsäuregärung",
+  "def": {
+   "de": "Sauerstoffunabhängiger Abbauweg: Pyruvat wird zu Milchsäure (Lactat) reduziert. So wird NAD⁺ für die Glykolyse zurückgewonnen; pro Glucose entstehen aber nur 2 ATP. Läuft z. B. im arbeitenden Muskel ab.",
+   "en": "An oxygen-independent pathway in which pyruvate is reduced to lactic acid (lactate). This regenerates NAD⁺ for glycolysis but yields only 2 ATP per glucose. It occurs e.g. in working muscle."
+  },
+  "related": [
+   "pyruvate",
+   "glycolysis",
+   "dissimilation"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B21"
+  ],
+  "count": 1
  },
  {
   "id": "larynx",
@@ -3775,7 +4316,7 @@
   "chapters": [
    "B05"
   ],
-  "count": 1
+  "count": 3
  },
  {
   "id": "ligament",
@@ -3819,6 +4360,32 @@
    "B08"
   ],
   "count": 2
+ },
+ {
+  "id": "lipid",
+  "en": "lipid (fat)",
+  "de": "Lipid (Fett)",
+  "def": {
+   "de": "Wasserunlösliche Biomoleküle. Fette (Triglyceride) sind Ester aus Glycerin und drei Fettsäuren und dienen als Energiespeicher; Phospholipide bilden die Doppelschicht der Zellmembranen.",
+   "en": "Water-insoluble biomolecules. Fats (triglycerides) are esters of glycerol and three fatty acids and serve as energy stores; phospholipids form the bilayer of cell membranes."
+  },
+  "related": [
+   "adipose-tissue",
+   "lipase",
+   "plasma-membrane",
+   "esterification"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02",
+   "B09",
+   "B15",
+   "B17",
+   "B20"
+  ],
+  "count": 5
  },
  {
   "id": "litmus",
@@ -3900,9 +4467,11 @@
    "biology"
   ],
   "chapters": [
+   "B02",
+   "B06",
    "B09"
   ],
-  "count": 1
+  "count": 3
  },
  {
   "id": "lymph",
@@ -3920,9 +4489,10 @@
    "biology"
   ],
   "chapters": [
-   "B05"
+   "B05",
+   "B06"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "lymphocyte",
@@ -3963,9 +4533,10 @@
   "chapters": [
    "B05",
    "B15",
-   "B20"
+   "B20",
+   "B22"
   ],
-  "count": 5
+  "count": 8
  },
  {
   "id": "macromolecule",
@@ -4072,7 +4643,7 @@
    "B23",
    "B24"
   ],
-  "count": 8
+  "count": 9
  },
  {
   "id": "melanin",
@@ -4134,7 +4705,7 @@
   "chapters": [
    "B23"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "microvilli",
@@ -4179,7 +4750,7 @@
    "B15",
    "B21"
   ],
-  "count": 8
+  "count": 13
  },
  {
   "id": "mitosis",
@@ -4202,7 +4773,7 @@
   "chapters": [
    "B23"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "mitotic-spindle",
@@ -4244,7 +4815,7 @@
   "chapters": [
    "B05"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "monohybrid-cross",
@@ -4376,7 +4947,7 @@
   "chapters": [
    "B02"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "mutation",
@@ -4396,6 +4967,27 @@
   ],
   "chapters": [
    "B24"
+  ],
+  "count": 1
+ },
+ {
+  "id": "myelin-sheath",
+  "en": "myelin sheath",
+  "de": "Myelinscheide (Markscheide)",
+  "def": {
+   "de": "Fettreiche Isolierschicht um viele Axone, gebildet von Gliazellen. Sie wird regelmäßig von Schnürringen unterbrochen und beschleunigt so die Erregungsleitung stark.",
+   "en": "A fatty insulating layer around many axons, formed by glial cells. It is interrupted at regular nodes and so greatly speeds up impulse conduction."
+  },
+  "related": [
+   "axon",
+   "neuroglia",
+   "grey-matter"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B12"
   ],
   "count": 1
  },
@@ -4546,6 +5138,26 @@
   "count": 3
  },
  {
+  "id": "neurotransmitter",
+  "en": "neurotransmitter",
+  "de": "Neurotransmitter (Überträgerstoff)",
+  "def": {
+   "de": "Botenstoff, den eine Nervenzelle an der Synapse freisetzt und der an Rezeptoren der nächsten Zelle bindet. Beispiele: Acetylcholin (Nerv–Muskel), Noradrenalin, Dopamin.",
+   "en": "A chemical messenger released by a nerve cell at a synapse that binds to receptors on the next cell. Examples: acetylcholine (nerve–muscle), noradrenaline, dopamine."
+  },
+  "related": [
+   "synapse",
+   "neuron"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B04"
+  ],
+  "count": 1
+ },
+ {
   "id": "nitration",
   "en": "nitration",
   "de": "Nitrierung",
@@ -4610,6 +5222,27 @@
    "B18",
    "B21"
   ],
+  "count": 7
+ },
+ {
+  "id": "nucleolus",
+  "en": "nucleolus",
+  "de": "Nukleolus (Kernkörperchen)",
+  "def": {
+   "de": "Dichter Bereich im Zellkern ohne Membran. Hier wird rRNA gebildet und mit Proteinen zu den Untereinheiten der Ribosomen zusammengesetzt.",
+   "en": "A dense region inside the nucleus without a membrane. Here rRNA is made and assembled with proteins into the ribosomal subunits."
+  },
+  "related": [
+   "nucleus",
+   "rrna",
+   "ribosome"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B15"
+  ],
   "count": 2
  },
  {
@@ -4634,7 +5267,7 @@
    "B18",
    "B22"
   ],
-  "count": 3
+  "count": 6
  },
  {
   "id": "nucleus",
@@ -4654,10 +5287,16 @@
    "biology"
   ],
   "chapters": [
+   "B02",
+   "B05",
    "B15",
-   "B20"
+   "B19",
+   "B20",
+   "B21",
+   "B22",
+   "B23"
   ],
-  "count": 4
+  "count": 14
  },
  {
   "id": "octet-rule",
@@ -4675,6 +5314,27 @@
   ],
   "chapters": [
    "C05"
+  ],
+  "count": 1
+ },
+ {
+  "id": "organelle",
+  "en": "organelle",
+  "de": "Organell",
+  "def": {
+   "de": "Abgegrenzter Funktionsraum der Zelle mit einer bestimmten Aufgabe, z. B. Zellkern, Mitochondrien, ER, Golgi-Apparat, Lysosomen. Membranumhüllte Organellen gibt es nur bei Eukaryoten; Ribosomen haben keine Membran.",
+   "en": "A distinct structure in the cell with a specific job, e.g. nucleus, mitochondria, ER, Golgi apparatus, lysosomes. Membrane-bound organelles exist only in eukaryotes; ribosomes have no membrane."
+  },
+  "related": [
+   "eukaryote",
+   "cytoplasm",
+   "mitochondrion"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B15"
   ],
   "count": 1
  },
@@ -4698,7 +5358,70 @@
   "chapters": [
    "B20"
   ],
-  "count": 5
+  "count": 7
+ },
+ {
+  "id": "osteoblast",
+  "en": "osteoblast",
+  "de": "Osteoblast",
+  "def": {
+   "de": "Knochenbildende Zelle, die neue Knochenmatrix (Kollagen und Calciumphosphat) bildet. Eingemauert in die Matrix wird sie zur reifen Knochenzelle (Osteozyt).",
+   "en": "A bone-forming cell that produces new bone matrix (collagen and calcium phosphate). Once walled in by the matrix it becomes a mature bone cell (osteocyte)."
+  },
+  "related": [
+   "osteoclast",
+   "bone",
+   "collagen"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B03"
+  ],
+  "count": 1
+ },
+ {
+  "id": "osteoclast",
+  "en": "osteoclast",
+  "de": "Osteoklast",
+  "def": {
+   "de": "Große, mehrkernige Knochenzelle, die Knochensubstanz abbaut und dabei Calcium freisetzt. Zusammen mit den Osteoblasten baut sie den Knochen lebenslang um.",
+   "en": "A large, multinucleated bone cell that breaks down bone matrix and releases calcium. Together with osteoblasts it remodels bone throughout life."
+  },
+  "related": [
+   "osteoblast",
+   "bone"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B02",
+   "B03"
+  ],
+  "count": 2
+ },
+ {
+  "id": "ovary",
+  "en": "ovary",
+  "de": "Eierstock",
+  "def": {
+   "de": "Weibliche Keimdrüse. In Follikeln reifen die Eizellen; beim Eisprung wird eine Eizelle freigesetzt. Der Eierstock bildet die Hormone Östrogen und Progesteron.",
+   "en": "The female gonad. Egg cells mature in follicles and one is released at ovulation. The ovary produces the hormones oestrogen and progesterone."
+  },
+  "related": [
+   "gamete",
+   "fallopian-tube",
+   "testis"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B11"
+  ],
+  "count": 1
  },
  {
   "id": "oxidation-state",
@@ -4759,9 +5482,31 @@
    "biology"
   ],
   "chapters": [
+   "B08",
    "B13"
   ],
-  "count": 2
+  "count": 4
+ },
+ {
+  "id": "parathyroid-gland",
+  "en": "parathyroid glands",
+  "de": "Nebenschilddrüsen",
+  "def": {
+   "de": "Vier kleine Hormondrüsen an der Rückseite der Schilddrüse. Ihr Parathormon erhöht den Calciumspiegel im Blut (Freisetzung aus dem Knochen, weniger Ausscheidung über die Niere).",
+   "en": "Four small endocrine glands on the back of the thyroid. Their parathyroid hormone raises blood calcium (release from bone, less loss in urine)."
+  },
+  "related": [
+   "thyroid-gland",
+   "endocrine-gland",
+   "hormone"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B13"
+  ],
+  "count": 1
  },
  {
   "id": "pectoral-girdle",
@@ -4827,9 +5572,10 @@
   "chapters": [
    "B08",
    "B17",
+   "B18",
    "O10"
   ],
-  "count": 4
+  "count": 7
  },
  {
   "id": "pericardium",
@@ -4957,7 +5703,7 @@
   "chapters": [
    "B24"
   ],
-  "count": 3
+  "count": 6
  },
  {
   "id": "photosynthesis",
@@ -4980,7 +5726,7 @@
    "B15",
    "B21"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "pituitary-gland",
@@ -5001,7 +5747,7 @@
   "chapters": [
    "B13"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "plasma-membrane",
@@ -5022,9 +5768,10 @@
   ],
   "chapters": [
    "B15",
+   "B19",
    "B20"
   ],
-  "count": 3
+  "count": 7
  },
  {
   "id": "platelet",
@@ -5042,9 +5789,10 @@
    "biology"
   ],
   "chapters": [
-   "B05"
+   "B05",
+   "B07"
   ],
-  "count": 3
+  "count": 5
  },
  {
   "id": "pleura",
@@ -5145,7 +5893,7 @@
   "chapters": [
    "B17"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "polysaccharide",
@@ -5253,7 +6001,7 @@
   "chapters": [
    "B23"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "protease",
@@ -5296,10 +6044,14 @@
    "chemistry"
   ],
   "chapters": [
+   "B05",
+   "B15",
    "B17",
+   "B19",
+   "B20",
    "O10"
   ],
-  "count": 2
+  "count": 14
  },
  {
   "id": "protein-structure",
@@ -5320,7 +6072,7 @@
   "chapters": [
    "B17"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "pulmonary-artery",
@@ -5342,6 +6094,49 @@
    "B06"
   ],
   "count": 3
+ },
+ {
+  "id": "pulmonary-circulation",
+  "en": "pulmonary circulation",
+  "de": "Lungenkreislauf (kleiner Kreislauf)",
+  "def": {
+   "de": "Weg des Blutes von der rechten Herzkammer über die Lungenarterie zur Lunge und über die Lungenvenen zurück zum linken Vorhof. Dabei nimmt das Blut Sauerstoff auf und gibt $CO2$ ab.",
+   "en": "The route of blood from the right ventricle through the pulmonary artery to the lungs and back through the pulmonary veins to the left atrium. On the way the blood takes up oxygen and releases $CO2$."
+  },
+  "related": [
+   "pulmonary-artery",
+   "ventricle",
+   "atrium",
+   "lung"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B06"
+  ],
+  "count": 1
+ },
+ {
+  "id": "pyruvate",
+  "en": "pyruvate (pyruvic acid)",
+  "de": "Pyruvat (Brenztraubensäure)",
+  "def": {
+   "de": "C3-Verbindung, Endprodukt der Glykolyse. Mit Sauerstoff wird es in den Mitochondrien zu Acetyl-CoA abgebaut; ohne Sauerstoff entsteht im Muskel Milchsäure (Lactat).",
+   "en": "A C3 compound, the end product of glycolysis. With oxygen it is converted to acetyl-CoA in the mitochondria; without oxygen, muscle cells turn it into lactic acid (lactate)."
+  },
+  "related": [
+   "glycolysis",
+   "acetyl-coa",
+   "lactic-acid-fermentation"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B21"
+  ],
+  "count": 1
  },
  {
   "id": "rate-constant",
@@ -5382,7 +6177,7 @@
   "chapters": [
    "B24"
   ],
-  "count": 5
+  "count": 9
  },
  {
   "id": "red-bone-marrow",
@@ -5549,10 +6344,12 @@
   ],
   "chapters": [
    "B15",
+   "B17",
+   "B19",
    "B20",
    "B22"
   ],
-  "count": 8
+  "count": 14
  },
  {
   "id": "ribozyme",
@@ -5594,10 +6391,33 @@
    "biology"
   ],
   "chapters": [
+   "B15",
    "B18",
+   "B19",
    "B22"
   ],
-  "count": 5
+  "count": 8
+ },
+ {
+  "id": "rna-polymerase",
+  "en": "RNA polymerase",
+  "de": "RNA-Polymerase",
+  "def": {
+   "de": "Enzym der Transkription. Es liest den codogenen DNA-Strang ab und baut eine komplementäre RNA aus Ribonucleotiden auf (mit Uracil statt Thymin).",
+   "en": "The enzyme of transcription. It reads the template DNA strand and builds a complementary RNA from ribonucleotides (with uracil instead of thymine)."
+  },
+  "related": [
+   "transcription",
+   "mrna",
+   "rna"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B22"
+  ],
+  "count": 2
  },
  {
   "id": "rough-er",
@@ -5833,6 +6653,28 @@
   "count": 1
  },
  {
+  "id": "sex-chromosomes",
+  "en": "sex chromosomes",
+  "de": "Geschlechtschromosomen (Gonosomen)",
+  "def": {
+   "de": "Die Chromosomen X und Y, die das Geschlecht bestimmen: Frauen XX, Männer XY. Die übrigen 22 Paare heißen Autosomen. Die Samenzelle entscheidet mit X oder Y über das Geschlecht des Kindes.",
+   "en": "The X and Y chromosomes, which determine sex: females XX, males XY. The other 22 pairs are called autosomes. The sperm decides the child’s sex by carrying X or Y."
+  },
+  "related": [
+   "chromosome",
+   "sex-linked",
+   "karyotype"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B20",
+   "B24"
+  ],
+  "count": 4
+ },
+ {
   "id": "sex-linked",
   "en": "sex-linked inheritance",
   "de": "geschlechtsgebundene (X-chromosomale) Vererbung",
@@ -5980,6 +6822,27 @@
   "count": 1
  },
  {
+  "id": "small-intestine",
+  "en": "small intestine",
+  "de": "Dünndarm",
+  "def": {
+   "de": "Etwa 3–5 m langer Darmabschnitt (Zwölffingerdarm, Leerdarm, Krummdarm). Hier wird die Nahrung mit Pankreassaft und Galle fertig verdaut und über Zotten und Mikrovilli fast vollständig resorbiert.",
+   "en": "The section of gut about 3–5 m long (duodenum, jejunum, ileum). Food is completely digested here with pancreatic juice and bile and almost entirely absorbed through villi and microvilli."
+  },
+  "related": [
+   "digestive-tract",
+   "microvilli",
+   "bile"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B08"
+  ],
+  "count": 2
+ },
+ {
   "id": "smooth-er",
   "en": "smooth endoplasmic reticulum",
   "de": "glattes endoplasmatisches Retikulum",
@@ -6017,7 +6880,7 @@
   "chapters": [
    "B02"
   ],
-  "count": 6
+  "count": 7
  },
  {
   "id": "spinal-cord",
@@ -6057,6 +6920,29 @@
   ],
   "chapters": [
    "B02"
+  ],
+  "count": 3
+ },
+ {
+  "id": "starch",
+  "en": "starch",
+  "de": "Stärke",
+  "def": {
+   "de": "Speicherpolysaccharid der Pflanzen aus vielen α-Glucose-Einheiten (Amylose und Amylopektin). Im Verdauungstrakt wird es durch Amylase zu Maltose und schließlich zu Glucose abgebaut.",
+   "en": "The storage polysaccharide of plants, made of many α-glucose units (amylose and amylopectin). In the gut it is broken down by amylase to maltose and finally to glucose."
+  },
+  "related": [
+   "polysaccharide",
+   "glucose",
+   "amylase",
+   "glycogen"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B08",
+   "B16"
   ],
   "count": 2
  },
@@ -6124,6 +7010,27 @@
   "count": 1
  },
  {
+  "id": "suture",
+  "en": "suture (skull)",
+  "de": "Schädelnaht",
+  "def": {
+   "de": "Unbewegliche, bindegewebige Verbindung zwischen den platten Knochen des Hirnschädels. Beim Neugeborenen sind die Nähte noch weit (Fontanellen), später verknöchern sie.",
+   "en": "An immovable fibrous joint between the flat bones of the cranium. In newborns the sutures are still wide (fontanelles); later they ossify."
+  },
+  "related": [
+   "cranium",
+   "skull",
+   "synovial-joint"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B03"
+  ],
+  "count": 2
+ },
+ {
   "id": "sympathetic-nervous-system",
   "en": "sympathetic nervous system",
   "de": "Sympathikus",
@@ -6159,9 +7066,10 @@
    "biology"
   ],
   "chapters": [
+   "B02",
    "B12"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "synovial-joint",
@@ -6182,7 +7090,7 @@
   "chapters": [
    "B03"
   ],
-  "count": 1
+  "count": 3
  },
  {
   "id": "systole",
@@ -6249,6 +7157,91 @@
   "count": 6
  },
  {
+  "id": "test-cross",
+  "en": "test cross",
+  "de": "Testkreuzung (Rückkreuzung)",
+  "def": {
+   "de": "Kreuzung eines Lebewesens mit dominantem Phänotyp und unbekanntem Genotyp mit einem homozygot rezessiven Partner (aa). Sind alle Nachkommen dominant, war es AA; spalten sie 1 : 1 auf, war es Aa.",
+   "en": "Crossing an organism with the dominant phenotype and unknown genotype with a homozygous recessive partner (aa). If all offspring are dominant it was AA; a 1 : 1 split means it was Aa."
+  },
+  "related": [
+   "genotype",
+   "homozygous",
+   "heterozygous",
+   "monohybrid-cross"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B24"
+  ],
+  "count": 1
+ },
+ {
+  "id": "testis",
+  "en": "testis (pl. testes)",
+  "de": "Hoden",
+  "def": {
+   "de": "Männliche Keimdrüse. In den Samenkanälchen entstehen durch Meiose die Spermien; Zwischenzellen bilden das Hormon Testosteron.",
+   "en": "The male gonad. Sperm cells are formed by meiosis in its seminiferous tubules, and interstitial cells produce the hormone testosterone."
+  },
+  "related": [
+   "gamete",
+   "meiosis",
+   "ovary"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B11"
+  ],
+  "count": 1
+ },
+ {
+  "id": "thermoregulation",
+  "en": "thermoregulation",
+  "de": "Temperaturregulation",
+  "def": {
+   "de": "Konstanthalten der Körpertemperatur (ca. 37 °C), gesteuert vom Hypothalamus. Bei Wärme weiten sich die Hautgefäße und es wird geschwitzt; bei Kälte verengen sich die Gefäße und Muskelzittern erzeugt Wärme.",
+   "en": "Keeping body temperature constant (about 37 °C), controlled by the hypothalamus. In heat, skin vessels dilate and we sweat; in cold, vessels constrict and shivering produces heat."
+  },
+  "related": [
+   "homeostasis",
+   "hypothalamus",
+   "dermis"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B10"
+  ],
+  "count": 1
+ },
+ {
+  "id": "thorax",
+  "en": "thorax (rib cage)",
+  "de": "Brustkorb (Thorax)",
+  "def": {
+   "de": "Knöcherner Brustkorb aus 12 Brustwirbeln, 12 Rippenpaaren und dem Brustbein. Er schützt Herz und Lunge und bewegt sich bei der Atmung.",
+   "en": "The bony chest made of 12 thoracic vertebrae, 12 pairs of ribs and the sternum. It protects the heart and lungs and moves during breathing."
+  },
+  "related": [
+   "vertebral-column",
+   "skeleton",
+   "diaphragm"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B03"
+  ],
+  "count": 1
+ },
+ {
   "id": "thyroid-gland",
   "en": "thyroid gland",
   "de": "Schilddrüse",
@@ -6266,7 +7259,7 @@
   "chapters": [
    "B13"
   ],
-  "count": 3
+  "count": 5
  },
  {
   "id": "tissue",
@@ -6352,7 +7345,7 @@
   "chapters": [
    "B07"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "transcription",
@@ -6522,7 +7515,7 @@
   "chapters": [
    "B09"
   ],
-  "count": 1
+  "count": 2
  },
  {
   "id": "ureter",
@@ -6543,7 +7536,7 @@
   "chapters": [
    "B09"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "urethra",
@@ -6561,9 +7554,31 @@
    "biology"
   ],
   "chapters": [
-   "B09"
+   "B09",
+   "B11"
   ],
-  "count": 3
+  "count": 4
+ },
+ {
+  "id": "uterus",
+  "en": "uterus",
+  "de": "Gebärmutter",
+  "def": {
+   "de": "Muskulöses Hohlorgan, in dessen Schleimhaut sich der Keim einnistet und in dem sich Embryo und Fetus entwickeln. Die Plazenta verbindet ihn mit dem Blutkreislauf der Mutter.",
+   "en": "A muscular hollow organ in whose lining the embryo implants and in which the embryo and fetus develop. The placenta links it to the mother’s circulation."
+  },
+  "related": [
+   "fallopian-tube",
+   "zygote",
+   "smooth-muscle"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B11"
+  ],
+  "count": 1
  },
  {
   "id": "vacuole",
@@ -6602,9 +7617,10 @@
    "biology"
   ],
   "chapters": [
-   "B06"
+   "B06",
+   "B09"
   ],
-  "count": 2
+  "count": 4
  },
  {
   "id": "vena-cava",
@@ -6646,7 +7662,7 @@
   "chapters": [
    "B06"
   ],
-  "count": 3
+  "count": 4
  },
  {
   "id": "vertebra",
@@ -6667,7 +7683,7 @@
   "chapters": [
    "B03"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "vertebral-column",
@@ -6686,9 +7702,10 @@
    "biology"
   ],
   "chapters": [
-   "B03"
+   "B03",
+   "B12"
   ],
-  "count": 2
+  "count": 3
  },
  {
   "id": "vesicle",
@@ -6707,9 +7724,10 @@
    "biology"
   ],
   "chapters": [
+   "B11",
    "B20"
   ],
-  "count": 1
+  "count": 4
  },
  {
   "id": "virus",
@@ -6729,6 +7747,26 @@
   ],
   "chapters": [
    "B19"
+  ],
+  "count": 2
+ },
+ {
+  "id": "vitamin",
+  "en": "vitamin",
+  "de": "Vitamin",
+  "def": {
+   "de": "Lebensnotwendiger organischer Stoff, den der Körper nicht oder nicht ausreichend selbst bilden kann und in kleinen Mengen braucht. Mangel führt zu typischen Krankheiten, z. B. Vitamin C → Skorbut, Vitamin D → Rachitis.",
+   "en": "An essential organic substance that the body cannot make, or not enough of, and needs in small amounts. Deficiency causes typical diseases, e.g. vitamin C → scurvy, vitamin D → rickets."
+  },
+  "related": [
+   "coenzyme-a",
+   "enzyme"
+  ],
+  "subjects": [
+   "biology"
+  ],
+  "chapters": [
+   "B17"
   ],
   "count": 1
  },

@@ -363,7 +363,7 @@
   "syllabusTopic": "29",
   "difficulty": 1,
   "source": "generated",
-  "stem": "Which hormone lowers the blood glucose level?",
+  "stem": "Which [[hormone]] lowers the blood [[glucose]] level?",
   "part": "A",
   "type": "mc",
   "options": [
@@ -373,15 +373,15 @@
    },
    {
     "id": "B",
-    "text": "Glucagon."
+    "text": "[[glucagon|Glucagon]]."
    },
    {
     "id": "C",
-    "text": "Insulin."
+    "text": "[[insulin|Insulin]]."
    },
    {
     "id": "D",
-    "text": "Adrenaline."
+    "text": "[[adrenaline|Adrenaline]]."
    }
   ],
   "answer": "C",
@@ -407,6 +407,8 @@
   "glossary": [
    "adrenaline",
    "glucagon",
+   "glucose",
+   "hormone",
    "insulin",
    "islets-of-langerhans"
   ]
@@ -418,7 +420,7 @@
   "syllabusTopic": "28",
   "difficulty": 1,
   "source": "generated",
-  "stem": "The thyroid gland needs __________ to produce its hormones.",
+  "stem": "The thyroid [[gland]] needs __________ to produce its [[hormone|hormones]].",
   "part": "A",
   "type": "mc",
   "options": [
@@ -460,6 +462,8 @@
    }
   },
   "glossary": [
+   "gland",
+   "hormone",
    "thyroid-gland"
   ]
  },
@@ -470,25 +474,25 @@
   "syllabusTopic": "28",
   "difficulty": 1,
   "source": "generated",
-  "stem": "Growth hormone is secreted by the:",
+  "stem": "Growth [[hormone]] is secreted by the:",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Anterior lobe of the pituitary gland."
+    "text": "Anterior lobe of the [[pituitary-gland|pituitary gland]]."
    },
    {
     "id": "B",
-    "text": "Pancreas."
+    "text": "[[pancreas|Pancreas]]."
    },
    {
     "id": "C",
-    "text": "Adrenal medulla."
+    "text": "[[adrenal-gland|Adrenal medulla]]."
    },
    {
     "id": "D",
-    "text": "Thyroid gland."
+    "text": "[[thyroid-gland|Thyroid gland]]."
    }
   ],
   "answer": "A",
@@ -512,7 +516,11 @@
    }
   },
   "glossary": [
-   "pituitary-gland"
+   "adrenal-gland",
+   "hormone",
+   "pancreas",
+   "pituitary-gland",
+   "thyroid-gland"
   ]
  },
  {
@@ -528,19 +536,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Thyroid gland."
+    "text": "[[thyroid-gland|Thyroid gland]]."
    },
    {
     "id": "B",
-    "text": "Posterior lobe of the pituitary gland."
+    "text": "Posterior lobe of the [[pituitary-gland|pituitary gland]]."
    },
    {
     "id": "C",
-    "text": "Adrenal cortex."
+    "text": "[[adrenal-gland|Adrenal cortex]]."
    },
    {
     "id": "D",
-    "text": "Adrenal medulla."
+    "text": "[[adrenal-gland|Adrenal medulla]]."
    }
   ],
   "answer": "D",
@@ -565,7 +573,9 @@
   },
   "glossary": [
    "adrenal-gland",
-   "adrenaline"
+   "adrenaline",
+   "pituitary-gland",
+   "thyroid-gland"
   ]
  },
  {
@@ -575,13 +585,13 @@
   "syllabusTopic": "28",
   "difficulty": 1,
   "source": "generated",
-  "stem": "Parathyroid hormone regulates the level of __________ in the blood.",
+  "stem": "Parathyroid [[hormone]] regulates the level of __________ in the blood.",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Glucose"
+    "text": "[[glucose|Glucose]]"
    },
    {
     "id": "B",
@@ -600,7 +610,7 @@
   "shuffle": false,
   "explanation": {
    "de": {
-    "why": "Parathormon aus den Nebenschilddrüsen erhöht den Calciumspiegel im Blut. Dazu löst es Calcium aus den Knochen und vermindert die Ausscheidung über die Niere.",
+    "why": "Parathormon aus den [[parathyroid-gland|Nebenschilddrüsen]] erhöht den Calciumspiegel im Blut. Dazu löst es Calcium aus den Knochen und vermindert die Ausscheidung über die Niere.",
     "wrong": {
      "A": "Den Blutzucker regeln Insulin und Glucagon.",
      "B": "Natrium wird vor allem durch Aldosteron reguliert.",
@@ -608,7 +618,7 @@
     }
    },
    "en": {
-    "why": "Parathyroid hormone from the parathyroid glands raises blood calcium by releasing calcium from bone and reducing its loss in the urine.",
+    "why": "Parathyroid hormone from the [[parathyroid-gland|parathyroid glands]] raises blood calcium by releasing calcium from bone and reducing its loss in the urine.",
     "wrong": {
      "A": "Blood glucose is regulated by insulin and glucagon.",
      "B": "Sodium is regulated mainly by aldosterone.",
@@ -616,7 +626,11 @@
     }
    }
   },
-  "glossary": []
+  "glossary": [
+   "glucose",
+   "hormone",
+   "parathyroid-gland"
+  ]
  },
  {
   "id": "bio-b13-g06",
@@ -625,7 +639,7 @@
   "syllabusTopic": "29",
   "difficulty": 1,
   "source": "generated",
-  "stem": "Name the hormone of the alpha cells of the islets of Langerhans that raises the blood glucose level.",
+  "stem": "Name the [[hormone]] of the alpha cells of the islets of Langerhans that raises the blood [[glucose]] level.",
   "part": "B",
   "type": "short",
   "shuffle": false,
@@ -650,6 +664,8 @@
   },
   "glossary": [
    "glucagon",
+   "glucose",
+   "hormone",
    "insulin"
   ]
  },
@@ -660,7 +676,7 @@
   "syllabusTopic": "28",
   "difficulty": 2,
   "source": "generated",
-  "stem": "Name the main iodine-containing hormone secreted by the thyroid gland.",
+  "stem": "Name the main iodine-containing [[hormone]] secreted by the thyroid [[gland]].",
   "part": "B",
   "type": "short",
   "shuffle": false,
@@ -687,6 +703,8 @@
    }
   },
   "glossary": [
+   "gland",
+   "hormone",
    "thyroid-gland"
   ]
  }

@@ -750,7 +750,7 @@
   "shuffle": false,
   "explanation": {
    "de": {
-    "why": "Der Brustkorb hat 12 Rippenpaare, also 24 Rippen: 7 echte, 3 falsche und 2 frei endende Paare.",
+    "why": "Der [[thorax|Brustkorb]] hat 12 Rippenpaare, also 24 Rippen: 7 echte, 3 falsche und 2 frei endende Paare.",
     "wrong": {
      "A": "7 Paare sind nur die „echten“ Rippen, die direkt mit dem Brustbein verbunden sind.",
      "B": "10 Paare erreichen das Brustbein (direkt oder über Knorpel), die 2 frei endenden fehlen dann.",
@@ -758,7 +758,7 @@
     }
    },
    "en": {
-    "why": "The thorax has 12 pairs of ribs (24 ribs): 7 true, 3 false and 2 floating pairs.",
+    "why": "The [[thorax]] has 12 pairs of ribs (24 ribs): 7 true, 3 false and 2 floating pairs.",
     "wrong": {
      "A": "7 pairs are only the “true” ribs that attach directly to the sternum.",
      "B": "10 pairs reach the sternum (directly or via cartilage); this leaves out the 2 floating pairs.",
@@ -766,7 +766,9 @@
     }
    }
   },
-  "glossary": []
+  "glossary": [
+   "thorax"
+  ]
  },
  {
   "id": "bio-b03-g02",
@@ -775,25 +777,25 @@
   "syllabusTopic": "5",
   "difficulty": 1,
   "source": "generated",
-  "stem": "The joints between the bones of the cranium are:",
+  "stem": "The joints between the bones of the [[cranium]] are:",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Pivot joints."
+    "text": "[[synovial-joint|Pivot joints]]."
    },
    {
     "id": "B",
-    "text": "Hinge joints."
+    "text": "[[synovial-joint|Hinge joints]]."
    },
    {
     "id": "C",
-    "text": "Ball-and-socket joints."
+    "text": "[[synovial-joint|Ball-and-socket joints]]."
    },
    {
     "id": "D",
-    "text": "Immovable joints (sutures)."
+    "text": "[[suture|Immovable joints (sutures)]]."
    }
   ],
   "answer": "D",
@@ -817,7 +819,9 @@
    }
   },
   "glossary": [
-   "cranium"
+   "cranium",
+   "suture",
+   "synovial-joint"
   ]
  },
  {
@@ -827,7 +831,7 @@
   "syllabusTopic": "6",
   "difficulty": 1,
   "source": "generated",
-  "stem": "The cervical part of the vertebral column consists of __________ vertebrae.",
+  "stem": "The cervical part of the vertebral column consists of __________ [[vertebra|vertebrae]].",
   "part": "A",
   "type": "mc",
   "options": [
@@ -869,6 +873,7 @@
    }
   },
   "glossary": [
+   "vertebra",
    "vertebral-column"
   ]
  },
@@ -893,11 +898,11 @@
    },
    {
     "id": "C",
-    "text": "Humerus."
+    "text": "[[humerus|Humerus]]."
    },
    {
     "id": "D",
-    "text": "Femur."
+    "text": "[[femur|Femur]]."
    }
   ],
   "answer": "C",
@@ -938,19 +943,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Articular (hyaline) cartilage."
+    "text": "Articular (hyaline) [[cartilage]]."
    },
    {
     "id": "B",
-    "text": "Red bone marrow."
+    "text": "[[red-bone-marrow|Red bone marrow]]."
    },
    {
     "id": "C",
-    "text": "Periosteum."
+    "text": "[[periosteum|Periosteum]]."
    },
    {
     "id": "D",
-    "text": "Tendons."
+    "text": "[[tendon|Tendons]]."
    }
   ],
   "answer": "A",
@@ -994,7 +999,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Osteoblasts."
+    "text": "[[osteoblast|Osteoblasts]]."
    },
    {
     "id": "B",
@@ -1006,7 +1011,7 @@
    },
    {
     "id": "D",
-    "text": "Osteoclasts."
+    "text": "[[osteoclast|Osteoclasts]]."
    }
   ],
   "answer": "D",
@@ -1029,7 +1034,10 @@
     }
    }
   },
-  "glossary": []
+  "glossary": [
+   "osteoblast",
+   "osteoclast"
+  ]
  },
  {
   "id": "bio-b03-g07",
@@ -1044,19 +1052,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Immovable joints."
+    "text": "[[suture|Immovable joints]]."
    },
    {
     "id": "B",
-    "text": "Hinge joints."
+    "text": "[[synovial-joint|Hinge joints]]."
    },
    {
     "id": "C",
-    "text": "Pivot joints."
+    "text": "[[synovial-joint|Pivot joints]]."
    },
    {
     "id": "D",
-    "text": "Ball-and-socket joints."
+    "text": "[[synovial-joint|Ball-and-socket joints]]."
    }
   ],
   "answer": "D",
@@ -1079,7 +1087,10 @@
     }
    }
   },
-  "glossary": []
+  "glossary": [
+   "suture",
+   "synovial-joint"
+  ]
  },
  {
   "id": "bio-b03-g08",

@@ -345,26 +345,26 @@
   "options": [
    {
     "id": "A",
-    "text": "Platelets (thrombocytes)."
+    "text": "[[platelet|Platelets (thrombocytes)]]."
    },
    {
     "id": "B",
-    "text": "Monocytes."
+    "text": "[[monocyte|Monocytes]]."
    },
    {
     "id": "C",
-    "text": "Erythrocytes."
+    "text": "[[erythrocyte|Erythrocytes]]."
    },
    {
     "id": "D",
-    "text": "Lymphocytes."
+    "text": "[[lymphocyte|Lymphocytes]]."
    }
   ],
   "answer": "A",
   "shuffle": false,
   "explanation": {
    "de": {
-    "why": "[[platelet|Blutplättchen]] (Thrombozyten) verschließen kleine Gefäßverletzungen und setzen Gerinnungsfaktoren frei.",
+    "why": "[[platelet|Blutplättchen]] (Thrombozyten) verschließen kleine Gefäßverletzungen und setzen [[blood-clotting|Gerinnungsfaktoren]] frei.",
     "wrong": {
      "C": "[[erythrocyte|Erythrozyten]] transportieren Sauerstoff.",
      "D": "[[lymphocyte|Lymphozyten]] sind Abwehrzellen der spezifischen Immunität.",
@@ -372,7 +372,7 @@
     }
    },
    "en": {
-    "why": "[[platelet|Platelets]] (thrombocytes) plug small vessel injuries and release clotting factors.",
+    "why": "[[platelet|Platelets]] (thrombocytes) plug small vessel injuries and release [[blood-clotting|clotting]] factors.",
     "wrong": {
      "C": "[[erythrocyte|Erythrocytes]] carry oxygen.",
      "D": "[[lymphocyte|Lymphocytes]] are cells of specific immunity.",
@@ -381,8 +381,10 @@
    }
   },
   "glossary": [
+   "blood-clotting",
    "erythrocyte",
    "lymphocyte",
+   "monocyte",
    "platelet"
   ]
  },
@@ -403,11 +405,11 @@
    },
    {
     "id": "B",
-    "text": "Glucose."
+    "text": "[[glucose|Glucose]]."
    },
    {
     "id": "C",
-    "text": "Proteins."
+    "text": "[[protein|Proteins]]."
    },
    {
     "id": "D",
@@ -435,7 +437,9 @@
    }
   },
   "glossary": [
-   "blood-plasma"
+   "blood-plasma",
+   "glucose",
+   "protein"
   ]
  },
  {
@@ -451,19 +455,19 @@
   "options": [
    {
     "id": "A",
-    "text": "B lymphocytes (plasma cells)."
+    "text": "B [[lymphocyte|lymphocytes]] (plasma cells)."
    },
    {
     "id": "B",
-    "text": "Neutrophils."
+    "text": "[[leukocyte|Neutrophils]]."
    },
    {
     "id": "C",
-    "text": "Platelets."
+    "text": "[[platelet|Platelets]]."
    },
    {
     "id": "D",
-    "text": "Erythrocytes."
+    "text": "[[erythrocyte|Erythrocytes]]."
    }
   ],
   "answer": "A",
@@ -488,7 +492,10 @@
   },
   "glossary": [
    "antibody",
-   "lymphocyte"
+   "erythrocyte",
+   "leukocyte",
+   "lymphocyte",
+   "platelet"
   ]
  },
  {
@@ -498,17 +505,17 @@
   "syllabusTopic": "9",
   "difficulty": 2,
   "source": "generated",
-  "stem": "Mature human red blood cells:",
+  "stem": "Mature human red [[blood-cells|blood cells]]:",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Have a large lobed nucleus."
+    "text": "Have a large lobed [[nucleus]]."
    },
    {
     "id": "B",
-    "text": "Produce antibodies."
+    "text": "Produce [[antibody|antibodies]]."
    },
    {
     "id": "C",
@@ -516,7 +523,7 @@
    },
    {
     "id": "D",
-    "text": "Have no nucleus."
+    "text": "Have no [[nucleus]]."
    }
   ],
   "answer": "D",
@@ -540,8 +547,11 @@
    }
   },
   "glossary": [
+   "antibody",
+   "blood-cells",
    "erythrocyte",
-   "hemoglobin"
+   "hemoglobin",
+   "nucleus"
   ]
  },
  {
@@ -557,19 +567,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Artificial active immunity."
+    "text": "[[immunity|Artificial active immunity]]."
    },
    {
     "id": "B",
-    "text": "Innate (inborn) immunity."
+    "text": "[[immunity|Innate (inborn) immunity]]."
    },
    {
     "id": "C",
-    "text": "Artificial passive immunity."
+    "text": "[[immunity|Artificial passive immunity]]."
    },
    {
     "id": "D",
-    "text": "Natural passive immunity."
+    "text": "[[immunity|Natural passive immunity]]."
    }
   ],
   "answer": "A",
@@ -593,7 +603,8 @@
    }
   },
   "glossary": [
-   "antibody"
+   "antibody",
+   "immunity"
   ]
  },
  {
@@ -603,25 +614,25 @@
   "syllabusTopic": "8",
   "difficulty": 2,
   "source": "generated",
-  "stem": "Which plasma protein is converted into fibrin during blood clotting?",
+  "stem": "Which plasma [[protein]] is converted into fibrin during blood clotting?",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Albumin."
+    "text": "[[blood-plasma|Albumin]]."
    },
    {
     "id": "B",
-    "text": "Fibrinogen."
+    "text": "[[fibrinogen|Fibrinogen]]."
    },
    {
     "id": "C",
-    "text": "Hemoglobin."
+    "text": "[[hemoglobin|Hemoglobin]]."
    },
    {
     "id": "D",
-    "text": "Insulin."
+    "text": "[[insulin|Insulin]]."
    }
   ],
   "answer": "B",
@@ -645,7 +656,11 @@
    }
   },
   "glossary": [
-   "fibrinogen"
+   "blood-plasma",
+   "fibrinogen",
+   "hemoglobin",
+   "insulin",
+   "protein"
   ]
  },
  {
@@ -655,7 +670,7 @@
   "syllabusTopic": "10",
   "difficulty": 1,
   "source": "generated",
-  "stem": "What is the process called by which some white blood cells engulf and digest bacteria?",
+  "stem": "What is the process called by which some [[leukocyte|white blood cells]] engulf and digest [[bacterium|bacteria]]?",
   "part": "B",
   "type": "short",
   "shuffle": false,
@@ -681,6 +696,8 @@
    }
   },
   "glossary": [
+   "bacterium",
+   "leukocyte",
    "lysosome",
    "phagocytosis"
   ]

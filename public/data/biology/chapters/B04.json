@@ -73,15 +73,15 @@
    },
    {
     "id": "B",
-    "text": "Tendons."
+    "text": "[[tendon|Tendons]]."
    },
    {
     "id": "C",
-    "text": "Cartilage."
+    "text": "[[cartilage|Cartilage]]."
    },
    {
     "id": "D",
-    "text": "Ligaments."
+    "text": "[[ligament|Ligaments]]."
    }
   ],
   "answer": "B",
@@ -105,6 +105,7 @@
    }
   },
   "glossary": [
+   "cartilage",
    "ligament",
    "tendon"
   ]
@@ -116,17 +117,17 @@
   "syllabusTopic": "7",
   "difficulty": 2,
   "source": "generated",
-  "stem": "The energy for the sliding of actin and myosin filaments during muscle contraction is supplied directly by:",
+  "stem": "The energy for the sliding of [[myofilament|actin and myosin filaments]] during muscle contraction is supplied directly by:",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Myoglobin."
+    "text": "[[myoglobin|Myoglobin]]."
    },
    {
     "id": "B",
-    "text": "ATP."
+    "text": "[[atp|ATP]]."
    },
    {
     "id": "C",
@@ -134,7 +135,7 @@
    },
    {
     "id": "D",
-    "text": "Acetylcholine."
+    "text": "[[neurotransmitter|Acetylcholine]]."
    }
   ],
   "answer": "B",
@@ -159,7 +160,9 @@
   },
   "glossary": [
    "atp",
+   "myofilament",
    "myoglobin",
+   "neurotransmitter",
    "sarcomere"
   ]
  },
@@ -176,11 +179,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Antagonists."
+    "text": "[[antagonist-muscle|Antagonists]]."
    },
    {
     "id": "B",
-    "text": "Tendons."
+    "text": "[[tendon|Tendons]]."
    },
    {
     "id": "C",
@@ -212,6 +215,7 @@
    }
   },
   "glossary": [
+   "antagonist-muscle",
    "tendon"
   ]
  }

@@ -12,19 +12,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Nucleic acid (DNA or RNA) surrounded by a protein coat."
+    "text": "Nucleic acid ([[dna|DNA]] or [[rna|RNA]]) surrounded by a [[protein]] coat."
    },
    {
     "id": "B",
-    "text": "A cell wall and a plasma membrane."
+    "text": "A [[cell-wall|cell wall]] and a [[plasma-membrane|plasma membrane]]."
    },
    {
     "id": "C",
-    "text": "DNA and RNA enclosed in a nucleus."
+    "text": "[[dna|DNA]] and [[rna|RNA]] enclosed in a [[nucleus]]."
    },
    {
     "id": "D",
-    "text": "Cytoplasm with ribosomes."
+    "text": "[[cytoplasm|Cytoplasm]] with [[ribosome|ribosomes]]."
    }
   ],
   "answer": "A",
@@ -48,6 +48,14 @@
    }
   },
   "glossary": [
+   "cell-wall",
+   "cytoplasm",
+   "dna",
+   "nucleus",
+   "plasma-membrane",
+   "protein",
+   "ribosome",
+   "rna",
    "virus"
   ]
  },
@@ -58,7 +66,7 @@
   "syllabusTopic": "46",
   "difficulty": 1,
   "source": "generated",
-  "stem": "Which of the following diseases is caused by a virus?",
+  "stem": "Which of the following diseases is caused by a [[virus]]?",
   "part": "A",
   "type": "mc",
   "options": [
@@ -99,6 +107,8 @@
     }
    }
   },
-  "glossary": []
+  "glossary": [
+   "virus"
+  ]
  }
 ]

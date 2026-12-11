@@ -256,7 +256,7 @@
    },
    {
     "id": "D",
-    "text": "Small intestine."
+    "text": "[[small-intestine|Small intestine]]."
    }
   ],
   "answer": "D",
@@ -280,7 +280,8 @@
    }
   },
   "glossary": [
-   "microvilli"
+   "microvilli",
+   "small-intestine"
   ]
  },
  {
@@ -296,19 +297,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Liver, pancreas."
+    "text": "[[liver|Liver]], [[pancreas]]."
    },
    {
     "id": "B",
-    "text": "Liver, gallbladder."
+    "text": "[[liver|Liver]], [[bile|gallbladder]]."
    },
    {
     "id": "C",
-    "text": "Pancreas, gallbladder."
+    "text": "[[pancreas|Pancreas]], [[bile|gallbladder]]."
    },
    {
     "id": "D",
-    "text": "Gallbladder, liver."
+    "text": "[[bile|Gallbladder]], [[liver]]."
    }
   ],
   "answer": "B",
@@ -333,7 +334,8 @@
   },
   "glossary": [
    "bile",
-   "liver"
+   "liver",
+   "pancreas"
   ]
  },
  {
@@ -343,13 +345,13 @@
   "syllabusTopic": "14",
   "difficulty": 1,
   "source": "generated",
-  "stem": "The chemical digestion of starch begins in the:",
+  "stem": "The chemical digestion of [[starch]] begins in the:",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Small intestine."
+    "text": "[[small-intestine|Small intestine]]."
    },
    {
     "id": "B",
@@ -386,7 +388,9 @@
   },
   "glossary": [
    "amylase",
-   "saliva"
+   "saliva",
+   "small-intestine",
+   "starch"
   ]
  },
  {

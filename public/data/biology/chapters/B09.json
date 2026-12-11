@@ -167,25 +167,25 @@
   "syllabusTopic": "17",
   "difficulty": 1,
   "source": "generated",
-  "stem": "Urine is carried from the kidneys to the urinary bladder by the:",
+  "stem": "Urine is carried from the [[kidney|kidneys]] to the urinary bladder by the:",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Ureters."
+    "text": "[[ureter|Ureters]]."
    },
    {
     "id": "B",
-    "text": "Renal arteries."
+    "text": "[[artery|Renal arteries]]."
    },
    {
     "id": "C",
-    "text": "Urethra."
+    "text": "[[urethra|Urethra]]."
    },
    {
     "id": "D",
-    "text": "Renal veins."
+    "text": "Renal [[vein|veins]]."
    }
   ],
   "answer": "A",
@@ -209,8 +209,11 @@
    }
   },
   "glossary": [
+   "artery",
+   "kidney",
    "ureter",
-   "urethra"
+   "urethra",
+   "vein"
   ]
  },
  {
@@ -226,19 +229,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Glomerulus."
+    "text": "[[glomerulus|Glomerulus]]."
    },
    {
     "id": "B",
-    "text": "Ureter."
+    "text": "[[ureter|Ureter]]."
    },
    {
     "id": "C",
-    "text": "Loop of Henle."
+    "text": "[[nephron|Loop of Henle]]."
    },
    {
     "id": "D",
-    "text": "Collecting duct."
+    "text": "[[nephron|Collecting duct]]."
    }
   ],
   "answer": "A",
@@ -263,7 +266,8 @@
   },
   "glossary": [
    "glomerulus",
-   "nephron"
+   "nephron",
+   "ureter"
   ]
  },
  {
@@ -279,7 +283,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Fat."
+    "text": "[[lipid|Fat]]."
    },
    {
     "id": "B",
@@ -287,11 +291,11 @@
    },
    {
     "id": "C",
-    "text": "Urea."
+    "text": "[[urea|Urea]]."
    },
    {
     "id": "D",
-    "text": "Glucose."
+    "text": "[[glucose|Glucose]]."
    }
   ],
   "answer": "C",
@@ -315,6 +319,8 @@
    }
   },
   "glossary": [
+   "glucose",
+   "lipid",
    "urea"
   ]
  },
@@ -331,11 +337,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Urea."
+    "text": "[[urea|Urea]]."
    },
    {
     "id": "B",
-    "text": "Glucose."
+    "text": "[[glucose|Glucose]]."
    },
    {
     "id": "C",
@@ -366,7 +372,10 @@
     }
    }
   },
-  "glossary": []
+  "glossary": [
+   "glucose",
+   "urea"
+  ]
  },
  {
   "id": "bio-b09-g05",

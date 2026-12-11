@@ -1007,19 +1007,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Lactose."
+    "text": "[[carbohydrate|Lactose]]."
    },
    {
     "id": "B",
-    "text": "Acetyl-CoA."
+    "text": "[[acetyl-coa|Acetyl-CoA]]."
    },
    {
     "id": "C",
-    "text": "Citric acid."
+    "text": "[[krebs-cycle|Citric acid]]."
    },
    {
     "id": "D",
-    "text": "Pyruvate (pyruvic acid)."
+    "text": "[[pyruvate|Pyruvate (pyruvic acid)]]."
    }
   ],
   "answer": "D",
@@ -1044,8 +1044,10 @@
   },
   "glossary": [
    "acetyl-coa",
+   "carbohydrate",
    "glycolysis",
-   "krebs-cycle"
+   "krebs-cycle",
+   "pyruvate"
   ]
  },
  {
@@ -1055,7 +1057,7 @@
   "syllabusTopic": "59",
   "difficulty": 1,
   "source": "generated",
-  "stem": "The abbreviation ATP stands for:",
+  "stem": "The abbreviation [[atp|ATP]] stands for:",
   "part": "A",
   "type": "mc",
   "options": [
@@ -1065,7 +1067,7 @@
    },
    {
     "id": "B",
-    "text": "Adenine thymine phosphate."
+    "text": "[[nitrogenous-base|Adenine]] thymine phosphate."
    },
    {
     "id": "C",
@@ -1097,7 +1099,8 @@
    }
   },
   "glossary": [
-   "atp"
+   "atp",
+   "nitrogenous-base"
   ]
  },
  {
@@ -1113,19 +1116,19 @@
   "options": [
    {
     "id": "A",
-    "text": "A phosphate group is split off by hydrolysis, forming ADP."
+    "text": "A phosphate group is split off by [[hydrolysis]], forming [[atp|ADP]]."
    },
    {
     "id": "B",
-    "text": "Adenine is removed from the molecule."
+    "text": "[[nitrogenous-base|Adenine]] is removed from the molecule."
    },
    {
     "id": "C",
-    "text": "A phosphate group is added, forming ATP from ADP."
+    "text": "A phosphate group is added, forming [[atp|ATP]] from ADP."
    },
    {
     "id": "D",
-    "text": "ATP is converted into glucose."
+    "text": "[[atp|ATP]] is converted into [[glucose]]."
    }
   ],
   "answer": "A",
@@ -1149,7 +1152,10 @@
    }
   },
   "glossary": [
-   "hydrolysis"
+   "atp",
+   "glucose",
+   "hydrolysis",
+   "nitrogenous-base"
   ]
  },
  {
@@ -1165,7 +1171,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Glucose."
+    "text": "[[glucose|Glucose]]."
    },
    {
     "id": "B",
@@ -1177,7 +1183,7 @@
    },
    {
     "id": "D",
-    "text": "ATP."
+    "text": "[[atp|ATP]]."
    }
   ],
   "answer": "C",
@@ -1201,6 +1207,8 @@
    }
   },
   "glossary": [
+   "atp",
+   "glucose",
    "respiratory-chain"
   ]
  },
@@ -1217,19 +1225,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Acetyl-CoA."
+    "text": "[[acetyl-coa|Acetyl-CoA]]."
    },
    {
     "id": "B",
-    "text": "Ethanol and carbon dioxide."
+    "text": "[[lactic-acid-fermentation|Ethanol and carbon dioxide]]."
    },
    {
     "id": "C",
-    "text": "Glycogen."
+    "text": "[[glycogen|Glycogen]]."
    },
    {
     "id": "D",
-    "text": "Lactic acid (lactate)."
+    "text": "[[lactic-acid-fermentation|Lactic acid (lactate)]]."
    }
   ],
   "answer": "D",
@@ -1253,7 +1261,9 @@
    }
   },
   "glossary": [
-   "acetyl-coa"
+   "acetyl-coa",
+   "glycogen",
+   "lactic-acid-fermentation"
   ]
  },
  {
@@ -1269,7 +1279,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Take place only in the digestive tract."
+    "text": "Take place only in the [[digestive-tract|digestive tract]]."
    },
    {
     "id": "B",
@@ -1306,7 +1316,8 @@
   },
   "glossary": [
    "anabolism",
-   "catabolism"
+   "catabolism",
+   "digestive-tract"
   ]
  },
  {
@@ -1322,15 +1333,15 @@
   "options": [
    {
     "id": "A",
-    "text": "Nucleus."
+    "text": "[[nucleus|Nucleus]]."
    },
    {
     "id": "B",
-    "text": "Cytosol."
+    "text": "[[cytosol|Cytosol]]."
    },
    {
     "id": "C",
-    "text": "Inner mitochondrial membrane."
+    "text": "[[cristae|Inner mitochondrial membrane]]."
    },
    {
     "id": "D",
@@ -1359,6 +1370,8 @@
   },
   "glossary": [
    "cristae",
+   "cytosol",
+   "nucleus",
    "respiratory-chain"
   ]
  },
@@ -1369,25 +1382,25 @@
   "syllabusTopic": "56",
   "difficulty": 2,
   "source": "generated",
-  "stem": "The complete aerobic oxidation of one glucose molecule yields approximately:",
+  "stem": "The complete [[oxidative-phosphorylation|aerobic oxidation]] of one [[glucose]] molecule yields approximately:",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "4 ATP."
+    "text": "4 [[atp|ATP]]."
    },
    {
     "id": "B",
-    "text": "2 ATP."
+    "text": "2 [[atp|ATP]]."
    },
    {
     "id": "C",
-    "text": "100 ATP."
+    "text": "100 [[atp|ATP]]."
    },
    {
     "id": "D",
-    "text": "36–38 ATP."
+    "text": "36–38 [[atp|ATP]]."
    }
   ],
   "answer": "D",
@@ -1411,6 +1424,8 @@
    }
   },
   "glossary": [
+   "atp",
+   "glucose",
    "glycolysis",
    "krebs-cycle",
    "oxidative-phosphorylation"
@@ -1448,7 +1463,7 @@
   "shuffle": false,
   "explanation": {
    "de": {
-    "why": "Heterotrophe (z. B. Tiere, Pilze, die meisten Bakterien) können keine organischen Stoffe aus anorganischen aufbauen. Sie müssen sie mit der Nahrung aufnehmen.",
+    "why": "[[heterotroph|Heterotrophe]] (z. B. Tiere, Pilze, die meisten Bakterien) können keine organischen Stoffe aus anorganischen aufbauen. Sie müssen sie mit der Nahrung aufnehmen.",
     "wrong": {
      "B": "Das beschreibt fotoautotrophe Organismen ([[autotroph|Autotrophe]]) wie Pflanzen.",
      "C": "Alle Lebewesen brauchen Energie.",
@@ -1456,7 +1471,7 @@
     }
    },
    "en": {
-    "why": "Heterotrophs (e.g. animals, fungi, most bacteria) cannot make organic substances from inorganic ones; they must take them in with food.",
+    "why": "[[heterotroph|Heterotrophs]] (e.g. animals, fungi, most bacteria) cannot make organic substances from inorganic ones; they must take them in with food.",
     "wrong": {
      "B": "This describes photoautotrophs ([[autotroph|autotrophs]]) such as plants.",
      "C": "All living things need energy.",
@@ -1465,7 +1480,8 @@
    }
   },
   "glossary": [
-   "autotroph"
+   "autotroph",
+   "heterotroph"
   ]
  },
  {
@@ -1475,7 +1491,7 @@
   "syllabusTopic": "58",
   "difficulty": 2,
   "source": "generated",
-  "stem": "Name the two-carbon compound, formed from pyruvate in the mitochondria, that enters the Krebs cycle.",
+  "stem": "Name the two-carbon compound, formed from pyruvate in the [[mitochondrion|mitochondria]], that enters the Krebs cycle.",
   "part": "B",
   "type": "short",
   "shuffle": false,
@@ -1505,7 +1521,8 @@
   "glossary": [
    "acetyl-coa",
    "coenzyme-a",
-   "krebs-cycle"
+   "krebs-cycle",
+   "mitochondrion"
   ]
  },
  {
@@ -1515,7 +1532,7 @@
   "syllabusTopic": "59",
   "difficulty": 2,
   "source": "generated",
-  "stem": "Name the process in which ATP is synthesized using the energy released in the respiratory chain.",
+  "stem": "Name the process in which ATP is synthesized using the energy released in the [[respiratory-chain|respiratory chain]].",
   "part": "B",
   "type": "short",
   "shuffle": false,

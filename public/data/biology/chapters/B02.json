@@ -1318,25 +1318,25 @@
   "syllabusTopic": "3",
   "difficulty": 1,
   "source": "generated",
-  "stem": "The air sacs (alveoli) of the lungs are lined with __________ epithelium, which allows rapid diffusion of gases.",
+  "stem": "The air sacs (alveoli) of the [[lung|lungs]] are lined with __________ epithelium, which allows rapid [[diffusion]] of gases.",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Simple columnar"
+    "text": "[[columnar-epithelium|Simple columnar]]"
    },
    {
     "id": "B",
-    "text": "Simple squamous"
+    "text": "[[squamous-epithelium|Simple squamous]]"
    },
    {
     "id": "C",
-    "text": "Stratified squamous"
+    "text": "[[squamous-epithelium|Stratified squamous]]"
    },
    {
     "id": "D",
-    "text": "Transitional"
+    "text": "[[transitional-epithelium|Transitional]]"
    }
   ],
   "answer": "B",
@@ -1361,6 +1361,9 @@
   },
   "glossary": [
    "alveolus",
+   "columnar-epithelium",
+   "diffusion",
+   "lung",
    "squamous-epithelium",
    "transitional-epithelium"
   ]
@@ -1378,19 +1381,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Simple cuboidal epithelium."
+    "text": "[[cuboidal-epithelium|Simple cuboidal epithelium]]."
    },
    {
     "id": "B",
-    "text": "Simple columnar epithelium."
+    "text": "[[columnar-epithelium|Simple columnar epithelium]]."
    },
    {
     "id": "C",
-    "text": "Transitional epithelium."
+    "text": "[[transitional-epithelium|Transitional epithelium]]."
    },
    {
     "id": "D",
-    "text": "Simple squamous epithelium."
+    "text": "[[squamous-epithelium|Simple squamous epithelium]]."
    }
   ],
   "answer": "C",
@@ -1414,6 +1417,9 @@
    }
   },
   "glossary": [
+   "columnar-epithelium",
+   "cuboidal-epithelium",
+   "squamous-epithelium",
    "transitional-epithelium"
   ]
  },
@@ -1430,19 +1436,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Stratified squamous epithelium."
+    "text": "[[squamous-epithelium|Stratified squamous epithelium]]."
    },
    {
     "id": "B",
-    "text": "Simple cuboidal epithelium."
+    "text": "[[cuboidal-epithelium|Simple cuboidal epithelium]]."
    },
    {
     "id": "C",
-    "text": "Smooth muscle tissue."
+    "text": "[[smooth-muscle|Smooth muscle tissue]]."
    },
    {
     "id": "D",
-    "text": "Simple squamous epithelium."
+    "text": "[[squamous-epithelium|Simple squamous epithelium]]."
    }
   ],
   "answer": "A",
@@ -1466,7 +1472,9 @@
    }
   },
   "glossary": [
+   "cuboidal-epithelium",
    "epidermis",
+   "smooth-muscle",
    "squamous-epithelium",
    "stratified-epithelium"
   ]
@@ -1478,13 +1486,13 @@
   "syllabusTopic": "3",
   "difficulty": 2,
   "source": "generated",
-  "stem": "Which of the following is NOT a connective tissue?",
+  "stem": "Which of the following is NOT a [[connective-tissue|connective tissue]]?",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Cartilage."
+    "text": "[[cartilage|Cartilage]]."
    },
    {
     "id": "B",
@@ -1492,11 +1500,11 @@
    },
    {
     "id": "C",
-    "text": "Neuroglia."
+    "text": "[[neuroglia|Neuroglia]]."
    },
    {
     "id": "D",
-    "text": "Adipose tissue."
+    "text": "[[adipose-tissue|Adipose tissue]]."
    }
   ],
   "answer": "C",
@@ -1534,25 +1542,25 @@
   "syllabusTopic": "3",
   "difficulty": 1,
   "source": "generated",
-  "stem": "The cells that produce the fibres of loose and dense connective tissue are called:",
+  "stem": "The cells that produce the fibres of loose and dense [[connective-tissue|connective tissue]] are called:",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Erythrocytes."
+    "text": "[[erythrocyte|Erythrocytes]]."
    },
    {
     "id": "B",
-    "text": "Neurons."
+    "text": "[[neuron|Neurons]]."
    },
    {
     "id": "C",
-    "text": "Fibroblasts."
+    "text": "[[fibroblast|Fibroblasts]]."
    },
    {
     "id": "D",
-    "text": "Osteoclasts."
+    "text": "[[osteoclast|Osteoclasts]]."
    }
   ],
   "answer": "C",
@@ -1577,9 +1585,11 @@
   },
   "glossary": [
    "collagen",
+   "connective-tissue",
    "erythrocyte",
    "fibroblast",
-   "neuron"
+   "neuron",
+   "osteoclast"
   ]
  },
  {
@@ -1599,7 +1609,7 @@
    },
    {
     "id": "B",
-    "text": "Is a type of epithelial tissue."
+    "text": "Is a type of [[epithelial-tissue|epithelial tissue]]."
    },
    {
     "id": "C",
@@ -1631,7 +1641,8 @@
    }
   },
   "glossary": [
-   "cartilage"
+   "cartilage",
+   "epithelial-tissue"
   ]
  },
  {
@@ -1641,7 +1652,7 @@
   "syllabusTopic": "3",
   "difficulty": 1,
   "source": "generated",
-  "stem": "Fat is stored in __________ tissue.",
+  "stem": "[[lipid|Fat]] is stored in __________ tissue.",
   "part": "A",
   "type": "mc",
   "options": [
@@ -1683,7 +1694,8 @@
    }
   },
   "glossary": [
-   "adipose-tissue"
+   "adipose-tissue",
+   "lipid"
   ]
  },
  {
@@ -1699,15 +1711,15 @@
   "options": [
    {
     "id": "A",
-    "text": "Cardiac muscle."
+    "text": "[[cardiac-muscle|Cardiac muscle]]."
    },
    {
     "id": "B",
-    "text": "Smooth muscle."
+    "text": "[[smooth-muscle|Smooth muscle]]."
    },
    {
     "id": "C",
-    "text": "Skeletal muscle."
+    "text": "[[skeletal-muscle|Skeletal muscle]]."
    }
   ],
   "answer": "B",
@@ -1747,19 +1759,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Ligaments."
+    "text": "[[ligament|Ligaments]]."
    },
    {
     "id": "B",
-    "text": "Synapses."
+    "text": "[[synapse|Synapses]]."
    },
    {
     "id": "C",
-    "text": "Intercalated discs."
+    "text": "[[intercalated-disc|Intercalated discs]]."
    },
    {
     "id": "D",
-    "text": "Tendons."
+    "text": "[[tendon|Tendons]]."
    }
   ],
   "answer": "C",
@@ -1785,6 +1797,7 @@
   "glossary": [
    "intercalated-disc",
    "ligament",
+   "synapse",
    "tendon"
   ]
  },
@@ -1801,15 +1814,15 @@
   "options": [
    {
     "id": "A",
-    "text": "Axon."
+    "text": "[[axon|Axon]]."
    },
    {
     "id": "B",
-    "text": "Dendrite."
+    "text": "[[dendrite|Dendrite]]."
    },
    {
     "id": "C",
-    "text": "Nucleus."
+    "text": "[[nucleus|Nucleus]]."
    }
   ],
   "answer": "A",
@@ -1832,7 +1845,8 @@
   },
   "glossary": [
    "axon",
-   "dendrite"
+   "dendrite",
+   "nucleus"
   ]
  },
  {
@@ -1842,7 +1856,7 @@
   "syllabusTopic": "4",
   "difficulty": 1,
   "source": "generated",
-  "stem": "Smooth muscle tissue is:",
+  "stem": "Smooth [[muscle-tissue|muscle tissue]] is:",
   "part": "A",
   "type": "mc",
   "options": [
@@ -1885,6 +1899,7 @@
   },
   "glossary": [
    "cardiac-muscle",
+   "muscle-tissue",
    "skeletal-muscle",
    "smooth-muscle"
   ]

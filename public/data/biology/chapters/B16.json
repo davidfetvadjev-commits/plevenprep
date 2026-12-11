@@ -62,19 +62,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Chitin."
+    "text": "[[polysaccharide|Chitin]]."
    },
    {
     "id": "B",
-    "text": "Starch."
+    "text": "[[starch|Starch]]."
    },
    {
     "id": "C",
-    "text": "Cellulose."
+    "text": "[[cellulose|Cellulose]]."
    },
    {
     "id": "D",
-    "text": "Glycogen."
+    "text": "[[glycogen|Glycogen]]."
    }
   ],
   "answer": "D",
@@ -98,8 +98,11 @@
    }
   },
   "glossary": [
+   "cellulose",
    "glucose",
-   "polysaccharide"
+   "glycogen",
+   "polysaccharide",
+   "starch"
   ]
  },
  {
@@ -115,7 +118,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Amino acids and phosphoric acid."
+    "text": "[[amino-acid|Amino acids]] and phosphoric acid."
    },
    {
     "id": "B",
@@ -123,11 +126,11 @@
    },
    {
     "id": "C",
-    "text": "Glucose and fatty acids."
+    "text": "[[glucose|Glucose]] and fatty acids."
    },
    {
     "id": "D",
-    "text": "Glycerol and amino acids."
+    "text": "Glycerol and [[amino-acid|amino acids]]."
    }
   ],
   "answer": "B",
@@ -151,7 +154,9 @@
    }
   },
   "glossary": [
-   "esterification"
+   "amino-acid",
+   "esterification",
+   "glucose"
   ]
  }
 ]

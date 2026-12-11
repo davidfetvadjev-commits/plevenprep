@@ -532,26 +532,26 @@
   "options": [
    {
     "id": "A",
-    "text": "Interphase."
+    "text": "[[interphase|Interphase]]."
    },
    {
     "id": "B",
-    "text": "Metaphase."
+    "text": "[[metaphase|Metaphase]]."
    },
    {
     "id": "C",
-    "text": "Prophase."
+    "text": "[[prophase|Prophase]]."
    },
    {
     "id": "D",
-    "text": "Anaphase."
+    "text": "[[anaphase|Anaphase]]."
    }
   ],
   "answer": "A",
   "shuffle": false,
   "explanation": {
    "de": {
-    "why": "Die [[interphase|Interphase]] (G1-, S- und G2-Phase) nimmt rund 90 % des Zellzyklus ein. Die Zelle wächst und verdoppelt ihre DNA.",
+    "why": "Die [[interphase|Interphase]] (G1-, S- und G2-Phase) nimmt rund 90 % des [[cell-cycle|Zellzyklus]] ein. Die Zelle wächst und verdoppelt ihre DNA.",
     "wrong": {
      "C": "Die [[prophase|Prophase]] ist die erste, aber kurze Phase der Mitose.",
      "B": "Die [[metaphase|Metaphase]] dauert nur Minuten.",
@@ -559,7 +559,7 @@
     }
    },
    "en": {
-    "why": "[[interphase|Interphase]] (G1, S and G2) takes about 90 % of the cell cycle; the cell grows and doubles its DNA.",
+    "why": "[[interphase|Interphase]] (G1, S and G2) takes about 90 % of the [[cell-cycle|cell cycle]]; the cell grows and doubles its DNA.",
     "wrong": {
      "C": "[[prophase|Prophase]] is the first but short phase of mitosis.",
      "B": "[[metaphase|Metaphase]] lasts only minutes.",
@@ -569,6 +569,7 @@
   },
   "glossary": [
    "anaphase",
+   "cell-cycle",
    "interphase",
    "metaphase",
    "prophase"
@@ -581,25 +582,25 @@
   "syllabusTopic": "64",
   "difficulty": 1,
   "source": "generated",
-  "stem": "In __________, the nuclear envelope re-forms and the chromosomes uncoil.",
+  "stem": "In __________, the [[nucleus|nuclear envelope]] re-forms and the [[chromosome|chromosomes]] uncoil.",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Prophase"
+    "text": "[[prophase|Prophase]]"
    },
    {
     "id": "B",
-    "text": "Telophase"
+    "text": "[[telophase|Telophase]]"
    },
    {
     "id": "C",
-    "text": "Metaphase"
+    "text": "[[metaphase|Metaphase]]"
    },
    {
     "id": "D",
-    "text": "Anaphase"
+    "text": "[[anaphase|Anaphase]]"
    }
   ],
   "answer": "B",
@@ -623,6 +624,11 @@
    }
   },
   "glossary": [
+   "anaphase",
+   "chromosome",
+   "metaphase",
+   "nucleus",
+   "prophase",
    "telophase"
   ]
  },
@@ -639,19 +645,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Two genetically identical diploid daughter cells."
+    "text": "Two genetically identical [[diploid]] daughter cells."
    },
    {
     "id": "B",
-    "text": "Two haploid daughter cells."
+    "text": "Two [[haploid]] daughter cells."
    },
    {
     "id": "C",
-    "text": "Four haploid daughter cells."
+    "text": "Four [[haploid]] daughter cells."
    },
    {
     "id": "D",
-    "text": "Four genetically different diploid cells."
+    "text": "Four genetically different [[diploid]] cells."
    }
   ],
   "answer": "A",
@@ -675,6 +681,8 @@
    }
   },
   "glossary": [
+   "diploid",
+   "haploid",
    "meiosis",
    "mitosis"
   ]
@@ -686,25 +694,25 @@
   "syllabusTopic": "65",
   "difficulty": 2,
   "source": "generated",
-  "stem": "Homologous chromosomes are separated from each other during:",
+  "stem": "Homologous [[chromosome|chromosomes]] are separated from each other during:",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Interphase."
+    "text": "[[interphase|Interphase]]."
    },
    {
     "id": "B",
-    "text": "Anaphase of mitosis."
+    "text": "[[anaphase|Anaphase]] of [[mitosis]]."
    },
    {
     "id": "C",
-    "text": "Anaphase I of meiosis."
+    "text": "[[anaphase|Anaphase]] I of [[meiosis]]."
    },
    {
     "id": "D",
-    "text": "Anaphase II of meiosis."
+    "text": "[[anaphase|Anaphase]] II of [[meiosis]]."
    }
   ],
   "answer": "C",
@@ -728,7 +736,11 @@
    }
   },
   "glossary": [
-   "meiosis"
+   "anaphase",
+   "chromosome",
+   "interphase",
+   "meiosis",
+   "mitosis"
   ]
  },
  {
@@ -748,11 +760,11 @@
    },
    {
     "id": "B",
-    "text": "Halves the chromosome number and increases genetic variation."
+    "text": "Halves the [[chromosome]] number and increases genetic variation."
    },
    {
     "id": "C",
-    "text": "Doubles the chromosome number of the cell."
+    "text": "Doubles the [[chromosome]] number of the cell."
    },
    {
     "id": "D",
@@ -780,6 +792,7 @@
    }
   },
   "glossary": [
+   "chromosome",
    "crossing-over",
    "haploid",
    "meiosis"
@@ -798,11 +811,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Chromosomes line up at the equator."
+    "text": "[[chromosome|Chromosomes]] line up at the equator."
    },
    {
     "id": "B",
-    "text": "DNA is replicated."
+    "text": "[[dna|DNA]] is replicated."
    },
    {
     "id": "C",
@@ -810,7 +823,7 @@
    },
    {
     "id": "D",
-    "text": "The nuclear envelope breaks down."
+    "text": "The [[nucleus|nuclear envelope]] breaks down."
    }
   ],
   "answer": "B",
@@ -834,6 +847,9 @@
    }
   },
   "glossary": [
+   "chromosome",
+   "dna",
+   "nucleus",
    "replication"
   ]
  },
@@ -844,7 +860,7 @@
   "syllabusTopic": "65",
   "difficulty": 2,
   "source": "generated",
-  "stem": "A cell with 8 chromosomes (2n = 8) undergoes meiosis. How many chromosomes does each daughter cell contain?",
+  "stem": "A cell with 8 [[chromosome|chromosomes]] ([[diploid|2n = 8]]) undergoes [[meiosis]]. How many chromosomes does each daughter cell contain?",
   "part": "A",
   "type": "mc",
   "options": [
@@ -886,6 +902,8 @@
    }
   },
   "glossary": [
+   "chromosome",
+   "diploid",
    "meiosis"
   ]
  }

@@ -295,25 +295,25 @@
   "syllabusTopic": "40",
   "difficulty": 1,
   "source": "generated",
-  "stem": "Amino acids in a polypeptide chain are joined by:",
+  "stem": "[[amino-acid|Amino acids]] in a polypeptide chain are joined by:",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Glycosidic bonds."
+    "text": "[[glycosidic-bond|Glycosidic bonds]]."
    },
    {
     "id": "B",
-    "text": "Phosphodiester bonds."
+    "text": "[[nucleotide|Phosphodiester bonds]]."
    },
    {
     "id": "C",
-    "text": "Hydrogen bonds."
+    "text": "[[hydrogen-bond|Hydrogen bonds]]."
    },
    {
     "id": "D",
-    "text": "Peptide bonds."
+    "text": "[[peptide-bond|Peptide bonds]]."
    }
   ],
   "answer": "D",
@@ -340,6 +340,7 @@
    "amino-acid",
    "glycosidic-bond",
    "hydrogen-bond",
+   "nucleotide",
    "peptide-bond"
   ]
  },
@@ -360,15 +361,15 @@
    },
    {
     "id": "B",
-    "text": "The sequence of amino acids in the polypeptide chain."
+    "text": "The sequence of [[amino-acid|amino acids]] in the [[polypeptide]] chain."
    },
    {
     "id": "C",
-    "text": "The association of several polypeptide chains."
+    "text": "The association of several [[polypeptide]] chains."
    },
    {
     "id": "D",
-    "text": "The three-dimensional shape of one polypeptide chain."
+    "text": "The three-dimensional shape of one [[polypeptide]] chain."
    }
   ],
   "answer": "B",
@@ -392,6 +393,8 @@
    }
   },
   "glossary": [
+   "amino-acid",
+   "polypeptide",
    "protein-structure"
   ]
  },
@@ -408,7 +411,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Breaking of all its peptide bonds."
+    "text": "Breaking of all its [[peptide-bond|peptide bonds]]."
    },
    {
     "id": "B",
@@ -416,18 +419,18 @@
    },
    {
     "id": "C",
-    "text": "Addition of new amino acids to the chain."
+    "text": "Addition of new [[amino-acid|amino acids]] to the chain."
    },
    {
     "id": "D",
-    "text": "Synthesis of the protein on ribosomes."
+    "text": "Synthesis of the [[protein]] on [[ribosome|ribosomes]]."
    }
   ],
   "answer": "B",
   "shuffle": false,
   "explanation": {
    "de": {
-    "why": "Hitze, Säuren oder Schwermetalle zerstören die räumliche Faltung (Sekundär- bis Quartärstruktur). Das Protein verliert seine Funktion; die Aminosäurekette bleibt aber erhalten.",
+    "why": "Bei der [[denaturation|Denaturierung]] zerstören Hitze, Säuren oder Schwermetalle die räumliche Faltung (Sekundär- bis Quartärstruktur). Das Protein verliert seine Funktion; die Aminosäurekette bleibt aber erhalten.",
     "wrong": {
      "A": "Peptidbindungen werden bei der Denaturierung nicht gespalten; das wäre eine [[hydrolysis|Hydrolyse]].",
      "D": "Die Proteinsynthese heißt [[translation|Translation]].",
@@ -435,7 +438,7 @@
     }
    },
    "en": {
-    "why": "Heat, acids or heavy metals destroy the 3-D folding (secondary to quaternary structure); the protein loses its function, but the amino acid chain stays intact.",
+    "why": "In [[denaturation]], heat, acids or heavy metals destroy the 3-D folding (secondary to quaternary structure); the protein loses its function, but the amino acid chain stays intact.",
     "wrong": {
      "A": "Peptide bonds are not broken in denaturation; that would be [[hydrolysis]].",
      "D": "Protein synthesis is called [[translation]].",
@@ -444,7 +447,12 @@
    }
   },
   "glossary": [
+   "amino-acid",
+   "denaturation",
    "hydrolysis",
+   "peptide-bond",
+   "protein",
+   "ribosome",
    "translation"
   ]
  },
@@ -465,7 +473,7 @@
    },
    {
     "id": "B",
-    "text": "Inhibitor."
+    "text": "[[enzyme|Inhibitor]]."
    },
    {
     "id": "C",
@@ -473,7 +481,7 @@
    },
    {
     "id": "D",
-    "text": "Coenzyme."
+    "text": "[[enzyme|Coenzyme]]."
    }
   ],
   "answer": "A",
@@ -513,19 +521,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Carbohydrates."
+    "text": "[[carbohydrate|Carbohydrates]]."
    },
    {
     "id": "B",
-    "text": "Vitamins."
+    "text": "[[vitamin|Vitamins]]."
    },
    {
     "id": "C",
-    "text": "Proteins."
+    "text": "[[protein|Proteins]]."
    },
    {
     "id": "D",
-    "text": "Lipids."
+    "text": "[[lipid|Lipids]]."
    }
   ],
   "answer": "C",
@@ -549,8 +557,12 @@
    }
   },
   "glossary": [
+   "carbohydrate",
    "enzyme",
-   "ribozyme"
+   "lipid",
+   "protein",
+   "ribozyme",
+   "vitamin"
   ]
  },
  {
@@ -566,7 +578,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Peptide bond."
+    "text": "[[peptide-bond|Peptide bond]]."
    },
    {
     "id": "B",
@@ -574,11 +586,11 @@
    },
    {
     "id": "C",
-    "text": "Active site."
+    "text": "[[active-site|Active site]]."
    },
    {
     "id": "D",
-    "text": "Disulfide bridge."
+    "text": "[[protein-structure|Disulfide bridge]]."
    }
   ],
   "answer": "C",
@@ -602,7 +614,10 @@
    }
   },
   "glossary": [
-   "enzyme-specificity"
+   "active-site",
+   "enzyme-specificity",
+   "peptide-bond",
+   "protein-structure"
   ]
  }
 ]

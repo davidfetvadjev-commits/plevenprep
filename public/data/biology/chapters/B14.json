@@ -6,7 +6,7 @@
   "syllabusTopic": "31",
   "difficulty": 1,
   "source": "generated",
-  "stem": "The light-sensitive layer of the eye, which contains rods and cones, is the:",
+  "stem": "The light-sensitive layer of the eye, which contains [[retina|rods and cones]], is the:",
   "part": "A",
   "type": "mc",
   "options": [
@@ -72,11 +72,11 @@
    },
    {
     "id": "C",
-    "text": "Semicircular canals."
+    "text": "[[inner-ear|Semicircular canals]]."
    },
    {
     "id": "D",
-    "text": "Cochlea."
+    "text": "[[cochlea|Cochlea]]."
    }
   ],
   "answer": "D",
@@ -100,7 +100,8 @@
    }
   },
   "glossary": [
-   "cochlea"
+   "cochlea",
+   "inner-ear"
   ]
  },
  {
@@ -116,15 +117,15 @@
   "options": [
    {
     "id": "A",
-    "text": "Middle ear."
+    "text": "[[inner-ear|Middle ear]]."
    },
    {
     "id": "B",
-    "text": "Inner ear."
+    "text": "[[inner-ear|Inner ear]]."
    },
    {
     "id": "C",
-    "text": "Nasal cavity."
+    "text": "[[nasal-cavity|Nasal cavity]]."
    },
    {
     "id": "D",
@@ -152,6 +153,7 @@
    }
   },
   "glossary": [
+   "inner-ear",
    "nasal-cavity"
   ]
  }

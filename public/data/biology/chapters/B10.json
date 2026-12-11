@@ -82,7 +82,7 @@
   "shuffle": false,
   "explanation": {
    "de": {
-    "why": "Bei Überwärmung erweitern sich die Hautgefäße. Mehr warmes Blut fließt an die Oberfläche und gibt Wärme ab. Dazu kommt Schwitzen.",
+    "why": "Bei Überwärmung erweitern sich die Hautgefäße. Mehr warmes Blut fließt an die Oberfläche und gibt Wärme ab. Dazu kommt Schwitzen ([[thermoregulation|Temperaturregulation]]).",
     "wrong": {
      "A": "Verengung spart Wärme – das geschieht bei Kälte, nicht bei Überwärmung.",
      "C": "Weitere Gefäße bringen mehr Blut an die Oberfläche, dadurch geht mehr Wärme verloren, nicht weniger.",
@@ -90,7 +90,7 @@
     }
    },
    "en": {
-    "why": "When the body overheats, skin vessels dilate; more warm blood flows to the surface and gives off heat. Sweating adds to this.",
+    "why": "When the body overheats, skin vessels dilate; more warm blood flows to the surface and gives off heat. Sweating adds to this ([[thermoregulation]]).",
     "wrong": {
      "A": "Constriction saves heat – this happens in the cold, not when overheated.",
      "C": "Wider vessels bring more blood to the surface, so more heat is lost, not less.",
@@ -98,7 +98,9 @@
     }
    }
   },
-  "glossary": []
+  "glossary": [
+   "thermoregulation"
+  ]
  },
  {
   "id": "bio-b10-g02",
@@ -113,11 +115,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Melanin."
+    "text": "[[melanin|Melanin]]."
    },
    {
     "id": "B",
-    "text": "Collagen."
+    "text": "[[collagen|Collagen]]."
    },
    {
     "id": "C",
@@ -125,7 +127,7 @@
    },
    {
     "id": "D",
-    "text": "Hemoglobin."
+    "text": "[[hemoglobin|Hemoglobin]]."
    }
   ],
   "answer": "A",
@@ -151,6 +153,7 @@
   "glossary": [
    "collagen",
    "epidermis",
+   "hemoglobin",
    "melanin"
   ]
  }

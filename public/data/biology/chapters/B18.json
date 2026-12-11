@@ -283,25 +283,25 @@
   "syllabusTopic": "43",
   "difficulty": 1,
   "source": "generated",
-  "stem": "In DNA, adenine always pairs with:",
+  "stem": "In [[dna|DNA]], adenine always pairs with:",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Thymine."
+    "text": "[[nitrogenous-base|Thymine]]."
    },
    {
     "id": "B",
-    "text": "Uracil."
+    "text": "[[nitrogenous-base|Uracil]]."
    },
    {
     "id": "C",
-    "text": "Cytosine."
+    "text": "[[nitrogenous-base|Cytosine]]."
    },
    {
     "id": "D",
-    "text": "Guanine."
+    "text": "[[nitrogenous-base|Guanine]]."
    }
   ],
   "answer": "A",
@@ -325,7 +325,8 @@
    }
   },
   "glossary": [
-   "dna"
+   "dna",
+   "nitrogenous-base"
   ]
  },
  {
@@ -341,19 +342,19 @@
   "options": [
    {
     "id": "A",
-    "text": "Peptide bonds."
+    "text": "[[peptide-bond|Peptide bonds]]."
    },
    {
     "id": "B",
-    "text": "Ionic bonds between phosphate groups."
+    "text": "[[nucleotide|Ionic bonds between phosphate groups]]."
    },
    {
     "id": "C",
-    "text": "Glycosidic bonds between sugars."
+    "text": "[[glycosidic-bond|Glycosidic bonds]] between sugars."
    },
    {
     "id": "D",
-    "text": "Hydrogen bonds between complementary bases."
+    "text": "[[hydrogen-bond|Hydrogen bonds]] between complementary [[base|bases]]."
    }
   ],
   "answer": "D",
@@ -377,7 +378,11 @@
    }
   },
   "glossary": [
-   "hydrogen-bond"
+   "base",
+   "glycosidic-bond",
+   "hydrogen-bond",
+   "nucleotide",
+   "peptide-bond"
   ]
  },
  {
@@ -387,25 +392,25 @@
   "syllabusTopic": "44",
   "difficulty": 1,
   "source": "generated",
-  "stem": "Which nitrogenous base is found in RNA but NOT in DNA?",
+  "stem": "Which nitrogenous [[base]] is found in RNA but NOT in [[dna|DNA]]?",
   "part": "A",
   "type": "mc",
   "options": [
    {
     "id": "A",
-    "text": "Guanine."
+    "text": "[[nitrogenous-base|Guanine]]."
    },
    {
     "id": "B",
-    "text": "Uracil."
+    "text": "[[nitrogenous-base|Uracil]]."
    },
    {
     "id": "C",
-    "text": "Thymine."
+    "text": "[[nitrogenous-base|Thymine]]."
    },
    {
     "id": "D",
-    "text": "Adenine."
+    "text": "[[nitrogenous-base|Adenine]]."
    }
   ],
   "answer": "B",
@@ -429,6 +434,9 @@
    }
   },
   "glossary": [
+   "base",
+   "dna",
+   "nitrogenous-base",
    "rna"
   ]
  },
@@ -439,7 +447,7 @@
   "syllabusTopic": "43",
   "difficulty": 3,
   "source": "generated",
-  "stem": "A double-stranded DNA molecule contains 30% adenine. What percentage of its bases is guanine?",
+  "stem": "A double-stranded [[dna|DNA]] molecule contains 30% [[nitrogenous-base|adenine]]. What percentage of its [[base|bases]] is guanine?",
   "part": "A",
   "type": "mc",
   "options": [
@@ -480,6 +488,10 @@
     }
    }
   },
-  "glossary": []
+  "glossary": [
+   "base",
+   "dna",
+   "nitrogenous-base"
+  ]
  }
 ]
