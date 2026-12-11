@@ -34,6 +34,27 @@
    "krebs-cycle",
    "glycolysis"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "acetum",
+     "de": "Essig",
+     "en": "vinegar"
+    },
+    {
+     "lang": "grc",
+     "word": "ὕλη",
+     "tr": "hýlē",
+     "de": "Holz, Stoff",
+     "en": "wood, matter"
+    }
+   ],
+   "note": {
+    "de": "-yl (von hýlē) bezeichnet in der Chemie einen Rest; „aktivierte Essigsäure“.",
+    "en": "-yl (from hýlē) marks a group in chemistry; ‘activated acetic acid’."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -55,6 +76,23 @@
    "myofibril",
    "atp"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "μῦς",
+     "tr": "mŷs",
+     "de": "Maus; Muskel",
+     "en": "mouse; muscle"
+    },
+    {
+     "lang": "la",
+     "word": "filum",
+     "de": "Faden",
+     "en": "thread"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -76,6 +114,22 @@
    "enzyme-specificity",
    "catalyst"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "agere",
+     "de": "handeln, tun",
+     "en": "to do, act"
+    },
+    {
+     "lang": "la",
+     "word": "substratum",
+     "de": "das Untergelegte",
+     "en": "that which is spread under"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -97,6 +151,22 @@
    "concentration-gradient",
    "atp"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "agere",
+     "de": "handeln, tun",
+     "en": "to do, act"
+    },
+    {
+     "lang": "la",
+     "word": "transportare",
+     "de": "hinüberbringen",
+     "en": "to carry across"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -116,6 +186,16 @@
   "related": [
    "connective-tissue"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "adeps, adipis",
+     "de": "Fett",
+     "en": "fat"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -136,6 +216,22 @@
    "adrenaline",
    "endocrine-gland"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "ad",
+     "de": "bei, an",
+     "en": "near, at"
+    },
+    {
+     "lang": "la",
+     "word": "renes",
+     "de": "Nieren",
+     "en": "kidneys"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -157,6 +253,26 @@
    "glucagon",
    "hormone"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "ad",
+     "de": "bei, an",
+     "en": "near, at"
+    },
+    {
+     "lang": "la",
+     "word": "renes",
+     "de": "Nieren",
+     "en": "kidneys"
+    }
+   ],
+   "note": {
+    "de": "Epinephrin ist dasselbe auf Griechisch: epí ‚auf‘ + nephrós ‚Niere‘.",
+    "en": "Epinephrine says the same in Greek: epí ‘upon’ + nephrós ‘kidney’."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -181,6 +297,13 @@
    "primary-alcohol"
   ],
   "molecule": "propanal",
+  "etym": {
+   "parts": [],
+   "note": {
+    "de": "Kunstwort von Justus von Liebig aus lat. al(cohol) dehyd(rogenatus) ‚Alkohol ohne Wasserstoff‘.",
+    "en": "Coined by Justus von Liebig from Latin al(cohol) dehyd(rogenatus) ‘alcohol without hydrogen’."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -206,6 +329,28 @@
    "O05"
   ],
   "molecule": "2-methylbutane",
+  "etym": {
+   "parts": [
+    {
+     "lang": "ar",
+     "word": "الكحل",
+     "tr": "al-kuḥl",
+     "de": "das feine Pulver (Augenschminke)",
+     "en": "the fine powder (kohl)"
+    },
+    {
+     "lang": "grc",
+     "word": "ὕλη",
+     "tr": "hýlē",
+     "de": "Holz, Stoff",
+     "en": "wood, matter"
+    }
+   ],
+   "note": {
+    "de": "Alk- von Alkohol/Alkan, -yl bezeichnet einen Rest.",
+    "en": "Alk- from alcohol/alkane, -yl marks a group."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -225,6 +370,17 @@
    "heterozygous",
    "multiple-alleles"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἀλλήλων",
+     "tr": "allḗlōn",
+     "de": "einander, gegenseitig",
+     "en": "one another"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -248,6 +404,16 @@
    "bronchiole",
    "capillary"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "alveolus",
+     "de": "kleine Mulde, Wanne",
+     "en": "small hollow"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -276,6 +442,13 @@
    "O10"
   ],
   "molecule": "ethanamide",
+  "etym": {
+   "parts": [],
+   "note": {
+    "de": "Amid leitet sich vom Ammoniak (NH₃) ab.",
+    "en": "Amide derives from ammonia (NH₃)."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -294,6 +467,20 @@
    "amino-acid"
   ],
   "molecule": "methylamine",
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "sal ammoniacum",
+     "de": "Ammonssalz (Salmiak)",
+     "en": "salt of Ammon"
+    }
+   ],
+   "note": {
+    "de": "Amine leiten sich vom Ammoniak ab; der Name geht auf den ägyptischen Gott Amun zurück.",
+    "en": "Amines derive from ammonia; the name goes back to the Egyptian god Amun."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -316,6 +503,20 @@
    "polypeptide",
    "protein"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "acidus",
+     "de": "sauer",
+     "en": "sour"
+    }
+   ],
+   "note": {
+    "de": "Amino- von Ammoniak (NH₃).",
+    "en": "Amino- from ammonia (NH₃)."
+   }
+  },
   "subjects": [
    "biology",
    "chemistry"
@@ -346,6 +547,13 @@
    "O10"
   ],
   "molecule": "ethylamine",
+  "etym": {
+   "parts": [],
+   "note": {
+    "de": "Amino- leitet sich vom Ammoniak (NH₃) ab.",
+    "en": "Amino- derives from ammonia (NH₃)."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -365,6 +573,21 @@
    "polysaccharide",
    "hydrolysis"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἄμυλον",
+     "tr": "ámylon",
+     "de": "Stärkemehl",
+     "en": "starch"
+    }
+   ],
+   "note": {
+    "de": "-ase: Endung für Enzyme.",
+    "en": "-ase: ending for enzymes."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -387,6 +610,24 @@
    "assimilation",
    "metabolism"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἀνά",
+     "tr": "aná",
+     "de": "hinauf",
+     "en": "up"
+    },
+    {
+     "lang": "grc",
+     "word": "βάλλειν",
+     "tr": "bállein",
+     "de": "werfen",
+     "en": "to throw"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -408,6 +649,24 @@
    "telophase",
    "mitotic-spindle"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἀνά",
+     "tr": "aná",
+     "de": "hinauf, zurück",
+     "en": "up, back"
+    },
+    {
+     "lang": "grc",
+     "word": "φάσις",
+     "tr": "phásis",
+     "de": "Erscheinung",
+     "en": "appearance"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -430,6 +689,24 @@
    "isomer"
   ],
   "molecule": "alpha-d-glucopyranose",
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἄνω",
+     "tr": "ánō",
+     "de": "oben",
+     "en": "above"
+    },
+    {
+     "lang": "grc",
+     "word": "μέρος",
+     "tr": "méros",
+     "de": "Teil",
+     "en": "part"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -450,6 +727,17 @@
    "skeletal-muscle",
    "tendon"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἀνταγωνιστής",
+     "tr": "antagōnistḗs",
+     "de": "Gegenspieler, Widersacher",
+     "en": "opponent, rival"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -470,6 +758,17 @@
    "lymphocyte",
    "protein"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἀντί",
+     "tr": "antí",
+     "de": "gegen",
+     "en": "against"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -491,6 +790,25 @@
    "pulmonary-artery",
    "elastic-fiber"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἀορτή",
+     "tr": "aortḗ",
+     "de": "das Emporgehobene",
+     "en": "that which is lifted up"
+    },
+    {
+     "lang": "grc",
+     "word": "ἀείρω",
+     "tr": "aeírō",
+     "de": "heben",
+     "en": "to lift",
+     "from": true
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -512,6 +830,21 @@
    "toluene"
   ],
   "molecule": "benzene",
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἄρωμα",
+     "tr": "árōma",
+     "de": "Gewürz, Duftstoff",
+     "en": "spice, fragrance"
+    }
+   ],
+   "note": {
+    "de": "Viele früh entdeckte Benzolverbindungen rochen stark.",
+    "en": "Many early benzene compounds had strong smells."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -534,6 +867,21 @@
    "aorta",
    "pulmonary-artery"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἀρτηρία",
+     "tr": "artēría",
+     "de": "Luftröhre; Schlagader",
+     "en": "windpipe; artery"
+    }
+   ],
+   "note": {
+    "de": "In der Antike glaubte man, die Arterien führten Luft.",
+    "en": "In antiquity, arteries were thought to carry air."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -556,6 +904,16 @@
    "dissimilation",
    "autotroph"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "assimilare",
+     "de": "ähnlich machen, angleichen",
+     "en": "to make similar"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -576,6 +934,17 @@
    "mass-number",
    "isotope"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἄτομος",
+     "tr": "átomos",
+     "de": "unteilbar",
+     "en": "indivisible"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -599,6 +968,35 @@
    "mitochondrion",
    "active-transport"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἀδήν",
+     "tr": "adḗn",
+     "de": "Drüse",
+     "en": "gland"
+    },
+    {
+     "lang": "grc",
+     "word": "τρι-",
+     "tr": "tri-",
+     "de": "drei-",
+     "en": "three-"
+    },
+    {
+     "lang": "grc",
+     "word": "φωσφόρος",
+     "tr": "phōsphóros",
+     "de": "lichttragend",
+     "en": "light-bearing"
+    }
+   ],
+   "note": {
+    "de": "Adenin wurde zuerst aus der Bauchspeicheldrüse gewonnen; Phosphor leuchtet im Dunkeln.",
+    "en": "Adenine was first obtained from the pancreas; phosphorus glows in the dark."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -623,6 +1021,16 @@
    "vena-cava",
    "heart-valve"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "atrium",
+     "de": "Vorhalle, Eingangshalle",
+     "en": "entrance hall"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -643,6 +1051,24 @@
    "photosynthesis",
    "assimilation"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "αὐτός",
+     "tr": "autós",
+     "de": "selbst",
+     "en": "self"
+    },
+    {
+     "lang": "grc",
+     "word": "τροφή",
+     "tr": "trophḗ",
+     "de": "Nahrung",
+     "en": "nourishment"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -664,6 +1090,17 @@
    "dendrite",
    "synapse"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἄξων",
+     "tr": "áxōn",
+     "de": "Achse",
+     "en": "axis"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -685,6 +1122,17 @@
    "prokaryote",
    "cell-wall"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "βακτήριον",
+     "tr": "baktḗrion",
+     "de": "Stäbchen",
+     "en": "little rod"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -708,6 +1156,17 @@
    "amine",
    "litmus"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "βάσις",
+     "tr": "básis",
+     "de": "Grundlage, Sockel",
+     "en": "foundation"
+    }
+   ]
+  },
   "subjects": [
    "biology",
    "chemistry"
@@ -730,6 +1189,16 @@
    "epithelial-tissue",
    "extracellular-matrix"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "membrana",
+     "de": "Häutchen",
+     "en": "thin skin"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -756,6 +1225,21 @@
    "O04"
   ],
   "molecule": "benzene",
+  "etym": {
+   "parts": [
+    {
+     "lang": "ar",
+     "word": "لبان جاوي",
+     "tr": "lubān jāwī",
+     "de": "Weihrauch aus Java",
+     "en": "frankincense of Java"
+    }
+   ],
+   "note": {
+    "de": "Benzol wurde nach dem Benzoeharz benannt.",
+    "en": "Benzene was named after gum benzoin."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -774,6 +1258,16 @@
    "lipase",
    "hepatocyte"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "bilis",
+     "de": "Galle",
+     "en": "bile"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -793,6 +1287,30 @@
   "related": [
    "covalent-bond"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "βίος",
+     "tr": "bíos",
+     "de": "Leben",
+     "en": "life"
+    },
+    {
+     "lang": "grc",
+     "word": "-γενής",
+     "tr": "-genḗs",
+     "de": "erzeugend",
+     "en": "producing"
+    },
+    {
+     "lang": "la",
+     "word": "elementum",
+     "de": "Grundstoff",
+     "en": "first principle"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -815,6 +1333,31 @@
    "polysaccharide",
    "dna"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "βίος",
+     "tr": "bíos",
+     "de": "Leben",
+     "en": "life"
+    },
+    {
+     "lang": "grc",
+     "word": "πολύς",
+     "tr": "polýs",
+     "de": "viel",
+     "en": "many"
+    },
+    {
+     "lang": "grc",
+     "word": "μέρος",
+     "tr": "méros",
+     "de": "Teil",
+     "en": "part"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -860,6 +1403,16 @@
    "platelet",
    "red-bone-marrow"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "corpusculum",
+     "de": "Körperchen",
+     "en": "little body"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -881,6 +1434,16 @@
    "fibrinogen",
    "serum"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "coagulare",
+     "de": "gerinnen lassen",
+     "en": "to curdle"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -902,6 +1465,17 @@
    "fibrinogen",
    "blood"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "πλάσμα",
+     "tr": "plásma",
+     "de": "Geformtes, Gebilde",
+     "en": "something moulded"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -946,6 +1520,21 @@
    "gas-exchange",
    "lung"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "βρόγχος",
+     "tr": "brónchos",
+     "de": "Luftröhre",
+     "en": "windpipe"
+    }
+   ],
+   "note": {
+    "de": "-iole: lateinische Verkleinerung, also „kleiner Bronchus“.",
+    "en": "-iole: Latin diminutive, i.e. ‘little bronchus’."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -968,6 +1557,13 @@
    "base",
    "ph"
   ],
+  "etym": {
+   "parts": [],
+   "note": {
+    "de": "Benannt nach dem dänischen Chemiker Johannes Nicolaus Brønsted und dem britischen Chemiker Thomas Martin Lowry, die sie unabhängig voneinander aufstellten.",
+    "en": "Named after the Danish chemist Johannes Nicolaus Brønsted and the British chemist Thomas Martin Lowry, who proposed it independently."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -989,6 +1585,23 @@
    "vein",
    "alveolus"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "capillaris",
+     "de": "haarfein",
+     "en": "hair-like"
+    },
+    {
+     "lang": "la",
+     "word": "capillus",
+     "de": "Haar",
+     "en": "hair",
+     "from": true
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1010,6 +1623,27 @@
    "polysaccharide",
    "glucose"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "carbo",
+     "de": "Kohle",
+     "en": "charcoal"
+    },
+    {
+     "lang": "grc",
+     "word": "ὕδωρ",
+     "tr": "hýdōr",
+     "de": "Wasser",
+     "en": "water"
+    }
+   ],
+   "note": {
+    "de": "Summenformel wie „Kohle + Wasser“: Cₙ(H₂O)ₘ.",
+    "en": "Formula like ‘carbon + water’: Cₙ(H₂O)ₘ."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -1038,6 +1672,16 @@
    "O03"
   ],
   "molecule": "propene",
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "carbo",
+     "de": "Kohle",
+     "en": "charcoal"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -1062,6 +1706,34 @@
    "O10"
   ],
   "molecule": "ethanoic-acid",
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "carbo",
+     "de": "Kohle",
+     "en": "charcoal"
+    },
+    {
+     "lang": "grc",
+     "word": "ὀξύς",
+     "tr": "oxýs",
+     "de": "scharf, sauer",
+     "en": "sharp, sour"
+    },
+    {
+     "lang": "grc",
+     "word": "ὕλη",
+     "tr": "hýlē",
+     "de": "Holz, Stoff",
+     "en": "wood, matter"
+    }
+   ],
+   "note": {
+    "de": "Carb(onyl) + (Hydr)oxyl: C=O und OH an einem C-Atom.",
+    "en": "carb(onyl) + (hydr)oxyl: C=O and OH on one carbon."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -1080,6 +1752,17 @@
    "striated-muscle",
    "skeletal-muscle"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "καρδία",
+     "tr": "kardía",
+     "de": "Herz",
+     "en": "heart"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1100,6 +1783,17 @@
    "systole",
    "ventricle"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "καρδία",
+     "tr": "kardía",
+     "de": "Herz",
+     "en": "heart"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1121,6 +1815,16 @@
    "bone",
    "synovial-joint"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "cartilago",
+     "de": "Knorpel",
+     "en": "gristle"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1144,6 +1848,24 @@
    "dissimilation",
    "glycolysis"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "κατά",
+     "tr": "katá",
+     "de": "hinab",
+     "en": "down"
+    },
+    {
+     "lang": "grc",
+     "word": "βάλλειν",
+     "tr": "bállein",
+     "de": "werfen",
+     "en": "to throw"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1165,6 +1887,17 @@
    "rate-constant",
    "chemical-equilibrium"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "κατάλυσις",
+     "tr": "katálysis",
+     "de": "Auflösung",
+     "en": "dissolution"
+    }
+   ]
+  },
   "subjects": [
    "biology",
    "chemistry"
@@ -1188,6 +1921,20 @@
    "eukaryote",
    "plasma-membrane"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "cellula",
+     "de": "Kämmerchen",
+     "en": "small room"
+    }
+   ],
+   "note": {
+    "de": "Robert Hooke sah in Kork kleine Kammern wie Mönchszellen.",
+    "en": "Robert Hooke saw small chambers in cork, like monks’ cells."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -1210,6 +1957,23 @@
    "mitosis",
    "replication"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "cellula",
+     "de": "Kämmerchen",
+     "en": "small room"
+    },
+    {
+     "lang": "grc",
+     "word": "κύκλος",
+     "tr": "kýklos",
+     "de": "Kreis",
+     "en": "circle"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1229,6 +1993,16 @@
   "related": [
    "cytoplasm"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "includere",
+     "de": "einschließen",
+     "en": "to shut in"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1249,6 +2023,23 @@
    "cell",
    "virus"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "cellula",
+     "de": "Kämmerchen",
+     "en": "small room"
+    },
+    {
+     "lang": "grc",
+     "word": "θεωρία",
+     "tr": "theōría",
+     "de": "Betrachtung",
+     "en": "contemplation"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1270,6 +2061,16 @@
    "bacterium",
    "vacuole"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "cellula",
+     "de": "Kämmerchen",
+     "en": "small room"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1293,6 +2094,20 @@
    "cell-wall",
    "glucose"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "cellula",
+     "de": "Kämmerchen",
+     "en": "small room"
+    }
+   ],
+   "note": {
+    "de": "-ose: Endung für Zucker. Cellulose bildet die Zellwände der Pflanzen.",
+    "en": "-ose: ending for sugars. Cellulose forms plant cell walls."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -1316,6 +2131,23 @@
    "cerebellum",
    "neuron"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "nervus",
+     "de": "Sehne, Nerv",
+     "en": "sinew, nerve"
+    },
+    {
+     "lang": "grc",
+     "word": "σύστημα",
+     "tr": "sýstēma",
+     "de": "aus Teilen Zusammengesetztes",
+     "en": "whole made of parts"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1336,6 +2168,20 @@
    "mitotic-spindle",
    "mitosis"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "centrum",
+     "de": "Mittelpunkt",
+     "en": "centre"
+    }
+   ],
+   "note": {
+    "de": "-iole: Verkleinerung.",
+    "en": "-iole: diminutive."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -1356,6 +2202,24 @@
    "mitotic-spindle",
    "metaphase"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "κέντρον",
+     "tr": "kéntron",
+     "de": "Mittelpunkt (eig. Stachel)",
+     "en": "centre (lit. sting)"
+    },
+    {
+     "lang": "grc",
+     "word": "μέρος",
+     "tr": "méros",
+     "de": "Teil",
+     "en": "part"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1376,6 +2240,16 @@
    "cerebrum",
    "central-nervous-system"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "cerebellum",
+     "de": "kleines Gehirn",
+     "en": "little brain"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1397,6 +2271,16 @@
    "cerebellum",
    "central-nervous-system"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "cerebrum",
+     "de": "Gehirn",
+     "en": "brain"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1419,6 +2303,22 @@
    "le-chatelier-principle",
    "dynamic-equilibrium"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "aequus",
+     "de": "gleich",
+     "en": "equal"
+    },
+    {
+     "lang": "la",
+     "word": "libra",
+     "de": "Waage",
+     "en": "balance, scales"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -1447,6 +2347,21 @@
    "O10"
   ],
   "molecule": "l-alanine-fischer",
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "χείρ",
+     "tr": "cheír",
+     "de": "Hand",
+     "en": "hand"
+    }
+   ],
+   "note": {
+    "de": "Wie linke und rechte Hand: Bild und Spiegelbild sind nicht deckungsgleich.",
+    "en": "Like left and right hands: the mirror images cannot be superimposed."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -1465,6 +2380,24 @@
    "endosymbiotic-theory",
    "mitochondrion"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "χλωρός",
+     "tr": "chlōrós",
+     "de": "gelbgrün",
+     "en": "pale green"
+    },
+    {
+     "lang": "grc",
+     "word": "πλαστός",
+     "tr": "plastós",
+     "de": "geformt",
+     "en": "formed"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1487,6 +2420,28 @@
    "homologous-chromosomes",
    "karyotype"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "χρῶμα",
+     "tr": "chrôma",
+     "de": "Farbe",
+     "en": "colour"
+    },
+    {
+     "lang": "grc",
+     "word": "σῶμα",
+     "tr": "sôma",
+     "de": "Körper",
+     "en": "body"
+    }
+   ],
+   "note": {
+    "de": "Chromosomen lassen sich gut anfärben.",
+    "en": "Chromosomes stain readily with dyes."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -1511,6 +2466,22 @@
    "structural-isomer"
   ],
   "molecule": "but-2-ene",
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "cis",
+     "de": "diesseits",
+     "en": "on this side"
+    },
+    {
+     "lang": "la",
+     "word": "trans",
+     "de": "jenseits",
+     "en": "across, beyond"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -1531,6 +2502,16 @@
    "pectoral-girdle",
    "scapula"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "clavicula",
+     "de": "kleiner Schlüssel",
+     "en": "little key"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1550,6 +2531,24 @@
   "related": [
    "neuron"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "cochlea",
+     "de": "Schnecke, Schneckenhaus",
+     "en": "snail, snail shell"
+    },
+    {
+     "lang": "grc",
+     "word": "κοχλίας",
+     "tr": "kochlías",
+     "de": "Schnecke",
+     "en": "snail",
+     "from": true
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1571,6 +2570,27 @@
    "trna",
    "translation"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "codex",
+     "de": "Holzblock, Buch",
+     "en": "block of wood, book"
+    },
+    {
+     "lang": "grc",
+     "word": "ἀντί",
+     "tr": "antí",
+     "de": "gegen",
+     "en": "against"
+    }
+   ],
+   "note": {
+    "de": "Codon von engl. code; Anti-codon: das Gegenstück auf der tRNA.",
+    "en": "Codon from code; anti-codon: its counterpart on the tRNA."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -1590,6 +2610,30 @@
   "related": [
    "acetyl-coa"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "co(n)-",
+     "de": "mit",
+     "en": "with"
+    },
+    {
+     "lang": "grc",
+     "word": "ἐν",
+     "tr": "en",
+     "de": "in",
+     "en": "in"
+    },
+    {
+     "lang": "grc",
+     "word": "ζύμη",
+     "tr": "zýmē",
+     "de": "Sauerteig, Hefe",
+     "en": "leaven, yeast"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1611,6 +2655,28 @@
    "connective-tissue",
    "tendon"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "κόλλα",
+     "tr": "kólla",
+     "de": "Leim",
+     "en": "glue"
+    },
+    {
+     "lang": "grc",
+     "word": "-γενής",
+     "tr": "-genḗs",
+     "de": "erzeugend",
+     "en": "producing"
+    }
+   ],
+   "note": {
+    "de": "Beim Auskochen entsteht aus Kollagen Leim (Gelatine).",
+    "en": "Boiling collagen yields glue (gelatine)."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -1653,6 +2719,16 @@
    "microvilli",
    "cuboidal-epithelium"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "columna",
+     "de": "Säule",
+     "en": "column, pillar"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1674,6 +2750,28 @@
    "active-transport",
    "osmosis"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "con-",
+     "de": "zusammen",
+     "en": "together"
+    },
+    {
+     "lang": "la",
+     "word": "centrum",
+     "de": "Mittelpunkt",
+     "en": "centre"
+    },
+    {
+     "lang": "la",
+     "word": "gradus",
+     "de": "Schritt, Stufe",
+     "en": "step"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1695,6 +2793,16 @@
    "neuron",
    "electrolytic-dissociation"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "conducere",
+     "de": "zusammenführen, leiten",
+     "en": "to lead together"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1715,6 +2823,16 @@
    "bronsted-lowry-theory",
    "base"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "coniugare",
+     "de": "verbinden, zusammenjochen",
+     "en": "to yoke together"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -1738,6 +2856,16 @@
    "adipose-tissue",
    "blood"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "connectere",
+     "de": "verknüpfen",
+     "en": "to bind together"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1758,6 +2886,16 @@
    "muscle-tissue",
    "excitability"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "contrahere",
+     "de": "zusammenziehen",
+     "en": "to draw together"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1780,6 +2918,22 @@
    "octet-rule",
    "sigma-bond"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "co(n)-",
+     "de": "mit, gemeinsam",
+     "en": "together"
+    },
+    {
+     "lang": "la",
+     "word": "valentia",
+     "de": "Stärke, Wert",
+     "en": "strength, worth"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -1799,6 +2953,17 @@
   "related": [
    "skull"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "κρανίον",
+     "tr": "kraníon",
+     "de": "Schädel",
+     "en": "skull"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1820,6 +2985,16 @@
    "respiratory-chain",
    "oxidative-phosphorylation"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "crista",
+     "de": "Kamm, Leiste",
+     "en": "crest, comb"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1862,6 +3037,24 @@
    "columnar-epithelium",
    "nephron"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "κύβος",
+     "tr": "kýbos",
+     "de": "Würfel",
+     "en": "cube"
+    },
+    {
+     "lang": "grc",
+     "word": "εἶδος",
+     "tr": "eîdos",
+     "de": "Gestalt, Aussehen",
+     "en": "form, shape"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1888,6 +3081,30 @@
    "O09"
   ],
   "molecule": "beta-d-glucopyranose",
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "κύκλος",
+     "tr": "kýklos",
+     "de": "Kreis",
+     "en": "circle"
+    },
+    {
+     "lang": "grc",
+     "word": "ἡμι-",
+     "tr": "hēmi-",
+     "de": "halb",
+     "en": "half"
+    },
+    {
+     "lang": "la",
+     "word": "acetum",
+     "de": "Essig",
+     "en": "vinegar"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -1905,6 +3122,24 @@
    "cytosol",
    "cell-inclusion"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "κύτος",
+     "tr": "kýtos",
+     "de": "Höhlung, Gefäß (Zelle)",
+     "en": "hollow vessel (cell)"
+    },
+    {
+     "lang": "grc",
+     "word": "πλάσμα",
+     "tr": "plásma",
+     "de": "Geformtes, Gebilde",
+     "en": "something moulded"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1928,6 +3163,23 @@
    "glycolysis",
    "ribosome"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "κύτος",
+     "tr": "kýtos",
+     "de": "Höhlung, Gefäß (Zelle)",
+     "en": "hollow vessel (cell)"
+    },
+    {
+     "lang": "la",
+     "word": "solutio",
+     "de": "Lösung",
+     "en": "solution"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1949,6 +3201,22 @@
    "protein",
    "enzyme"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "de-",
+     "de": "weg, ent-",
+     "en": "away"
+    },
+    {
+     "lang": "la",
+     "word": "natura",
+     "de": "Natur, Beschaffenheit",
+     "en": "nature"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1969,6 +3237,17 @@
    "neuron",
    "axon"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "δένδρον",
+     "tr": "déndron",
+     "de": "Baum",
+     "en": "tree"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -1992,6 +3271,27 @@
    "dna",
    "haworth-projection"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "de-",
+     "de": "weg, ent-",
+     "en": "away, without"
+    },
+    {
+     "lang": "grc",
+     "word": "ὀξύς",
+     "tr": "oxýs",
+     "de": "sauer (wie in Oxygenium)",
+     "en": "sour (as in oxygen)"
+    }
+   ],
+   "note": {
+    "de": "Des-oxy- heißt „ohne Sauerstoff“: an C-2 fehlt die OH-Gruppe.",
+    "en": "Deoxy- means ‘without oxygen’: C-2 lacks the OH group."
+   }
+  },
   "subjects": [
    "biology",
    "chemistry"
@@ -2015,6 +3315,17 @@
    "collagen",
    "connective-tissue"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "δέρμα",
+     "tr": "dérma",
+     "de": "Haut",
+     "en": "skin"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2035,6 +3346,17 @@
    "lung",
    "pleura"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "διάφραγμα",
+     "tr": "diáphragma",
+     "de": "Scheidewand",
+     "en": "partition"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2056,6 +3378,17 @@
    "ventricle",
    "heart-valve"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "διαστολή",
+     "tr": "diastolḗ",
+     "de": "Ausdehnung, Erweiterung",
+     "en": "expansion"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2078,6 +3411,16 @@
    "facilitated-diffusion",
    "active-transport"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "diffundere",
+     "de": "ausgießen, verbreiten",
+     "en": "to pour out, spread"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2101,6 +3444,22 @@
    "bile",
    "pancreas"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "digerere",
+     "de": "zerteilen, auflösen",
+     "en": "to separate, dissolve"
+    },
+    {
+     "lang": "la",
+     "word": "tractus",
+     "de": "Zug, Strecke",
+     "en": "stretch, course"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2123,6 +3482,23 @@
    "monohybrid-cross",
    "f2-generation"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "δι-",
+     "tr": "di-",
+     "de": "zwei-",
+     "en": "two-"
+    },
+    {
+     "lang": "la",
+     "word": "hybrida",
+     "de": "Mischling",
+     "en": "crossbreed"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2144,6 +3520,24 @@
    "meiosis",
    "mitosis"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "διπλόος",
+     "tr": "diplóos",
+     "de": "doppelt",
+     "en": "double"
+    },
+    {
+     "lang": "grc",
+     "word": "εἶδος",
+     "tr": "eîdos",
+     "de": "Gestalt, Aussehen",
+     "en": "form, shape"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2166,6 +3560,30 @@
    "polarity",
    "electronegativity"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "δι-",
+     "tr": "di-",
+     "de": "zwei-",
+     "en": "two-"
+    },
+    {
+     "lang": "grc",
+     "word": "πόλος",
+     "tr": "pólos",
+     "de": "Achse, Drehpunkt",
+     "en": "pivot, axis"
+    },
+    {
+     "lang": "la",
+     "word": "momentum",
+     "de": "Bewegkraft",
+     "en": "moving force"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -2187,6 +3605,16 @@
    "assimilation",
    "glycolysis"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "dissimilis",
+     "de": "unähnlich",
+     "en": "unlike"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2209,6 +3637,33 @@
    "replication",
    "nitrogenous-base"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "de-",
+     "de": "weg, ent-",
+     "en": "away, without"
+    },
+    {
+     "lang": "grc",
+     "word": "ὀξύς",
+     "tr": "oxýs",
+     "de": "sauer (wie in Oxygenium)",
+     "en": "sour (as in oxygen)"
+    },
+    {
+     "lang": "la",
+     "word": "nucleus",
+     "de": "Kern",
+     "en": "kernel"
+    }
+   ],
+   "note": {
+    "de": "Desoxy- = ohne Sauerstoff an C-2 der Ribose; Nuklein- = zuerst aus Zellkernen gewonnen.",
+    "en": "Deoxy- = without oxygen at C-2 of ribose; nucleic = first isolated from cell nuclei."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -2235,6 +3690,28 @@
    "helicase",
    "dna"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "πολύς",
+     "tr": "polýs",
+     "de": "viel",
+     "en": "many"
+    },
+    {
+     "lang": "grc",
+     "word": "μέρος",
+     "tr": "méros",
+     "de": "Teil",
+     "en": "part"
+    }
+   ],
+   "note": {
+    "de": "-ase: Endung für Enzyme.",
+    "en": "-ase: ending for enzymes."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -2256,6 +3733,16 @@
    "dna",
    "interphase"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "replicare",
+     "de": "wieder auffalten, wiederholen",
+     "en": "to fold back, repeat"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2278,6 +3765,16 @@
    "heterozygous",
    "allele"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "dominari",
+     "de": "herrschen",
+     "en": "to rule"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2298,6 +3795,21 @@
    "trisomy",
    "meiosis"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "συνδρομή",
+     "tr": "syndromḗ",
+     "de": "Zusammenlaufen",
+     "en": "running together"
+    }
+   ],
+   "note": {
+    "de": "Benannt nach dem britischen Arzt John Langdon Down.",
+    "en": "Named after the British physician John Langdon Down."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -2318,6 +3830,29 @@
    "homeostasis",
    "chemical-equilibrium"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "δύναμις",
+     "tr": "dýnamis",
+     "de": "Kraft",
+     "en": "power"
+    },
+    {
+     "lang": "la",
+     "word": "aequus",
+     "de": "gleich",
+     "en": "equal"
+    },
+    {
+     "lang": "la",
+     "word": "libra",
+     "de": "Waage",
+     "en": "balance, scales"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2338,6 +3873,17 @@
    "collagen",
    "connective-tissue"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἐλαστός",
+     "tr": "elastós",
+     "de": "getrieben, dehnbar",
+     "en": "ductile, beaten out"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2360,6 +3906,30 @@
    "bronsted-lowry-theory",
    "salt-hydrolysis"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἤλεκτρον",
+     "tr": "ḗlektron",
+     "de": "Bernstein",
+     "en": "amber"
+    },
+    {
+     "lang": "grc",
+     "word": "λυτός",
+     "tr": "lytós",
+     "de": "lösbar, gelöst",
+     "en": "loosened"
+    },
+    {
+     "lang": "la",
+     "word": "dissociare",
+     "de": "trennen",
+     "en": "to separate"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -2381,6 +3951,27 @@
    "covalent-bond",
    "hydrogen-bond"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἤλεκτρον",
+     "tr": "ḗlektron",
+     "de": "Bernstein",
+     "en": "amber"
+    },
+    {
+     "lang": "la",
+     "word": "negare",
+     "de": "verneinen",
+     "en": "to deny"
+    }
+   ],
+   "note": {
+    "de": "Geriebener Bernstein lädt sich elektrisch auf.",
+    "en": "Rubbed amber becomes electrically charged."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -2402,6 +3993,34 @@
    "electrophilic-substitution",
    "saturated-compound"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἤλεκτρον",
+     "tr": "ḗlektron",
+     "de": "Bernstein",
+     "en": "amber"
+    },
+    {
+     "lang": "grc",
+     "word": "φίλος",
+     "tr": "phílos",
+     "de": "liebend, Freund",
+     "en": "loving, friend"
+    },
+    {
+     "lang": "la",
+     "word": "additio",
+     "de": "Hinzufügen",
+     "en": "adding"
+    }
+   ],
+   "note": {
+    "de": "Elektrophil = „elektronenliebend“.",
+    "en": "Electrophile = ‘electron-loving’."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -2423,6 +4042,30 @@
    "nitration",
    "electrophilic-addition"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἤλεκτρον",
+     "tr": "ḗlektron",
+     "de": "Bernstein",
+     "en": "amber"
+    },
+    {
+     "lang": "grc",
+     "word": "φίλος",
+     "tr": "phílos",
+     "de": "liebend, Freund",
+     "en": "loving, friend"
+    },
+    {
+     "lang": "la",
+     "word": "substituere",
+     "de": "an die Stelle setzen, ersetzen",
+     "en": "to put in place of"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -2444,6 +4087,24 @@
    "heart-valve",
    "pericardium"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἔνδον",
+     "tr": "éndon",
+     "de": "innen",
+     "en": "within"
+    },
+    {
+     "lang": "grc",
+     "word": "καρδία",
+     "tr": "kardía",
+     "de": "Herz",
+     "en": "heart"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2465,6 +4126,24 @@
    "hormone",
    "endocrine-system"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἔνδον",
+     "tr": "éndon",
+     "de": "innen",
+     "en": "within"
+    },
+    {
+     "lang": "grc",
+     "word": "κρίνω",
+     "tr": "krínō",
+     "de": "absondern, scheiden",
+     "en": "to separate"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2487,6 +4166,24 @@
    "hypothalamus",
    "pituitary-gland"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἔνδον",
+     "tr": "éndon",
+     "de": "innen",
+     "en": "within"
+    },
+    {
+     "lang": "grc",
+     "word": "κρίνω",
+     "tr": "krínō",
+     "de": "absondern, scheiden",
+     "en": "to separate"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2509,6 +4206,24 @@
    "plasma-membrane",
    "secretion"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἔνδον",
+     "tr": "éndon",
+     "de": "innen",
+     "en": "within"
+    },
+    {
+     "lang": "grc",
+     "word": "κύτος",
+     "tr": "kýtos",
+     "de": "Höhlung, Gefäß (Zelle)",
+     "en": "hollow vessel (cell)"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2530,6 +4245,30 @@
    "smooth-er",
    "golgi-apparatus"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἔνδον",
+     "tr": "éndon",
+     "de": "innen",
+     "en": "within"
+    },
+    {
+     "lang": "grc",
+     "word": "πλάσμα",
+     "tr": "plásma",
+     "de": "Geformtes, Gebilde",
+     "en": "something moulded"
+    },
+    {
+     "lang": "la",
+     "word": "reticulum",
+     "de": "kleines Netz",
+     "en": "little net"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2552,6 +4291,31 @@
    "chloroplast",
    "prokaryote"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἔνδον",
+     "tr": "éndon",
+     "de": "innen",
+     "en": "within"
+    },
+    {
+     "lang": "grc",
+     "word": "συμβίωσις",
+     "tr": "symbíōsis",
+     "de": "Zusammenleben",
+     "en": "living together"
+    },
+    {
+     "lang": "grc",
+     "word": "θεωρία",
+     "tr": "theōría",
+     "de": "Betrachtung",
+     "en": "contemplation"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2574,6 +4338,24 @@
    "ribozyme",
    "protein"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἐν",
+     "tr": "en",
+     "de": "in",
+     "en": "in"
+    },
+    {
+     "lang": "grc",
+     "word": "ζύμη",
+     "tr": "zýmē",
+     "de": "Sauerteig, Hefe",
+     "en": "leaven, yeast"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2595,6 +4377,16 @@
   "related": [
    "enzyme"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "species",
+     "de": "Art, Gestalt",
+     "en": "kind, appearance"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2615,6 +4407,24 @@
    "dermis",
    "stratified-epithelium"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἐπί",
+     "tr": "epí",
+     "de": "auf",
+     "en": "upon"
+    },
+    {
+     "lang": "grc",
+     "word": "δέρμα",
+     "tr": "dérma",
+     "de": "Haut",
+     "en": "skin"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2638,6 +4448,24 @@
    "stratified-epithelium",
    "gland"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἐπί",
+     "tr": "epí",
+     "de": "auf",
+     "en": "upon"
+    },
+    {
+     "lang": "grc",
+     "word": "θηλή",
+     "tr": "thēlḗ",
+     "de": "Brustwarze, Papille",
+     "en": "nipple"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2659,6 +4487,28 @@
    "chemical-equilibrium",
    "le-chatelier-principle"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "aequus",
+     "de": "gleich",
+     "en": "equal"
+    },
+    {
+     "lang": "la",
+     "word": "libra",
+     "de": "Waage",
+     "en": "balance, scales"
+    },
+    {
+     "lang": "la",
+     "word": "constans",
+     "de": "feststehend, beständig",
+     "en": "standing firm"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -2680,6 +4530,24 @@
    "blood-cells",
    "red-bone-marrow"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἐρυθρός",
+     "tr": "erythrós",
+     "de": "rot",
+     "en": "red"
+    },
+    {
+     "lang": "grc",
+     "word": "κύτος",
+     "tr": "kýtos",
+     "de": "Höhlung, Gefäß (Zelle)",
+     "en": "hollow vessel (cell)"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2709,6 +4577,13 @@
    "O08"
   ],
   "molecule": "ethyl-ethanoate",
+  "etym": {
+   "parts": [],
+   "note": {
+    "de": "„Ester“ ist ein Kunstwort des Chemikers Leopold Gmelin, wohl aus „Essigäther“.",
+    "en": "‘Ester’ was coined by the chemist Leopold Gmelin, probably from German ‘Essigäther’ (acetic ether)."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -2728,6 +4603,13 @@
    "chemical-equilibrium"
   ],
   "molecule": "ethyl-ethanoate",
+  "etym": {
+   "parts": [],
+   "note": {
+    "de": "„Ester“ ist ein Kunstwort des Chemikers Leopold Gmelin, wohl aus „Essigäther“.",
+    "en": "‘Ester’ was coined by the chemist Leopold Gmelin, probably from German ‘Essigäther’ (acetic ether)."
+   }
+  },
   "subjects": [
    "biology",
    "chemistry"
@@ -2756,6 +4638,21 @@
    "O05"
   ],
   "molecule": "dimethyl-ether",
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "αἰθήρ",
+     "tr": "aithḗr",
+     "de": "obere Luft, Himmel",
+     "en": "upper air, sky"
+    }
+   ],
+   "note": {
+    "de": "Diethylether ist sehr flüchtig – er „steigt in die Luft“.",
+    "en": "Diethyl ether is very volatile – it ‘rises into the air’."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -2774,6 +4671,24 @@
    "nucleus",
    "mitochondrion"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "εὖ",
+     "tr": "eû",
+     "de": "gut, echt",
+     "en": "well, true"
+    },
+    {
+     "lang": "grc",
+     "word": "κάρυον",
+     "tr": "káryon",
+     "de": "Nuss, Kern",
+     "en": "nut, kernel"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2795,6 +4710,16 @@
    "neuron",
    "contractility"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "excitare",
+     "de": "aufwecken, anregen",
+     "en": "to rouse"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2816,6 +4741,16 @@
    "lung",
    "urethra"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "excernere",
+     "de": "aussondern, aussieben",
+     "en": "to sift out"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2838,6 +4773,24 @@
    "golgi-apparatus",
    "vesicle"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἔξω",
+     "tr": "éxō",
+     "de": "außen, hinaus",
+     "en": "outside"
+    },
+    {
+     "lang": "grc",
+     "word": "κύτος",
+     "tr": "kýtos",
+     "de": "Höhlung, Gefäß (Zelle)",
+     "en": "hollow vessel (cell)"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2859,6 +4812,28 @@
    "collagen",
    "blood-plasma"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "extra",
+     "de": "außerhalb",
+     "en": "outside"
+    },
+    {
+     "lang": "la",
+     "word": "cellula",
+     "de": "Kämmerchen",
+     "en": "small room"
+    },
+    {
+     "lang": "la",
+     "word": "matrix",
+     "de": "Gebärmutter, Mutterboden",
+     "en": "womb, source"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2879,6 +4854,26 @@
    "f2-generation",
    "monohybrid-cross"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "filius, filia",
+     "de": "Sohn, Tochter",
+     "en": "son, daughter"
+    },
+    {
+     "lang": "la",
+     "word": "generatio",
+     "de": "Zeugung",
+     "en": "begetting"
+    }
+   ],
+   "note": {
+    "de": "F steht für filial: die Nachkommen.",
+    "en": "F stands for filial: the offspring."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -2900,6 +4895,26 @@
    "law-of-segregation",
    "dihybrid-cross"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "filius, filia",
+     "de": "Sohn, Tochter",
+     "en": "son, daughter"
+    },
+    {
+     "lang": "la",
+     "word": "generatio",
+     "de": "Zeugung",
+     "en": "begetting"
+    }
+   ],
+   "note": {
+    "de": "F steht für filial: die Nachkommen.",
+    "en": "F stands for filial: the offspring."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -2921,6 +4936,22 @@
    "concentration-gradient",
    "plasma-membrane"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "facilis",
+     "de": "leicht",
+     "en": "easy"
+    },
+    {
+     "lang": "la",
+     "word": "diffundere",
+     "de": "ausgießen, verbreiten",
+     "en": "to pour out, spread"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -2942,6 +4973,26 @@
    "uterus",
    "fertilization"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "ovum",
+     "de": "Ei",
+     "en": "egg"
+    },
+    {
+     "lang": "la",
+     "word": "ductus",
+     "de": "Leitung",
+     "en": "conduit"
+    }
+   ],
+   "note": {
+    "de": "Benannt nach dem italienischen Anatomen Gabriele Falloppio; Ovidukt = Eileiter.",
+    "en": "Named after the Italian anatomist Gabriele Falloppio; oviduct = egg duct."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -2963,6 +5014,13 @@
    "aldehyde",
    "glucose"
   ],
+  "etym": {
+   "parts": [],
+   "note": {
+    "de": "Benannt nach dem deutschen Chemiker Hermann von Fehling; Benedict-Probe nach dem US-Chemiker Stanley Benedict.",
+    "en": "Named after the German chemist Hermann von Fehling; Benedict's test after the US chemist Stanley Benedict."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -2984,6 +5042,16 @@
    "humerus",
    "skeleton"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "femur",
+     "de": "Oberschenkel",
+     "en": "thigh"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3006,6 +5074,16 @@
    "haploid",
    "diploid"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "fertilis",
+     "de": "fruchtbar",
+     "en": "fruitful"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3028,6 +5106,23 @@
    "platelet",
    "liver"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "fibra",
+     "de": "Faser",
+     "en": "fibre"
+    },
+    {
+     "lang": "grc",
+     "word": "-γενής",
+     "tr": "-genḗs",
+     "de": "erzeugend",
+     "en": "producing"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3049,6 +5144,23 @@
    "collagen",
    "extracellular-matrix"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "fibra",
+     "de": "Faser",
+     "en": "fibre"
+    },
+    {
+     "lang": "grc",
+     "word": "βλαστός",
+     "tr": "blastós",
+     "de": "Keim, Spross",
+     "en": "sprout, germ"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3072,6 +5184,20 @@
    "isomer"
   ],
   "molecule": "d-fructose",
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "fructus",
+     "de": "Frucht",
+     "en": "fruit"
+    }
+   ],
+   "note": {
+    "de": "-ose: Endung für Zucker.",
+    "en": "-ose: ending for sugars."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -3093,6 +5219,17 @@
    "meiosis",
    "law-of-segregation"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "γαμέτης",
+     "tr": "gamétēs",
+     "de": "Gatte",
+     "en": "husband"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3116,6 +5253,21 @@
    "concentration-gradient",
    "hemoglobin"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "χάος",
+     "tr": "cháos",
+     "de": "leerer Raum, Chaos",
+     "en": "empty space, chaos"
+    }
+   ],
+   "note": {
+    "de": "„Gas“ ist ein Kunstwort des flämischen Chemikers J. B. van Helmont, angelehnt an griech. chaos.",
+    "en": "‘Gas’ was coined by the Flemish chemist J. B. van Helmont, after Greek chaos."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -3137,6 +5289,17 @@
    "dna",
    "genotype"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "γένος",
+     "tr": "génos",
+     "de": "Herkunft, Gattung",
+     "en": "origin, kind"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3158,6 +5321,24 @@
    "phenotype",
    "allele"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "γένος",
+     "tr": "génos",
+     "de": "Herkunft, Gattung",
+     "en": "origin, kind"
+    },
+    {
+     "lang": "grc",
+     "word": "τύπος",
+     "tr": "týpos",
+     "de": "Schlag, Gepräge",
+     "en": "blow, impression"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3179,6 +5360,23 @@
    "secretion",
    "epithelial-tissue"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "glandula",
+     "de": "kleine Eichel",
+     "en": "little acorn"
+    },
+    {
+     "lang": "la",
+     "word": "glans",
+     "de": "Eichel",
+     "en": "acorn",
+     "from": true
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3201,6 +5399,16 @@
    "nephron",
    "capillary"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "glomerulus",
+     "de": "kleines Knäuel",
+     "en": "little ball of yarn"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3222,6 +5430,24 @@
    "islets-of-langerhans",
    "liver"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "γλυκύς",
+     "tr": "glykýs",
+     "de": "süß",
+     "en": "sweet"
+    },
+    {
+     "lang": "grc",
+     "word": "ἄγων",
+     "tr": "ágōn",
+     "de": "treibend, führend",
+     "en": "leading, driving"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3246,6 +5472,21 @@
    "monosaccharide"
   ],
   "molecule": "d-glucose",
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "γλεῦκος",
+     "tr": "gleûkos",
+     "de": "Most, süßer Wein",
+     "en": "must, sweet wine"
+    }
+   ],
+   "note": {
+    "de": "-ose: Endung für Zucker.",
+    "en": "-ose: ending for sugars."
+   }
+  },
   "subjects": [
    "biology",
    "chemistry"
@@ -3272,6 +5513,24 @@
    "plasma-membrane",
    "abo-blood-group"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "γλυκύς",
+     "tr": "glykýs",
+     "de": "süß",
+     "en": "sweet"
+    },
+    {
+     "lang": "grc",
+     "word": "κάλυξ",
+     "tr": "kályx",
+     "de": "Hülle, Kelch",
+     "en": "husk, cup"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3295,6 +5554,24 @@
    "glucagon",
    "insulin"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "γλυκύς",
+     "tr": "glykýs",
+     "de": "süß",
+     "en": "sweet"
+    },
+    {
+     "lang": "grc",
+     "word": "-γενής",
+     "tr": "-genḗs",
+     "de": "erzeugend",
+     "en": "producing"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3318,6 +5595,24 @@
    "glucose",
    "acetyl-coa"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "γλυκύς",
+     "tr": "glykýs",
+     "de": "süß",
+     "en": "sweet"
+    },
+    {
+     "lang": "grc",
+     "word": "λύσις",
+     "tr": "lýsis",
+     "de": "Auflösung",
+     "en": "loosening, dissolving"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3346,6 +5641,17 @@
    "O09"
   ],
   "molecule": "alpha-maltose",
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "γλυκύς",
+     "tr": "glykýs",
+     "de": "süß",
+     "en": "sweet"
+    }
+   ]
+  },
   "subjects": [
    "biology",
    "chemistry"
@@ -3366,6 +5672,20 @@
    "lysosome",
    "secretion"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "apparatus",
+     "de": "Ausrüstung, Vorrichtung",
+     "en": "equipment"
+    }
+   ],
+   "note": {
+    "de": "Benannt nach dem italienischen Arzt Camillo Golgi.",
+    "en": "Named after the Italian physician Camillo Golgi."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -3410,6 +5730,23 @@
    "myoglobin",
    "protein-structure"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "αἷμα",
+     "tr": "haîma",
+     "de": "Blut",
+     "en": "blood"
+    },
+    {
+     "lang": "la",
+     "word": "globus",
+     "de": "Kugel",
+     "en": "ball, sphere"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3440,6 +5777,28 @@
    "O04"
   ],
   "molecule": "2-bromopropane",
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἅλς",
+     "tr": "háls",
+     "de": "Salz",
+     "en": "salt"
+    },
+    {
+     "lang": "grc",
+     "word": "-γενής",
+     "tr": "-genḗs",
+     "de": "erzeugend",
+     "en": "producing"
+    }
+   ],
+   "note": {
+    "de": "Halogene bilden mit Metallen Salze (z. B. NaCl).",
+    "en": "Halogens form salts with metals (e.g. NaCl)."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -3458,6 +5817,24 @@
    "gamete",
    "meiosis"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἁπλόος",
+     "tr": "haplóos",
+     "de": "einfach",
+     "en": "single, simple"
+    },
+    {
+     "lang": "grc",
+     "word": "εἶδος",
+     "tr": "eîdos",
+     "de": "Gestalt, Aussehen",
+     "en": "form, shape"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3483,6 +5860,20 @@
    "deoxyribose"
   ],
   "molecule": "beta-d-glucopyranose",
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "proicere",
+     "de": "nach vorn werfen",
+     "en": "to throw forth"
+    }
+   ],
+   "note": {
+    "de": "Benannt nach dem britischen Chemiker Walter Norman Haworth.",
+    "en": "Named after the British chemist Walter Norman Haworth."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -3504,6 +5895,16 @@
    "ventricle",
    "endocardium"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "valva",
+     "de": "Türflügel",
+     "en": "leaf of a folding door"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3525,6 +5926,21 @@
    "dna-polymerase",
    "hydrogen-bond"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἕλιξ",
+     "tr": "hélix",
+     "de": "Windung, Spirale",
+     "en": "spiral, coil"
+    }
+   ],
+   "note": {
+    "de": "-ase: Endung für Enzyme. Die Helicase entwindet die Doppelhelix.",
+    "en": "-ase: ending for enzymes. Helicase unwinds the double helix."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -3546,6 +5962,24 @@
    "bile",
    "fibrinogen"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἧπαρ, ἥπατος",
+     "tr": "hêpar, hḗpatos",
+     "de": "Leber",
+     "en": "liver"
+    },
+    {
+     "lang": "grc",
+     "word": "κύτος",
+     "tr": "kýtos",
+     "de": "Höhlung, Gefäß (Zelle)",
+     "en": "hollow vessel (cell)"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3566,6 +6000,24 @@
    "autotroph",
    "metabolism"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἕτερος",
+     "tr": "héteros",
+     "de": "anders, fremd",
+     "en": "other"
+    },
+    {
+     "lang": "grc",
+     "word": "τροφή",
+     "tr": "trophḗ",
+     "de": "Nahrung",
+     "en": "nourishment"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3587,6 +6039,24 @@
    "allele",
    "law-of-segregation"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἕτερος",
+     "tr": "héteros",
+     "de": "anders, fremd",
+     "en": "other"
+    },
+    {
+     "lang": "grc",
+     "word": "ζυγόν",
+     "tr": "zygón",
+     "de": "Joch",
+     "en": "yoke"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3608,6 +6078,24 @@
    "dynamic-equilibrium",
    "hormone"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ὅμοιος",
+     "tr": "hómoios",
+     "de": "gleich, ähnlich",
+     "en": "similar"
+    },
+    {
+     "lang": "grc",
+     "word": "στάσις",
+     "tr": "stásis",
+     "de": "Stehen, Stillstand",
+     "en": "standing still"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3630,6 +6118,17 @@
    "meiosis",
    "diploid"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ὁμόλογος",
+     "tr": "homólogos",
+     "de": "übereinstimmend",
+     "en": "agreeing"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3650,6 +6149,24 @@
    "heterozygous",
    "allele"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ὁμός",
+     "tr": "homós",
+     "de": "gleich",
+     "en": "same"
+    },
+    {
+     "lang": "grc",
+     "word": "ζυγόν",
+     "tr": "zygón",
+     "de": "Joch",
+     "en": "yoke"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3671,6 +6188,17 @@
    "endocrine-system",
    "insulin"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ὁρμάω",
+     "tr": "hormáō",
+     "de": "antreiben, in Bewegung setzen",
+     "en": "to set in motion"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3692,6 +6220,16 @@
    "pectoral-girdle",
    "femur"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "(h)umerus",
+     "de": "Schulter, Oberarm",
+     "en": "shoulder, upper arm"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3713,6 +6251,16 @@
    "triple-bond",
    "covalent-bond"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "hybrida",
+     "de": "Mischling",
+     "en": "crossbreed"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -3735,6 +6283,28 @@
    "nitrogenous-base",
    "protein-structure"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ὕδωρ",
+     "tr": "hýdōr",
+     "de": "Wasser",
+     "en": "water"
+    },
+    {
+     "lang": "grc",
+     "word": "-γενής",
+     "tr": "-genḗs",
+     "de": "erzeugend",
+     "en": "producing"
+    }
+   ],
+   "note": {
+    "de": "Hydrogenium: „Wasserbildner“ – Wasserstoff verbrennt zu Wasser.",
+    "en": "Hydrogen: ‘water-former’ – it burns to water."
+   }
+  },
   "subjects": [
    "biology",
    "chemistry"
@@ -3761,6 +6331,24 @@
    "polysaccharide",
    "peptide-bond"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ὕδωρ",
+     "tr": "hýdōr",
+     "de": "Wasser",
+     "en": "water"
+    },
+    {
+     "lang": "grc",
+     "word": "λύσις",
+     "tr": "lýsis",
+     "de": "Auflösung",
+     "en": "loosening, dissolving"
+    }
+   ]
+  },
   "subjects": [
    "biology",
    "chemistry"
@@ -3784,6 +6372,35 @@
   "related": [
    "bone"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ὕδωρ",
+     "tr": "hýdōr",
+     "de": "Wasser",
+     "en": "water"
+    },
+    {
+     "lang": "grc",
+     "word": "ὀξύς",
+     "tr": "oxýs",
+     "de": "scharf, sauer",
+     "en": "sharp, sour"
+    },
+    {
+     "lang": "grc",
+     "word": "ἀπάτη",
+     "tr": "apátē",
+     "de": "Täuschung",
+     "en": "deceit"
+    }
+   ],
+   "note": {
+    "de": "Das Mineral Apatit wurde oft mit anderen Mineralen verwechselt.",
+    "en": "The mineral apatite was often mistaken for other minerals."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -3811,6 +6428,35 @@
    "O09"
   ],
   "molecule": "methanol",
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ὕδωρ",
+     "tr": "hýdōr",
+     "de": "Wasser",
+     "en": "water"
+    },
+    {
+     "lang": "grc",
+     "word": "ὀξύς",
+     "tr": "oxýs",
+     "de": "scharf, sauer",
+     "en": "sharp, sour"
+    },
+    {
+     "lang": "grc",
+     "word": "ὕλη",
+     "tr": "hýlē",
+     "de": "Holz, Stoff",
+     "en": "wood, matter"
+    }
+   ],
+   "note": {
+    "de": "Hydr(ogen) + Ox(ygen) + -yl: eine OH-Gruppe.",
+    "en": "hydr(ogen) + ox(ygen) + -yl: an OH group."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -3829,6 +6475,24 @@
    "hypotonic",
    "isotonic"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ὑπέρ",
+     "tr": "hypér",
+     "de": "über",
+     "en": "over, above"
+    },
+    {
+     "lang": "grc",
+     "word": "τόνος",
+     "tr": "tónos",
+     "de": "Spannung",
+     "en": "tension"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3850,6 +6514,24 @@
    "endocrine-system",
    "homeostasis"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ὑπό",
+     "tr": "hypó",
+     "de": "unter",
+     "en": "under"
+    },
+    {
+     "lang": "grc",
+     "word": "θάλαμος",
+     "tr": "thálamos",
+     "de": "Kammer, Gemach",
+     "en": "inner chamber"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3872,6 +6554,24 @@
    "hypertonic",
    "isotonic"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ὑπό",
+     "tr": "hypó",
+     "de": "unter",
+     "en": "under"
+    },
+    {
+     "lang": "grc",
+     "word": "τόνος",
+     "tr": "tónos",
+     "de": "Spannung",
+     "en": "tension"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3893,6 +6593,16 @@
    "lymphocyte",
    "leukocyte"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "immunis",
+     "de": "frei (von Abgaben)",
+     "en": "exempt (from duties)"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3954,6 +6664,20 @@
    "islets-of-langerhans",
    "glucose"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "insula",
+     "de": "Insel",
+     "en": "island"
+    }
+   ],
+   "note": {
+    "de": "Gebildet in den Langerhans-Inseln.",
+    "en": "Made in the islets of Langerhans."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -3975,6 +6699,16 @@
    "cardiac-muscle",
    "myocardium"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "intercalare",
+     "de": "einschieben",
+     "en": "to insert"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -3996,6 +6730,23 @@
    "mitosis",
    "prophase"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "inter",
+     "de": "zwischen",
+     "en": "between"
+    },
+    {
+     "lang": "grc",
+     "word": "φάσις",
+     "tr": "phásis",
+     "de": "Erscheinung",
+     "en": "appearance"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4016,6 +6767,21 @@
    "ph",
    "poh"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἰόν",
+     "tr": "ión",
+     "de": "gehend, wandernd",
+     "en": "going"
+    }
+   ],
+   "note": {
+    "de": "Ionen „wandern“ im elektrischen Feld zu den Elektroden.",
+    "en": "Ions ‘travel’ to the electrodes in an electric field."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -4037,6 +6803,13 @@
    "insulin",
    "glucagon"
   ],
+  "etym": {
+   "parts": [],
+   "note": {
+    "de": "Benannt nach dem deutschen Pathologen Paul Langerhans, der sie als Medizinstudent beschrieb.",
+    "en": "Named after the German pathologist Paul Langerhans, who described them as a medical student."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -4058,6 +6831,24 @@
    "cis-trans-isomerism",
    "anomer"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἴσος",
+     "tr": "ísos",
+     "de": "gleich",
+     "en": "equal"
+    },
+    {
+     "lang": "grc",
+     "word": "μέρος",
+     "tr": "méros",
+     "de": "Teil",
+     "en": "part"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -4079,6 +6870,24 @@
    "hypertonic",
    "hypotonic"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἴσος",
+     "tr": "ísos",
+     "de": "gleich",
+     "en": "equal"
+    },
+    {
+     "lang": "grc",
+     "word": "τόνος",
+     "tr": "tónos",
+     "de": "Spannung",
+     "en": "tension"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4099,6 +6908,28 @@
    "atomic-number",
    "mass-number"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ἴσος",
+     "tr": "ísos",
+     "de": "gleich",
+     "en": "equal"
+    },
+    {
+     "lang": "grc",
+     "word": "τόπος",
+     "tr": "tópos",
+     "de": "Ort, Platz",
+     "en": "place"
+    }
+   ],
+   "note": {
+    "de": "Isotope stehen am gleichen Platz im Periodensystem.",
+    "en": "Isotopes occupy the same place in the periodic table."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -4119,6 +6950,22 @@
    "isomer",
    "primary-alcohol"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "nomen",
+     "de": "Name",
+     "en": "name"
+    },
+    {
+     "lang": "la",
+     "word": "calare",
+     "de": "ausrufen",
+     "en": "to call out"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -4140,6 +6987,24 @@
    "trisomy",
    "sex-chromosomes"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "κάρυον",
+     "tr": "káryon",
+     "de": "Nuss, Kern",
+     "en": "nut, kernel"
+    },
+    {
+     "lang": "grc",
+     "word": "τύπος",
+     "tr": "týpos",
+     "de": "Schlag, Gepräge",
+     "en": "blow, impression"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4163,6 +7028,20 @@
    "reduction"
   ],
   "molecule": "propanone",
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "acetum",
+     "de": "Essig",
+     "en": "vinegar"
+    }
+   ],
+   "note": {
+    "de": "Keton ist aus dem Namen Aceton gebildet, dem einfachsten Keton.",
+    "en": "Ketone is derived from the name acetone, the simplest ketone."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -4206,6 +7085,27 @@
    "respiratory-chain",
    "mitochondrion"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "κύκλος",
+     "tr": "kýklos",
+     "de": "Kreis",
+     "en": "circle"
+    },
+    {
+     "lang": "la",
+     "word": "citrus",
+     "de": "Zitronenbaum",
+     "en": "citron tree"
+    }
+   ],
+   "note": {
+    "de": "Benannt nach dem deutsch-britischen Biochemiker Hans Adolf Krebs.",
+    "en": "Named after the German-British biochemist Hans Adolf Krebs."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -4227,6 +7127,22 @@
    "glycolysis",
    "dissimilation"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "lac, lactis",
+     "de": "Milch",
+     "en": "milk"
+    },
+    {
+     "lang": "la",
+     "word": "fermentum",
+     "de": "Sauerteig, Gärstoff",
+     "en": "leaven"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4247,6 +7163,17 @@
    "pharynx",
    "trachea"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "λάρυγξ",
+     "tr": "lárynx",
+     "de": "Kehle",
+     "en": "throat, gullet"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4268,6 +7195,23 @@
    "gamete",
    "f2-generation"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "segregare",
+     "de": "absondern, trennen",
+     "en": "to set apart"
+    },
+    {
+     "lang": "la",
+     "word": "grex",
+     "de": "Herde",
+     "en": "flock",
+     "from": true
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4289,6 +7233,13 @@
    "equilibrium-constant",
    "catalyst"
   ],
+  "etym": {
+   "parts": [],
+   "note": {
+    "de": "Benannt nach dem französischen Chemiker Henry Le Chatelier.",
+    "en": "Named after the French chemist Henry Le Chatelier."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -4310,6 +7261,24 @@
    "phagocytosis",
    "blood-cells"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "λευκός",
+     "tr": "leukós",
+     "de": "weiß",
+     "en": "white"
+    },
+    {
+     "lang": "grc",
+     "word": "κύτος",
+     "tr": "kýtos",
+     "de": "Höhlung, Gefäß (Zelle)",
+     "en": "hollow vessel (cell)"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4330,6 +7299,23 @@
    "tendon",
    "collagen"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "ligamentum",
+     "de": "Band, Binde",
+     "en": "band, bandage"
+    },
+    {
+     "lang": "la",
+     "word": "ligare",
+     "de": "binden",
+     "en": "to bind",
+     "from": true
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4353,6 +7339,21 @@
    "enzyme",
    "hydrolysis"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "λίπος",
+     "tr": "lípos",
+     "de": "Fett",
+     "en": "fat"
+    }
+   ],
+   "note": {
+    "de": "-ase: Endung für Enzyme.",
+    "en": "-ase: ending for enzymes."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -4375,6 +7376,17 @@
    "plasma-membrane",
    "esterification"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "λίπος",
+     "tr": "lípos",
+     "de": "Fett",
+     "en": "fat"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4399,6 +7411,20 @@
    "ph",
    "base"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "non",
+     "word": "litmosi",
+     "de": "Färbemoos",
+     "en": "dye moss"
+    }
+   ],
+   "note": {
+    "de": "Der Farbstoff wird aus Flechten gewonnen.",
+    "en": "The dye is obtained from lichens."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -4441,6 +7467,16 @@
    "collagen",
    "elastic-fiber"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "connectere",
+     "de": "verknüpfen",
+     "en": "to bind together"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4485,6 +7521,16 @@
    "blood-plasma",
    "leukocyte"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "lympha",
+     "de": "klares Wasser",
+     "en": "clear water"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4506,6 +7552,23 @@
    "leukocyte",
    "antibody"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "lympha",
+     "de": "klares Wasser",
+     "en": "clear water"
+    },
+    {
+     "lang": "grc",
+     "word": "κύτος",
+     "tr": "kýtos",
+     "de": "Höhlung, Gefäß (Zelle)",
+     "en": "hollow vessel (cell)"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4527,6 +7590,24 @@
    "phagocytosis",
    "vesicle"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "λύσις",
+     "tr": "lýsis",
+     "de": "Auflösung",
+     "en": "loosening, dissolving"
+    },
+    {
+     "lang": "grc",
+     "word": "σῶμα",
+     "tr": "sôma",
+     "de": "Körper",
+     "en": "body"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4551,6 +7632,23 @@
    "monomer",
    "protein"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "μακρός",
+     "tr": "makrós",
+     "de": "lang, groß",
+     "en": "long, large"
+    },
+    {
+     "lang": "la",
+     "word": "molecula",
+     "de": "kleine Masse",
+     "en": "little mass"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4571,6 +7669,13 @@
    "electrophilic-addition"
   ],
   "molecule": "2-chloropropane",
+  "etym": {
+   "parts": [],
+   "note": {
+    "de": "Benannt nach dem russischen Chemiker Wladimir Markownikow.",
+    "en": "Named after the Russian chemist Vladimir Markovnikov."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -4591,6 +7696,16 @@
    "atomic-number",
    "isotope"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "massa",
+     "de": "Klumpen, Teig",
+     "en": "lump, dough"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -4612,6 +7727,22 @@
    "spinal-cord",
    "cerebellum"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "medulla",
+     "de": "Mark",
+     "en": "marrow"
+    },
+    {
+     "lang": "la",
+     "word": "oblongata",
+     "de": "verlängert",
+     "en": "elongated"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4635,6 +7766,21 @@
    "gamete",
    "independent-assortment"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "μείωσις",
+     "tr": "meíōsis",
+     "de": "Verringerung",
+     "en": "lessening"
+    }
+   ],
+   "note": {
+    "de": "Der Chromosomensatz wird halbiert.",
+    "en": "The chromosome number is halved."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -4656,6 +7802,17 @@
   "related": [
    "epidermis"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "μέλας, μέλανος",
+     "tr": "mélas, mélanos",
+     "de": "schwarz",
+     "en": "black"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4677,6 +7834,17 @@
    "catabolism",
    "atp"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "μεταβολή",
+     "tr": "metabolḗ",
+     "de": "Veränderung, Umwandlung",
+     "en": "change"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4699,6 +7867,24 @@
    "anaphase",
    "centromere"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "μετά",
+     "tr": "metá",
+     "de": "inmitten, nach",
+     "en": "amid, after"
+    },
+    {
+     "lang": "grc",
+     "word": "φάσις",
+     "tr": "phásis",
+     "de": "Erscheinung",
+     "en": "appearance"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4719,6 +7905,23 @@
    "columnar-epithelium",
    "plasma-membrane"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "μικρός",
+     "tr": "mikrós",
+     "de": "klein",
+     "en": "small"
+    },
+    {
+     "lang": "la",
+     "word": "villus",
+     "de": "zottiges Haar, Zotte",
+     "en": "shaggy hair, tuft"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4743,6 +7946,24 @@
    "endosymbiotic-theory",
    "atp"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "μίτος",
+     "tr": "mítos",
+     "de": "Faden",
+     "en": "thread"
+    },
+    {
+     "lang": "grc",
+     "word": "χονδρίον",
+     "tr": "chondríon",
+     "de": "Körnchen",
+     "en": "little grain"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4767,6 +7988,21 @@
    "anaphase",
    "telophase"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "μίτος",
+     "tr": "mítos",
+     "de": "Faden",
+     "en": "thread"
+    }
+   ],
+   "note": {
+    "de": "Die Chromosomen werden als Fäden sichtbar.",
+    "en": "The chromosomes become visible as threads."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -4788,6 +8024,17 @@
    "prophase",
    "anaphase"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "μίτος",
+     "tr": "mítos",
+     "de": "Faden",
+     "en": "thread"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4809,6 +8056,24 @@
    "leukocyte",
    "phagocytosis"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "μόνος",
+     "tr": "mónos",
+     "de": "allein, einzeln",
+     "en": "single"
+    },
+    {
+     "lang": "grc",
+     "word": "κύτος",
+     "tr": "kýtos",
+     "de": "Höhlung, Gefäß (Zelle)",
+     "en": "hollow vessel (cell)"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4830,6 +8095,23 @@
    "f1-generation",
    "law-of-segregation"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "μόνος",
+     "tr": "mónos",
+     "de": "allein, einzeln",
+     "en": "single"
+    },
+    {
+     "lang": "la",
+     "word": "hybrida",
+     "de": "Mischling",
+     "en": "crossbreed"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4852,6 +8134,24 @@
    "nucleotide",
    "monosaccharide"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "μόνος",
+     "tr": "mónos",
+     "de": "allein, einzeln",
+     "en": "single"
+    },
+    {
+     "lang": "grc",
+     "word": "μέρος",
+     "tr": "méros",
+     "de": "Teil",
+     "en": "part"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4874,6 +8174,31 @@
    "ribose",
    "polysaccharide"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "μόνος",
+     "tr": "mónos",
+     "de": "allein, einzeln",
+     "en": "single"
+    },
+    {
+     "lang": "grc",
+     "word": "σάκχαρον",
+     "tr": "sákcharon",
+     "de": "Zucker",
+     "en": "sugar"
+    },
+    {
+     "lang": "sa",
+     "word": "śarkarā",
+     "de": "Kies, Zucker",
+     "en": "grit, sugar",
+     "from": true
+    }
+   ]
+  },
   "subjects": [
    "biology",
    "chemistry"
@@ -4919,6 +8244,23 @@
    "abo-blood-group",
    "allele"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "multiplex",
+     "de": "vielfältig",
+     "en": "manifold"
+    },
+    {
+     "lang": "grc",
+     "word": "ἀλλήλων",
+     "tr": "allḗlōn",
+     "de": "einander, gegenseitig",
+     "en": "one another"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4941,6 +8283,20 @@
    "smooth-muscle",
    "contractility"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "musculus",
+     "de": "Mäuschen",
+     "en": "little mouse"
+    }
+   ],
+   "note": {
+    "de": "Ein Muskel, der sich unter der Haut bewegt, erinnerte an eine laufende Maus.",
+    "en": "A muscle moving under the skin was likened to a running mouse."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -4962,6 +8318,16 @@
    "gene",
    "dna"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "mutare",
+     "de": "ändern, wechseln",
+     "en": "to change"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -4983,6 +8349,17 @@
    "neuroglia",
    "grey-matter"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "μυελός",
+     "tr": "myelós",
+     "de": "Mark",
+     "en": "marrow"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5005,6 +8382,24 @@
    "pericardium",
    "ventricle"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "μῦς",
+     "tr": "mŷs",
+     "de": "Maus; Muskel",
+     "en": "mouse; muscle"
+    },
+    {
+     "lang": "grc",
+     "word": "καρδία",
+     "tr": "kardía",
+     "de": "Herz",
+     "en": "heart"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5026,6 +8421,23 @@
    "skeletal-muscle",
    "striated-muscle"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "μῦς",
+     "tr": "mŷs",
+     "de": "Maus; Muskel",
+     "en": "mouse; muscle"
+    },
+    {
+     "lang": "la",
+     "word": "fibrilla",
+     "de": "Fäserchen",
+     "en": "little fibre"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5046,6 +8458,23 @@
    "hemoglobin",
    "skeletal-muscle"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "μῦς",
+     "tr": "mŷs",
+     "de": "Maus; Muskel",
+     "en": "mouse; muscle"
+    },
+    {
+     "lang": "la",
+     "word": "globus",
+     "de": "Kugel",
+     "en": "ball, sphere"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5067,6 +8496,22 @@
    "pharynx",
    "larynx"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "nasus",
+     "de": "Nase",
+     "en": "nose"
+    },
+    {
+     "lang": "la",
+     "word": "cavitas",
+     "de": "Höhlung",
+     "en": "hollow"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5088,6 +8533,17 @@
    "excretion",
    "cuboidal-epithelium"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "νεφρός",
+     "tr": "nephrós",
+     "de": "Niere",
+     "en": "kidney"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5108,6 +8564,28 @@
   "related": [
    "neuron"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "νεῦρον",
+     "tr": "neûron",
+     "de": "Sehne, Nerv",
+     "en": "sinew, nerve"
+    },
+    {
+     "lang": "grc",
+     "word": "γλία",
+     "tr": "glía",
+     "de": "Leim",
+     "en": "glue"
+    }
+   ],
+   "note": {
+    "de": "Man hielt die Gliazellen zunächst für einen „Nervenkitt“.",
+    "en": "Glial cells were first thought of as a ‘nerve glue’."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -5129,6 +8607,17 @@
    "excitability",
    "central-nervous-system"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "νεῦρον",
+     "tr": "neûron",
+     "de": "Sehne, Nerv",
+     "en": "sinew, nerve"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5149,6 +8638,23 @@
    "synapse",
    "neuron"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "νεῦρον",
+     "tr": "neûron",
+     "de": "Sehne, Nerv",
+     "en": "sinew, nerve"
+    },
+    {
+     "lang": "la",
+     "word": "transmittere",
+     "de": "hinüberschicken",
+     "en": "to send across"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5171,6 +8677,17 @@
    "toluene"
   ],
   "molecule": "nitrobenzene",
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "νίτρον",
+     "tr": "nítron",
+     "de": "Natron, Salpeter",
+     "en": "soda, saltpetre"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -5196,6 +8713,17 @@
    "O04"
   ],
   "molecule": "nitrobenzene",
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "νίτρον",
+     "tr": "nítron",
+     "de": "Natron, Salpeter",
+     "en": "soda, saltpetre"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -5215,6 +8743,31 @@
    "rna",
    "hydrogen-bond"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "νίτρον",
+     "tr": "nítron",
+     "de": "Natron, Salpeter",
+     "en": "soda, saltpetre"
+    },
+    {
+     "lang": "grc",
+     "word": "-γενής",
+     "tr": "-genḗs",
+     "de": "erzeugend",
+     "en": "producing"
+    },
+    {
+     "lang": "grc",
+     "word": "βάσις",
+     "tr": "básis",
+     "de": "Grundlage, Sockel",
+     "en": "foundation"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5237,6 +8790,16 @@
    "rrna",
    "ribosome"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "nucleolus",
+     "de": "kleiner Kern",
+     "en": "little kernel"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5259,6 +8822,20 @@
    "rna",
    "atp"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "nucleus",
+     "de": "Kern",
+     "en": "kernel"
+    }
+   ],
+   "note": {
+    "de": "Nukleinsäuren wurden zuerst aus Zellkernen gewonnen.",
+    "en": "Nucleic acids were first isolated from cell nuclei."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -5283,6 +8860,16 @@
    "transcription",
    "rrna"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "nucleus",
+     "de": "Kern (einer Nuss)",
+     "en": "kernel (of a nut)"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5309,6 +8896,16 @@
   "related": [
    "covalent-bond"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "octo",
+     "de": "acht",
+     "en": "eight"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -5330,6 +8927,21 @@
    "cytoplasm",
    "mitochondrion"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ὄργανον",
+     "tr": "órganon",
+     "de": "Werkzeug",
+     "en": "tool"
+    }
+   ],
+   "note": {
+    "de": "-elle: Verkleinerung, also „Organchen“.",
+    "en": "-elle: diminutive, i.e. ‘little organ’."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -5352,6 +8964,17 @@
    "isotonic",
    "concentration-gradient"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ὠσμός",
+     "tr": "ōsmós",
+     "de": "Stoß, Schub",
+     "en": "push, thrust"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5373,6 +8996,24 @@
    "bone",
    "collagen"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ὀστέον",
+     "tr": "ostéon",
+     "de": "Knochen",
+     "en": "bone"
+    },
+    {
+     "lang": "grc",
+     "word": "βλαστός",
+     "tr": "blastós",
+     "de": "Keim, Spross",
+     "en": "sprout, germ"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5393,6 +9034,24 @@
    "osteoblast",
    "bone"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ὀστέον",
+     "tr": "ostéon",
+     "de": "Knochen",
+     "en": "bone"
+    },
+    {
+     "lang": "grc",
+     "word": "κλαστός",
+     "tr": "klastós",
+     "de": "zerbrochen",
+     "en": "broken"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5415,6 +9074,23 @@
    "fallopian-tube",
    "testis"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "ovarium",
+     "de": "Eierstock",
+     "en": "ovary"
+    },
+    {
+     "lang": "la",
+     "word": "ovum",
+     "de": "Ei",
+     "en": "egg",
+     "from": true
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5435,6 +9111,21 @@
    "redox-reaction",
    "reducing-agent"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ὀξύς",
+     "tr": "oxýs",
+     "de": "scharf, sauer",
+     "en": "sharp, sour"
+    }
+   ],
+   "note": {
+    "de": "Oxygenium „Säurebildner“: Lavoisier meinte, alle Säuren enthielten Sauerstoff.",
+    "en": "Oxygen ‘acid-former’: Lavoisier thought all acids contained oxygen."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -5456,6 +9147,24 @@
    "atp",
    "cristae"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ὀξύς",
+     "tr": "oxýs",
+     "de": "scharf, sauer",
+     "en": "sharp, sour"
+    },
+    {
+     "lang": "grc",
+     "word": "φωσφόρος",
+     "tr": "phōsphóros",
+     "de": "lichttragend",
+     "en": "light-bearing"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5478,6 +9187,24 @@
    "glucagon",
    "lipase"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "πᾶν",
+     "tr": "pân",
+     "de": "alles, ganz",
+     "en": "all"
+    },
+    {
+     "lang": "grc",
+     "word": "κρέας",
+     "tr": "kréas",
+     "de": "Fleisch",
+     "en": "flesh"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5500,6 +9227,24 @@
    "endocrine-gland",
    "hormone"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "παρά",
+     "tr": "pará",
+     "de": "neben",
+     "en": "beside"
+    },
+    {
+     "lang": "grc",
+     "word": "θυρεοειδής",
+     "tr": "thyreoeidḗs",
+     "de": "schildförmig",
+     "en": "shield-shaped"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5521,6 +9266,16 @@
    "scapula",
    "humerus"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "pectus, pectoris",
+     "de": "Brust",
+     "en": "chest"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5542,6 +9297,17 @@
    "enzyme",
    "ph"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "πέψις",
+     "tr": "pépsis",
+     "de": "Verdauung, Kochen",
+     "en": "digestion, cooking"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5565,6 +9331,17 @@
    "protease",
    "hydrolysis"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "πεπτός",
+     "tr": "peptós",
+     "de": "verdaut",
+     "en": "digested"
+    }
+   ]
+  },
   "subjects": [
    "biology",
    "chemistry"
@@ -5589,6 +9366,24 @@
    "myocardium",
    "endocardium"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "περί",
+     "tr": "perí",
+     "de": "um … herum",
+     "en": "around"
+    },
+    {
+     "lang": "grc",
+     "word": "καρδία",
+     "tr": "kardía",
+     "de": "Herz",
+     "en": "heart"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5609,6 +9404,24 @@
   "related": [
    "bone"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "περί",
+     "tr": "perí",
+     "de": "um … herum",
+     "en": "around"
+    },
+    {
+     "lang": "grc",
+     "word": "ὀστέον",
+     "tr": "ostéon",
+     "de": "Knochen",
+     "en": "bone"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5632,6 +9445,13 @@
    "ion-product-of-water",
    "litmus"
   ],
+  "etym": {
+   "parts": [],
+   "note": {
+    "de": "Das „p“ wird meist als lat. potentia hydrogenii ‚Wirksamkeit des Wasserstoffs‘ gedeutet; die Herkunft ist nicht ganz sicher.",
+    "en": "The ‘p’ is usually read as Latin potentia hydrogenii ‘power of hydrogen’; the origin is not entirely certain."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -5654,6 +9474,24 @@
    "leukocyte",
    "lysosome"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "φαγεῖν",
+     "tr": "phageîn",
+     "de": "essen, fressen",
+     "en": "to eat"
+    },
+    {
+     "lang": "grc",
+     "word": "κύτος",
+     "tr": "kýtos",
+     "de": "Höhlung, Gefäß (Zelle)",
+     "en": "hollow vessel (cell)"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5677,6 +9515,17 @@
    "nasal-cavity",
    "digestive-tract"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "φάρυγξ",
+     "tr": "phárynx",
+     "de": "Schlund, Rachen",
+     "en": "throat"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5697,6 +9546,24 @@
    "genotype",
    "dominant"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "φαίνειν",
+     "tr": "phaínein",
+     "de": "zeigen, erscheinen",
+     "en": "to show"
+    },
+    {
+     "lang": "grc",
+     "word": "τύπος",
+     "tr": "týpos",
+     "de": "Schlag, Gepräge",
+     "en": "blow, impression"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5719,6 +9586,24 @@
    "autotroph",
    "glucose"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "φῶς, φωτός",
+     "tr": "phôs, phōtós",
+     "de": "Licht",
+     "en": "light"
+    },
+    {
+     "lang": "grc",
+     "word": "σύνθεσις",
+     "tr": "sýnthesis",
+     "de": "Zusammensetzung",
+     "en": "putting together"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5741,6 +9626,27 @@
    "thyroid-gland",
    "endocrine-system"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "pituita",
+     "de": "Schleim",
+     "en": "phlegm"
+    },
+    {
+     "lang": "grc",
+     "word": "ὑπόφυσις",
+     "tr": "hypóphysis",
+     "de": "Auswuchs nach unten",
+     "en": "outgrowth below"
+    }
+   ],
+   "note": {
+    "de": "Man glaubte früher, die Drüse gebe Nasenschleim ab.",
+    "en": "It was once believed that the gland produced nasal mucus."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -5763,6 +9669,23 @@
    "facilitated-diffusion",
    "osmosis"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "πλάσμα",
+     "tr": "plásma",
+     "de": "Geformtes, Gebilde",
+     "en": "something moulded"
+    },
+    {
+     "lang": "la",
+     "word": "membrana",
+     "de": "Häutchen",
+     "en": "thin skin"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5785,6 +9708,24 @@
    "fibrinogen",
    "blood-cells"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "θρόμβος",
+     "tr": "thrómbos",
+     "de": "Klumpen, Pfropf",
+     "en": "lump, clot"
+    },
+    {
+     "lang": "grc",
+     "word": "κύτος",
+     "tr": "kýtos",
+     "de": "Höhlung, Gefäß (Zelle)",
+     "en": "hollow vessel (cell)"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5805,6 +9746,17 @@
   "related": [
    "lung"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "πλευρά",
+     "tr": "pleurá",
+     "de": "Rippe, Seite",
+     "en": "rib, side"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5825,6 +9777,13 @@
    "ph",
    "ion-product-of-water"
   ],
+  "etym": {
+   "parts": [],
+   "note": {
+    "de": "p wie beim pH (negativer dekadischer Logarithmus), OH für die Hydroxid-Ionen.",
+    "en": "p as in pH (negative decimal logarithm), OH for hydroxide ions."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -5846,6 +9805,17 @@
    "dipole-moment",
    "hydrogen-bond"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "πόλος",
+     "tr": "pólos",
+     "de": "Achse, Drehpunkt",
+     "en": "pivot, axis"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -5866,6 +9836,24 @@
    "gene",
    "phenotype"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "πολύς",
+     "tr": "polýs",
+     "de": "viel",
+     "en": "many"
+    },
+    {
+     "lang": "grc",
+     "word": "γένος",
+     "tr": "génos",
+     "de": "Herkunft, Gattung",
+     "en": "origin, kind"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5887,6 +9875,24 @@
    "amino-acid",
    "protein"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "πολύς",
+     "tr": "polýs",
+     "de": "viel",
+     "en": "many"
+    },
+    {
+     "lang": "grc",
+     "word": "πεπτός",
+     "tr": "peptós",
+     "de": "verdaut",
+     "en": "digested"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5909,6 +9915,24 @@
    "hydrolysis",
    "amylase"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "πολύς",
+     "tr": "polýs",
+     "de": "viel",
+     "en": "many"
+    },
+    {
+     "lang": "grc",
+     "word": "σάκχαρον",
+     "tr": "sákcharon",
+     "de": "Zucker",
+     "en": "sugar"
+    }
+   ]
+  },
   "subjects": [
    "biology",
    "chemistry"
@@ -5933,6 +9957,23 @@
    "reduction"
   ],
   "molecule": "ethanol",
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "primus",
+     "de": "erster",
+     "en": "first"
+    },
+    {
+     "lang": "ar",
+     "word": "الكحل",
+     "tr": "al-kuḥl",
+     "de": "das feine Pulver (Augenschminke)",
+     "en": "the fine powder (kohl)"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -5953,6 +9994,16 @@
    "atomic-number",
    "hybridization"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "quantum",
+     "de": "wie viel",
+     "en": "how much"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -5974,6 +10025,24 @@
    "bacterium",
    "ribosome"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "πρό",
+     "tr": "pró",
+     "de": "vor",
+     "en": "before"
+    },
+    {
+     "lang": "grc",
+     "word": "κάρυον",
+     "tr": "káryon",
+     "de": "Nuss, Kern",
+     "en": "nut, kernel"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -5995,6 +10064,24 @@
    "mitotic-spindle",
    "crossing-over"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "πρό",
+     "tr": "pró",
+     "de": "vor",
+     "en": "before"
+    },
+    {
+     "lang": "grc",
+     "word": "φάσις",
+     "tr": "phásis",
+     "de": "Erscheinung",
+     "en": "appearance"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6017,6 +10104,21 @@
    "enzyme",
    "hydrolysis"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "πρωτεῖος",
+     "tr": "prōteîos",
+     "de": "an erster Stelle stehend",
+     "en": "of first rank"
+    }
+   ],
+   "note": {
+    "de": "Protein + -ase (Endung für Enzyme).",
+    "en": "protein + -ase (ending for enzymes)."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -6039,6 +10141,17 @@
    "enzyme",
    "amino-acid"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "πρωτεῖος",
+     "tr": "prōteîos",
+     "de": "an erster Stelle stehend",
+     "en": "of first rank"
+    }
+   ]
+  },
   "subjects": [
    "biology",
    "chemistry"
@@ -6066,6 +10179,23 @@
    "hydrogen-bond",
    "hemoglobin"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "structura",
+     "de": "Bauart, Gefüge",
+     "en": "building, arrangement"
+    },
+    {
+     "lang": "la",
+     "word": "struere",
+     "de": "bauen, schichten",
+     "en": "to build, pile up",
+     "from": true
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6087,6 +10217,23 @@
    "aorta",
    "lung"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "pulmo, pulmonis",
+     "de": "Lunge",
+     "en": "lung"
+    },
+    {
+     "lang": "grc",
+     "word": "ἀρτηρία",
+     "tr": "artēría",
+     "de": "Luftröhre; Schlagader",
+     "en": "windpipe; artery"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6109,6 +10256,22 @@
    "atrium",
    "lung"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "pulmo, pulmonis",
+     "de": "Lunge",
+     "en": "lung"
+    },
+    {
+     "lang": "la",
+     "word": "circulus",
+     "de": "kleiner Kreis",
+     "en": "small circle"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6130,6 +10293,27 @@
    "acetyl-coa",
    "lactic-acid-fermentation"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "πῦρ",
+     "tr": "pŷr",
+     "de": "Feuer",
+     "en": "fire"
+    },
+    {
+     "lang": "la",
+     "word": "uva",
+     "de": "Traube",
+     "en": "grape"
+    }
+   ],
+   "note": {
+    "de": "Zuerst durch Erhitzen von Weinsäure gewonnen, daher auch „Brenztraubensäure“.",
+    "en": "First made by heating tartaric acid, hence ‘pyro-’ + ‘grape’."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -6150,6 +10334,16 @@
    "catalyst",
    "chemical-equilibrium"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "constans",
+     "de": "feststehend, beständig",
+     "en": "standing firm"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -6171,6 +10365,16 @@
    "homozygous",
    "allele"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "recedere",
+     "de": "zurückweichen",
+     "en": "to withdraw"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6214,6 +10418,27 @@
    "reducing-agent",
    "reduction"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "reducere",
+     "de": "zurückführen",
+     "en": "to lead back"
+    },
+    {
+     "lang": "grc",
+     "word": "ὀξύς",
+     "tr": "oxýs",
+     "de": "scharf, sauer",
+     "en": "sharp, sour"
+    }
+   ],
+   "note": {
+    "de": "Kunstwort aus Reduktion + Oxidation.",
+    "en": "Blend of reduction + oxidation."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -6234,6 +10459,16 @@
    "redox-reaction",
    "oxidation-state"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "reducere",
+     "de": "zurückführen",
+     "en": "to lead back"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -6256,6 +10491,20 @@
    "ketone",
    "primary-alcohol"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "reducere",
+     "de": "zurückführen",
+     "en": "to lead back"
+    }
+   ],
+   "note": {
+    "de": "Ursprünglich: ein Erz zum Metall „zurückführen“.",
+    "en": "Originally: ‘leading back’ an ore to the metal."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -6277,6 +10526,16 @@
    "krebs-cycle",
    "cristae"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "respirare",
+     "de": "ausatmen, zurückatmen",
+     "en": "to breathe out, breathe back"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6296,6 +10555,16 @@
   "related": [
    "neuron"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "rete",
+     "de": "Netz",
+     "en": "net"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6318,6 +10587,13 @@
    "rna",
    "monosaccharide"
   ],
+  "etym": {
+   "parts": [],
+   "note": {
+    "de": "Kunstwort von Emil Fischer, umgebildet aus dem Zuckernamen Arabinose.",
+    "en": "Coined by Emil Fischer by rearranging the sugar name arabinose."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -6339,6 +10615,21 @@
    "rrna",
    "rough-er"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "σῶμα",
+     "tr": "sôma",
+     "de": "Körper",
+     "en": "body"
+    }
+   ],
+   "note": {
+    "de": "Ribo- steht für Ribonukleinsäure (RNA).",
+    "en": "Ribo- stands for ribonucleic acid (RNA)."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -6364,6 +10655,21 @@
    "rrna",
    "rna"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ζύμη",
+     "tr": "zýmē",
+     "de": "Sauerteig, Hefe",
+     "en": "leaven, yeast"
+    }
+   ],
+   "note": {
+    "de": "Kunstwort aus Ribonukleinsäure + Enzym.",
+    "en": "Blend of ribonucleic acid + enzyme."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -6387,6 +10693,20 @@
    "trna",
    "rrna"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "nucleus",
+     "de": "Kern",
+     "en": "kernel"
+    }
+   ],
+   "note": {
+    "de": "Ribo- von Ribose, dem Zucker der RNA.",
+    "en": "Ribo- from ribose, the sugar of RNA."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -6411,6 +10731,28 @@
    "mrna",
    "rna"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "πολύς",
+     "tr": "polýs",
+     "de": "viel",
+     "en": "many"
+    },
+    {
+     "lang": "grc",
+     "word": "μέρος",
+     "tr": "méros",
+     "de": "Teil",
+     "en": "part"
+    }
+   ],
+   "note": {
+    "de": "-ase: Endung für Enzyme.",
+    "en": "-ase: ending for enzymes."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -6433,6 +10775,16 @@
    "golgi-apparatus",
    "secretion"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "reticulum",
+     "de": "kleines Netz",
+     "en": "little net"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6454,6 +10806,21 @@
    "ribozyme",
    "rna"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "σῶμα",
+     "tr": "sôma",
+     "de": "Körper",
+     "en": "body"
+    }
+   ],
+   "note": {
+    "de": "ribosomal: Bestandteil der Ribosomen.",
+    "en": "ribosomal: part of the ribosomes."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -6477,6 +10844,16 @@
    "gland",
    "digestive-tract"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "saliva",
+     "de": "Speichel",
+     "en": "spittle"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6498,6 +10875,24 @@
    "ph",
    "electrolytic-dissociation"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ὕδωρ",
+     "tr": "hýdōr",
+     "de": "Wasser",
+     "en": "water"
+    },
+    {
+     "lang": "grc",
+     "word": "λύσις",
+     "tr": "lýsis",
+     "de": "Auflösung",
+     "en": "loosening, dissolving"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -6519,6 +10914,24 @@
    "striated-muscle",
    "atp"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "σάρξ, σαρκός",
+     "tr": "sárx, sarkós",
+     "de": "Fleisch",
+     "en": "flesh"
+    },
+    {
+     "lang": "grc",
+     "word": "μέρος",
+     "tr": "méros",
+     "de": "Teil",
+     "en": "part"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6539,6 +10952,16 @@
    "sigma-bond",
    "electrophilic-addition"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "saturare",
+     "de": "sättigen",
+     "en": "to fill, satisfy"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -6560,6 +10983,16 @@
    "clavicle",
    "humerus"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "scapulae",
+     "de": "Schulterblätter",
+     "en": "shoulder blades"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6582,6 +11015,23 @@
    "reduction"
   ],
   "molecule": "propan-2-ol",
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "secundus",
+     "de": "zweiter",
+     "en": "second"
+    },
+    {
+     "lang": "ar",
+     "word": "الكحل",
+     "tr": "al-kuḥl",
+     "de": "das feine Pulver (Augenschminke)",
+     "en": "the fine powder (kohl)"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -6604,6 +11054,16 @@
    "vesicle",
    "gland"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "secernere",
+     "de": "absondern",
+     "en": "to separate, set apart"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6624,6 +11084,22 @@
    "replication",
    "dna"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "semi-",
+     "de": "halb",
+     "en": "half"
+    },
+    {
+     "lang": "la",
+     "word": "conservare",
+     "de": "bewahren",
+     "en": "to preserve"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6644,6 +11120,16 @@
    "blood-plasma",
    "fibrinogen"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "serum",
+     "de": "Molke",
+     "en": "whey"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6665,6 +11151,27 @@
    "sex-linked",
    "karyotype"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "sexus",
+     "de": "Geschlecht",
+     "en": "sex"
+    },
+    {
+     "lang": "grc",
+     "word": "γονή",
+     "tr": "gonḗ",
+     "de": "Abstammung, Zeugung",
+     "en": "offspring, begetting"
+    }
+   ],
+   "note": {
+    "de": "Gonosom: gonḗ + sôma ‚Körper‘.",
+    "en": "Gonosome: gonḗ + sôma ‘body’."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -6707,6 +11214,13 @@
    "triple-bond",
    "covalent-bond"
   ],
+  "etym": {
+   "parts": [],
+   "note": {
+    "de": "σ (Sigma) ist das griechische „s“: Die Bindung ist um die Kernverbindungsachse rotationssymmetrisch, ähnlich einem s-Orbital.",
+    "en": "σ (sigma) is the Greek ‘s’: the bond is symmetrical around the internuclear axis, like an s orbital."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -6728,6 +11242,30 @@
    "cuboidal-epithelium",
    "columnar-epithelium"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "simplex",
+     "de": "einfach",
+     "en": "single, simple"
+    },
+    {
+     "lang": "grc",
+     "word": "ἐπί",
+     "tr": "epí",
+     "de": "auf",
+     "en": "upon"
+    },
+    {
+     "lang": "grc",
+     "word": "θηλή",
+     "tr": "thēlḗ",
+     "de": "Brustwarze, Papille",
+     "en": "nipple"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6749,6 +11287,28 @@
    "myocardium",
    "systole"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "sinus",
+     "de": "Bucht, Krümmung",
+     "en": "bay, curve"
+    },
+    {
+     "lang": "la",
+     "word": "atrium",
+     "de": "Vorhalle",
+     "en": "entrance hall"
+    },
+    {
+     "lang": "la",
+     "word": "nodus",
+     "de": "Knoten",
+     "en": "knot"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6771,6 +11331,17 @@
    "sarcomere",
    "tendon"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "σκελετός",
+     "tr": "skeletós",
+     "de": "ausgetrocknet",
+     "en": "dried up"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6793,6 +11364,17 @@
    "vertebral-column",
    "skull"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "σκελετός",
+     "tr": "skeletós",
+     "de": "ausgetrocknet (Körper)",
+     "en": "dried-up (body)"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6834,6 +11416,16 @@
    "microvilli",
    "bile"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "intestinus",
+     "de": "innerlich, inwendig",
+     "en": "internal"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6854,6 +11446,16 @@
    "endoplasmic-reticulum",
    "rough-er"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "reticulum",
+     "de": "kleines Netz",
+     "en": "little net"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6874,6 +11476,16 @@
    "muscle-tissue",
    "striated-muscle"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "musculus",
+     "de": "Mäuschen",
+     "en": "little mouse"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6894,6 +11506,16 @@
    "central-nervous-system",
    "vertebral-column"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "spina",
+     "de": "Dorn, Rückgrat",
+     "en": "thorn, backbone"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6915,6 +11537,16 @@
    "stratified-epithelium",
    "epithelial-tissue"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "squama",
+     "de": "Schuppe",
+     "en": "scale"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6958,6 +11590,16 @@
    "simple-epithelium",
    "epidermis"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "stratum",
+     "de": "Decke, Schicht",
+     "en": "covering, layer"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -6980,6 +11622,16 @@
    "cardiac-muscle",
    "smooth-muscle"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "stria",
+     "de": "Rille, Streifen",
+     "en": "furrow, stripe"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7001,6 +11653,30 @@
    "cis-trans-isomerism"
   ],
   "molecule": "2-methylpropane",
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "constitutio",
+     "de": "Aufbau, Zusammensetzung",
+     "en": "arrangement, make-up"
+    },
+    {
+     "lang": "grc",
+     "word": "ἴσος",
+     "tr": "ísos",
+     "de": "gleich",
+     "en": "equal"
+    },
+    {
+     "lang": "grc",
+     "word": "μέρος",
+     "tr": "méros",
+     "de": "Teil",
+     "en": "part"
+    }
+   ]
+  },
   "subjects": [
    "chemistry"
   ],
@@ -7022,6 +11698,23 @@
    "skull",
    "synovial-joint"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "sutura",
+     "de": "Naht",
+     "en": "seam"
+    },
+    {
+     "lang": "la",
+     "word": "suere",
+     "de": "nähen",
+     "en": "to sew",
+     "from": true
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7042,6 +11735,17 @@
    "adrenaline",
    "central-nervous-system"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "συμπάθεια",
+     "tr": "sympátheia",
+     "de": "Mitgefühl, Mitleiden",
+     "en": "fellow feeling"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7062,6 +11766,17 @@
    "neuron",
    "axon"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "σύναψις",
+     "tr": "sýnapsis",
+     "de": "Verbindung, Berührung",
+     "en": "conjunction, contact"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7084,6 +11799,17 @@
    "ligament",
    "skeleton"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "διάρθρωσις",
+     "tr": "diárthrōsis",
+     "de": "Gliederung, Gelenkverbindung",
+     "en": "articulation"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7105,6 +11831,17 @@
    "ventricle",
    "heart-valve"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "συστολή",
+     "tr": "systolḗ",
+     "de": "Zusammenziehen",
+     "en": "contraction"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7125,6 +11862,24 @@
    "anaphase",
    "interphase"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "τέλος",
+     "tr": "télos",
+     "de": "Ende, Ziel",
+     "en": "end"
+    },
+    {
+     "lang": "grc",
+     "word": "φάσις",
+     "tr": "phásis",
+     "de": "Erscheinung",
+     "en": "appearance"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7146,6 +11901,16 @@
    "collagen",
    "skeletal-muscle"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "tendere",
+     "de": "spannen",
+     "en": "to stretch"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7191,6 +11956,16 @@
    "meiosis",
    "ovary"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "testis",
+     "de": "Hoden",
+     "en": "testicle"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7212,6 +11987,23 @@
    "hypothalamus",
    "dermis"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "θερμός",
+     "tr": "thermós",
+     "de": "warm",
+     "en": "warm"
+    },
+    {
+     "lang": "la",
+     "word": "regula",
+     "de": "Richtschnur, Regel",
+     "en": "ruler, rule"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7233,6 +12025,17 @@
    "skeleton",
    "diaphragm"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "θώραξ",
+     "tr": "thṓrax",
+     "de": "Brustpanzer",
+     "en": "breastplate"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7253,6 +12056,25 @@
    "pituitary-gland",
    "hormone"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "θυρεοειδής",
+     "tr": "thyreoeidḗs",
+     "de": "schildförmig",
+     "en": "shield-shaped"
+    },
+    {
+     "lang": "grc",
+     "word": "θυρεός",
+     "tr": "thyreós",
+     "de": "Langschild",
+     "en": "long shield",
+     "from": true
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7275,6 +12097,23 @@
    "muscle-tissue",
    "neuron"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "fr",
+     "word": "tissu",
+     "de": "gewebt, Gewebe",
+     "en": "woven, fabric"
+    },
+    {
+     "lang": "la",
+     "word": "texere",
+     "de": "weben",
+     "en": "to weave",
+     "from": true
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7295,6 +12134,13 @@
    "fehling-test",
    "aldehyde"
   ],
+  "etym": {
+   "parts": [],
+   "note": {
+    "de": "Benannt nach dem deutschen Chemiker Bernhard Tollens.",
+    "en": "Named after the German chemist Bernhard Tollens."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -7318,6 +12164,13 @@
    "electrophilic-substitution"
   ],
   "molecule": "toluene",
+  "etym": {
+   "parts": [],
+   "note": {
+    "de": "Benannt nach dem Tolubalsam, einem Harz, das nach der kolumbianischen Stadt Santiago de Tolú heißt.",
+    "en": "Named after balsam of Tolu, a resin named after the Colombian town of Santiago de Tolú."
+   }
+  },
   "subjects": [
    "chemistry"
   ],
@@ -7339,6 +12192,21 @@
    "bronchiole",
    "lung"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "τραχεῖα",
+     "tr": "tracheîa",
+     "de": "die Raue (Ader)",
+     "en": "the rough (artery)"
+    }
+   ],
+   "note": {
+    "de": "Die Knorpelringe machen die Luftröhre außen rau.",
+    "en": "The cartilage rings make the windpipe rough to the touch."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -7360,6 +12228,16 @@
    "mrna",
    "dna"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "transcribere",
+     "de": "umschreiben, abschreiben",
+     "en": "to copy out"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7380,6 +12258,27 @@
    "epithelial-tissue",
    "stratified-epithelium"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "transitio",
+     "de": "Übergang",
+     "en": "passing over"
+    },
+    {
+     "lang": "grc",
+     "word": "οὖρον",
+     "tr": "oûron",
+     "de": "Harn",
+     "en": "urine"
+    }
+   ],
+   "note": {
+    "de": "Urothel: Harn + Epithel.",
+    "en": "Urothelium: urine + epithelium."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -7402,6 +12301,16 @@
    "trna",
    "peptide-bond"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "translatio",
+     "de": "Übertragung, Übersetzung",
+     "en": "transfer"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7423,6 +12332,22 @@
   "related": [
    "vertebra"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "transversus",
+     "de": "quer liegend",
+     "en": "lying across"
+    },
+    {
+     "lang": "la",
+     "word": "processus",
+     "de": "Vorsprung, Fortsatz",
+     "en": "projection"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7466,6 +12391,28 @@
    "meiosis",
    "mutation"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "τρι-",
+     "tr": "tri-",
+     "de": "drei-",
+     "en": "three-"
+    },
+    {
+     "lang": "grc",
+     "word": "σῶμα",
+     "tr": "sôma",
+     "de": "Körper",
+     "en": "body"
+    }
+   ],
+   "note": {
+    "de": "-somie von Chromosom: ein Chromosom liegt dreifach vor.",
+    "en": "-somy from chromosome: one chromosome is present three times."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -7487,6 +12434,16 @@
    "mrna",
    "amino-acid"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "transferre",
+     "de": "hinübertragen",
+     "en": "to carry across"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7509,6 +12466,17 @@
    "liver",
    "amino-acid"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "οὖρον",
+     "tr": "oûron",
+     "de": "Harn",
+     "en": "urine"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7530,6 +12498,25 @@
    "nephron",
    "excretion"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "οὐρητήρ",
+     "tr": "ourētḗr",
+     "de": "Harnleiter",
+     "en": "ureter"
+    },
+    {
+     "lang": "grc",
+     "word": "οὐρεῖν",
+     "tr": "oureîn",
+     "de": "harnen",
+     "en": "to urinate",
+     "from": true
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7550,6 +12537,25 @@
    "excretion",
    "nephron"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "οὐρήθρα",
+     "tr": "ourḗthra",
+     "de": "Harnröhre",
+     "en": "urethra"
+    },
+    {
+     "lang": "grc",
+     "word": "οὐρεῖν",
+     "tr": "oureîn",
+     "de": "harnen",
+     "en": "to urinate",
+     "from": true
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7572,6 +12578,16 @@
    "zygote",
    "smooth-muscle"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "uterus",
+     "de": "Bauch, Mutterleib",
+     "en": "belly, womb"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7592,6 +12608,16 @@
    "cell-wall",
    "osmosis"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "vacuus",
+     "de": "leer",
+     "en": "empty"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7613,6 +12639,16 @@
    "capillary",
    "vena-cava"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "vena",
+     "de": "Ader",
+     "en": "blood vessel"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7634,6 +12670,22 @@
    "atrium",
    "aorta"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "vena",
+     "de": "Ader",
+     "en": "vein"
+    },
+    {
+     "lang": "la",
+     "word": "cava",
+     "de": "hohl",
+     "en": "hollow"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7656,6 +12708,16 @@
    "pulmonary-artery",
    "myocardium"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "ventriculus",
+     "de": "kleiner Bauch",
+     "en": "little belly"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7677,6 +12739,23 @@
    "transverse-process",
    "spinal-cord"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "vertebra",
+     "de": "Gelenk, Wirbel",
+     "en": "joint"
+    },
+    {
+     "lang": "la",
+     "word": "vertere",
+     "de": "drehen",
+     "en": "to turn",
+     "from": true
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7698,6 +12777,29 @@
    "spinal-cord",
    "skeleton"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "vertebra",
+     "de": "Gelenk, Wirbel",
+     "en": "joint"
+    },
+    {
+     "lang": "la",
+     "word": "vertere",
+     "de": "drehen",
+     "en": "to turn",
+     "from": true
+    },
+    {
+     "lang": "la",
+     "word": "columna",
+     "de": "Säule",
+     "en": "column"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7720,6 +12822,16 @@
    "secretion",
    "endocytosis"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "vesicula",
+     "de": "Bläschen",
+     "en": "little bladder"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7742,6 +12854,16 @@
    "rna",
    "prokaryote"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "virus",
+     "de": "Gift, Schleim",
+     "en": "poison, slime"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],
@@ -7762,6 +12884,20 @@
    "coenzyme-a",
    "enzyme"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "la",
+     "word": "vita",
+     "de": "Leben",
+     "en": "life"
+    }
+   ],
+   "note": {
+    "de": "Vom Biochemiker Casimir Funk geprägt: „lebenswichtiges Amin“. Man hielt alle Vitamine für Amine.",
+    "en": "Coined by the biochemist Casimir Funk: ‘vital amine’. All vitamins were thought to be amines."
+   }
+  },
   "subjects": [
    "biology"
   ],
@@ -7803,6 +12939,17 @@
    "gamete",
    "diploid"
   ],
+  "etym": {
+   "parts": [
+    {
+     "lang": "grc",
+     "word": "ζυγωτός",
+     "tr": "zygōtós",
+     "de": "zusammengejocht",
+     "en": "yoked together"
+    }
+   ]
+  },
   "subjects": [
    "biology"
   ],

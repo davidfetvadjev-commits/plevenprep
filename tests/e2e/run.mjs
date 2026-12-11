@@ -701,7 +701,24 @@ try {
   await page.tap('[data-testid="gl-item-osmosis"]');
   await page.waitForSelector('.gl-host.is-open [data-testid="glossary-more"]');
   check((await page.textContent('#gl-title')).trim() === 'osmosis', 'Tipp auf einen Eintrag öffnet das Glossar-Fenster');
+  {
+    const ety = (await page.textContent('[data-testid="glossary-etym"]')).replace(/\s+/g, ' ').trim();
+    check(/^\(griech\. ὠσμός ōsmós ‚Stoß, Schub‘\)$/.test(ety), `Wortherkunft in Klammern: „${ety}“`);
+    const font = await page.$eval('.gl-etym', (el) => getComputedStyle(el).fontFamily);
+    check(/serif/i.test(font) && !/Inter/.test(font), 'Wortherkunft in eigener Serifenschrift');
+  }
   await shot('27-glossar-osmose');
+  await page.keyboard.press('Escape');
+  await page.waitForSelector('.gl-host', { state: 'hidden' });
+  // Suche findet auch Ursprungswörter (lat. cellula → cell)
+  await page.fill('[data-testid="glossary-search"]', 'Kämmerchen');
+  await page.waitForSelector('[data-testid="gl-item-cell"]');
+  check(true, 'Suche nach Bedeutung des Ursprungsworts („Kämmerchen“) findet „cell“');
+  await page.fill('[data-testid="glossary-search"]', 'golgi');
+  await page.tap('[data-testid="gl-item-golgi-apparatus"]');
+  await page.waitForSelector('.gl-host.is-open .gl-ety-note');
+  check(/Camillo Golgi/.test(await page.textContent('.gl-ety-note')), 'Namensgeber wird genannt (Golgi)');
+  await shot('27b-glossar-golgi');
   await page.keyboard.press('Escape');
   await page.waitForSelector('.gl-host', { state: 'hidden' });
 

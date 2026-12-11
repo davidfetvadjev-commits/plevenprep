@@ -1,5 +1,6 @@
 import { esc, ICONS } from '../core/dom';
 import { chapterSubject, isSubject, loadGlossary, loadMolecules, loadSubject, SUBJECTS } from '../core/data';
+import { renderEtymology } from '../core/etymology';
 import { renderMarkup } from '../core/markup';
 import { loadSession } from '../core/session';
 import { getSettings } from '../core/settings';
@@ -182,6 +183,7 @@ function render(
         <span class="label">Glossar · ${esc(subjLabel)}</span>
         <h2 id="gl-title" lang="en">${renderMarkup(g.en, { terms: false })}</h2>
         <p class="gl-de" lang="de">${renderMarkup(g.de, { terms: false })}</p>
+        ${g.etym ? `<div class="gl-etym" aria-label="${lang === 'de' ? 'Wortherkunft' : 'Word origin'}">${renderEtymology(g.etym, lang)}</div>` : ''}
       </div>
       <button class="icon-btn gl-close" data-gl-close aria-label="Schließen" data-testid="glossary-close">${ICONS.close}</button>
     </header>

@@ -1214,6 +1214,29 @@ html.gl-open {
   color: var(--c-text-muted);
   font-weight: 600;
 }
+.gl-etym {
+  margin-top: var(--sp-2);
+  font-family: var(--font-serif);
+  color: var(--c-text-muted);
+  font-size: var(--fs-md);
+  line-height: 1.45;
+}
+.gl-ety {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.gl-ety .ety-w.is-latin,
+.gl-ety .ety-tr {
+  font-style: italic;
+}
+.gl-ety .ety-w {
+  color: var(--c-text);
+}
+.gl-ety-note {
+  margin: 2px 0 0;
+  font-size: var(--fs-sm);
+  font-style: italic;
+}
 .gl-head .icon-btn {
   flex: none;
   color: var(--c-text);

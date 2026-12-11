@@ -1,3 +1,4 @@
+import { etymologySearchText } from '../core/etymology';
 import { html, mount, onAction, raw } from '../core/dom';
 import { loadGlossary } from '../core/data';
 import { plainText, renderMarkup } from '../core/markup';
@@ -17,7 +18,7 @@ const fold = (s: string) =>
 
 export async function renderGlossary(main: HTMLElement, initialFilter?: string): Promise<() => void> {
   const entries = [...(await loadGlossary()).values()];
-  const index = entries.map((g) => ({ g, name: fold(`${g.en} ${g.de}`), def: fold(`${g.def.de} ${g.def.en}`) }));
+  const index = entries.map((g) => ({ g, name: fold(`${g.en} ${g.de}`), def: fold(`${g.def.de} ${g.def.en} ${etymologySearchText(g.etym)}`) }));
   let filter: Filter = initialFilter === 'biology' || initialFilter === 'chemistry' ? initialFilter : 'all';
   let query = '';
 

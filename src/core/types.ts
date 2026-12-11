@@ -104,6 +104,8 @@ export interface GlossaryEntry {
   /** Beispielmolekül (ID in data/molecules) als Skizze, die passende Gruppe wird hervorgehoben */
   molecule?: string;
   related?: string[];
+  /** Wortherkunft (aus data-src/etymology.json) */
+  etym?: Etymology;
   /** aus der Verwendung in den Fragen abgeleitet */
   subjects: Subject[];
   /** Kapitel, in denen der Begriff vorkommt (Syllabus-Reihenfolge) */
@@ -142,4 +144,25 @@ export interface SchemeInfo {
   kind: 'scheme';
   parts: string[];
   desc: string;
+}
+
+/** Sprachen der Wortherkunft: Latein, Altgriechisch, Arabisch, Französisch, Altnordisch, Sanskrit */
+export type EtymLang = 'la' | 'grc' | 'ar' | 'fr' | 'non' | 'sa';
+
+/** Ein Wortbestandteil, z. B. griech. ὠσμός ōsmós ‚Stoß‘ */
+export interface EtymPart {
+  lang: EtymLang;
+  word: string;
+  /** Umschrift bei nicht lateinischer Schrift */
+  tr?: string;
+  de: string;
+  en: string;
+  /** true: „von …“ (Ableitung des vorigen Teils), sonst „+“ (Zusammensetzung) */
+  from?: boolean;
+}
+
+export interface Etymology {
+  parts: EtymPart[];
+  /** Hinweis, z. B. Namensgeber oder Endungen wie -ase */
+  note?: Record<Lang, string>;
 }

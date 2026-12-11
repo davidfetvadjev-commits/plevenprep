@@ -269,6 +269,17 @@ else {
       formula: z.string().optional(),
       molecule: z.string().optional(),
       related: z.array(z.string()).optional(),
+      etym: z
+        .object({
+          parts: z.array(
+            z
+              .object({ lang: z.enum(['la', 'grc', 'ar', 'fr', 'non', 'sa']), word: Text, tr: Text.optional(), de: Text, en: Text, from: z.literal(true).optional() })
+              .strict(),
+          ),
+          note: z.object({ de: Text, en: Text }).strict().optional(),
+        })
+        .strict()
+        .optional(),
       subjects: z.array(z.enum(['biology', 'chemistry'])).min(1),
       chapters: z.array(z.string()).min(1),
       count: z.number().int().min(0),
