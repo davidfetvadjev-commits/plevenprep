@@ -1,0 +1,23 @@
+[
+ {"n":1,"t":"37","d":1,
+  "q":"The most abundant inorganic compound in living cells is:",
+  "o":["Water.","Sodium chloride.","Carbon dioxide.","Calcium phosphate."],
+  "de":"Wasser macht etwa 60–70 % der Zellmasse aus. Es ist Lösungsmittel, Reaktionspartner und Transportmittel.",
+  "en":"Water makes up about 60–70 % of the cell mass; it is the solvent, a reactant and the transport medium.",
+  "wde":["Salze wie NaCl machen nur rund 1 % der Zellmasse aus.","$CO2$ ist ein Abfallprodukt der Zellatmung und kommt nur in kleinen Mengen vor.","Calciumphosphat ist im Knochen reichlich vorhanden, in den meisten Zellen aber nicht."],
+  "wen":["Salts such as NaCl make up only about 1 % of the cell mass.","$CO2$ is a waste product of respiration and present only in small amounts.","Calcium phosphate is abundant in bone but not in most cells."]},
+ {"n":2,"t":"38","d":1,
+  "q":"Which polysaccharide is the storage carbohydrate of animals, found mainly in the liver and muscles?",
+  "o":["Glycogen.","Starch.","Cellulose.","Chitin."],
+  "de":"Glykogen ist ein stark verzweigtes [[polysaccharide|Polysaccharid]] aus [[glucose|Glucose]]. Leber und Muskeln speichern es als schnell verfügbare Energiereserve.",
+  "en":"Glycogen is a highly branched [[polysaccharide]] made of [[glucose]]; the liver and muscles store it as a quickly available energy reserve.",
+  "wde":["Stärke ist der Speicherstoff der Pflanzen.","Cellulose ist der Baustoff pflanzlicher Zellwände.","Chitin ist ein Stützstoff (Insektenpanzer, Pilzzellwände), kein Speicherstoff."],
+  "wen":["Starch is the storage carbohydrate of plants.","Cellulose is the building material of plant cell walls.","Chitin is a structural material (insect exoskeleton, fungal cell walls), not a store."]},
+ {"n":3,"t":"39","d":2,
+  "q":"Fats (triglycerides) are esters of:",
+  "o":["Glycerol and fatty acids.","Glucose and fatty acids.","Glycerol and amino acids.","Amino acids and phosphoric acid."],
+  "de":"Ein Fettmolekül entsteht durch Veresterung von Glycerin (Propantriol) mit drei Fettsäuren.",
+  "en":"A fat molecule forms by [[esterification]] of glycerol (propane-1,2,3-triol) with three fatty acids.",
+  "wde":["Glucose ist ein Zucker und kein Baustein der Fette.","Aminosäuren sind Bausteine der Proteine.","Aminosäuren und Phosphorsäure bilden keine Fette."],
+  "wen":["Glucose is a sugar and not a building block of fats.","Amino acids are the building blocks of proteins.","Amino acids and phosphoric acid do not form fats."]}
+]

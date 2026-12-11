@@ -1,0 +1,16 @@
+[
+ {"n":1,"t":"45","d":2,
+  "q":"A virus particle consists of:",
+  "o":["Nucleic acid (DNA or RNA) surrounded by a protein coat.","Cytoplasm with ribosomes.","DNA and RNA enclosed in a nucleus.","A cell wall and a plasma membrane."],
+  "de":"Ein [[virus|Virus]] besteht nur aus Erbmaterial (entweder DNA oder RNA) in einer Proteinhülle (Kapsid), manchmal zusätzlich mit einer Lipidhülle. Eigenen Stoffwechsel hat es nicht.",
+  "en":"A [[virus]] consists only of genetic material (either DNA or RNA) inside a protein coat (capsid), sometimes with an extra lipid envelope; it has no metabolism of its own.",
+  "wde":["Viren haben weder Cytoplasma noch Ribosomen; sie nutzen die der Wirtszelle.","Viren haben keinen Zellkern und enthalten nur eine Art Nucleinsäure.","Viren haben weder Zellwand noch Zellmembran."],
+  "wen":["Viruses have no cytoplasm or ribosomes; they use those of the host cell.","Viruses have no nucleus and contain only one type of nucleic acid.","Viruses have neither a cell wall nor a plasma membrane."]},
+ {"n":2,"t":"46","d":1,
+  "q":"Which of the following diseases is caused by a virus?",
+  "o":["Influenza.","Tuberculosis.","Cholera.","Tetanus."],
+  "de":"Die Grippe (Influenza) wird durch das Influenzavirus verursacht. Antibiotika helfen gegen Viren nicht.",
+  "en":"Influenza is caused by the influenza virus; antibiotics do not work against viruses.",
+  "wde":["Tuberkulose wird durch ein Bakterium verursacht (Mycobacterium tuberculosis).","Cholera wird durch ein Bakterium verursacht (Vibrio cholerae).","Tetanus wird durch ein Bakterium verursacht (Clostridium tetani)."],
+  "wen":["Tuberculosis is caused by a bacterium (Mycobacterium tuberculosis).","Cholera is caused by a bacterium (Vibrio cholerae).","Tetanus is caused by a bacterium (Clostridium tetani)."]}
+]

@@ -1,0 +1,16 @@
+[
+ {"n":1,"t":"2","d":1,
+  "q":"The correct order of the levels of organization in the human body, from the simplest to the most complex, is:",
+  "o":["Cells, tissues, organs, organ systems.","Tissues, cells, organs, organ systems.","Cells, organs, tissues, organ systems.","Organs, tissues, cells, organ systems."],
+  "de":"Gleichartige [[cell|Zellen]] bilden ein [[tissue|Gewebe]], mehrere Gewebe ein Organ, zusammenarbeitende Organe ein Organsystem und alle Systeme den Organismus.",
+  "en":"Similar [[cell|cells]] form a [[tissue]], several tissues form an organ, organs that work together form an organ system, and all systems form the organism.",
+  "wde":["Zellen kommen vor den Geweben – ein Gewebe besteht aus Zellen.","Organe bestehen aus Geweben, also stehen Gewebe vor den Organen.","Das ist die umgekehrte Reihenfolge (vom Komplexen zum Einfachen)."],
+  "wen":["Cells come before tissues – a tissue is made of cells.","Organs are made of tissues, so tissues come before organs.","This is the reverse order (from complex to simple)."]},
+ {"n":2,"t":"1","d":2,
+  "q":"Which of the following is NOT a characteristic of ALL living organisms?",
+  "o":["Movement from place to place.","Metabolism.","Reproduction.","Response to stimuli."],
+  "de":"Ortsbewegung ist kein allgemeines Lebensmerkmal: Pflanzen, Pilze und viele festsitzende Tiere bewegen sich nicht von der Stelle und sind trotzdem lebendig.",
+  "en":"Locomotion is not a universal feature of life: plants, fungi and many sessile animals do not move from place to place, yet they are alive.",
+  "wde":["Jedes Lebewesen hat einen [[metabolism|Stoffwechsel]] (metabolism).","Fortpflanzung (reproduction) ist ein Grundmerkmal des Lebens.","Reizbarkeit – auf Reize reagieren (response to stimuli) – zeigen alle Lebewesen."],
+  "wen":["Every living organism has a [[metabolism]].","Reproduction is a basic characteristic of life.","All living things respond to stimuli (irritability)."]}
+]
